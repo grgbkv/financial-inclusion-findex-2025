@@ -1,0 +1,72 @@
+============================================================================================================
+E95 — does a larger 2011 gap go with more narrowing 2014->2024? (split-baseline, level-to-change)
+============================================================================================================
+B46 worked cell: A gap 1.2 (2011), 1.0->0.4 (Y -0.6); B gap 0.3, 0.3->0.2 (Y -0.1) -> r NEGATIVE -> 'larger starting gaps narrowed more'.
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+G4 2011: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+B25 parent pan_dev 2024 frame: n 77 Kish neff 7.52
+
+============================================================================================================
+AXIS education: adv 'secondary edu or more' vs disadv 'prim edu or less'
+============================================================================================================
+B20 balanced set n 65; dropped 12 (5.3% of dev pop), largest: Egypt, Arab Rep., Congo, Dem. Rep., Madagascar
+Kish neff 6.77 on n 65 (parent 7.52, B25)
+B16 path   2011  2014  2017  2021  2024
+  headline med   29.43  40.71  48.71  57.50  63.26
+  gap LO med    +1.251 +1.106 +0.954 +1.017 +1.082 | wmean +1.254 +1.044 +1.139 +1.077 +1.057
+  gap pp med    +21.18 +21.10 +19.90 +20.69 +21.94
+  X mean +1.235 sd 0.469 | Y mean +0.055 sd 0.590 | share narrowed 2014->24 50.8%
+PRIMARY r_w -0.257 [-0.599,+0.178]  r_u -0.169 [-0.490,+0.199]  (2000 draws)  p_perm w 0.125 u 0.092
+  G6 {'gate': 'G6_jackknife', 'ok': True, 'r_full': -0.257, 'r_droptop': -0.245, 'n': 65}  E4 retention 0.95  -> counted False
+  B13 pp twin r_w -0.576 r_u -0.341  sign agree w True u True
+  B12 LOO w +0.140 (Brazil)  u -0.142 (Sierra Leone)
+  SECONDARY 1 partial | headline 2011: w -0.250  u -0.147
+  SECONDARY 2 naive shared-baseline r(G2014, G2024-G2014): w -0.632 u -0.669  (naive - split: w -0.376 u -0.500)
+
+============================================================================================================
+AXIS age_cat: adv 'age 25+' vs disadv 'ages 15-24'
+============================================================================================================
+B20 balanced set n 66; dropped 11 (5.1% of dev pop), largest: Egypt, Arab Rep., Congo, Dem. Rep., Madagascar
+Kish neff 6.80 on n 66 (parent 7.52, B25)
+B16 path   2011  2014  2017  2021  2024
+  headline med   29.55  40.61  48.78  57.75  62.35
+  gap LO med    +0.634 +0.659 +0.540 +0.406 +0.415 | wmean +0.408 +0.479 +0.271 +0.315 +0.333
+  gap pp med    +11.20 +12.53 +10.85  +6.91  +7.92
+  X mean +0.685 sd 0.465 | Y mean -0.186 sd 0.683 | share narrowed 2014->24 62.1%
+PRIMARY r_w -0.200 [-0.530,+0.143]  r_u -0.159 [-0.442,+0.150]  (2000 draws)  p_perm w 0.209 u 0.098
+  G6 {'gate': 'G6_jackknife', 'ok': True, 'r_full': -0.2, 'r_droptop': -0.275, 'n': 66}  E4 retention 1.38  -> counted False
+  B13 pp twin r_w -0.376 r_u -0.070  sign agree w True u True
+  B12 LOO w -0.195 (China)  u -0.158 (Serbia)
+  SECONDARY 1 partial | headline 2011: w -0.312  u -0.114
+  SECONDARY 2 naive shared-baseline r(G2014, G2024-G2014): w -0.308 u -0.462  (naive - split: w -0.108 u -0.302)
+
+============================================================================================================
+AXIS laborforce: adv 'in laborforce' vs disadv 'out of laborforce'
+============================================================================================================
+B20 balanced set n 61; dropped 16 (32.1% of dev pop), largest: China, Egypt, Arab Rep., Congo, Dem. Rep.
+Kish neff 7.03 on n 61 (parent 7.52, B25)
+B16 path   2011  2014  2017  2021  2024
+  headline med   29.43  40.51  47.76  55.35  60.87
+  gap LO med    +1.123 +1.079 +0.904 +0.898 +0.948 | wmean +1.000 +0.962 +0.746 +0.722 +0.849
+  gap pp med    +18.04 +21.40 +18.60 +17.61 +18.00
+  X mean +1.223 sd 0.560 | Y mean -0.060 sd 0.639 | share narrowed 2014->24 54.1%
+PRIMARY r_w +0.067 [-0.481,+0.441]  r_u -0.058 [-0.372,+0.235]  (2000 draws)  p_perm w 0.546 u 0.340
+  G6 {'gate': 'G6_jackknife', 'ok': True, 'r_full': 0.067, 'r_droptop': 0.054, 'n': 61}  E4 retention 0.81  -> counted False
+  B13 pp twin r_w -0.310 r_u -0.335  sign agree w False u True
+  B12 LOO w -0.274 (Turkiye)  u -0.123 (Turkiye)
+  SECONDARY 1 partial | headline 2011: w +0.068  u -0.057
+  SECONDARY 2 naive shared-baseline r(G2014, G2024-G2014): w -0.625 u -0.643  (naive - split: w -0.692 u -0.585)
+
+============================================================================================================
+VERDICT
+============================================================================================================
+      axis  n   neff    r_w    r_u  retention  partial_w  partial_u  naive_w  naive_u  counted  opposite
+ education 65 +6.765 -0.257 -0.169     +0.953     -0.250     -0.147   -0.632   -0.669    False     False
+   age_cat 66 +6.795 -0.200 -0.159     +1.375     -0.312     -0.114   -0.308   -0.462    False     False
+laborforce 61 +7.032 +0.067 -0.058     +0.806     +0.068     -0.057   -0.625   -0.643    False     False
+counted axes 0 of 3; opposite 0 of 3 -> DISCARD

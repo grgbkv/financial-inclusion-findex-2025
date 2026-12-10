@@ -1,0 +1,36 @@
+====================================================================================================
+E79 POST-HOC ADDENDUM -- POST-HOC, EARNS NOTHING. Three diagnostics, none registered.
+====================================================================================================
+
+----------------------------------------------------------------------------------------------------
+(i) IS |d| AN ANCHOR PROPERTY OR AN ITEM PROPERTY?  two-way decomposition of |d| on the
+    188-item x 3-anchor main grid (balanced by construction, B34)
+----------------------------------------------------------------------------------------------------
+   total sum of squares in |d| over 564 cells :    16.792
+   between ANCHORS (3 levels)                       :     1.395    8.3%
+   between ITEMS   (188 levels)                   :     6.450   38.4%
+   residual (item x anchor interaction)             :     8.948   53.3%
+   READING: the anchor main effect is the SMALLEST of the three terms. The registered primary
+   tested the smallest term in the design and it is the term the addendum's first line explains.
+
+----------------------------------------------------------------------------------------------------
+(ii) DOES |d| TRAVEL WITH THE ITEM?  pairwise correlation of |d| across anchor pairs
+----------------------------------------------------------------------------------------------------
+   r(|d| vs account_t_d   , |d| vs g20_any       ) = -0.295  (Spearman -0.331)
+   r(|d| vs account_t_d   , |d| vs save_any_t_d  ) = -0.147  (Spearman -0.102)
+   r(|d| vs g20_any       , |d| vs save_any_t_d  ) = +0.699  (Spearman +0.568)
+
+----------------------------------------------------------------------------------------------------
+(iii) THE BLOCK DEPENDENCE -- the same three anchors read on two disjoint item families.
+      The con column is the DECLARED PEEKED family (B26); no status rests on it.
+----------------------------------------------------------------------------------------------------
+   anchor             non-con mean |d|   con mean |d|   difference   non-con mixed   con mixed
+   account_t_d                  0.1899         0.3148      +0.1249          34.0%      61.5%
+   g20_any                      0.1527         0.1244      -0.0282          31.4%      24.0%
+   save_any_t_d                 0.2717         0.2389      -0.0328          46.8%      47.9%
+
+   RANK of the three anchors by mean |d|:
+      non-con family (188 items, FRESH) : save_any_t_d > account_t_d > g20_any
+      con block      ( 96 items, PEEKED): account_t_d > save_any_t_d > g20_any
+   The two families put the SAME three anchors in DIFFERENT orders, which is the registered
+   form of the next cycle's question and is claimed as nothing more.

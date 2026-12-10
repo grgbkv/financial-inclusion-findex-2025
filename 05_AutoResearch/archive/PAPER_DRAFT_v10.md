@@ -1,0 +1,3440 @@
+> **SUPERSEDED (2026-09-19).** This draft is replaced in full by `PAPER_DRAFT_v11.md`. It is kept as
+> the append-only record and must not be quoted as current. **Its CORRECTIONS OWED block is closed and
+> frozen at five items** — agenda items 32.3, 32.4, 32.5, 33.1 and 33.5 — all five discharged in v11.
+> A **sixth** known-wrong sentence in this draft (§8.11's *"unidentifiable from this file"*, falsified
+> by U43's exact identification of `{con1 == 1}`) was found during the v11 rewrite and is discharged
+> there too; it is **not** counted in the frozen five, because the ledger logged it as a closure of
+> agenda item 29.8 rather than as a correction. See v11's front matter for that accounting.
+
+# A balance-sheet window: formal saving, digital rails and resource-graded use in developing economies, 2021–2024
+
+**Working-paper draft v10 (2026-09-16).** Descriptive evidence from a pre-registered experiment
+ledger over the Global Findex 2025 database (117-economy balanced panel, 2011–2024) and the 2024
+individual-level file (144,090 respondents, 140 economies).
+
+**Status of this draft.** v10 replaces v9 (2026-09-11) in full. Every empirical statement is traceable
+to a numbered, pre-registered experiment in `findings.tsv` / `results_prediction.tsv`, run under the
+protocol in `program_findex.md` and indexed one line per experiment in `LEDGER_INDEX.md`. Nothing
+here is causal.
+
+**Why v10 exists, and what is different about this firing.** Rule B18 fired for the seventh time, on
+the **count** branch: ten experiments since v9 — E73x, E73, U39, E74, U40, E75, E76, E77x, E77, U41 —
+with the cycle's minimum budget of two, a sum of twelve against a threshold of ten. The **corrections**
+branch stood at **3 of 5**, below its own threshold and **not empty**, which no previous firing
+combined. Six of the seven firings had a corrections block that was either empty or past the bar; this
+one carries a live, sub-threshold list of three known-wrong sentences, and all three are discharged
+here.
+
+**The three corrections have one shape, and it is worth stating before the corrections themselves.**
+**Every one of them is a statement v9 made about the ledger's own METHOD, and not one is a statement
+about the Findex panel.** v9 claimed to know *who was asked* a module's questions; it claimed a
+general identification tool; and it claimed a general **size** for the containment effect. All three
+were claims about what this project can do. **No result about financial inclusion is retracted in
+v10** — which is a fact about where a research loop's errors concentrate, and is the reason §11 has
+grown from an inference section into an account of the instruments.
+
+**CORRECTIONS OWED: 3 items** (discharged in this draft; see Appendix B).
+
+1. **v9 §1, §13 item 11 and the v9 headline list: "the consumer-protection battery is asked of
+   internet users."** At respondent level that is wrong in one direction and right in the other. Every
+   internet user *is* asked — median `|B \ A| / |B|` = **0.0000** — but the asked set is **strictly
+   wider**: a median **6.3%** of those asked are not internet users, and the asked-set share exceeds
+   the `internet` column by a weighted per-economy median of **+3.54pp**, p90 **8.44pp**, maximum
+   **+22.03pp** (Zimbabwe, 53.67 against 31.64). `internet` is the module's **published denominator**
+   and a **lower bound on who was asked**; the questionnaire filter is not identified by any column in
+   the micro file. (U39.)
+2. **v9 §13 item 13: "a module's conditioning base can be recovered arithmetically, from levels
+   alone, without any document — the cheapest general tool the project has found,"** and §1's "has had
+   its conditioning base recovered by arithmetic." The method recovers a **denominator**. Of the four
+   bases it has recovered, **two are not the asked set**, and the arithmetic looks identical whether
+   the base is too wide or too narrow. It remains cheap and remains worth running; what it produces is
+   a **hypothesis about a set**, testable only in the micro file. (U40.)
+3. **v9 §8.10: the containment EFFECT stated as a general property.** The *mechanism* — the direction
+   of the shift tracks the base's own alignment with the anchor — is confirmed in **12 of 12** grid
+   cells on both lenses. The measured *size* of the fall is not general: of 2024's **51** eligible
+   pairs, **37** report in no earlier wave, and restricted to the **six** pairs 2017 and 2024 share,
+   2024 reads **−0.096** and would fail its own bar, while the pairs 2024 adds read **−0.296**. (E75.)
+
+**As published, v9's block read: CORRECTIONS OWED: 0 items, and it retires at 3.** The run of two
+empty blocks ends. It ended on the cycle in which the loop first ran **respondent-level set tests** on
+identifications it had made by arithmetic — which is to say the block filled up when a new instrument
+was pointed at old claims, not when the data changed.
+
+**Seven things v10 says that v9 could not.**
+
+1. **Containment splits into a MECHANISM and an EFFECT, and only the mechanism is general.** The
+   mechanism — how much an item loses on division tracks how aligned its base is with the anchor — is
+   **positive in 12 of 12** cells across a 3-anchor × 4-wave grid on **both** lenses, with BH rejecting
+   **9 of 12**. Its registered bar was missed by **0.007** on one lens of one cell, so the reading is
+   post-hoc and earns nothing. The effect's measured size belongs to the block the 2024 file adds
+   (§8.10, §11 Result 15).
+2. **The mechanism has a SIGN, and reading it on a negatively-aligned base reverses the effect.**
+   Dividing `con30` by `internet` (aligned with the anchor at **+0.494**) moved every correlation
+   **down**; dividing `con31` by `1 − internet` moved every correlation **up by +0.45 to +0.76**. On a
+   negatively-aligned base it is the **published level** that looks null. Sixteen of sixteen registered
+   predictions missed for this reason (§8.10).
+3. **Containment is ARITHMETIC, not financial, and it now has an out-of-sample case that proves it.**
+   On a module whose conditioning base is **connectivity** rather than any financial behaviour,
+   dividing each item by its own base cuts the mean `|r|` against that base from **+0.848 to +0.237**,
+   with **all seven items falling and none rising** (§8.10).
+4. **The largest block in the country file is open, and its two arms are identified.** `con30` is the
+   **online** arm and `con31`/`con32` the **offline** arm of one consumer-protection battery — divided
+   by `internet` at **0.11–1.16pp** and by `1 − internet` at **3.91–11.29pp** respectively, with
+   containment holding in 95–100% of economies. Program 7 now has a section (§8.11).
+5. **A falsification leg fired for the first time in the ledger, and it barred a claim that had passed
+   its primary.** E77's connectivity lift passed at exactly its registered need — 6 of 8 letters, BH 6
+   of 8, clean bootstraps — and its instrument-comparability leg fired at **4.19 selections per online
+   respondent against 1.63 offline**, a ratio of **2.52** against a bar of 2.00. Without it this draft
+   would carry a keep asserting that connected adults report more digital risk, on two arms not asking
+   the same number of questions (§11 Result 16).
+6. **"Access converges while use diverges" is not merely absent within countries — the two moves
+   EXCLUDE each other.** The excess joint share of narrowing access and widening use is **−0.1831
+   unweighted / −0.1365 weighted**, bootstrap **[−0.1982, −0.1598]**, negative on all five demographic
+   axes. Among economies that narrowed the access gap, the share widening the usage gap is **3.2% to
+   21.1%**, against **73.1–95.5%** among those that did not (§10.4).
+7. **E64's all-waves rejection of the cash margins was a denominator artifact, and the ledger may not
+   claim the repair.** On each item's own declared base the registered primary passes **9 of 9** fresh
+   pre-2024 cells on both lenses with BH rejecting 15 of 15, and the conditional reading is more
+   negative than E64's published level in **12 of 12** cells. It discards on **one item and two gates**
+   — `fin22d` at 2014, which is a **China** result. E47, E57 and E61 keep their current status (§8.9
+   Boundary 3).
+
+## Abstract
+
+Between 2021 and 2024 formal saving in developing economies rose 13.7 percentage points (24.3% →
+38.0% of adults), the largest movement of any financial-inclusion margin in the four wave transitions
+Findex has measured since 2011. We document what that episode was made of, what moved with it, and
+where it stopped, from a ledger of 140 logged experiments — 122 pre-registered tests, of which 71 were
+discarded (65 outright, 6 on a lens disagreement) and 2 returned inconclusive, plus 18 mandatory
+exploratory mapping passes that open a module or a frame and can produce no keep.
+
+Four findings. **First**, within the window the surge is predominantly *new* saving rather than a
+relabelling of informal saving: 77% of the formal gain appears in total saving, and informal saving
+rose alongside it, fastest where formal rose fastest (r = +0.696, n = 76); the registered
+displacement hypothesis is rejected in sign. **Second**, the window is a *balance-sheet* window, not
+a digital-inclusion one. Each margin has its own peak transition — account ownership 2011→14, digital
+payments 2014→17, saving and borrowing 2021→24 — and 2021→24 is digital payments' **weakest** window,
+with 21.1% of economies gaining ≥10pp against 42.1% for saving and 52.6% for borrowing. The
+digitalization margins that co-move with the surge were themselves decelerating in the window where
+the correlation is measured. **Third**, six bivariate co-movements between saving and digitalization
+margins were promoted to cross-transition regularities in August 2026 under a standard the ledger
+replaced eleven days later, and re-ruling them at the current bar — both lenses clearing +0.30 in
+every tested window, on the promotions' **own** economy sets — leaves **one** unqualified
+(`keep-general`), **three** clearing two of three windows with nothing opposing them (`keep-partial`),
+and **two** carried by a single window (`keep-window`), one of those with a window opposing it at
+magnitude. The ruling is **stable under a change of ruler**: re-run with the scale-free log-odds twin
+as the primary statistic it moves exactly one further row. The weak window is **2014→17** in five of
+six — and the belief that 2014→17 is a weak window *in general* is itself a weighted-lens reading of
+a selected family: on 57 rule-chosen columns the unweighted lens names **2017→21** instead, on all
+three anchors. What survives untouched is the *four*-transition account~saving result, tested under
+the current standard from the start (unweighted +0.361 to +0.555, every bootstrap interval excluding
+zero). Against all of it, every *partial* and every *level-to-change* design in the ledger has failed,
+and so have **all four** promotion attempts run since the sign-agreement rule was tightened. **Fourth**, individual-level 2024
+data show conditioning on account ownership absorbs 56.9% of the education gap in digital-payment use
+and 60.0% of the income gap — and on the *same* 98-economy sample it absorbs **8.6%** and **3.5%** of
+the gradients in emergency-fund resilience, **29.6%** (income **8.5%**) of the gradient in whether an
+adult saved at all, and, on borrowing from family and friends, an amount **not distinguishable from
+zero** on either axis. Holding an account gates *using* the system; it does not gate *withstanding a
+shock*, *accumulating*, or *whom you borrow from*.
+
+Six methodological results govern how all of the above should be read. Across thirty-three
+association tests spanning six designs, Benjamini–Hochberg at q = 0.10 rejects **26 of 33** on nominal
+n and **1 of 33** on the Kish effective n; median `neff` is **7.2** against a median nominal n of 71,
+and inside a thin demographic slice it falls to **3.5–5.6**. The population weighting decides the
+keep/discard boundary in both directions at roughly one case per handful of tests, so every
+association here is reported under two lenses — and a registered attempt to reread those
+disagreements as the weighted lens correctly detecting stronger association among large economies was
+**rejected**: splitting economies by population does no more than splitting them at random. A decade
+path in this data is computed over whichever economies report the item in each wave; a ledger-wide
+sweep of 137 column × transition cells finds three of the four transitions clean at a **median
+discrepancy of exactly 0.000pp** and **29.1%** of the 2021→24 cells biased by ≥2pp by a single
+six-economy release block, which is enough to flip the sign of the last-window movement in two
+standing keeps and, as of the previous draft, to overturn a per-wave series two drafts printed; a
+second sweep over **all 429 columns and 281 column × transition cells** then rejected its own
+registered sign, finding the region the ledger has never mined **no more exposed** than the region it
+has mined, and — outside the `_s` conditional-share class the project already treats as unusable —
+containing **no cell above the 2pp bar at all**. For any module asked of a conditional subsample, the
+choice of denominator can **manufacture** a counter-moving classification in one module, **suppress**
+an aligned one in another, and **strengthen** a correctly-classified one in two more; that scatter of
+observations now has a single mechanism behind it — **where an item sits inside its conditioning base,
+the base's behaviour, not the item's, decides the sign**, exactly as an identity where containment
+holds (**41 of 41** cells) and as a prediction where it does not (**12 of 18**). That mechanism is
+**arithmetic rather than financial** — it reproduces on a module whose conditioning base is
+connectivity, cutting the mean association with the base from **+0.848 to +0.237** with all seven
+items falling — and it is **signed**: dividing by a base that is *negatively* aligned with the anchor
+moves every correlation **up**, by **+0.45 to +0.76**, so on such a base it is the published level
+that reads null. What is *not* general is the effect's measured **size**: across a 3-anchor × 4-wave
+grid the mechanism's sign holds in **12 of 12** cells on both lenses while the size of the fall is
+carried by the pairs the 2024 file adds, **37 of 51** of which report in no earlier wave. A base
+identified by *arithmetic* is likewise a **denominator** and not a **sample**: of four bases recovered
+from published levels alone, one is exact, one a correct upper bound missing 8–9% of its members, one
+a correct lower bound exceeded by up to 22pp, and one fails outright at a set agreement of **0.4066**
+— and the arithmetic looks identical in all four cases. And, finally, a within-country regularity and a
+cross-economy association are **separate objects** that can be near-universal and exactly zero at the
+same time: on one item the rural side is ahead in 83.9% of economies while the per-economy gap
+correlates +0.045 with the corresponding access gap — and in the individual file the same separation
+appears as an outright **sign reversal**, a pooled education gap of −2.48pp sitting against a
+within-country gap that is *positive* in 77.5% of 89 economies. That failure mode is now bounded: a
+screen of 60 item × axis cells finds it in **0 of 36** cells whose pooled gap reaches 5pp and **7 of
+24** below it, every instance under 2.5pp, and a repair of that screen's own labour-force mask raises
+it to **0 of 47** and **72 of 72** cells tested. The rule written to enforce that boundary is then
+found to be **unenforceable on half the keeps it governs**, with the failures on the largest
+gradients. These are descriptive regularities on about seven effective observations, and no
+significance language is attached to any of them — a lesson this draft states as a rule, after a
+bootstrap interval excluding zero (**−0.9245, [−1.2286, −0.5977]**) turned out to sit on a Kish
+effective n of **3.3**, and restates after a population-weighted subgroup gap of **+11.77pp** turned
+out to sit against an unweighted **−0.45pp** on a Kish effective n of **3.94**.
+
+## 1. Introduction
+
+The 2025 Global Findex release documents a large increase in formal saving in developing economies
+between the 2021 and 2024 waves. This paper asks what that increase was made of, what moved with it,
+and where it stopped.
+
+The contribution is descriptive and deliberately bounded. There is no instrument, no policy
+discontinuity and no within-country repeated observation of individuals; almost every country-level
+association reported here is a co-movement of changes. What the paper offers instead is *discipline
+over a large hypothesis space*: 122 hypotheses were registered with a stated keep threshold, and from
+2026-08-15 a stated predicted **sign**, before the answer was computed; every one — kept or discarded
+— is logged with its effect size, gate results, both weighting lenses and its effective sample size;
+and 73 of the 122 were discarded or returned inconclusive. Applied cross-country work on Findex
+rarely reports its discards; the informative nulls in Sections 7, 8, 9, 10 and 11 are the part of
+this paper we would most like readers to take.
+
+**What changed from v9, stated up front.** Three things, and **all three are about the difference
+between a number and a set.** v9 said the consumer-protection module's conditioning base had been
+*recovered*; v10 says a **denominator** was recovered and the **asked set** was not, because the
+two were then measured separately and disagree by up to 22 percentage points. v9 said dividing an
+item by its conditioning base *reduces* its alignment with an anchor; v10 says the **direction** of
+the shift is governed by the base's own alignment — which means it can run either way, and on a
+negatively-aligned base it runs **up** — while the **size** v9 quoted belongs to the block the 2024
+file adds. And v9 recommended arithmetic base recovery as "the cheapest general tool the project has
+found"; v10 keeps the recommendation and attaches the restriction that makes it safe.
+
+Against those three corrections, the largest single block in the country file — 133 columns, called
+semantically uninterpretable in every draft from v5 to v8 — is now **open on both of its arms**, with
+an eight-item online battery and a sixteen-column offline battery identified as one instrument asked
+of two populations (§8.11).
+
+One further thing changed that belongs in the introduction because it is about how this project is
+run rather than about what it found. **Four of the ten experiments behind this draft were audits of
+the ledger's own instruments rather than of the data**, and every one of them constrained a sentence
+this draft would otherwise have written: whether a base recovered by arithmetic is the set that was
+asked (it is not, in two of four cases, and it errs in both directions); whether the containment
+effect measured on the 2024 file is a property of the file or of the pairs the file adds (the
+latter); whether a registered primary that passes can still be barred by a falsification leg (it can,
+and it was); and whether a published `_s` conditional share is the same object as the item divided by
+its own base (it is not — the two readings of one item sit **0.168** apart on one lens and are
+computed on 30 economies against 71). Three of the four returned `discard`.
+
+## 2. Data and method
+
+**Country panel.** The Global Findex 2025 country file, restricted to the 117 economies observed in
+all five waves (2011, 2014, 2017, 2021, 2024). The 2022 partial wave is merged into 2021 before any
+computation. The developing subpanel (77 economies, excluding high-income) is the estimation frame
+for every result in Sections 3–8 unless stated; the high-income complement (40 economies) is used
+once, in Section 3, as a placebo frame. Seven demographic frames are available on the panel — all
+adults, and slices by gender, income, education, age, labour-force status and urbanicity. All seven
+have now been used; the urbanicity frame is **2024-only** and therefore generates cross-sections and
+never trajectories.
+
+**Individual data.** The 2024 microdata release (144,090 respondents, 140 economies), used only for
+2024 cross-sectional description in Sections 9 and 10. All statistics are survey-weighted. Under the
+data licence no individual records are reproduced.
+
+**Table 1 — Developing panel, population-weighted % of adults**
+
+| | 2011 | 2014 | 2017 | 2021 | 2024 | economies |
+|---|---|---|---|---|---|---|
+| Account (any) | 42.3 | 55.7 | 65.2 | 70.7 | 75.3 | 77 |
+| Financial-institution account | 42.3 | 54.7 | 63.6 | 68.0 | 71.0 | 77 |
+| Mobile-money account | — | 3.9 | 8.1 | 18.1 | 27.9 | 57–62 |
+| Any digital payment | — | 35.1 | 45.4 | 56.4 | 60.9 | 76–77 |
+| **Wages into an account** † | — | **8.0** | **10.4** | **12.0** | **16.4** | **71 (balanced)** |
+| **Saved formally** | **17.6** | **22.2** | **21.0** | **24.3** | **38.0** | 76–77 |
+| Saved any money | — | 53.1 | 43.6 | 42.4 | 53.0 | 76–77 |
+| Saved, other method | — | 9.0 | 10.2 | 8.7 | 16.4 | 76 |
+| Saved via a savings club | — | — | — | 5.3 | 14.4 | 58 |
+| Borrowed formally | — | 15.7 | 15.6 | 22.6 | 23.2 | 76–77 |
+| Borrowed any | — | 47.8 | 44.4 | 49.5 | 59.6 | 76–77 |
+| Inactive account | — | 7.0 | 11.1 | 8.9 | 6.1 | 76–77 |
+| Resilience (funds in 30 days) | — | — | — | 54.7 | 54.5 | 77 |
+
+† **Corrected in v5, and the correction is still the point.** v4 printed this row as 12.0 / 14.4 /
+19.6 / 16.4 over "whoever reports the item", and read the last step as a **−3.2pp retreat**. On the
+**balanced 71-economy set** (68.6% of developing-panel adult population) the series is **8.04 → 10.35
+→ 12.03 → 16.43**: a **monotone rise whose largest single step (+4.40pp) is the 2021→24 window the
+unbalanced series calls a decline**. The sign of the last movement is an artifact of six economies
+leaving the item's reporting set between 2021 and 2024 while staying in the survey (§11, Result 7).
+Every other row here is reported by 76–77 economies in every wave and is effectively balanced.
+
+**Table 2 — Change per wave transition, developing panel (pp)**
+
+| | 2011→14 | 2014→17 | 2017→21 | 2021→24 |
+|---|---|---|---|---|
+| Account | **+13.4** | +9.5 | +5.4 | +4.6 |
+| Saved formally | +4.6 | −1.2 | +3.3 | **+13.7** |
+| Mobile money | — | +4.2 | +10.0 | +9.8 |
+| Digital payment | — | +10.2 | +11.0 | +4.5 |
+| Wages into an account (balanced, 71) | — | +2.31 | +1.68 | **+4.40** |
+
+**Method and gates.** Each hypothesis was registered with a test, a predicted **sign** and a keep
+threshold (default: |r| ≥ 0.30 for associations, ≥ 5pp for group differences) before computation.
+Four automated gates apply: G3, the indicator variant must be declared against a registry of
+headline/narrow variants; G4, minimum country and population coverage; G5, computed aggregates must
+track published official aggregates within tolerance; G6, an association must keep its sign when the
+five largest-population economies are dropped. A judgment rule added after the fourth experiment also
+discards associations that keep their sign but lose more than half their magnitude under that
+jackknife — a **ratio**, and therefore meaningful only *conditional on the association clearing its
+threshold in the first place, since it explodes near zero* (a 2014→17 cell with r = +0.054 "passes"
+it at a retention of 11.17). Individual-level claims additionally require an unweighted cell size of
+at least 100 and, where a country-file equivalent exists, agreement with it within 1pp.
+
+**Twelve rules adopted since v2 that change what may be claimed.** They are stated here because most
+of the differences between successive drafts follow mechanically from them. The eleventh and twelfth
+are new in v10, and both are about the difference between a statistic and the thing it stands for.
+
+1. **Two lenses, always.** Every association reports its population-weighted and unweighted
+   correlation. The weighted statistic describes the typical *person*; the unweighted one the typical
+   *economy*. Neither is the correct lens, and where they disagree against the threshold the finding
+   is logged `keep-weighted` / `keep-unweighted` / `discard-weighted` and the dependence is part of
+   the claim.
+2. **Effective n beside nominal n.** Every association carries its Kish effective sample size,
+   `neff = (Σw)²/Σw²`, and no significance language is attached to nominal n.
+3. **Name the economy.** A jackknife on the five largest economies is reported alongside the largest
+   *single* leave-one-out effect and the economy responsible, because "five economies decide it" is a
+   hypothesis about a cell and not a property of the frame. §11 adds the symmetric statistic: the
+   smallest economies whose removal moves the *unweighted* verdict.
+4. **A scale-free twin on every percentage-point statistic whose levels sit far from 50%.** Gaps,
+   differences and ratios of pp changes all inherit the same arithmetic artifact while both groups sit
+   below 50%, and where the log-odds twin disagrees the pp version is the artifact. **This rule has
+   now fired five times, and the fifth cost a live status.** The first three were between-group
+   comparisons (§7's income gap; a ratio-of-changes registered in good faith as scale-relative; §10's
+   pp gap correlation of +0.321 against a log-odds twin of +0.277). The fourth was a plain Δ→Δ
+   correlation *inside* a single subgroup, which is why the rule was extended beyond between-group
+   comparisons. **The fifth is §5.3's E1 rail: its 2017→21 window reads +0.454 / +0.371 on percentage
+   points and −0.006 / −0.019 on the twin — a collapse, not a magnitude difference — and it is the
+   reason E1 carries one window rather than two.** The rule's own trigger condition has now been
+   *tested* rather than assumed: across eighteen rail cells the "far from 50%" clause is met on
+   **14** and not met on **4**, and all three pp/twin sign disagreements sit inside the fourteen
+   (§11, Result 11).
+5. **Hold the denominator fixed across waves, and say what it is.** An aggregate wave path is computed
+   over whichever economies report the item in that wave. Where an item's reporting set changes, the
+   path confounds the level with the composition of reporters — and because reporting sets are
+   correlated across items within a module, several items can appear to move together for that reason
+   alone. Any path or Δ claim must state whether the economy set is balanced; a claim resting on an
+   unbalanced one is not admissible. The size of this risk is no longer hypothetical: see §11,
+   Result 7. **The rule has now also produced a clean result prospectively**, which is worth recording
+   because a rule that only ever fires looks like a rule fitting noise: on the `fin22d` Δ design the
+   fixed 76-economy set and the per-window pairwise set differ by **Δr_w ≤ 0.008 in every window**,
+   with one economy dropping (Russian Federation, 2.6% of panel population).
+6. **Hold the denominator fixed across respondents too, and report both.** A module asked of a
+   **conditional subsample** — mobile-money holders, wage receivers, whoever passed a skip — becomes,
+   when aggregated to the population denominator its country twin uses, *penetration × conditional
+   rate*. A screen run on that product can measure penetration and nothing else. Both denominators are
+   now reported for any conditionally-asked block, together with the **complement factor**'s own
+   correlation with the anchor; and because a module screen whose keep condition is "at least one item
+   in this module" is a multiplicity design, **Benjamini–Hochberg over the module's own family is part
+   of the screen**, declared in the pre-registration, as is the eligibility rule that decides which
+   items are screenable at all.
+7. **A cross-sectional claim is not a dynamic one, and the wording must say which it is.** *(New in
+   v6, forced by §8.4.)* Every counter-moving margin in §8 is a statement about **how economies differ
+   in one year** — where the digital headline is higher, this margin is lower — and **not** a statement
+   about what happens to a margin as digital payment advances within an economy. The two have been
+   measured on the same item and they come apart: the third counter-moving margin's cross-section is
+   −0.557 / −0.400 and its Δ→Δ correlations are **+0.130 / −0.295 / +0.355**, with the only interval
+   excluding zero pointing the *opposite* way. Phrases of the form "as digital payment spreads, X
+   retreats" are prohibited in this draft unless a Δ design supports them, and none does.
+
+8. **A pooled micro gradient prints its within-country same-sign share, and below 5pp it needs one.**
+   *(New in v8, rule B28.)* A gap computed by pooling respondents across economies and the same gap
+   computed inside each economy are different statistics, and they can have **opposite signs** — §9.6
+   has a live case at −2.48pp pooled against a within-country majority that is positive in 77.5% of
+   89 economies. Every micro gradient claim therefore reports both, and where the pooled gap is under
+   5pp the claim may not be logged as a keep unless the within-country same-sign share exceeds 50%.
+   The threshold is not arbitrary: across 60 item × axis cells the disagreements are **0 of 36** at
+   |gap| ≥ 5pp and **7 of 24** below it, all seven under 2.5pp — **0 of 47** and **8 of 26** after the
+   screen's own labour-force mask was repaired and the design replicated on a conditional denominator
+   (§9.6, §11 Result 10).
+
+9. **Where that share cannot be computed, the cell is named unenforceable rather than passed.** *(New
+   in v9, rule B29.)* B28's requirement is only as good as its reach, and its reach has been measured:
+   the within-country share is **not computable on 5 of the 10** standing micro keeps sitting on
+   conditional denominators, with the failures on the **largest** gradients — §9.4's +35.28pp
+   wage-stream result rests on **one** qualifying economy and two further streams on **zero**. Such a
+   cell now prints its qualifying-economy count and is named as unenforceable. Nothing is repealed:
+   B28's bar stands wherever it can be evaluated, and **0 of 10** standing keeps fail it there.
+
+10. **A registered statistic must be the mechanism's own statistic, and a family must be named by the
+    mapping the ledger uses.** *(New in v9, rules B31 and B32.)* Two registrations in the cycle behind
+    this draft failed for reasons that had nothing to do with their hypotheses. One registered a
+    **class-crossing count** as the primary for a continuous mechanism, and the count missed an effect
+    that the mechanism's own continuous legs detected — the class band is 0.50 wide and the mean effect
+    0.199, so 24 of 39 pairs moved and never crossed (§11 Result 12). The other defined its family by a
+    **syntactic** rule — same column name in both files — which selected 40 filter-asked columns and
+    excluded the registration's own subject (§11 Result 13). Both verdicts stand as run; what changed
+    is that a registration now has to state the continuous statistic and the used mapping in advance.
+
+11. **A base recovered by arithmetic is a DENOMINATOR claim, and may not be worded as a SAMPLE claim
+    until a respondent-level set test has been run.** *(New in v10, rule B35, and it is correction 1
+    and correction 2 of this draft made into a rule.)* Dividing a published level by its published
+    conditional share returns whatever the **publisher** divided by. Where the publisher's denominator
+    and the questionnaire's filter differ, the arithmetic returns the former to a fraction of a
+    percentage point and says **nothing** about the latter. Four such bases have now been set-tested at
+    respondent level: `1 − fiaccount_t_d` is **exact** (Jaccard 1.0000 in all 57 economies);
+    `fin32` is exact on two items and **fails at 0.4066** on a third; `fiaccount_t_d` is a correct
+    **upper** bound missing a median 8.05–8.97% of its members; and `internet` is a correct **lower**
+    bound exceeded by a median 6.3% and by up to 22.03pp. **The size of the arithmetic match carries no
+    information about the set in either direction** — the family matched *worst* (0.287–0.729pp) is the
+    only one that set-identifies exactly, and the two matched at *exactly* 0.000pp contain both the
+    best cell in the design and the worst (§9.5, §11 Result 17).
+
+12. **Where a primary aggregates cells, the aggregator is part of the registration, and a rank
+    aggregator alone may not carry a keep.** *(New in v10, rule B33.)* B31 above requires the
+    mechanism's own **statistic**; it does not say which **aggregator** of that statistic. A median
+    over cells discards magnitude and is insensitive to a minority of failures by construction, which
+    is B31's own failure mode one rung up. A standing keep's registered primary reads a median of
+    **1.0000** while its mean is **0.9333**, its minimum **0.4066**, and **330 of 1,041** item ×
+    economy cells sit below the bar; a second experiment's item gaps read a mean of **−0.53pp** against
+    a median of **+2.02pp** — two aggregators of one set disagreeing about the sign, which is what
+    exposed a nine/three item split behind a headline null. Every aggregate in this draft now prints
+    mean, median, minimum and the cell-level pass share beside it (§9.5, §9.7, §11 Result 18).
+
+**Ledger size.** 140 experiments: 90 country-level (27 keeps; 11 of the 90 are mandatory exploratory
+mapping passes that can produce no keep) and 50 individual-level (22 keeps; 7 exploratory), plus 28
+forecasting experiments in a separate, closed stream.
+
+**Coverage, and the fact that it is now closed.** The 2026-08-01 audit that produced the breadth rules
+found the ledger using ~5% of the country file's columns, one of four wave transitions and one of
+seven frames. As of this draft the ledger has touched **172 of 429 country columns (40%)** and **130 of
+192 micro columns (68%)**, uses **all four wave transitions** and **all seven country frames**, and
+**no untouched module or frame remains reachable**. Both percentages have risen across the last three
+cycles partly without columns being analysed, because the instrument counts columns the ledger has
+**named**, and mapping passes name many — a reader should not read either number as a measure of
+evidence. What was substantively untouched in every draft from v5 to v8 is one module at each level —
+the 133-column country and 52-column individual consumer-protection / digital-risk block. **In v10 it
+is open**: four experiments have mapped its structure, identified both of its denominators, screened
+one arm and read the other (§8.11). It is open in a specific and limited sense — *who was asked* is
+known to a **published denominator** and bounded as a set, *what was asked* still needs a
+questionnaire — and the distinction between those two is correction 1 of this draft. What is left is
+**24.1%** of the module's country columns used against 21.8% a cycle ago. Future breadth must
+therefore come from **thin** cells rather than empty ones, which is a materially harder discipline and
+is stated here so that a future reader can see when it stopped being enforced.
+
+## 3. What the surge was made of, and whether the decade series can be read at all
+
+If formal saving rose because existing informal savers moved across a mode boundary, the episode is a
+composition shift and its welfare content is small. If it rose on top of unchanged informal saving, it
+is new saving.
+
+**Within the window, it is new saving.** Formal saving rose 13.7pp and total saving rose 10.6pp, so
+**77% of the formal gain is visible in total saving**, leaving at most 3.1pp available for pure
+relabelling. The non-mechanical test is the informal margin, which is not nested in the formal one:
+other-method saving rose 8.7 → 16.4pp and its change co-moves *positively* with the formal change
+(r = +0.696, n = 76). The registered hypothesis had been displacement (r ≤ −0.30) and is rejected in
+sign as well as magnitude. Economies in the top tercile of formal-saving growth (+17.3pp) added
++4.6pp of other-method saving; the bottom tercile (+1.8pp) added +0.8pp. The semiformal savings-club
+margin behaves identically (r = +0.531, n = 58) and its jackknife is stable (retention 1.06) where
+the primary's sits on the boundary (0.50) — the primary co-movement is approximately half carried by
+the largest economies. (E27.)
+
+**v2 called the decade-scale reading "the most important caveat in the paper". It has since been
+tested, and the caveat is smaller than v2 thought — on this margin.** Total saving reads 53.1 (2014),
+43.6 (2017), 42.4 (2021), 53.0 (2024), so a 2014→2024 difference is flat while formal saving rises
+~16pp — the signature of relabelling, opposite to the within-window verdict. The question was whether
+the 2014→2017 fall is a real decline or a definitional break in the instrument. Five diagnostics were
+registered with the verdict rule fixed in advance; the rule returns **inconclusive** (1 of 3 pass),
+but two of the three failures are failures *of the definitional hypothesis*:
+
+- Under the **same questionnaire**, high-income economies **rose** in the same window (+1.65pp
+  weighted, with only 45.0% of them falling against a 70% bar).
+- The developing series **returns to 53.0 in 2024, 0.1pp from its 2014 value**, after passing through
+  43.6 and 42.4. An instrument does not un-break itself.
+
+**Read the decade series on this margin as continuous.** What the passing diagnostic adds, and no
+write-up should drop: **90.2% of the 2014→17 drop sits in the non-formal residual** (Δformal −0.91pp
+against Δresidual −8.36pp); per economy, total saving falls in 62.3% but formal in 49.4%. Whatever
+happened in 2014→17 happened to saving *outside* financial institutions. The design cannot separate a
+real informal-saving contraction from a change in how non-formal channels were enumerated, and does
+not pretend to. (E46. The high-income panel used as the placebo frame has 40 economies and `neff`
+9.2 — the highest in the ledger, precisely because it excludes the giant economies — but only 5
+economies reporting this margin in 2024, so it supports early-wave contrasts and not 2024 ones.)
+
+**A qualification that now has a number attached, from §11's Result 7.** The headline saving margins
+are reported by 76–77 economies in every wave, so their paths are effectively balanced and rule 5
+above does not bite here. That is a property of the **headline set**, not of the file. A ledger-wide
+sweep finds the 2021→24 transition biasing **29.1%** of its column × transition cells by ≥2pp while
+the three earlier transitions are clean at a median discrepancy of **exactly 0.000pp**, and the
+narrow cash-side items of §8 lose six reporters in that window. Decade-scale readings of
+*non-headline* items in this data are not safe by default, and the safety of the headline ones is now
+demonstrated rather than assumed. (E55, E56.)
+
+## 4. What kind of window this was
+
+**v2 described 2021–24 as a digital-inclusion episode. That is wrong, and the correction was the
+single largest change in v3.** Measuring each margin's biggest transition by the unweighted share of
+economies gaining ≥10pp — a within-country statistic, immune to the weighting critique that sinks
+aggregate comparisons — every margin peaks in a *different* window:
+
+| margin | peak transition | share of economies ≥ +10pp in 2021→24 |
+|---|---|---|
+| Account ownership | 2011→14 | — |
+| Digital payments | 2014→17 | **21.1%** (its weakest window) |
+| Formal borrowing | 2021→24 | **52.6%** |
+| Formal saving | 2021→24 | **42.1%** (previous best 20.8%) |
+| Merchant payments | — | 26.3% |
+
+The saving episode is genuinely a within-country episode and not an aggregate artifact: 42.1% of
+economies gained ≥10pp against a previous best of 20.8%, it has the largest unweighted median of the
+four windows, and G5 agreement with published aggregates holds at 1.7pp. But it sits beside an
+*even larger* borrowing episode, and beside digital payments' slowest three years on record. (E39.)
+
+**The reframing passed an out-of-sample check.** Merchant payments — an untouched column, chosen
+*after* the balance-sheet reframing had been written — sorts with the digital rails at 26.3% rather
+than with the balance sheet. A margin picked to test the new frame landed where the new frame
+predicted. (E41; the column reads 35.1 → 39.4pp population-weighted, unweighted median 13.1 → 20.2,
+n = 76.)
+
+**The consequence for Section 5, which must be carried with every sentence of it:** the digitalization
+margins that co-move with the saving surge were themselves *decelerating* in the window where the
+co-movement is measured. Any reading in which digital rails drove the surge has to explain why the
+rails were slowing while the thing they supposedly drove was posting a record.
+
+## 5. What moves with the surge: the spine, re-ruled twice
+
+**v7 said this section was under a registered question. v8 answers it.** Six bivariate co-movements
+are the spine of the paper's descriptive story and carried the status `keep-general` — "replicated
+across transitions with sign agreement" — from 2–3 August 2026. v7 could only print them beside a
+no-bar reference row and say that the standard they were promoted under had been replaced. The
+re-audit has since run **twice**, on two different statistics, on the promotions' **own** economy
+sets, with the landing zones registered a full cycle in advance. The answer is:
+
+> **One `keep-general` rail (E14). Three `keep-partial` (E10, E12, E11). Two `keep-window` (E1, E13).**
+> The ledger's count of unqualified general claims falls from **six to one**.
+
+Nothing about the world changed. Five rows changed status because the standard changed, and one more
+because the *statistic* changed; §5.3 states that distinction in the form rule B24 clause 4 requires.
+
+### 5.1 The first ruling: percentage points, on E28's and E30's own economy sets
+
+The audit's first job was to make a status change impossible to blame on a different sample. E67
+recomputed all six rails using E28's and E30's construction — per-rail pairwise-complete sets, weight
+= 2024 adult population in every window — and the declared reproduction check passed with room:
+**maximum deviation 0.0005** against a 0.010 tolerance, and **every one of the eighteen cells has the
+identical n** (54/57/58 on the mobile-money rails, 71–77 elsewhere). E66's independent construction,
+which weights each window by its own later wave, gives the same verdict, so nothing below is a
+sampling artifact.
+
+The bar is the one in force today: **`r` ≥ +0.30 on the weighted lens AND on the unweighted lens, in
+every tested window.**
+
+| rail | 2014→17 (r_w / r_u) | 2017→21 | 2021→24 | passes | status |
+|---|---|---|---|---|---|
+| E14 Δmobile money ~ Δdigital payments | **+0.520 / +0.671** | **+0.871 / +0.819** | **+0.600 / +0.700** | **3 of 3** | **`keep-general`** |
+| E10 Δwages-into-account ~ Δformal saving | +0.155 / +0.297 | **+0.678 / +0.431** | **+0.791 / +0.629** | 2 of 3 | `keep-partial` |
+| E12 Δdigital payments ~ Δformal saving | −0.248 / +0.283 | **+0.685 / +0.481** | **+0.370 / +0.617** | 2 of 3 | `keep-partial` |
+| E11 Δformal borrowing ~ Δformal saving | −0.181 / +0.365 | **+0.616 / +0.581** | **+0.403 / +0.354** | 2 of 3 | `keep-partial` |
+| E1 Δmobile money ~ Δformal saving | −0.048 / +0.145 | **+0.454 / +0.371** | **+0.719 / +0.744** | 2 of 3 | `keep-partial` → see §5.2 |
+| E13 Δbank account ~ Δmobile-money account | **−0.393** / +0.143 (**opposes**) | +0.509 / +0.248 | +0.435 / +0.188 | **0 of 3** | **`keep-window`** (demoted) |
+
+**Six of six registered landing zones matched.** v7's §14 item 1 named E14 `keep-general`,
+E1/E10/E11/E12 `keep-partial` and E13 demoted, before the audit ran. There were **no departures** —
+which is the strongest thing the experiment produces, because a re-audit that can only confirm what
+the auditor already believed is worth less than one whose prediction could have failed. (E67.)
+
+**E13's demotion is the cleanest of the six, and it was visible in E30's own table.** Its 2014→17
+weighted cell is **−0.393**, past the bar on the wrong side, and it clears **no** window on both
+lenses — the unweighted twin reads +0.143 / +0.248 / +0.188 and never comes within 0.05 of the bar.
+The 2026-08-11 flag on this row ("the promotion rests on the population weighting twice over") is now
+the whole of the row rather than a caveat on it. Two-sided stability (rule B21) makes the point
+again: in 2017→21 the weighted reading needs **six** named removals to fall below the bar while the
+unweighted needs **two** (Congo Rep., Cameroon) to rise above it; in 2021→24 it is **one** (Russian
+Federation) against **four**. And the single largest leave-one-out in the whole audit is **India at
++0.607** on E13's opposing cell, so the demotion itself rests on a cell one economy could move — which
+is stated here rather than buried, because a `keep-general` should not turn on one economy in *either*
+direction.
+
+**The 2011→14 transition is unreachable for the entire spine, permanently, and that is a result
+rather than an omission.** The pre-registration's availability check — computing no outcome — found
+**zero** developing-panel economies reporting `mobileaccount_t_d`, `g20_any`, `fin32_acc` or
+`fin22a_22a1_22g_d` in 2011. Five of the six rails can never form a 2011→14 Δ and the sixth needs
+`mobileaccount_t_d`. **The spine is a three-window object by construction and can never be a
+four-window one.** More generally, only **6 of the country file's 422 share-valued columns** report
+≥ 50 developing-panel economies in all five waves. (E67.)
+
+### 5.2 The second ruling: the same six on the log-odds twin, and it moves one row
+
+Percentage points are the wrong ruler when levels sit far from 50% (§2, rule 4), and by the time the
+first ruling was written the twin was mandatory. E69 re-ruled all six rails with the **scale-free
+log-odds twin as the primary statistic**, on the identical sets (construction reproduced to 0.0005,
+every n identical), with the outcome registered in advance.
+
+| rail | twin 2014→17 | twin 2017→21 | twin 2021→24 | passes | twin ruling | pp ruling |
+|---|---|---|---|---|---|---|
+| E14 | +0.359 / +0.625 | +0.619 / +0.674 | +0.773 / +0.711 | **3 of 3** | **`keep-general`** | `keep-general` |
+| E10 | +0.476 / +0.280 | +0.457 / +0.436 | +0.751 / +0.668 | 2 of 3 | `keep-partial` | `keep-partial` |
+| E12 | +0.074 / +0.401 | +0.564 / +0.424 | +0.635 / +0.633 | 2 of 3 | `keep-partial` | `keep-partial` |
+| E11 | +0.149 / +0.514 | +0.338 / +0.637 | +0.636 / +0.463 | 2 of 3 | `keep-partial` | `keep-partial` |
+| E13 | **−0.581** / +0.225 (**opposes**) | +0.333 / +0.380 | +0.588 / +0.377 | 2 of 3, one opposing | `keep-window` | `keep-window` |
+| E1 | −0.150 / +0.304 | **−0.006 / −0.019** | +0.597 / +0.669 | **1 of 3** | **`keep-window`** | `keep-partial` |
+
+**One status changes, and it is written: E1 `keep-partial` → `keep-window`.** Its 2017→21 carrying
+window collapses from pp +0.454 / +0.371 to twin −0.006 / −0.019 — a sign disagreement rather than a
+magnitude difference — so under rule B13 the pp reading is the artifact, leaving 2021→24 alone to
+carry the rail. This is the pp trap's **fifth** instance in the ledger and the first inside a cell a
+live status depended on.
+
+**The other five do not move, and that is the headline.** **E14 retains `keep-general` on the twin as
+well as on percentage points**, so the ledger's one unqualified rail survives a change of ruler; E10,
+E12 and E11 rule `keep-partial` on both statistics; E13 rules `keep-window` on both, with its opposing
+window **deeper** on the twin (−0.581 against pp −0.393). A spine that reads the same under two rulers
+is a materially different object from one that reads well under the ruler it was measured with.
+
+**The asymmetry clause did real work, and it is now rule B26.** E69 registered, before running, that a
+re-ruling on a statistic adopted *after* an earlier ruling may write a **demotion** and may not write
+a **promotion**. It mattered: **two of the three pp/twin sign disagreements ran the rails' way** —
+E12's 2014→17 cell reads pp −0.248 / +0.283 against twin +0.074 / +0.401, and E11's reads pp
+−0.181 / +0.365 against twin +0.149 / +0.514. Neither reached the both-lenses bar, so nothing was at
+stake, which is precisely when such a rule should be adopted. Without it, a loop that re-rules its own
+ledger with a new statistic can keep whichever reading each cell prefers, and a re-audit becomes a
+ratchet in the direction of the claims it is auditing. **Status: this ruling is logged
+`keep-exploratory`, not `keep`** — E67's run output had already printed the twin statistic for all
+eighteen cells and the agenda had quoted three of them, so the peek rule binds the verdict class
+however cleanly the result lands. What the registration genuinely bound, and what nobody had written
+down, is the asymmetry clause, the trigger diagnostic (§11, Result 11) and the resulting statuses.
+Both registered landing zones matched. (E69.)
+
+### 5.3 What the promotion standard actually was, and why this is a correction to the ledger and not to the data
+
+**No number above contradicts a number E28 or E30 printed.** E28's weighted 2014→17 cells were
+**−0.048 / +0.155 / −0.248**; E67's are identical to three decimals on the same sets. The two agree
+completely.
+
+What changed is the rulebook. E28 and E30 promoted under the rules of early August 2026, and **two
+rules that now decide these cases postdate them**: **B9/B11** (2026-08-11), which made the unweighted
+twin mandatory and created a separate status for a weighted-only keep, and **B8** (2026-08-11), which
+requires every tested earlier window to agree in sign. Neither existed when the promotions were
+granted; the rails were promoted on the weighted lens replicating in **one** earlier window.
+
+**E28's own verdict is where the argument sits, and it was made honestly and in advance.** E28
+recorded that 2014→17 replicated nothing and argued, with a pre-registered variance check, that the
+window carried "no usable signal either way": in that transition the developing-panel saving margin
+*fell* (22.2 → 21.0pp) with the smallest country-level Δ dispersion in the series (SD **4.9pp** against
+8.4pp in 2017–21 and 7.2pp in 2021–24), and two of the three cells were G6-unstable. Under the rules
+of early August that argument licensed a promotion.
+
+**It is no longer a licence, and as of v8 it is no longer an explanation either.** The current status
+table promotes `keep-window` → `keep-general` on "replication on **every** tested earlier transition",
+and its own failure clause says a failed replication is "recorded as *failed*, never as *not
+attempted*". A window that was tested and failed cannot be re-described as uninformative after the
+fact. That closed the *licence*. §5.4 closes the *explanation*: run on a family the ledger did not
+choose, the variance argument does not generalise.
+
+**Under B24 clause 4 this is a correction to the ledger, not to the world.** `E28` and `E30` keep
+their own `keep` status — each experiment did exactly what it registered — and their rows now carry a
+pointer to the re-reading so the ledger does not contradict itself. What changed is which sentence
+the ledger is entitled to write.
+
+**One rail in the family is unaffected, and it is the strongest thing in the section.** Account-ownership
+growth and formal-saving growth co-move at **+0.470 / +0.361 / +0.394 / +0.555 unweighted** across
+2011→14, 2014→17, 2017→21 and 2021→24 — every bootstrap interval excluding zero — and at **+0.431 /
++0.736 / +0.641 / +0.198** weighted, clearing the threshold in three of four windows there too. It is
+**all four** transitions, it was tested on both lenses from the start, and it is logged
+`keep-general-unweighted` precisely because the ledger already had the vocabulary to say which lens
+carries it. v2 did not contain it: in the single window v2 looked at, the weighted statistic reads
++0.198 and the hypothesis was discarded. **Dropping China alone moves that cell from +0.198 to +0.726;
+dropping India, with almost the same population weight, moves it to +0.273.** It was never a weak
+association; it was a strong one measured in the one window where one economy cancels it. (E42.)
+
+**A caveat that belongs with the whole section.** E13 and E14 share `mobileaccount_t_d`; E1, E10, E11
+and E12 share `fin17a_17a1_d`. Six rails are six *correlated* readings, not six independent ones, and
+the six statuses above should be read as one object seen from six angles.
+
+### 5.4 Is 2014→17 a weak window in general? No — that belief is a weighted-lens reading of a selected family
+
+**New in v8, and it closes the last defence of the demoted promotions.** Five of the six rails fail in
+the same window, and both of E58's regional failures (§5.5) sit there too. The natural inference —
+2014→17 is a low-information window in this data — was registered as a hypothesis on a family the
+ledger did **not** choose: every share-valued country column reporting ≥ 50 developing-panel economies
+in all four of 2014/17/21/24, which the rule returns as **57 columns** after removing the anchor.
+
+| window | mean \|r_w\| | mean \|r_u\| | mean cross-economy SD of Δ |
+|---|---|---|---|
+| 2014→17 | **0.305** (lowest) | 0.321 | **5.571pp** (lowest) |
+| 2017→21 | 0.327 | **0.303** (lowest) | 6.319pp |
+| 2021→24 | 0.366 | 0.351 | 5.959pp |
+
+**All four registered conditions fail, and the failure is lens-structured.** The weighted lens does
+put 2014→17 lowest — by **+0.023** against a registered **+0.05** bar, `p_perm` 0.121 — while the
+**unweighted lens names 2017→21**, `p_perm` 0.364. The split is not a fluke of one anchor or one
+scale: it reproduces on **all three** declared anchors (`account_t_d`, `g20_any`, `fin17a_17a1_d`), it
+reproduces under drop-top-5 on both lenses, and on the **log-odds twin the weighted gap grows to
++0.119** while the unweighted lens still names 2017→21. **The effect is lens-dependent, not
+scale-dependent** — the cleanest separation of those two ideas the ledger has produced, and it belongs
+in §11's weighting discussion as much as here. Logged `discard-weighted`. (E68.)
+
+**E28's variance argument does not generalise, and agenda item 20.1 is discharged.** 2014→17 *is* the
+lowest-dispersion window family-wide, at **5.571pp** — but by only **6.5%** against a registered 10%
+bar, and only **28 of 58** columns have 2014→17 as their *own* lowest-dispersion window. One in three
+is what a coin gives. **The variance collapse E28 documented was a property of its six cells, not of
+the window.** Any sentence explaining the 2014→17 failures by low dispersion — including v7's — must
+now say that the explanation does not generalise. (E68, Secondary 1.)
+
+**A registration error found inside the experiment that made it, and the rule it produced.** E68's
+pre-registration described 2014→17 and 2017→21 as "neither of which was a selection window". That is
+**wrong for 2017→21**: E28's and E30's *promotion* rule selected on "at least **one** earlier window",
+and the window that delivered was 2017→21 in all six cases — so the ledger family has **no clean
+window at all** and the experiment's second secondary licensed no contrast. Measured as pure
+selection, the six rails step from mean `r_w` **−0.033** in 2014→17 to **+0.635** in 2017→21, a gap of
+**+0.668**, where the rule-chosen family's step across the same two windows is **+0.023** — a factor
+of about **twenty-nine**. That is what selection looks like when it is measured instead of assumed.
+**Rule B27** now requires any selected-versus-rule-chosen contrast to name the windows the selection
+touched, *including windows touched by a promotion rule*, which is the half that is easy to overlook.
+
+**A note on the thinnest transition, recorded because it is the only place it exists.** The same
+statistic on 2011→2014 — the repo's thinnest wave transition — can only be computed on **five**
+columns besides the anchor, and it puts **2021→24** lowest rather than 2011→14, pointing the opposite
+way from every belief in the ledger about that window. It was declared underpowered in advance, given
+no bar, and is on record for exactly that reason. (E68, Secondary 3, the cycle's breadth cell.)
+
+### 5.5 The regional question, and the rest of the section
+
+**Is the mobile-money rail one region? The 2021→24 answer is no, and this draft must stop there.**
+Mobile money is SSA-concentrated, and the G6 jackknife guards against one-*country* stories, not
+one-*region* stories. Re-running E1's construction inside each half of the 2021→24 window gives
+r = **0.923** within SSA (n = 25) and **0.676** across the five other developing regions pooled
+(n = 33), with monotone tercile gradients in both. On the inference in Section 11 the SSA cell is
+also **the only one of thirty-three that survives multiple-testing correction at the true degrees of
+freedom** — precisely because excluding the giant economies raises `neff` to 9.5. (E22.)
+
+**The all-windows promotion of that result was run and FAILED, and the failure is a window, not a
+region.** Six cells were registered — SSA and rest × three transitions — with sign agreement required
+in every one (rule B8). **Four of six pass on both lenses; both failures sit in 2014→2017**:
+
+| window | SSA (n ≈ 25–26) | rest of developing (n ≈ 28–33) |
+|---|---|---|
+| 2014→17 | +0.543 / +0.368, **G6 +0.128 (retention 0.24)** → FAIL | **+0.054 / +0.143**, `p_boot` 0.697 → FAIL |
+| 2017→21 | +0.405 / +0.319, G6 +0.371 → pass | +0.675 / +0.627 → pass |
+| 2021→24 | +0.923 / +0.853, G6 +0.878 → pass | +0.676 / +0.657 → pass |
+
+E22 stays `keep-window`, recorded as **FAILED** promotion. Two substantive things come out of the
+failure. First, **the pooled 2014→17 null is not two regional stories cancelling**: outside SSA there
+is no association at all, and inside SSA the apparent +0.543 collapses to +0.128 once the five
+largest economies are removed, with Nigeria, South Africa and Tanzania doing all of it — while *the
+same five removals* in 2021→24 never move that cell out of the +0.80s. Second, **E22's declared
+intensity gradient does not survive the window change**: in 2017→2021 the ordering **reverses** (SSA
++0.405 against +0.675 outside). "Mobile money is the more dominant saving rail inside SSA" is a
+statement about 2021→24 and is withdrawn as a regional characterisation. (E58; 2011→14 is not
+testable, the mobile-money column having no reporting economies that year.)
+
+**Three designs, sharing no registration, converge on one transition — and §5.4 says what that
+convergence is and is not.** E58 was a *regional* promotion test and found both failures in 2014→17.
+E67 is a *whole-panel* re-ruling and finds the same window weak for five of six rails. E68 asked
+whether the window is weak in general and found that it is not, on the unweighted lens, on a family
+the ledger did not choose. The honest reading of the convergence is therefore **about the ledger's own
+cells**, not about the transition: these six correlated rails, and the regional split of one of them,
+are weak in the one window in which the developing-panel saving margin did not move (§4).
+
+**v2's three-separate-rails decomposition is withdrawn as a general claim.** The three partials
+(mobile money net of digital payments +0.509; digital payments net of mobile money +0.583; wage
+digitalization net of digital payments +0.605) **do not replicate on 2017→2021 — 0 of 3** — and the
+mechanism is legible: r(Δ mobile money, Δ digital payments) is **+0.871** in 2017→21 against +0.600
+in 2021→24. The rails were nearly collinear in the earlier window and there was no independent
+variation left to partial. The decomposition describes the window in which the rails **decoupled**,
+and is reported here as a window property with no generality claimed. (E23/E24/E25, failed by E35.)
+
+**The promotion record, updated and now closed on its largest item.** Before the sign-agreement rule
+(B8, adopted 2026-08-11), two multi-window designs promoted the six bivariates above (E28, E30) and a
+third established the four-transition account~saving result (E42). **Since B8 — which requires every
+tested earlier window to agree in sign and clear the original threshold, on both lenses — four
+promotions have been attempted and all four have failed**: E43 via E44 (§6), E48b via E50 (§8.3), E22
+via E58 (above), and the three counter-moving margins via E64 (§8.9). To that list v8 adds the
+**re-audit of the promotions themselves**, which is not a fifth failed promotion but something the
+ledger had not previously done: **five of six granted promotions did not survive the standard that
+replaced the one granting them.**
+
+**A design-level result that deserves its own line.** Across the whole ledger, **seven level-to-change
+experiments have produced zero keeps**, and the reason has been measured directly: the Spearman
+correlation between an economy's change in one window and its change in the next is **≤ +0.07 in all
+ten pairs tested and negative in eight** (formal saving −0.413 / −0.350 / +0.070). Country-level
+wave-to-wave change is dominated by wave-specific variation. Nothing observable at *t* predicts the
+size of the next move. This single fact explains the failed partials, the failed lagged designs, and
+the forecasting result in Section 12, and it is why a single adjacent-window Δ→Δ correlation is no
+longer admissible as a primary anywhere in this project.
+
+## 6. Who the surge reached
+
+**It reached every demographic half — in this window.** Across the five usable demographic slices of
+the country panel (income, education, age, labour force, gender), the disadvantaged half gained
+formal saving in every one: weighted Δ **+7.4 to +16.0pp**, with 29.1–56.4% of economies delivering
+≥+10pp to the disadvantaged group against E39's 42.1% all-adults reference. **The young are the only
+slice to out-gain their counterpart** (+16.0 vs +14.2). (E43, `neff` 5.6.)
+
+**It does not replicate, and the failure is instructive rather than damning.** The same bars run
+verbatim on all three earlier transitions clear in **0 of 5, 0 of 5 and 1 of 5** dimensions. The
+failure is one of *magnitude*, declared in advance: the level bar is nearly met everywhere (+4.49 to
++6.41pp across slices), while the breadth bar — 25% of economies delivering ≥+10pp to the
+disadvantaged half — is missed everywhere (0.0–36.8%). Section 4 already established 2021→24 as the
+largest within-country saving episode of the four; **there was no earlier episode of that size for
+the breadth question to be asked of.** E43 stays a window claim and is on record as having *failed*
+its promotion test. No further replication of it should be registered. (E44. Note the slice frame
+covers only 27 / 34 / 38 economies in the three earlier transitions against 55 in 2021→24, at `neff`
+4.2 / 4.6 / 4.8 — these windows are thin in this frame in a way the all-adults frame is not.)
+
+**Nobody should write "the surge was regressive."** A registered percentage-point gap statistic showed
+the income, education and labour-force gaps widening in roughly three economies out of four, surviving
+both the jackknife and de-weighting — and its scale-free log-odds twin showed **no systematic widening
+at all**, with income at a 52.7% coin flip. Levels rose from a low base almost everywhere in this
+window, and under those conditions a pp gap widens arithmetically. This is the third instance of the
+same trap in the ledger, which is why the log-odds twin is now mandatory; §10 supplies the fourth.
+(E43 secondary; the same artifact appeared in E21 and again in a ratio-of-changes statistic
+registered in good faith as scale-relative.)
+
+## 7. Where the episode stops: a measure comparison, not a boundary
+
+**v2 called this "the paper's sharpest null" and claimed the episode stops at the balance sheet. That
+overstated it in two separate ways, and the claim was demoted in v3 to a comparison between
+measures.** v5 added the individual-level counterpart, which points the same way from a different
+file, and v6 added two more margins to it (§9).
+
+The self-reported resilience measure — ability to raise emergency funds in 30 days — does not move
+with any digitalization margin:
+
+| test | r (weighted) | n |
+|---|---|---|
+| Mobile money → resilience (E2) | +0.189 | 58 |
+| Formal saving → resilience (E15) | +0.031 | 76 |
+| Wage digitalization → resilience (E26) | +0.294 | 71 |
+
+On an identical n = 56 sample the destinations form a clean ladder — digitalization co-moves with
+where money is held (~0.75) and where credit comes from (~0.57), and an order of magnitude more
+weakly with reported capacity to absorb a shock:
+
+| margin | → saving | → borrowing | → resilience |
+|---|---|---|---|
+| Wages into an account | +0.804 | +0.649 | +0.295 |
+| Any digital payment | +0.747 | +0.512 | **+0.000** |
+| Mobile money | +0.713 | +0.543 | +0.208 |
+
+**The first problem is that the null is measure-specific.** The financial-health items — a second
+welfare margin available for 2021 and 2024, untouched in v2 — **co-move with all three rails at
+0.354–0.705** while being **nearly orthogonal to the resilience measure** (+0.03 to +0.15). Two
+self-reported welfare measures on the same economies in the same waves disagree with each other about
+whether welfare moved. (E33.) Note that the polarity of the financial-health items is **not
+established** — the repo has no questionnaire for them — so no welfare *direction* may be asserted
+from them; what can be asserted is the disagreement.
+
+**A v4 correction executed in v5 and carried here.** v4 inherited unbalanced aggregates for this
+family, on which all three items *fell* over 2021→24. On the **balanced 69-economy set** (67.0% of
+developing-panel adult population) all three **rise**: `fh1` **17.88 → 19.69** (+1.81 against an
+unbalanced −1.40), `fh2` **21.69 → 24.41** (+2.72 against −0.67), `fh1_fh2` **29.39 → 32.09** (+2.70
+against −0.85). All three last-window deltas change sign with the denominator. The E33 *association*
+is a Δ→Δ correlation, balanced by construction and unaffected; what was wrong was the aggregate
+direction, and it is now right. Because the items' polarity is unknown, the corrected direction still
+supports no welfare reading — only the arithmetic. (E55, E56.)
+
+**The second problem is that the row the boundary rested on is weighting-dependent.** E26 reads
+**+0.294 weighted and +0.364 unweighted** — it fails the threshold as a person-weighted statistic and
+clears it as an economy-weighted one. It is logged `discard-weighted`, and a boundary claim cannot
+rest on a cell that changes verdict with the choice of lens.
+
+**What survives.** Digitalization margins co-move strongly with balance-sheet quantities and weakly
+or not at all with *this* self-reported hypothetical. Whether that is a boundary of the episode or a
+property of the instrument is unresolved, and this draft does not resolve it — but §9 now shows the same
+split inside the individual file across **five** margin classes, where account holding absorbs 57–60%
+of the resource gradients in digital-payment *use* and 9% or less of the gradient in emergency-fund
+*resilience* on the same sample. The developing-panel resilience aggregate is flat (54.7 → 54.5),
+which compresses the available variance and works against detection, and the 2021 base wave was
+fielded under pandemic conditions.
+
+**Two further nulls worth recording.** Gender-gap closure over the window is essentially orthogonal to
+mobile-money growth (r = +0.008) despite substantial cross-country variation in gap changes (sd
+7.4pp) (E3); and the within-country income gap in formal saving did not widen in proportion to the
+surge, on either the pp or the log-odds formulation (E20/E21).
+
+## 8. The cash side: four counter-moving margins, a containment mechanism with a sign, and the largest block in the file
+
+### 8.1 What the screen found, across twelve passes
+
+The instrument is a **four-way orientation screen**: each eligible item in a module is correlated with
+the digital-payment headline `g20_any` in the 2024 developing-panel cross-section and sorted as
+`restatement` (|r| ≥ 0.80), `aligned` (+0.30 ≤ r < 0.80), `counter-moving` (r ≤ −0.30) or
+`independent` (|r| < 0.30), with **both lenses required to agree** — otherwise `mixed-lens`. Every
+module gets a mandatory exploratory mapping pass first, logged before the screen is read, and the
+eligibility rule that decides which items are screenable is declared in advance.
+
+Twelve module passes have now been run. Eleven use the identical instrument; the first, on `fin31`,
+used its predecessor, which is why that module's counter-moving item was found on an `_s` variant and
+is reported as such. **The identical instrument's own base rate is three keeps from eleven passes**,
+and the last five passes have returned nothing — which is the base rate a reader should apply to the
+next one.
+
+| module | pass | items screened | counter-moving | rest |
+|---|---|---|---|---|
+| `fin31` digital-payment detail | predecessor instrument (E45) | 9 | **`fin31d`** (`_s` variant) | — |
+| `fin34` wage-payment modes | 1st (E47) | 8 | **`fin34c`** | — |
+| `fin` catch-all | 2nd (E49) | 24 eligible of 93 | **0** | 12 aligned, 7 independent, 4 mixed-lens, 1 restatement |
+| `fin43` agricultural payments | 3rd (E51) | 4 eligible of 6 | **0** | 2 aligned, 2 independent |
+| `fin13`/`fin14` mobile-money usage | 4th (U25) | 19 | **0 that survive** | see §8.3 — a denominator artifact |
+| `fin39` (micro, no country twin) | 5th (U26) | 2 of 4 | **0** | both *positive* against a registered negative sign |
+| `fin22` borrowing sources | 6th (E57) | 6 eligible of 11 | **`fin22d`** | 2 mixed-lens restatement/aligned, 1 mixed-lens, 2 independent |
+| `fin32` wage payments | 7th (E61) | 13 eligible of 25 | **`fin32_n33_34c`** | 6 aligned, 2 independent, 3 mixed-lens, 1 restatement-side |
+| `fing2p` government-to-person | 8th (E62) | 5 eligible of 11 | **0** | 3 aligned, 1 independent, 1 near-miss (§8.9) |
+| `fin17` saving modes | 9th (E63) | 8 eligible of 12 | **0** | 8 aligned, 1 `discard-weighted` near-miss (§8.9) |
+| `fin25` emergency-fund detail | 10th (E70) | 11 eligible of 14 | **0** | the registered target reads **+0.685 / +0.480** — see §8.9 Boundary 4 |
+| `con30` consumer protection | 11th (E73) | 7 eligible of 8 | **0** | block mean **+0.182 / +0.188**, minimum **−0.072**, BH 0 of 7 — see §8.11 |
+
+| item | r vs digital-payment headline, 2024 (wtd / unwtd) | jackknife | largest single leave-one-out |
+|---|---|---|---|
+| `fin31d` | −0.401 / −0.730 (`_s` variant) | through G6 | — |
+| `fin34c` | −0.552 / −0.486 | −0.553 | Brazil **+0.096** |
+| `fin22d` | **−0.557 / −0.400** | **−0.358** (retention 0.643) | China **+0.195** |
+| `fin32_n33_34c` | **−0.518 / −0.463** | **−0.511** (retention **0.99**) | Brazil **+0.100** |
+
+**Every one of these is a statement about how economies differ in one year.** Where the digital-payment
+headline is higher, these margins are lower. None of them is a statement about what happens to a
+margin as digital payment advances inside an economy; §8.4 is the direct evidence that the two come
+apart, and rule 7 of §2 is the wording restriction that follows.
+
+**The third margin retired the description the first two had acquired.** `fin22d` is a **non-formal
+borrowing source** — the harness's own headline definition fixes `fin22a` and `fin22g` as the formal
+sources, which is enough to place it, though the item's precise meaning is not established. The other
+two counter-moving margins are payment-mode items; this one is on the **liability** side. The sentence
+"the counter-moving margins are payment modes" appeared in v3 and v4 and was withdrawn in v5. (E57x,
+E57.)
+
+**`fin22d` is the best-conditioned cell the screen has produced.** It has `p_boot` **0.002** against a
+BH critical value of 0.0500 over its own six-test family, and BH rejects 3 of the 6; the bootstrap
+interval is **[−0.740, −0.163]**. Its **fragility depth** — how many of the largest-population
+economies must be removed before `r_w` falls below the bar — is **14**, from China down to Thailand,
+against `fin22b`'s depth of **1** (China alone) in the same module and depths of 2–5 on the
+`fin31d`/`fin34c` cells. Its **ascent depth** is 0, because the unweighted lens is already past the
+bar. The conditional-rate denominator leaves it at **−0.582 / −0.534** — same class, slightly
+stronger — and the base factor `r(borrow_any_t_d, g20_any)` is only −0.261 / −0.026, so §8.3's trap
+cannot be operating. A disclosed post-hoc check finds the micro file reproducing the country column at
+**median and maximum |dev| of 0.000pp on all 98 module economies**.
+
+**Its own decade path rules out a within-country retreat reading, which is exactly the distinction
+rule 7 is about**: `fin22d` **rose** across the decade, 14.0 → 10.7 → 17.2 → 19.9. Cash-heavy
+economies are digital-poor economies; that is the statement, and it is the whole statement.
+
+**The per-wave series, corrected. v6 printed this on an unbalanced economy set and the sentence it
+supported does not survive.** v6 read `fin34c` against the headline in each wave's cross-section as
+**+0.028 / −0.122 (2014) → −0.419 / −0.323 (2017) → −0.690 / −0.367 (2021) → −0.552 / −0.486 (2024)**
+and concluded that "the cross-sectional relationship starts orthogonal and is counter-moving by 2017".
+That series uses whoever reports the item in each wave. On a set of **71 economies held fixed across
+all four waves** (rule B20) it reads:
+
+| `fin34c` vs `g20_any` | 2014 | 2017 | 2021 | 2024 |
+|---|---|---|---|---|
+| unbalanced (v6's series) | +0.034 / −0.122 | −0.430 / −0.323 | −0.688 / −0.367 | −0.552 / −0.486 |
+| **balanced, 71 economies** | **−0.319 / −0.171** | **−0.188 / −0.301** | **−0.303 / −0.373** | **−0.552 / −0.486** |
+
+**2014 is already counter-moving on the weighted lens, and 2017 is the weakest wave, not the wave the
+orientation arrives in.** The quoted sentence is deleted rather than softened. The same correction
+roughly halves two other cells — `fin22d`'s 2021 reading moves **−0.531 → −0.265** and
+`fin32_n33_34c`'s **−0.726 → −0.304** — and the economies responsible are the **same six-economy
+release block** §11 Result 7 identified in the payments section (China, Iran, Ukraine, Algeria,
+Mauritius, Russia), now reaching a second column family. What survives from v6's paragraph is only
+that 2024 is the strongest wave; what does not survive is any account of *when* the orientation
+appeared. §8.9 says what the balanced series is actually good for. (E47; corrected by E64.)
+
+**The nulls are the informative part, and each was registered as such.** The `fin` catch-all is the
+file's largest untouched block and returned **0 of 24**, with the most negative weighted cell at
+−0.135. `fin43` was the best remaining *prior* for a third counter-moving margin, being payments in
+the part of the economy where cash persists longest, and returned **0 of 4**. `fin39` returned **0 of
+2** with both items *positive* against a registered negative sign — which under the sign rule is the
+opposite pattern, not partial confirmation. And the welfare module returned **0 of 11** with its registered
+target pointing the other way at **+0.685 / +0.480** (§8.9 Boundary 4). The consumer-protection
+battery — the first module screened whose base is not financial at all — returned **0 of 7** with a
+block minimum of **−0.072** and BH rejecting none (§8.11). **Four counter-moving margins
+from twelve module passes**, three of them from the eleven passes that used the identical instrument.
+(E49, E51, U26, E62, E63, E70, E73.)
+
+**The family is closed, and v8's description of it is withdrawn.** Earlier drafts called the four
+margins a trace of "manual financial life". That phrase is now too wide for the evidence: the asset
+side was screened and returned nothing (E63, §8.9 Boundary 2), and the welfare side was screened and
+returned an item pointing the *opposite* way to its registered sign (E70, Boundary 4). What the four
+margins have in common is narrower and is what the draft says from here on — **they are payment and
+liability instruments**: two wage/payment modes, one digital-payment detail item and one
+non-formal borrowing source. Saving modes are not in the family and emergency-fund detail is not in
+the family, and in both cases that is a tested statement rather than an absence of screens. **v10 adds
+the first test outside all four of the classes the boundaries were drawn on** — the consumer-protection
+battery, whose conditioning base is connectivity rather than any financial behaviour — and the family
+holds there: block minimum **−0.072** against a bar of −0.30, counter-moving set **NONE** under the
+full gate set. One instance, earning no status, and reported as such (E73, §8.11).
+
+**Two by-products of the screens that any future user of this file needs.** `fin26a` correlates with
+the digital headline at **+0.933 / +0.852** — it is a *restatement* of the headline, a second
+`dig_acc`, and must never be used as an independent margin. And `fin30` falls **57.0 → 45.3** across
+the decade while correlating **+0.254 / +0.306** with the headline: it is a **declining** margin that
+is **not counter-moving**. The ledger's first clean separation of those two ideas, and a caution
+against reading a falling level as evidence of opposition. (E49x, E49.)
+
+### 8.2 The fourth margin was predicted in advance, and its module permits a test no other module does
+
+**Added in v6, and unchanged since.**
+
+**The prediction.** The `fin32` wage-payments module was chosen as a breadth cell on coverage grounds
+alone — 2 of its 25 columns had ever been used, and 14 of the 25 clear three or more waves at 70-plus
+developing-panel economies. Its exploratory mapping pass then found a structure no other screened
+module has: the **same five payment modes are asked of two disjoint wage-receiver subpopulations**,
+whose levels sum to the module base. Under rule B15 the pre-registration had to name a sign, and it
+named more than that: it predicted **mode `c` in both subpopulations**, by explicit analogy with
+E47's `fin34c`. Mode `c` is what delivered.
+
+On the B20 fixed common set of **71 economies** (`neff` **7.2**; the five that drop against the
+anchor-only set of 76 are **China 25.9% of developing-panel adult population, Iran 1.5%, Ukraine 0.7%,
+Algeria 0.7%, Mauritius 0.0%** — exactly §11 Result 7's six-economy release block minus Russia),
+`fin32_n33_34c` is counter-moving on **both** lenses at **−0.518 / −0.463**, with G6 drop-top-5
+**−0.511** (E4 retention **0.99**, the highest in the ledger for a counter-moving cell), bootstrap
+**[−0.723, −0.285]**, `p_boot` **0.0000**, largest single leave-one-out **Brazil +0.100**, and it
+**survives BH at q = 0.10 over the module's own 13-test family**, where 11 of the 13 items are
+BH-rejected. The registered positive control behaved: `fin32_acc` — the wage-into-account rail that
+§5's E10 uses — screens as a near-restatement of the digital headline at **+0.830 / +0.769**, which is
+what a control that is working looks like. (E61x, E61.)
+
+**The nested denominator strengthens the orientation, in both subpopulations.** This is the
+penetration-artifact test that §8.3's trap makes mandatory and that the two oldest counter-moving
+margins cannot both be given. Moved onto its own conditional base, `fin32_n33_34c` goes **−0.518 →
+−0.776** weighted and **−0.463 → −0.735** unweighted; its twin `fin32_33_34c` goes **−0.372 → −0.615**
+and **−0.291 → −0.563**. Together with `fin34c`'s conditional twin (**−0.773 / −0.735** against
+**−0.552 / −0.486**, base factor +0.411 / +0.599) the diagnostic has now returned *strengthening* on
+three of the four counter-moving margins and *strengthening* on `fin22d` as well (§8.1). **The
+penetration-artifact reading of the counter-moving margins is close to closed.** The exception is
+`fin31d`, whose conditional twin is **not identifiable**: the only candidate base in the repo is the
+anchor itself. That item cannot be denominator-checked without the questionnaire, which is one of the
+six lines of work §13 item 11 blocks.
+
+**Orientation is subpopulation-invariant; level is not.** The module's structure makes a test possible
+that no other module in the file supports: the same five items, measured on two disjoint populations
+of the same 71 economies. **Four of the five modes fall in the same four-way class in both
+subpopulations**, and the fifth — mode `c` — differs only at a class boundary of **0.009**
+(`fin32_33_34c` reads −0.372 / −0.291 and misses the unweighted bar by that margin; its B21 ascent
+depth is 1, West Bank and Gaza). As a statement about orientation the invariance is effectively 5 of
+5. But the **cross-subpopulation correlation of the levels themselves** says something different: for
+modes `34a` / `34b` / `34d` / `acc` the two subpopulations' levels correlate **+0.386 / +0.473 /
++0.296 / +0.330** weighted, and for **mode `c` it is the lowest of the five, +0.148 / +0.256**. Two
+disjoint subpopulations of the same economies **agree on which way the mode points and barely agree
+on how much of it there is.** This is §10's separation demonstrated inside a single wave and a single
+module, and it is the sharpest form of it in the draft.
+
+### 8.3 Denominators, in three directions
+
+The most transferable material in this section. Two of the three results come from modules opened on
+the individual file, where the block structure is visible and the country file's column names hide it;
+the third is §8.2's.
+
+**A denominator that MANUFACTURES counter-movement.** The mobile-money usage module turns out to be
+two disjoint blocks: `fin13` is asked **only of mobile-money holders**, `fin14` **only of
+non-holders**, with **zero overlap**. Aggregated to the population denominator its country twin uses,
+any item in such a block becomes *penetration × conditional rate*. Screened that way, two items came
+back **counter-moving and clean on every mechanical bar** — `fin14a` −0.611/−0.760 and `fin14b`
+−0.685/−0.744, both G6-stable with bootstrap intervals excluding zero. They are the **complement
+factor**: `r(100 − mobile-money penetration, g20_any)` is **−0.903 / −0.938**, a near-restatement of
+the anchor. On their own denominator both collapse to `mixed-lens`/`independent` (−0.073/−0.322 and
+−0.245/−0.247). Nine of the module's nineteen items restate mobile-money penetration at |r| ≥ 0.80 on
+the population denominator, which is the same fact with the sign flipped. The one item that met every
+bar on the correct denominator, `fin14d`, then **failed BH over its own 19-test family — 0 of 19
+rejected** — and was retired. (U25x, U25.)
+
+**A denominator that SUPPRESSES an aligned classification.** The obvious lesson — "always use the
+block's own denominator" — is wrong, and the next module said so. Moving `fin39a` from its own
+denominator to the population denominator **raises** its association with the anchor, +0.284/+0.482 →
++0.484/+0.600, and moves it from `mixed-lens` to `aligned`, because this block's complement factor is
+itself *negatively* related to the anchor (−0.273/−0.437). Its sibling `fin39b` is nearly
+denominator-invariant. (U26.)
+
+**A denominator that STRENGTHENS a correct classification.** §8.2's result is the third direction, and
+it is the one that makes the diagnostic worth running rather than merely worth fearing: on the correct
+base the `fin32` mode-`c` pair moves from −0.518 / −0.463 and −0.372 / −0.291 to −0.776 / −0.735 and
+−0.615 / −0.563. A screen result that survives the move is more credible than one that was never
+tested; a screen result that *strengthens* is the closest this instrument gets to a robustness check.
+(E61.)
+
+**The size and the direction of the shift are item-specific**, and all three directions are now
+observed. The standing rule is therefore *report both denominators and the complement factor* — not
+*the own denominator is the safe one*. **§8.10 supplies the mechanism these three directions are
+instances of**, and it is the reason this subsection is no longer the last word on denominators. v10
+adds the two things that make the mechanism usable rather than merely true: it is **arithmetic rather
+than financial**, and the direction of the shift is **signed by the base's own alignment with the
+anchor**, so on a negatively-aligned base the conditional reading is the *stronger* one.
+
+**A module the loop declared unusable, and v10 measures how unusable it is.** The digital-risk battery
+(`fin48`/`fin49`, twelve items) is asked of one identical 8,037-respondent sample that is **61.1%
+unbanked against 26.2% in the file** and reaches an unweighted n of 100 in only **23 of 82 economies**
+— median 50 per economy. The registered eligibility rule excluded it **mechanically, before any
+correlation was computed**, which is the only way such an exclusion is worth anything. **v9 said the
+block must be described as heavily unbanked and never as representative. v10 can say why, and the
+answer splits almost exactly in half** (§9.7): the −35.87pp gap between the asked sample's account
+ownership and the file's decomposes into **−18.34pp BETWEEN economies and −17.53pp WITHIN them**, a
+within share of **48.9%**. The block is **half a filtered instrument and half a composition artifact**,
+and neither half can be removed by re-weighting the other. (U26x, U41.)
+
+### 8.4 Cross-section is not dynamics: the wording restriction, and the experiment that forced it
+
+**Added in v6, and it constrains every sentence in this section.** `fin22d` — the best-conditioned cell
+the screen has produced, with a cross-sectional reading of −0.557 / −0.400 — was put to the obvious
+follow-up: does it *also* fall where digital payment *rises*? The design was an all-windows Δ→Δ under
+rule B14, on a B20 fixed 76-economy set, with the sign registered as negative and a bar of −0.30 in
+every window.
+
+**It fails, and the failure is not a near miss but a sign reversal.** r(Δ`fin22d`, Δ`g20_any`) reads
+**+0.130 / −0.295 / +0.355** weighted (**+0.157 / −0.215 / +0.246** unweighted) across 2014→17,
+2017→21 and 2021→24. The **only** bootstrap interval excluding zero is the last window's, at
+**+0.355** — the **opposite** of the registered sign. The 2014→2024 long difference is **+0.072**.
+A margin that is unambiguously counter-moving across economies in 2024 has **no** counter-moving Δ
+relationship at all, and in the one window where its Δ relationship is detectable it points the wrong
+way. (E59.)
+
+**What this does to the section.** E57 stands unchanged — it was registered as a cross-section and
+tested as one — but every sentence about a counter-moving margin must now say **"across economies in
+one year"** and may not say **"as digital payment advances"**. That restriction is rule 7 of §2 and it
+is executed throughout §8 in this draft; v5's §8.1 was compatible with it but did not state it, and
+the sentence "it starts orthogonal and turns counter-moving as digital payment spreads" (v5 §8.1, on
+`fin34c`) is rewritten here as a statement about four successive cross-sections.
+
+**Why this is a general lesson and not a fact about one item.** It is the same separation §10 is about,
+arriving from the country side: a cross-sectional composition fact and a within-country dynamic fact
+are different objects, and the ledger has now demonstrated the gap in three unrelated frames. §8.5's
+E48a had already shown one half of it on `fin31d`; E59 shows it on a second item in a different module
+with the sign reversing rather than merely weakening.
+
+### 8.5 The co-retreat, and its failed promotion
+
+The two payment-mode counter-moving margins retreat together: r(Δ`fin31d`, Δ`fin34c`) = **+0.515 /
++0.389** over 2014→2024, with a partial controlling for the digital-payment change that *strengthens*
+to +0.597 / +0.383. The two digital-aligned wage modes run the other way (−0.744, −0.799) — larger in
+magnitude than the keep pair and **ineligible**, because the pre-registration named the predicted sign
+and they point the opposite way. All four items sort onto opposite sides of one axis. (E48b.)
+
+**The all-windows promotion test FAILED, and the shape of the failure is the result.** Run per
+window, the pair reads:
+
+| window | r weighted | r unweighted | G6 | largest leave-one-out |
+|---|---|---|---|---|
+| 2014→17 | +0.795 | +0.431 | +0.463 | China −0.275 |
+| 2017→21 | +0.650 | +0.243 | +0.320 | China −0.215 |
+| 2021→24 | +0.615 | +0.263 | +0.374 | India −0.239 |
+
+Weighted **3 of 3**, unweighted **1 of 3**. E48b is left at `keep-window`, recorded as **FAILED**
+promotion, and the co-retreat is a population-weighted per-window regularity plus a span fact on the
+unweighted lens. Two things make this more informative than a bare failure. It is **not a reversal** —
+all six lens-windows are positive, so it is a magnitude failure of the 0.30 bar rather than a sign
+flip. And it **reproduces E48a's lens split exactly (weighted 3/3, unweighted 1/3) on a different pair
+of margins in the same two modules**, with China and India carrying it. (E50.)
+
+The cross-sectional/dynamic distinction of §8.4 was first seen here, on `fin31d`: r(Δ`fin31d`, Δ
+headline) clears −0.30 on both lenses in only **1 of 3** registered cells, where the weighted lens
+alone would have kept 3 of 3 (−0.400 / −0.759 / −0.336) against the unweighted 1 of 3 (−0.159 /
+−0.352 / −0.266). That split was written into the pre-registration as the reading *before* the answer
+was computed. E59 (§8.4) then reproduced the distinction on a third module with a **sign reversal**
+rather than a lens split, which is the stronger form. (E48a, `discard-weighted`.)
+
+### 8.6 Why the lenses disagree here: neither of the two obvious answers
+
+Because the same lens split appears from two independent designs on the same cell, it was worth a
+registered audit rather than another correlation. Two mechanisms were registered with fixed firing
+rules; **neither fired**, and the verdict is `inconclusive`. That is a real result, because both
+mechanisms are what the ledger had been assuming.
+
+**It is not leverage.** Winsorizing the population weights at their 90th percentile lifts `neff` from
+7.2 to about 32 and leaves the weighted correlation at **+0.591 / +0.466 / +0.418 / +0.476** across
+the four cells — above the bar in 4 of 4. Capping at the *median* (`neff` ≈ 60) still gives
++0.468 / +0.294 / +0.292 / +0.403. De-concentrating the weights by a factor of four in effective n
+costs this cell 0.10–0.20 of correlation and never crosses the bar. **"Five economies decide it" is
+false for this cell in the leverage sense.**
+
+**It is not a binary large-economy effect either.** The registered pattern — top population tercile
+in, bottom tercile out — holds in only 2 of 4 cells, and it fails because the **bottom** tercile also
+clears +0.30 in two cells, not because the top fails.
+
+**What the audit did establish is a symmetry the gates were blind to.** G6 and the named
+leave-one-out look only at the largest economies, by construction. The mirror statistic — the fewest
+*small* economies whose removal lifts the **unweighted** correlation above the bar — shows the
+unweighted verdict is decided just as tightly: **removing Bulgaria alone lifts the 2021→24 unweighted
+r above +0.30**, and Ukraine plus Bulgaria does it for 2017→21 — precisely the two windows that
+produced E50's lens split. On the weighted side the corresponding fragility depth is 5 / 2 / 2 / 3
+named economies. The ledger's standing worry has been that big economies decide weighted results;
+this cell says the unweighted lens is no more stable, it is merely unstable in economies nobody
+names. (E52. Both depth statistics are now reported on any cell where the lenses disagree; §8.1's
+`fin22d`, at a fragility depth of 14 and an ascent depth of 0, remains the only cell where the depths
+came back reassuring on both sides, and §10's rural access~welfare cell is the newest case where they
+came back alarming on both.)
+
+### 8.7 The rebound was not real: item-level attrition, and what survived
+
+**v3's sentence "both margins fall for a decade and then rebound, and the claim must say so" is
+withdrawn, and this draft keeps the withdrawal on the record because the ledger-wide sequel (§11,
+Result 7) starts here.** The quoted paths — `fin31d` 47.1 → 34.1 → **20.5** → 26.6 and `fin34c` 15.9 →
+11.8 → **8.0** → 15.2 — are computed over whichever economies report the item in each wave. **Six
+economies report these items in 2021 and not in 2024 — Algeria, China, Iran, Mauritius, Russia,
+Ukraine — and all six are present in the 2024 wave**, with `account_t_d` recorded for each. This is
+item-level attrition inside the file, not economies leaving the survey.
+
+The magnitude is decisive. **China alone holds 25.9% of the 2021 reporting population on these four
+items, at levels of 4.5 / 1.3 / 6.2 / 1.1** — far below every other large reporter — so its departure
+from the 2024 denominator mechanically lifts the series. Dropping China from 2021 alone raises that
+year's trough by **+5.7 / +2.3 / +1.6 / +2.0pp**, i.e. by most of the apparent rebound.
+
+On the **balanced 71-economy set** (all four items in all four waves) the paths are:
+
+| item | 2014 | 2017 | 2021 | 2024 | Δ 2021→24 |
+|---|---|---|---|---|---|
+| `fin31d` | 40.8 | 33.4 | 26.9 | 26.6 | **−0.28** |
+| `fin34c` | 14.5 | 13.1 | 10.5 | 15.2 | **+4.77** |
+| `fin42` | 22.1 | 15.7 | 13.3 | 13.4 | **+0.11** |
+| `fin43c` | 18.6 | 11.5 | 9.2 | 8.8 | **−0.42** |
+
+**Three of the four items do not rebound at all**, and unweighted all four are flat or still falling.
+The share of economies whose 2021→24 change is positive is **39.4 / 42.3 / 46.5 / 47.9%** — under half
+on every item, with a negative median change on all four. A four-item aggregate rebound in four
+different modules was, to a first approximation, one large low-level reporter leaving the
+denominator. (E53.)
+
+**What survives is a minority, within-country, and was registered in advance.** Define an economy as
+carrying the V-shape on an item if its 2021 level is below its 2014 level by more than a margin *and*
+its 2024 level is above its 2021 level by more than the same margin. On the balanced set, **10 of 71
+economies (14.1%) carry the V on at least 3 of the 4 items**, against a permutation null — shuffling
+each item's V-indicator independently across economies — of 6.7%. That is **2.11×** the null, above
+its 97.5th percentile of 11.3%, `p_perm` **0.003**, bootstrap CI **[7.0%, 22.5%]**. The named set is
+**Bulgaria, Congo Rep., Dominican Republic, India, Madagascar, Philippines, Sri Lanka, Thailand,
+Uganda, Viet Nam**.
+
+**Three caveats are part of the claim, not attached to it.** The keep is **margin-dependent**: the
+two-part bar fires at the registered 1pp margin and not at 0pp (1.42×, ratio bar missed) or 2pp
+(2.69× but tying the null's 97.5th percentile on four economies), although the direction and
+`p_perm` (0.024 / 0.003 / 0.048) hold at all three. The population-weighted twin reads 44.2% against
+a 6.8% null — that number is India, and it should not be quoted without the name. And **a shared
+shape is not a shared cause**: a common 2024 questionnaire change touching cash-side items together
+would produce the same co-occurrence, and this design cannot exclude it. The claim is `keep-window`
+with **no promotion route** — it is about the 2021→24 window by construction. (E53.)
+
+### 8.8 The anchor question, and two subpopulations that swap on it
+
+`fin34c` counter-moves with the digital-payment headline and, in a secondary, **not** with account
+ownership. `fin22d` behaves the same way: against `account_t_d` it is **−0.160 / −0.500**, a
+`mixed-lens` cell whose interval **[−0.672, +0.303]** contains zero and which BH does not reject,
+while the two formal borrowing sources in the same module are *aligned* with access on both lenses.
+Three of the four counter-moving margins therefore counter-move with **digital payment specifically**
+and not with financial access in general.
+
+`fin43c` is the exception and is the reason this is a question rather than a finding: it is
+*independent* of the digital-payment headline (−0.146 / −0.234) and **counter-moving with account
+ownership on both lenses** (−0.389 / −0.322, G6 −0.273, CI [−0.653, +0.035]) — the mirror image. That
+cell carried no registered bar and its interval includes zero, so it is a lead. (E51 secondary, E47,
+E57.)
+
+**The fourth margin sharpens the question rather than settling it, because its two subpopulations
+swap.** Against `account_t_d`, `fin32_33_34c` is counter-moving on **both** lenses (**−0.427 /
+−0.330**, BH-rejected) while `fin32_n33_34c` — the item that carries the primary against the digital
+anchor — is `mixed-lens` (**+0.083 / −0.383**, `p_boot` 0.865, largest leave-one-out **India
+−0.631**). Against the digital-payment anchor the ordering is the other way round. Neither anchor is
+privileged, the primary was registered on `g20_any`, and the swap is reported rather than resolved.
+**The known cash margins disagree about which anchor a "cash margin" should run against, and any
+registered successor must name the anchor in advance.** (E61 secondary 2.)
+
+**A standing caveat on this whole section.** These item meanings are inferred from levels, coverage
+and the harness's own headline definitions, never from a questionnaire — the repo has none for these
+modules. "Cash margin" is a structural reading, not a documented label, and §8.7's alternative
+explanation (a questionnaire change) is unfalsifiable here for exactly that reason.
+
+### 8.9 Four registered boundaries, and the family is closed
+
+**Added in v7; v9 adds a fourth boundary and the family is now closed.** The counter-moving pattern
+was found by screens, and a screen can only ever say where something *is*. Four registered tests say
+where it **is not** — on the payer axis, on the balance-sheet axis, in time, and on the welfare side.
+All four were registered with the alternative worded in advance, so each null is a statement rather
+than an absence.
+
+**Boundary 1 — it is a property of PRIVATE payers, and does not extend to government transfers.** The
+`fing2p` government-to-person module was screened with `fing2p_cash` registered as the candidate. It
+reads **−0.200 / −0.154**: the **sign is right and the magnitude is not**, so it classifies
+`independent`, and under rule B15 a right-signed near-miss is not partial confirmation. The cell is
+distinguishable from zero (bootstrap **[−0.416, −0.012]**, `p_boot` 0.041, BH-rejected in its five-test
+family) and **too small to be a counter-moving margin** — two different statements, and the registered
+one is the second. The registered alternative, worded before the run, is what stands: **four
+private-payer screens have produced three counter-moving margins; the first government-payer screen
+produces none.** The screen was not blind on this module — all three registered *positive* predictions
+hit (`fing2p_acc` **+0.584 / +0.636**, `fing2p_fin` **+0.553 / +0.607**, `fing2p_mob` **+0.743 /
++0.618**) — which is what makes the miss readable rather than a null of unknown provenance. (E62x, E62.)
+
+**Boundary 2 — it is a property of TRANSACTION and LIABILITY items, and does not reach the asset
+side.** *(The `con30` pass is the first module screened outside all four of these boundary classes,
+and the boundary holds there too — §8.11.)* The `fin17` saving-modes module was screened with the denominator order **inverted**: the
+module's own base (`save_any_t_d`) as the primary denominator and the all-adult screen demoted to a
+diagnostic — the first time §8.3's denominator finding was run as a registered primary rather than as
+a no-bar secondary. Its eligibility gate passed (`r(save_any_t_d, g20_any)` = **+0.561 / +0.607**, the
+base co-moves with the anchor on both lenses), so the design ran as designed. The registered item
+`fin17c` reads **−0.445 weighted / −0.112 unweighted** — `mixed-lens`, logged **`discard-weighted`**
+because the lens dependence is part of the result — and it fails three further gates independently:
+G6 droptop5 **−0.143**, jackknife retention **0.32** against the 0.5 rule, and a bootstrap interval
+**[−0.698, +0.003]** including zero. Both registered *positive* predictions hit (`fin17a` **+0.480 /
++0.443**, `fin17b` **+0.539 / +0.560**) and all five unregistered items screen `aligned` (+0.334 to
++0.643). **Eight of eight items in the family point the same way except the one predicted not to, and
+that one does not point far enough.** (E63x, E63.)
+
+**Boundary 3 — the margins are a property of the 2024 cross-section, and no earlier wave promotes
+them.** The three standing keeps were put to an all-waves test on one **fixed 71-economy set**, with a
+registered negative control, against a bar of `r_w ≤ −0.30` **and** `r_u ≤ −0.30` **and** an interval
+excluding zero, in every wave:
+
+| item | waves clearing the bar | the failures |
+|---|---|---|
+| `fin34c` (E47) | **2 of 4** — 2021, 2024 | 2014 **−0.319 / −0.171**, 2017 **−0.188 / −0.301** — each failing on the *opposite* lens to the other |
+| `fin22d` (E57) | **1 of 4** — 2024 only | 2021 **−0.265 / −0.405**, a lens split at the bar |
+| `fin32_n33_34c` (E61) | **2 of 4** — 2021, 2024 | 2014 **−0.298 / −0.076**, `independent` |
+| `fin31d` (registered negative control) | **1 of 4** | FAILED as registered |
+
+**0 of 3 standing keeps promote.** All three stay at their current status and the failing waves are
+recorded as tested and failed, never as not attempted. **Every sentence in §8 must date these margins
+to 2024**, and this draft does. Note also that the *level* paths and the *correlation* paths move
+independently — on the fixed set the anchor rises 26.8 → 34.5 → 42.8 → 50.1 while `fin34c` runs
+14.7 / 13.1 / 10.5 / 15.2, `fin22d` runs 17.2 / 12.3 / 19.8 / 22.9 and `fin32_n33_34c` runs
+13.0 / 12.2 / 9.9 / 14.5, all **non-monotone**. The cross-economy orientation sharpens across waves in
+which the items' own levels do not move in one direction. Those are two objects (§10), and neither
+explains the other. (E64.)
+
+**That rejection WAS a denominator artifact, and v10 can prove it and may not claim it.** *(New in
+v10, and it is the narrowest discard in the ledger.)* E64 screened the three margins on the
+**population** denominator. Re-run on the conditioning base the ledger itself declares for each item —
+`fin34c`/`fin32`, `fin32_n33_34c`/`fin32_n33`, `fin22d`/`borrow_any_t_d` — with the 2024 cells excluded
+as **peeked**, the registered primary passes **9 of 9 fresh pre-2024 cells on both lenses**, BH
+rejecting **15 of 15**, and on the **same fixed economy sets** the conditional reading is more negative
+than E64's published level in **12 of 12 cells on both lenses**, at a mean shift of **−0.348 / −0.369**.
+Level cells clearing −0.30 on both lenses: **6 of 12**. Conditional cells: **12 of 12**. The registered
+falsification leg is clean — **0 of 19** aligned control cells enter the counter-moving band.
+
+**And it discards, on ONE item and TWO gates.** `fin22d` at 2014 keeps its sign under G6 and loses
+**55%** of its magnitude (E4 retention **0.45** against the 0.5 rule, largest leave-one-out **China
++0.137**, and China is the largest in all four `fin22d` cells); `fin22d` at 2017 has a bootstrap
+interval reaching **[−0.823, +0.002]** at `p_boot` **0.051**, failing by **0.002**. `fin34c` and
+`fin32_n33_34c` fail nothing anywhere — E4 retention **0.97–1.07**, `p_boot` **0.000** in all six fresh
+cells. Under the status table a bar is a bar and one item's two gates carry the verdict: **E47, E57 and
+E61 keep their current status, and no status was invented after the fact.** What this establishes is
+narrower than a promotion and worth more than a null: **Boundary 3 is a statement about the population
+denominator, and the ledger now knows that the denominator is what it was a statement about.** The
+honest reading — and the one this draft takes — is to leave the ruling as run and carry the substance
+here. (E76.)
+
+**Boundary 4 — it does not reach the WELFARE side either, and the miss has an arithmetic
+explanation.** *(New in v9.)* The `fin25` emergency-fund detail module was the thinnest interpretable
+module left in the country file (2 of 14 columns ever used) and the last untested class. Its
+exploratory pass first established something no naming convention could: the three `fin25e3*` columns
+are an **exact partition of `fin25e2` into a time ladder** — fast 24.2, middle 8.4, slow 4.5, summing
+to 37.10 against 37.25, with a per-economy median |deviation| of **0.1143pp** over 76 economies — so
+the registered sign could be assigned without a questionnaire. It was assigned to `fin25e3lm`, the
+**slowest** time-to-raise bucket, as NEGATIVE. It reads **+0.685 / +0.480** on percentage points and
+**+0.705 / +0.516** on the log-odds twin: `aligned` on all four readings. The second registered
+prediction, `fin25e3w` POSITIVE, reads **+0.810 / +0.725** — the direction is right and it is recorded
+as a **boundary miss**, classed `mixed-lens` only because `r_w` clears the 0.80 restatement line by
+**0.010** while `r_u` does not.
+
+**Why the whole ladder is aligned is the transferable part, and it is §8.10's mechanism arriving by
+accident.** `fin25e2` — the base the `e3` block partitions — is itself a **restatement of the anchor**
+at **+0.870 / +0.814**. Every component of a strongly-aligned base inherits the alignment unless the
+component's *share* of the base runs hard the other way, and the slow bucket's share does not: the
+slow bucket is larger where digital payment is higher because the whole base is. The experiment was
+registered to test the welfare side and ended up reproducing, at country level and on a different
+statistic, what U36 had found on the individual file one cycle earlier. (E70x, E70.)
+
+**One item is parked rather than kept, and the rule that parks it is worth stating.** `fin25e4a`
+classes **counter-moving on both lenses on the log-odds twin** (**−0.559 / −0.305**, G6 drop-top-5
+−0.387, bootstrap [−0.736, −0.228], `p_boot` 0.0020, BH-rejected at q = 0.10, B21 ascent depth 3 —
+Nicaragua, Niger, Senegal) while reading `mixed-lens` on percentage points. **No sign was registered
+on the `fin25e4*` block**, because the exploratory pass's arithmetic could not identify it: the block
+sums to 47.12 against `fin25e2`'s 37.25, at a per-economy median deviation of **23.16pp**. Under rule
+B15 an unregistered pattern earns **nothing**, however clean its diagnostics, and this is the
+cleanest-looking cell the ledger has ever declined to count. It needs a fresh registration on a
+statistic named in advance, and before that an identification of what the `e4` block is (§14 item 4).
+
+**A measurement fact from the same pass, recorded because it is a fact and it blocks nothing.**
+`fin25e2` and `fin25e2b` have near-identical aggregate levels in both waves (35.05/37.25 against
+35.61/37.91) and **completely different cross-economy structure**: against the anchor the first reads
+**+0.870 / +0.814** and the second **−0.028 / +0.164**. Two columns that agree to within 0.7pp on
+every published aggregate disagree about which economies are high. They are not interchangeable, and
+no claim in this paper rests on `e2b`. (E70x.)
+
+**Two things these four boundaries do together that none of them does alone.** The pattern now has a
+*shape*: private payers, transaction and liability items, 2024, and not the welfare side.
+
+Each edge was drawn by a registered
+test with the alternative written down first, which is a different evidential status from "the screens
+happened not to find one there". And the family is now bounded on **four** sides while resting on a
+single anchor — which is exactly the vulnerability §8.8 identifies, since substituting the account
+headline for the digital-payment headline inverts the 2024 weighted readings on two of the three
+(`fin34c` **+0.024 / −0.416**, `fin32_n33_34c` **+0.083 / −0.383**, largest leave-one-out **India at
+−0.597 and −0.631**). One economy moves those cells by six tenths. The boundaries are firmer than the
+thing they bound.
+
+### 8.10 Containment: a mechanism that is general, an effect that is not, and a sign
+
+**Rebuilt in v10 around a distinction v9 did not draw, and it is correction 3 of this draft.** §8.3
+listed three directions a conditional denominator can push a classification and concluded with an
+operational instruction — *report both denominators and the complement factor*. v9 replaced the
+instruction with a mechanism. v10 keeps the mechanism, **withdraws the general claim about the
+effect's size**, and adds the thing that makes the mechanism usable: it has a **sign**.
+
+**The statement.** Where an item is a **subset of its conditioning base** — everyone who did the item
+also did the base — the item's relation to any third variable is carried by the *base*, not by the
+item, unless the item's **share** of the base runs hard the other way. Two corollaries follow, one for
+each of this paper's two levels, and then three things v10 adds.
+
+**(i) At the individual level it is a closed form, and it has a measured domain.** Under a move from
+the population denominator to the conditional one, a subgroup gap **flips sign exactly when the
+group's advantage in the conditioning behaviour exceeds its advantage in the item, on the log-ratio
+scale.** This was registered as a predictor over 59 item × axis cells and came in at **53 of 59 =
+89.8%** against a 90% bar — a miss by one cell. The registration's value is that it declared *in
+advance* that the statement is an **identity** where containment holds exactly and a **prediction**
+where it does not, and the exploratory pass measured containment **before any gap was computed**:
+
+| domain | weighted % of base outside the item | agreement |
+|---|---|---|
+| containment **exact** — `fin17a`, `fin17c` on `saved`; `fin22b`, `fin22d`, `fin22e` on `borrowed`; `merchantpay_dig` on `account` | **0.0000%** | **41 of 41 = 100.0%** |
+| containment **violated** — `anydigpayment` on `account` | 0.1528% | never disagrees |
+| containment **violated** — `saved` on `account` | **11.3010%** | the three violated pairs together: **12 of 18 = 66.7%** |
+| containment **violated** — `borrowed` on `account` | **19.6609%** | (all six disagreements sit on these last two) |
+
+**All six disagreements sit on the two largest violations, and every one errs the same way** — the
+predictor calls a flip that does not occur. The 89.8% is not a weak predictor; it is an exact one
+applied outside a domain that was fixed before the answers were visible. **Registering the domain, not
+just the bar, is what turned a marginal failure into the sharpest result of its cycle.** (U36x, U36.)
+
+**A data fact the containment measurement produced on its own, and it is not a small one:**
+**19.7% of adults who borrowed, and 11.3% of those who saved, did so without holding an account.**
+Every saving and borrowing *mode* item, and merchant payment, is exactly contained in its base;
+the two headline behaviours are not. (U36x.)
+
+**(ii) At country level it arrives twice, once by accident and once by registration.** E70 met it
+without looking for it: the `fin25e3*` time ladder is aligned with the digital-payment anchor in every
+bucket because the base it partitions is itself a restatement of the anchor at **+0.870 / +0.814**
+(§8.9, Boundary 4). E72 then registered it across the file's whole `_s` conditional-share column
+class — 147 columns, each with an identically-named level twin, of which the ledger had ever used
+**10** — and screened **51 eligible pairs** twice, once on the population-denominator level and once
+on the publisher's own conditional share. **Both mechanism legs passed**: the mean fall in the
+association with the anchor is negative on all four readings — pp weighted **−0.199**, pp unweighted
+**−0.144**, log-odds twin weighted **−0.188**, twin unweighted **−0.139** — and the closed-form leg
+reads **+0.593**, *the fall is larger where the base is more strongly aligned with the anchor.*
+
+**(iii) THE MECHANISM IS GENERAL AND ITS SIGN IS CONFIRMED EVERYWHERE IT HAS BEEN LOOKED FOR.** *(New
+in v10.)* The obvious worry about (ii) is that one anchor in one wave is one cell. A 3-anchor × 4-wave
+grid — `g20_any`, `account_t_d`, `save_any_t_d` × 2014/2017/2021/2024 — puts `rho_mech`, the
+correlation across pairs between how aligned a pair's base is with the anchor and how much the item
+loses on division, **positive in 12 of 12 cells on BOTH lenses**, with Benjamini–Hochberg at q = 0.10
+rejecting **9 of 12** and G6 retaining the sign in **8 of 8** fresh cells at E4 retention **0.50–1.20**.
+Anchor invariance at 2024, where each cell holds 51 pairs, is **0.041 weighted / 0.059 unweighted** —
+near-perfect, which is what an arithmetic mechanism predicts and what a substantive one would not.
+The single pair that shows the mechanism whole is `fin6m` against `account_t_d` at 2024: `r_level_w`
+**+0.569** collapsing to `r_share_w` **−0.319** on a base aligned with the anchor at **+0.926**.
+
+**(iv) AND THE EFFECT'S SIZE IS NOT GENERAL, WHICH IS WHAT v9 GOT WRONG.** The same design's
+registered secondary — the mean fall in alignment among already-aligned pairs — is **positive, the
+wrong sign, in three of eight fresh cells** and passes in only 3 of 8. The reason is a family that
+changes as the wave changes:
+
+| subset of 2024's aligned pairs | n | mean `d_r_w` | share ≤ −0.10 |
+|---|---|---|---|
+| all aligned pairs | 39 | **−0.199** | 0.69 |
+| the 6 also aligned in 2017 | 6 | **−0.096** | 0.33 |
+| the pairs 2024 ADDS | 27 | **−0.296** | 0.89 |
+| of those, the `con*` block | 18 | −0.262 | 0.89 |
+
+Of 2024's **51** eligible pairs, **37 report in no earlier wave**, and **18 of the 39** aligned pairs
+carrying the secondary at 2024 are consumer-protection columns that exist only in 2024. **On the six
+pairs 2017 and 2024 share, 2024 itself reads −0.096 and would fail the bar, while 2017's own reading
+of those same six is +0.048.** The cross-wave "strengthening" v9's numbers implied is not a
+strengthening; it is a different and much larger family. **The registered primary therefore missed —
+`rho_mech` fell short of its +0.30 bar by 0.007 on one lens of one cell (`g20_any@2021`, `r_u`
++0.293) — and under B31 the entire mechanism reading above is post-hoc and earns nothing.** It is
+stated as the hypothesis for §14 item 1 and as nothing else. (E75.)
+
+**(v) THE MECHANISM IS ARITHMETIC, NOT FINANCIAL, and there is now an out-of-sample case that settles
+it.** *(New in v10.)* Everything in (i)–(iv) was measured on financial bases — saving, borrowing,
+account holding, wage receipt. The consumer-protection battery's base is **connectivity**. Dividing
+each of its seven screenable items by that base cuts the mean `|r_w|` against the base from **+0.848**
+(four of seven classify `restatement`; `con30d` reaches **+0.955**) to **+0.237** — a fall of
+**+0.610** against a registered bar of 0.20, with **all seven items falling and none rising**, the
+individual falls running **−0.472 to −1.107**. `con30b` goes **+0.919 → −0.188**. Containment is a
+property of the arithmetic of conditional shares and not of anything financial. (E73.)
+
+**(vi) AND IT IS SIGNED: on a negatively-aligned base the shift runs UP, and the published level is
+the reading that looks null.** *(New in v10, post-hoc, and claimed as nothing.)* Every measurement in
+(i)–(v) used a base **positively** aligned with the anchor, and every one of them found the
+conditional reading *weaker*. The offline arm of the consumer-protection battery supplies the first
+negatively-aligned case. `corr(1 − internet, g20_any)` is **−0.494 / −0.264** — the denominator term is
+exactly what a containment prediction wants — and yet `corr(con31L/(1 − internet), g20_any)` is
+**POSITIVE on all eight letters weighted, +0.299 to +0.435**. The two terms cancel, every level reads
+`independent`, and **sixteen of sixteen registered predictions missed**. Stated as the general
+arithmetic:
+
+> **Dividing by a base moves the item's correlation with the anchor TOWARD the negative of the base's
+> own alignment with that anchor.** Dividing `con30` by `internet` (aligned **+0.494**) moved every
+> letter DOWN, from levels of +0.424…+0.602 to conditionals of +0.001…+0.484. Dividing `con31` by
+> `1 − internet` (aligned **−0.494**) moved every letter UP, by **+0.45 to +0.76**. Where the base is
+> negatively aligned, the **published level** is the reading that looks null and the **conditional**
+> reading is the one that shows the item.
+
+This is the sharpest thing in the cycle behind v10 and it earns nothing: it was reached after a
+registered prediction failed 16 of 16, and the containment lineage is at its chain cap. It is §14
+item 1's second leg. (E77.)
+
+**What v9 registered here and what happened to it — the methodological result stands unchanged.** E72
+registered its primary as a count of **class-crossings**: how often an item's four-way class moves
+down the scale when the screen is run on the share. That primary **failed at 35.9% against a 60% bar**,
+with a 2,000-draw pair bootstrap of **[20.5%, 51.3%]** excluding the bar, while both mechanism legs
+passed. The reason is arithmetic:
+
+> **A class-crossing count is a coarsened, two-sidedly noisy summary of a continuous effect, and it
+> can miss an effect its own mechanism legs detect.** The `aligned` band runs 0.30 to 0.80 and is
+> therefore **0.50 wide**, while the mean fall is **0.199**: **24 of the 39 pairs move in the
+> predicted direction at a mean `d_r_w` of −0.110 and stay in the same class**, invisible to the
+> statistic. The noise runs the other way too — `fin32_acc` *changes* class on a `d_r_w` of **−0.024**
+> purely by straddling the 0.80 boundary.
+
+The continuous readings that would have caught it — 35 of 39 pairs (**89.7%**) fall at all, 27
+(**69.2%**) fall by ≥ 0.10 — are **post-hoc and earn nothing**. Rule **B31** requires that where a
+mechanism is continuous the registered statistic be the continuous one. (E72x, E72.)
+
+**Three cells read more favourably on their own base and are parked rather than promoted — and v10
+names the COLUMN beside each number, because two different columns have been quoted as one.**
+`fin31d` moves from `mixed-lens` (−0.343 / −0.273) to **counter-moving** (**`fin31d_s`**, −0.730 /
+−0.713), `fin34c` from `mixed-lens` (−0.062 / −0.465) to **counter-moving** (**`fin34c_s`**, −0.605 /
+−0.696), and `fin43c` from `independent` (−0.027 / −0.264) to **counter-moving** (**`fin43c_s`**,
+−0.679 / −0.485). **Those are readings of the published `_s` columns, not of the item divided by its
+own base, and the two are measurably different objects.** Constructed directly as `fin34c / fin32` on
+**71** economies at Kish `neff` **7.2**, the same 2024 cell reads **−0.773 / −0.735** against the
+`_s` column's **−0.605 / −0.696** on **30** economies at `neff` **3.8** — same class, same sign,
+**0.168 / 0.039** apart, on economy sets where the 30 carry 70.8% of the 71's adult population. The
+project's own harness notes have said the `_s` twins are different items since v5; **this is the first
+time the difference has been measured**, and it means every entry in this project quoting an `_s`
+reading as though it were the item conditionalised is quoting a different column. `fin31d`'s true
+conditional twin is **not identified** — the only candidate base is the anchor itself — so that row
+cannot be given the same treatment. Under rule **B26** none of the three earns anything, and note the
+defect in the ordered scale that makes a fresh registration necessary rather than optional: the scale
+measures **alignment, not support**, so for a counter-moving claim a move *down* it is substantively a
+*strengthening*. A re-registration must score |r| toward the claim's own registered sign (§14 item 2).
+(E72, E76.)
+
+**What this subsection replaces.** v8's §9.6 registered an *item-type* explanation for denominator
+sign flips — behaviour bases flip, status bases do not — and v8 reported it rejected flat, with the
+question relocated to the **axis**. The axis explanation has since been rejected too, on 45 fresh
+cells: the denominator flips **6 of 45 = 13.3%** of them (income 1 of 9, age 3 of 9, labour force 2 of
+9, gender 0 of 9, urbanicity 0 of 9) against a bar of ≤ 2, and the **age** axis flips **3 of 9 =
+33.3%** against the access axis's **2 of 5 = 40.0%**. The access axis is not special. What is left is
+the closed form above, which needs no axis identity at all: access flips more often than gender or
+urbanicity for one reason only — **accountholders out-save the unbanked by far more than they
+out-perform them on any single saving mode.** Two successive registered mechanisms were rejected and
+the arithmetic that replaces them was registered as the alternative in the second of them. (U35, U36.)
+
+### 8.11 Program 7: the largest block in the file, opened on both arms
+
+**New in v10.** The consumer-protection / fraud / trust / digital-risk block is **133 country columns
+and 52 individual-level ones**, the largest in either file, and every draft from v5 to v8 called it
+*coverage-reachable and semantically uninterpretable*. Four experiments in four cycles have now opened
+it. What follows is what is known, stated at the evidential grade each piece was earned at — which
+matters more here than anywhere else in the paper, because the module's defining feature is that
+nobody in this project knows what its questions say.
+
+**Structure: it is a multi-select battery, not a partition and not a ladder.** All eight `con30a`–
+`con30h` level columns report in **2024 only**, on **60** developing-panel economies, with published
+`_s` conditional shares on **12 to 59**. The eight shares sum per economy to a median of **459.26** and
+the eight levels to a median of **246.82**; a partition would sum to ~100. Respondents endorse several
+items at once, so the items are screened individually and never aggregated. (E73x.)
+
+**Denominators: two arms, and they are complements.** `con30` divides by **`internet`** at a
+per-economy median deviation of **0.11–1.16pp** across all eight letters — against 11.96–62.10pp for
+every other candidate tested. `con31` and `con32` divide by **`1 − internet`** at **3.91–11.29pp** and
+**4.45pp**. Containment holds in the direction the arithmetic requires: `con30L ≤ internet` in
+**95.0–100%** of economies and `con31L ≤ 1 − internet` in **96.7–100%**. `con31` and `con32` are close
+to one instrument (letterwise `r` **+0.478 to +0.990**), though `con32` alone is not internally
+coherent (within-block pairwise `r` median **+0.161**, minimum −0.307). **The block is one
+consumer-protection battery asked of two populations — the online arm and the offline arm.** (E77x.)
+
+**And what that does and does not identify is correction 1 of this draft.** All of the above is a
+statement about the **publisher's denominator**, recovered by dividing a level by its published share,
+which returns whatever the publisher divided by. At respondent level the asked set is **strictly
+wider** than `internet`: every internet user is asked (median `|B \ A| / |B|` = **0.0000** on six of
+eight items, 0.0014 and 0.0018 on the other two), but a median **6.3%** of those asked are not internet
+users, and the asked-set share exceeds the `internet` column by a weighted per-economy median of
+**+3.536pp**, p90 **8.44pp**, maximum **+22.03pp** (Zimbabwe 53.67 against 31.64; then Comoros +15.08,
+Mali +13.36, Nepal +11.88). A search over all 114 candidate two-valued columns for a `C` with
+`asked = internet_use & C` beats plain `internet_use` **nowhere**. **`internet` is a correct lower
+bound on who was asked, and the questionnaire filter is not identified by any column in the micro
+file.** (U39; §11 Result 17.)
+
+**The screen: the counter-moving family's boundary survives its first test outside the four classes it
+was drawn on, and earns one instance for it.** The seven screenable `con30*_s` items against the
+digital-payment anchor give a block mean of **+0.182 / +0.188** — the registered sign, and below the
+`|r| ≥ 0.30` association bar on both lenses, so the experiment is a `discard`. The block **minimum** is
+**`con30b_s` at r_w −0.072**, nowhere near the −0.30 counter-moving bar, and under the full gate set
+the counter-moving set is **NONE**. BH rejects **0 of 7** (nearest miss `con30e_s`, `p_boot` 0.0240
+against a critical 0.0143). §8.9's four boundaries were drawn on payments, the balance sheet, time and
+welfare; `con30` is the first module outside all four, and the boundary holds there. **A confirmation
+worth exactly one instance, and it is logged as earning no status.** (E73.)
+
+**Reading the two arms against each other: a registered primary passed, and a falsification leg barred
+it.** The obvious question about a two-arm instrument is whether the online arm's endorsements are
+higher than the offline arm's for a reason other than the size of the two populations. The registered
+statistic removes the population-share term by construction — `s = con30L / (con30L + con31L) − internet`,
+a **connectivity lift** with a principled zero — and it **passed at exactly its registered need**: 6 of
+8 letters, BH rejecting 6 of 8, bootstraps clean, G6/E4 retention 0.69–0.98, and falsification leg 1
+(the lift must vary by item) passing at a **40.71pp** spread. **Falsification leg 2 fired.** The two
+arms carry **4.19 selections per online respondent against 1.63 offline**, a median ratio of **2.52**
+against a registered bar of 2.00, with only **18 of 60 economies (30.0%)** inside it. The arms are not
+asking the same number of questions, so the *content* reading — "connected adults report more digital
+risk" — is not available, whatever the lift says. **Verdict: `discard`, decided by a leg rather than by
+a bar** (§11 Result 16). (E77.)
+
+**One post-hoc pattern from both arms, named because it is the best candidate the module offers and
+because naming it here is what stops it being claimed later.** Six of the eight letters concentrate
+among the connected (weighted lift **+10.46 to +30.92pp**) while **`f` and `h` run negative** (−9.78,
+−2.34) and are the only two whose **offline** conditional rate exceeds the online one (**23.45 against
+10.99**, **25.10 against 19.80**). The micro digital-risk battery shows the same shape on a different
+file: nine of twelve `fin48`/`fin49` items lean online (+0.56 to +6.21pp) while **three `fin48` items
+lean offline** (`fin48c` **−15.72**, `fin48e` −13.17, `fin48d` −9.29). A stable minority runs against
+the grain in both instruments. Both are post-hoc, both earn nothing, and the registered form — *name
+the minority items in advance on one instrument and test whether the same items run against the grain
+on the other* — is §14 item 3. (E77, U41.)
+
+**What the module still cannot support.** `con11`, `con12`, `con14`, `con17` and `con18` share **one**
+asked set at pairwise Jaccard **0.9747–0.9950** whose outer filter matches no column in the file (best
+candidate `1 − con23` at median J 0.8655–0.8721, **0 of 5** clearing 0.95). `con16` is **not** one of
+them: its asked set is **exactly** the `con14 == 1` set, at median per-economy Jaccard **1.0000**
+(p10 0.9970, min 0.9904, 75 economies) — a within-block skip identified to four decimal places. Those
+six columns stay off-limits, and "unidentified" has become "**unidentifiable from this file**", which
+is a stronger and more useful statement than the one v9 could make. And the whole module's **item
+content** remains unknown: nothing above says what any `con30` letter asks. (U39, E73x.)
+
+## 9. Individual-level evidence: the access-absorption ruler, at five margin classes and two axes
+
+The country-level claim that the binding margin is now use rather than entry has an individual
+counterpart measurable directly in the 2024 cross-section. For each dimension we compute the
+unconditional gap in an outcome, the gap conditional on holding an account, and the implied share of
+the unconditional gap the access margin absorbs. That share is the **ruler**.
+
+**Table 3 — Digital-payment use, 2024 (144,090 respondents; weighted %, pp gaps)**
+
+| dimension | unconditional gap | conditional on account | absorbed by access |
+|---|---|---|---|
+| Education (tertiary − primary) | +46.7 | **+16.8** | 64% |
+| Income (q5 − q1) | +27.3 | **+11.5** | 58% |
+| Labour force (in − out) | +20.8 | **+9.6** | 54% |
+| Age (26-35 − 65+) | +11.6 | **+10.3** | **10%** |
+| Connectivity (online − offline) | +30.5 | **+13.6** | **56%** |
+| Urbanicity (urban − rural) | +11.0 | +3.7 | 66% |
+| Gender (male − female) | — | +3.4 | — |
+
+Access absorbs a majority of the education, income, employment, urbanicity and connectivity gaps but
+leaves large residuals for the first three; it absorbs almost none of the **age** gap, which is
+therefore a usage phenomenon end to end. Gender and urbanicity fall below the 5pp threshold
+conditional on access and were discarded as claims — the gender gap in this data is an access-margin
+phenomenon, and once inside, women and men use digital payments at nearly the same rate (86.8 vs
+83.4).
+
+### 9.1 The ruler, and what it now says
+
+**Corrected and completed in v7. The ruler is a square ten-entry grid — five margin classes × two
+resource axes — and every entry now carries a bootstrap interval.** v6 printed eight point estimates
+with intervals on six of them, and read the two liability entries as *amplification*. The intervals
+withdraw that reading. Every row below uses the **same 98 economies and 102,954 respondents** (`neff`
+of the population weights **67,226**), the same account split, and the same two contrasts
+(richest-40 minus poorest-40 on income; secondary-or-more minus primary-or-less on education).
+Intervals are 2,000-draw economy-cluster bootstraps on the absorption *ratio* itself.
+
+**Table 4 — Access absorption by margin class (2024, 98 economies)**
+
+| margin class | item | axis | absorbed by account holding | interval | draws below 30% |
+|---|---|---|---|---|---|
+| **Usage** | any digital payment | education | **+56.9%** | [+37.8, +72.7] | 0.2% |
+| **Usage** | any digital payment | income | **+60.0%** | [+48.5, +70.4] | 0.0% |
+| **Saving** | saved any money | education | **+29.6%** | [+8.2, +52.7] | **50.6%** |
+| **Saving** | saved any money | income | **+8.5%** | [+0.3, +16.3] | 100% |
+| **Welfare-A** | emergency funds in 30 days | education | **+8.6%** | [−3.1, +21.3] | 100% |
+| **Welfare-A** | emergency funds in 30 days | income | **+3.5%** | [−1.8, +8.3] | 100% |
+| **Welfare-B** | emergency funds *from savings* | education | **+5.1%** | [−12.0, +28.1] | 98.2% |
+| **Welfare-B** | emergency funds *from savings* | income | **−11.2%** | **[−19.7, −3.5]** | 100% |
+| **Liability** | borrowed from family or friends | education | **−2.0%** | **[−16.0, +11.5]** | 100% |
+| **Liability** | borrowed from family or friends | income | **−8.9%** | **[−25.0, +5.1]** | 100% |
+
+**The amplification reading of the liability rows is withdrawn.** Three drafts wrote that a negative
+absorption means holding an account leaves the gradient slightly *larger* than it was unconditionally.
+Both `fin22d` intervals **straddle zero**. The point estimates are negative and the data cannot carry
+the sign; the correct wording is **no detectable absorption**. What survives, and what the registered
+test actually asked, is the **ordering**: liability sits far below the usage block, with both upper
+bounds (+11.5%, +5.1%) beneath the usage block's lower bounds (+37.8%, +48.5%). (U31, discharging v6's
+correction item 1.)
+
+**Exactly one entry in the grid shows amplification its interval can carry, and it is one of the two
+that did not exist in v6.** `welfare-B(income)` reads **−11.2%, [−19.7, −3.5]**: among adults with an
+account, the income gradient in *using savings* as the emergency-fund source is **larger**, not
+smaller, than it is unconditionally (+10.40pp → +11.57pp). That is the one cell where account holding
+demonstrably widens a gradient, and no draft before this one contained it.
+
+**The ordering is the finding, and it is identical on both axes.** Holding an account gates *using*
+the system. It does not gate *withstanding a shock*, and it does not gate *whom you borrow from*. The
+usage rows and the welfare rows are an order of magnitude apart and their intervals do not overlap;
+the resilience gradient is not small — **+22.10pp** on education (64.4 vs 42.3) and **+24.18pp** on
+income, the largest single gradient in the grid and larger than the usage margin's +19.23 on the same
+axis — the claim is that **it does not run through the account**. **Low absorption is not small
+gradient**, and the grid is now large enough to show a case where the largest gradient has among the
+smallest absorptions. Within-country, the conditional resilience gap is positive in **64 of 64**
+qualifying economies, median +20.61pp. This is the country stream's thrice-repeated resilience null
+(§7: E2, E15, E26) seen from the individual side, on a different file, with a different statistic.
+(U24, U27, U31.)
+
+**The saving class sits with the resource side, but only decisively on income.** `saved` is steeply
+graded — **+14.83pp** on education (log-odds +0.598, boot [+11.83, +17.99]) and **+20.00pp** on income
+(log-odds +0.811, boot [+18.22, +21.67]) — and account holding absorbs **29.6%** and **8.5%** of those
+gradients, against 56.9% and 60.0% for the usage margin on the identical sample. Two qualifications
+are part of the claim rather than attached to it. First, the disclosed bias runs the *conservative*
+way: `saved` includes saving at a financial institution, so conditioning on account holding
+mechanically raises the disadvantaged group's conditional rate and biases absorption **upward** — the
+29.6% is an upper kind of number. Second, **the education entry is a coin flip, and it reproduced as
+one.** It cleared its registered 30% bar by 0.4pp; U30's interval put **49.6%** of draws above the bar
+and U31's independent re-derivation, different seed, put **50.6%** below it. **The saving claim rests
+on the income axis**, where 100% of draws fall below the usage class.
+
+**The interval requirement is itself a result, and it is now fully discharged.** U30 was the first
+experiment in the project to bootstrap an absorption *ratio* rather than the gaps composing it, and
+the first number it produced was a warning about the entry it was computed for. A ratio of two
+estimated gaps inherits both denominators' noise. Three successive drafts printed the ruler as eight
+point estimates; U31 completed the grid, and **the two entries that had no interval are the two whose
+published reading did not survive getting one.** That is the strongest argument in the paper for the
+rule, and it is retrospective: nothing about the liability rows looked uncertain until they were
+measured. A **reproduction check** is part of the same result — all eight standing point estimates
+reproduce to the printed decimal under a re-derived implementation and a different seed, and the worst
+interval-endpoint deviation across the six standing intervals is **1.6pp**. The points were right;
+the confidence in them was not. (U30, U31.)
+
+**The liability class, restated without the withdrawn sign.** `fin22d` — borrowing from family or
+friends — carries the micro stream's **first negative education gradient**, **−10.26pp** (log-odds
+**−0.638**, economy-cluster boot [−12.35, −8.07]) against five standing positive ones, and its
+conditional gap is **−10.46pp**. On income the unconditional gap is **−6.03pp** (log-odds −0.382, boot
+[−7.11, −4.97]) and the conditional gap **−6.57pp**. The gradients are firmly negative and firmly
+measured; it is the *absorption ratio* built from them that is indistinguishable from zero. The
+reference usage margin computed on the *same* 98 economies reproduces 56.9% and 60.0% exactly, so this
+is a property of the item, not of the frame. (U28, U29, U31.)
+
+**Substitution is rejected as the mechanism for that margin, and two family items point the other
+way.** The natural reading of a negative resource gradient in an informal borrowing source is that it
+is what you do without an account. Accountholders use `fin22d` only **2.13pp** less than the unbanked,
+with an interval containing zero, and `fin22b` and `fin22e` are used **more** by accountholders
+(**+3.92 / +4.08pp**). Non-formal borrowing is a **resource** margin here, not an **access** margin.
+Any future design reading a non-formal source as "what you do without an account" has to answer this
+first. (U28.)
+
+**The claim is about two items, not a category, and the registered falsifiers proved it.** `fin22d`
+(family or friends) and `fin22f` (savings club) carry the negative income gradient — `fin22f` at
+**−7.54pp**, log-odds −0.368, boot [−9.15, −5.94], and its education log-odds twin is **−0.561**
+[−0.691, −0.423]. The two registered falsifiers run the other way: `fin22b` **+0.71pp** (negative in
+only 41.2% of economies) and `fin22e` **+1.73pp** (26.8%). They ran the other way on U28's access leg
+too. **"Non-formal borrowing" is not one construct in this data**, and any design that treats it as one
+is refuted twice over. What distinguishes the two pairs — the obvious candidate split being
+*interpersonal network* against *institutional-but-non-formal* — is an open question with a registered
+form waiting in §14 item 2. (U28, U29.)
+
+**Headline liability margins are cancellation artifacts as inequality instruments.** The aggregate
+those sources sum into, `borrowed`, carries a **−2.19pp** education gap and a **+1.17pp** income gap —
+no gradient in either direction on either axis — against **+14.83 / +20.00** for `saved` on the same
+respondents. Steeply graded components pointing in opposite directions produce a flat headline. Any
+use of a headline borrowing margin as a distributional instrument should say this. (U30 secondary.)
+
+**Two footings the grid needs stated rather than buried.** Every entry passes gate M2 (smallest
+reported cell 16,494 unweighted) and every log-odds twin agrees in sign with its pp gap, so **no entry
+in the grid is a percentage-point artifact**. And `welfare-B(income)` is **not** comparable to U27's
++8.31pp: U27's income contrast was richest-60 minus poorest-40 and the grid's standard contrast is
+richest-40 minus poorest-40, used on all ten entries. The grid is internally consistent; the
+cross-experiment comparison is the one needing the caveat. (U31.)
+
+### 9.2 Which axis is cleaner is a property of the item, not of the axis
+
+**A working assumption the drafts had been repeating is now known to be item-specific.** Every
+U19/U20/U22 statement in v3–v5 treats **education** as the ruler's primary axis, because education
+produced the largest pooled pp gap. On *within-country consistency* — the share of qualifying
+economies where the gradient points the registered way — the ordering depends on the item:
+
+| item | education | income |
+|---|---|---|
+| `fin22d` (borrowed from family/friends, negative gradient) | 73.0% of 89 | **92.8% of 97** |
+| `saved` (positive gradient) | **98.9% of 89** | 97.9% of 97 |
+
+On `fin22d` income wins by twenty points; on `saved` education edges it. **The ordering is
+item-specific, not axis-specific**, and no draft should assert a general primacy for either axis. The
+income result also carries an argument education does not: income quintiles are constructed *within*
+each economy, so a composition story cannot easily produce a within-country income gradient (U20's
+argument), which is what makes 92.8% the stronger of the two numbers on that item. (U29, U30.)
+
+**`saved` is graded inside essentially every economy in the file** — **88 of 89** M2-qualifying
+economies on education (median **+21.00pp**) and **95 of 97** on income (median **+20.14pp**), the
+strongest within-country consistency the micro stream has recorded, above U19's 63 of 64 and U20's 74
+of 83 on the usage margin. (U30.)
+
+### 9.3 Composition, and the axes that have been checked
+
+**Four of the ruler's axes have been shown to be within-country, not composition.** The obvious
+objection to any pooled cross-economy gradient is that it could be produced entirely by low-education,
+low-income or offline adults living in low-digitalization economies. Each axis was tested by computing
+the conditional gap separately inside every economy with at least 100 unweighted respondents in
+*both* cells:
+
+| axis | median within-economy gap | positive in | pooled over the same set | composition wedge |
+|---|---|---|---|---|
+| Education (secondary+ − primary) | **+9.4pp** | 63 of 64 | +12.1 | +2.7pp (22%) |
+| Income (richest-40 − poorest-40) | **+5.7pp** | 74 of 83 | +7.9 | +2.2pp (28%) |
+| Connectivity (online − offline) | **+10.62pp** | **55 of 56 (98.2%)** | +15.20 | +4.58pp (**30%**) |
+| Emergency funds from savings (education) | **+7.84pp** | **82 of 88** | +7.93 | **+0.09pp (1%)** |
+
+On the like-for-like contrasts the education and income within-country medians are +18.0pp (tertiary
+vs primary, positive in 23 of 23) and +9.7pp (q5 vs q1, positive in 30 of 33), against pooled figures
+of +16.8 and +11.5. Composition contributes a minority everywhere and in the education case almost
+nothing. The connectivity wedge is the largest of the three original axes, consistent with
+connectivity being the axis on which economies differ most — but 70% of its pooled gap is still
+within-economy, and the connectivity axis also *raises* the absorption figure: the pooled 55.5%
+becomes a **median 65.0% within economies** (positive in 53 of 56). **The savings-source row is the
+cleanest within/between agreement the ledger has produced — a wedge of +0.09pp — and is the benchmark
+future pooled micro claims should be compared to.** (U19, U20, U22, U27.)
+
+**A frame fact that constrains all within-country micro work here.** Requiring 100 unweighted
+respondents in *both* cells is not a formality — it decides which economies can be asked the question
+at all, and the qualifying set is not random. Connectivity qualifies **56 of 140 economies holding
+40.8% of accountholding respondents**, because wherever internet use is high the *offline*
+accountholder cell is thin; the qualifying set is therefore tilted toward lower-connectivity
+economies, and the median is a statement about them. The two saturated cases in the set (Kenya +0.3,
+Malawi +0.1, both 97–99% on each side) show the gradient closing where digital payment is universal.
+Where the same requirement cannot be met at all, the check is simply unrunnable — see the pension and
+agriculture streams below. (U22, U23.)
+
+### 9.4 The last mile, the barriers, and the access margin itself
+
+**The last-mile gradient is a property of the adult, not of one payer.** Among adults who hold an
+account and participate in a given payment stream, the share whose payments run *through the account
+rather than in cash* is education-graded in **all four** streams tested, three of them previously
+untouched columns:
+
+| stream | tertiary − primary gap | cluster-bootstrap CI | absorbed by account holding |
+|---|---|---|---|
+| Pensions | **+6.51pp** (83.0 → 89.5) | [+3.64, +9.54] | 69.0% |
+| Agricultural sales | **+14.16pp** (35.2 → 49.3) | [+5.86, +22.22] | 49.4% |
+| Utility bills | **+26.07pp** (41.9 → 68.0) | [+19.43, +31.43] | 30.3% |
+| Wages (reference, U14) | **+35.28pp** | [+28.62, +41.88] | 30.9% |
+
+All four intervals exclude zero and all four clear the registered 5pp bar with the sign registered in
+advance. Bootstrapping over **economies** rather than respondents — respondents are clustered, and a
+respondent-level resample would understate the interval — the **pension gradient is the fragile one**:
+it clears the bar in only **83.8%** of draws, and the claim must say the pension gradient is both the
+smallest and the least certain. (U23.)
+
+**An ordering across payment streams, offered as a lead and not a finding.** Account holding absorbs
+**69.0%** of the education gradient where the payer is a public institution (pensions), **49.4%**
+where it is a buyer (agriculture), and only **30.3%** and **30.9%** where the adult initiates or
+receives directly (utilities, wages). The ruler's standing ~57–64% figure is reproduced almost exactly
+by the one stream with an institutional payer and missed by half where there is none. The registered
+secondary that produced this cleared its bar by **0.6pp** and is a coin flip; the *pattern across
+streams* deserves a fresh registration with the ordering named in advance, and is not claimed here.
+
+**The composition check is unrunnable for two of the four streams.** **Zero** economies reach 100
+unweighted respondents in both education cells for pensions or agricultural sales, so those two
+gradients are pooled-only and **unverified on composition** — a weaker state than the registered
+downgrade rule contemplated, and recorded as such rather than counted as a pass. `pay_utilities`
+qualifies 8 economies (14.4% of participants): median within-economy gap **+31.53pp**, positive in 7
+of 8, composition wedge **+3.91pp (11%)**.
+
+**That unrunnability is not local to this subsection, and v9 measures it.** *(New in v9.)* Rule B28,
+adopted for v8, requires every micro gradient claim to print the share of qualifying economies whose
+own gap points the same way. A registered audit then asked whether that rule can actually be evaluated
+on the ten standing micro keeps that sit on conditional denominators, each reproduced on **its own
+registered contrast**. Two arms, two different answers:
+
+| | result | bar | verdict |
+|---|---|---|---|
+| **Compliance** — do any standing keeps *fail* B28? | **0 of 10 fail** | 0 failures | **PASS**, as predicted |
+| **Reach** — can B28 be *computed*? | **5 of 10 = 50.0%** (71.4% excluding three cells already peeked on testability) | 80% | **FAIL** |
+
+**Compliance passes and reach fails, and the failures are on the biggest numbers.** `U15`
+(**−1.88pp**) is the family's only sub-5pp cell — the one place B28 could have bitten — and it clears
+the majority requirement at **69.8%** of 53 economies. But the wage-stream gradient in the table above,
+**+35.28pp** and the largest last-mile number in this paper, rests on **one** M2-qualifying economy;
+the utility stream on **8**; **the pension and agricultural streams on zero.** The pooled gaps are
+unaffected — nothing here re-rules a keep — but the within-country evidence behind the four rows of
+the table above is **one economy, eight economies, and nothing twice**. A rule whose enforcement is
+silently skipped on exactly the cells with the least within-country evidence is worse than one that
+names them, so rule **B29** (adopted in this cycle) requires such a cell to be **named unenforceable
+with its qualifying-economy count printed**, rather than passing in silence. This is a repeal of
+nothing: B28's bar stands wherever it can be evaluated. (U37, Arm A.)
+
+**A B26 declaration that bound something.** Four of the five computable cells clear both the 5pp bar
+and the within-country majority. **No status moves upward on that basis** — a favourable re-reading
+under a statistic adopted *after* the original ruling was recorded is reported, never promoted.
+
+**The access margin itself is steeply graded**: account ownership runs 51.9 / 77.7 / 93.4% across the
+three education levels and 61.7 vs 76.7% by labour-force status. Formal saving among all adults runs
+12.0 / 22.6 / 46.2% by education, and among wage-receiving accountholders digital wage receipt runs
+56.6 / 80.6 / 91.9%.
+
+**Barriers among the unbanked** are graded by education and income but not by cost or distance.
+Documentation is cited by 54.2% of primary-educated unbanked adults against 46.0% of the tertiary;
+"not enough money" by 35.7% of the poorest quintile against 25.3% of the richest. Cost is flat across
+income (23.7 / 22.8 / 24.1 / 23.1 / 23.3) and distance is flat across rural–urban (36.0 vs 36.8) —
+two supply-side barriers that do not bind hardest for the groups the demand-side literature usually
+expects.
+
+### 9.5 Module openings, and one data discrepancy that has now been investigated and stands
+
+**Three module openings, and the method that made them possible.** The emergency-fund module carries
+**numeric codes, not text labels**, and was identified mechanically by matching per-economy weighted
+shares against the labelled country file: **median and maximum |dev| of 0.000pp on 98 economies**. The
+same method then opened the mobile-money usage module (18 of 19 cells at median |dev| exactly 0.000pp)
+and the `fin22` borrowing-source block. It could **not** run on `fin39` or `fin48`/`fin49`, which have
+no country twin at all, so those two maps are **structural and not validated against the country
+file** — a materially weaker footing that must travel with any future use of them. (U24x, U25x, U26x,
+U28x.)
+
+**One discrepancy blocks a whole side of the `fin22` module, and v7 can say much more about it than
+v6 could.** Micro `fin22a` sits on the **full** module base (102,954 respondents) yet diverges from
+its country twin at **median 2.93pp and maximum 30.17pp**, while every other full-base item in the
+module is exact to 0.000pp. A registered reconciliation audit declared **five candidate constructions
+against two candidate country twins** and a verdict rule fixed in advance — *explained* iff some
+candidate reaches median |dev| ≤ 0.10pp and max ≤ 1.00pp. **All eight candidate × twin combinations
+fail.** The best reaches median **2.775pp** and maximum **29.903pp**, an improvement of **0.157pp** on
+the baseline; **67 of 98 economies** sit outside tolerance. The verdict is **UNEXPLAINED**, and three
+things it establishes are worth more than the failure:
+
+1. **The loop's own construction is exonerated.** The four sibling full-base items in the same module,
+   built by the identical code path, re-check at **0.000pp median and 0.000pp maximum**.
+2. **The divergence is diffuse, not a release block.** The `fin22a_1` follow-up split — the natural
+   candidate, and the mechanism that has explained every previous measurement defect in this project
+   — **does not partition it in either direction**: 31 follow-up economies agree and 21 non-follow-up
+   economies diverge. The six-economy release-block explanation of §11 Result 7, which fitted the
+   country-file path defects, **does not fit this one**.
+3. **The cause therefore sits on the country-file side, and it should be described the way the
+   consumer-protection module is**: blocked by a missing questionnaire, not by missing data (§13 item
+   11). The two blockers in this paper have the same root.
+
+**Every micro claim on a formal borrowing source remains blocked** — which is why every liability row
+in §9.1 is a non-formal source, and `fin22d` itself reproduces its country twin at 0.000pp on all 98
+module economies. The line of work stays closed, and it is now closed for a stated reason rather than
+an unexamined one. (U28x, U32.)
+
+**The rule that isolates it is now established across seven families, and v9 can state it cleanly.**
+*A micro column identifies its country twin exactly when its denominator matches the twin's.* Two
+further mapping passes extended it: every `fin17` saving-mode column reproduces the country file at
+**0.000pp median AND maximum** over 98 economies — the two full-base columns on their own base, the
+four conditional columns once moved to the population denominator — and so does every one of the
+twelve headline binaries and `fin22b/d/e`, **including three items whose country twins are named
+differently in the file** (`dig_account`→`dig_acc`, `anydigpayment`→`g20_any`,
+`merchantpay_dig`→`merchant_pay`). Six families now hold at 0.000pp on both statistics. **`fin22a`
+sits on the full base, has no denominator excuse, and still diverges at median 2.93pp / maximum
+30.17pp — the file's only known identification exception.** The defect is more isolated after these
+passes, not less, and its block is correspondingly better motivated. (U33x, U34x.)
+
+**A seventh family check, and then a registered audit that could not reach its own subject.** *(New in
+v9.)* One further mapping pass extended the rule to a seventh family with no new exception — all ten
+columns of the item/base family in §8.10 identify at **0.000pp median and maximum** on the nine that
+have a country twin (U36x). A registered audit then set out to answer the question v8 leaves open —
+is the `fin22a` divergence isolated or systemic? — by comparing **every micro column with an
+identically-named country column** against the 1.0pp tolerance. The rule selected **40 columns, every
+one `con*`, every one behind a question filter** with per-economy non-null rates of **0.01–0.86**,
+whose denominator differs from its population-denominator country twin *by construction*. Every
+headline outcome the ledger actually analyses carries a **differently-named** twin — `account` →
+`account_t_d`, `saved` → `save_any_t_d`, `anydigpayment` → `g20_any` — and was excluded by the very
+rule meant to find it. **`fin22a` itself did not enter the audit at all.** The verdict stands as run —
+**DISCARD at 100.0% against a 20% bar** — because rewriting a registered test after seeing its answer
+is precisely what the peek rule forbids, and the generalisable lesson is stated as rule **B32** in
+this cycle: *a registration must name its family by the mapping the ledger uses, not by a syntactic
+rule that happens to be easy to write.* (U38, Claim B; §11 Result 13.)
+
+**The diagnostic that test meant to run was filed unregistered, and it earns nothing here.** Over the
+ledger's own micro→country mapping, **11 of 17 columns used in this paper reproduce the country file
+at exactly 0.000pp median AND maximum** — `account`, `account_fin`, `account_mob`, `saved`,
+`borrowed`, `anydigpayment`, `dig_account`, `merchantpay_dig`, `internet_use`, `fh1`, `fh2` — the next
+five sit at **0.004–0.039pp**, and **`fin22a` is the sole column above tolerance at 2.885pp median /
+30.139pp max / 71% of 98 economies, rank 1 of 17.** The substantive reading is that the defect is
+**isolated**, which is what v8 already says on weaker evidence; it may not be *claimed* on this
+evidence until it is registered on this family (§14 item 6). It is reported here so that the next
+registration cannot inherit it as a result.
+
+**The identification method itself was then set-tested, and it is a DENOMINATOR method.** *(New in
+v10, and it is correction 2 of this draft.)* v9 §13 item 13 recommended arithmetic base recovery as
+"the cheapest general tool the project has found". A registered audit took the three base
+identifications made that way and asked, at respondent level, whether the recovered column is the set
+that was actually asked, across **14 item × base pairs**:
+
+| family | base | arithmetic deviation | per-item median Jaccard | reading |
+|---|---|---|---|---|
+| **B** `fin11_2`, `fin11a`–`fin11f` | `1 − fiaccount_t_d` (the unbanked) | **0.287–0.729pp** | **1.0000 on all 7**, min 1.0000, 57 economies | an **EXACT** set identification |
+| **C** `fin34a`, `fin34b` | `fin32` (wage receivers) | **0.000pp** | **1.0000**, min 1.0000, 90 economies | **EXACT** |
+| **C** `fin34c` | `fin32` | **0.000pp** | **0.4066**, p10 0.1530, min 0.0632, 86 economies | **NOT** a set identification |
+| **A** `fin5`, `fin6`, `fin9a`, `fin9b` | `fiaccount_t_d` (account holders) | **0.000pp** | **0.9103–0.9195**, p10 0.7990, min 0.5655 | a strict **SUPERSET** |
+
+**The size of the arithmetic match carries no information about the set, in either direction.** The
+family matched **worst** — the unbanked barrier battery, the only one above zero — is the **only** one
+that set-identifies on every item. The two matched at **exactly 0.000pp** contain both the best cell in
+the design and the worst: a per-economy median deviation of zero between `level / share` and a named
+column is compatible with the asked set being **59% smaller** than that column.
+
+**And the miss runs in both directions.** `leak_out` is **0.0000 on all 14 items** — every respondent
+asked was in the base — while `leak_in` runs **0.0805–0.0897** on Family A and **0.5934** on `fin34c`:
+a median **8.05–8.97% of FI-account holders are never asked** `fin5`/`fin6`/`fin9a`/`fin9b`, and a
+median **59.34% of wage receivers are never asked** `fin34c`. The consumer-protection case (§8.11) is
+the opposite shape — there the asked set is strictly **wider** than the base. **An arithmetic base can
+be too wide or too narrow and the arithmetic looks identical in both cases.** Respondent-level status
+of the ledger's four arithmetic bases, for the record: `1 − fiaccount_t_d` **exact**; `fin32` **exact
+on `fin34a`/`fin34b`, fails on `fin34c`**; `fiaccount_t_d` a correct **upper bound**; `internet` a
+correct **lower bound**. Neither unidentified asked set is in this file — for Family A,
+`account_fin == 1` at 0.9103/0.9195 **beats** all four alternatives tested (`account == 1` 0.8334,
+`account_fin & not account_mob` 0.5851, `dig_account` 0.5271), so the base is right and the further
+filter is absent; for `fin34c`, six candidates all read 0.4066 or worse. The registered verdict is a
+**keep** and it is written narrowly, because the registered statistic passed while a third of the
+evidence disagreed (§11 Result 18). (U40; §11 Result 17.)
+
+**And the micro file's coding conventions are not what the stream assumed.** A ledger-wide pass
+detected each two-valued micro column's coding scheme by a rule fixed in advance. **`binary12` —
+values coded 1/2 — is the majority scheme at 48 of 57 = 84.2%**, against a 50% bar. The `emp_in`
+defect that silently deleted an entire demographic axis from a standing keep (§9.6) was therefore not
+an unlucky column but **the file's default**: an experiment that assumes 0/1 without checking is at
+risk on five sixths of the file's two-valued items. The same pass found a control failure it was not
+looking for — the harness declares ten columns "already coded 0/1" and **three of them
+(`receive_wages`, `receive_transfers`, `pay_utilities`) are categorical 1–5**. The mis-declaration is
+**inert**: no standing keep touches it, because the two experiments that could have used those columns
+printed their value sets and either dropped them or filtered on `{1,2,3}` explicitly. It is a live
+trap for a future experiment, not a correction owed to this draft, and rule **B30** now requires any
+experiment using a micro column to print the column's observed value set before using it. (U38,
+Claim A; §11 Result 14.)
+
+### 9.6 Two things that decide the sign of a micro gradient: the pooling, and the denominator
+
+**New in v8, and the whole subsection exists because a discard went wrong in an informative
+direction.** The micro stream's standing method is to pool respondents across economies and report a
+weighted gap. Two choices sit under that method and neither had been examined: whether the gap is
+computed **pooled or within economies**, and which **denominator** the item is asked on. Both can
+change the *sign*.
+
+**The accident.** A registered test asked whether informal saving (`fin17c`, saving via a savings club
+or a person outside the family) is a *resource*-graded margin the way §9.1's liability rows are — the
+asset-side mirror of the `fin22d` result. It failed on all three legs, 0 of 3, and one failure was a
+sign: the pooled education gap is **−2.48pp** (log-odds −0.191, boot [−4.68, −0.31]) while **within**
+economies the same gap is **positive in 77.5% of the 89** that clear the cell-size gate, at a median
+of **+3.45pp**. The composition term behind it is named, strictly as a cross-economy statement (§10):
+across the 98 module economies `r(fin17c rate, share of adults with secondary education or more)` is
+**−0.473 / −0.481**. Economies where informal saving is common are economies with less education;
+inside almost all of them, the more-educated adult uses it more. §9.3's checks exist because the loop
+suspected this could happen on the ruler's axes and found it did not. **Here it did.** (U33x, U33.)
+
+**The screen that followed, and the boundary it found.** Rather than treat one item as a curiosity,
+the exposure was measured on a family fixed by a mechanical rule: every binary item sitting on the
+full 102,954-respondent module base (12 items after the blocked `fin22a` is removed), crossed with all
+**six** demographic axes — **60 of a possible 72 cells** testable after the cell-size gate. For each
+cell: the pooled gap, and the share of qualifying economies whose own gap points the same way.
+
+| stratum | cells | pooled gap disagrees with within-country majority |
+|---|---|---|
+| \|pooled gap\| ≥ 5pp | 36 | **0 (0.0%)** — bar was ≤ 10% |
+| \|pooled gap\| < 5pp | 24 | **7 (29.2%)** — bar was ≥ +15pp gap |
+
+**As published that screen tested 60 of a possible 72 cells and attributed the twelve missing ones to
+two named gates. v9 corrects the cause and reports the repaired screen.** *(New in v9; a correction to
+the ledger, opened and discharged in the same cycle, and it never reached a draft — see Appendix B.)*
+The twelve were not removed by a gate. They were removed by a **mask that matched nothing**: the
+labour-force axis was defined as `emp_in == 0`, and the column is coded **1/2**, so "out of the labour
+force" selected **zero respondents** while both named gates sat in force and un-fired. Re-run with the
+single corrected mask and nothing else changed:
+
+| | as published | repaired |
+|---|---|---|
+| cells tested | 60 of 72, "12 dropped on M2 or the 10-economy floor" | **72 of 72, 0 dropped** |
+| disagreement at \|gap\| ≥ 5pp | 0 of 36 = 0.0% | **0 of 47 = 0.0%** |
+| (sub-5pp rate) − (≥5pp rate) | +29.2pp | **+28.0pp** |
+| verdict | KEEP | **KEEP** |
+
+**All twelve recovered labour-force cells agree with their own within-country majority**, eleven of
+them at |gap| ≥ 5pp, at same-sign shares of **68.8% to 100.0%** over **96** qualifying economies. The
+claim was right, the arithmetic was right on the cells it saw, and the account of why twelve cells
+were missing was wrong. Under B26 nothing is promoted on the strength of a re-run. The general lesson
+is a rule: **a drop count reported without the drop reason being verified against the data is a place
+where a silent defect survives a pre-registered design, a bootstrap and a distillation into the draft**
+— B23 required the dropped cells to be *named* and did not require the reason to be *checked*, and
+rule **B30** now does (§11 Result 14). (U34 repair, unregistered recomputation.)
+
+**Both registered bars pass, and the unregistered result is sharper than the registered one.** Every
+one of the seven disagreements sits at **|gap| < 2.5pp**; the 2.5–5pp band is **0 of 7**. In the other
+direction, the *weakest* large-gap cell — merchant payments × age — still holds **52.3%** of economies
+on the pooled sign, so the ≥5pp stratum does not merely clear its bar, it never approaches it.
+
+**No correction is owed, and the reason is luck the loop should not repeat.** All **six** cells
+corresponding to standing micro keeps agree with their own within-country majorities: **U7 100.0%**,
+**U30 98.9%**, **U4 98.9%**, **U29-education 73.0%**, **U29-income 86.6%**, **U2 76.1%**. Nineteen
+micro keeps survived a screen nobody had run — **because every one of them cleared the stream's 5pp
+group-difference bar, which turns out to be the same threshold that bounds the exposure.** A keep bar
+chosen for effect-size reasons in July coincided with a Simpson's-paradox boundary discovered in
+September. **Rule B28** converts the coincidence into a requirement: every micro gradient claim prints
+both readings, and a sub-5pp gap may not be a keep without a within-country majority. (U34.)
+
+**The disagreements are on two axes and they are not one mechanism.** All seven sit on **education
+(4)** and **urbanicity (3)** — none on income, age, gender or labour force. Their cross-economy
+composition terms differ by roughly a factor of three: **−0.410 to −0.596** on the education cells
+against **−0.127 to −0.251** on the urbanicity ones. "Small gaps reverse" is true and conflates two
+mechanisms; the education reversals sit with a strong cross-economy relation between an item's rate
+and the economy's educated share, and the urbanicity ones do not. Naming the urbanicity mechanism is
+an open item. (U34, Secondary 2.)
+
+**The denominator, run as a primary for the first time in 118 experiments.** §8.3 established at
+country level that a conditional-subsample denominator can manufacture, suppress or strengthen a
+classification. §9.1's rows raised the individual-level version: `fin17c`'s education gap is −2.48pp
+on the population denominator and **−15.18pp** among savers, and its access gap **+6.48pp** and
+**−9.04pp** — the second crossing zero. The registered explanation was **item type**: a sign flip
+should happen where the conditional base is a *behaviour* (saving, borrowing) and not where it is a
+*status* (holding an account), because a behaviour base is a self-selected population.
+
+**It fails flat, and the failure relocated the question — once.** The denominator move flips the sign
+of the **education** gap in **0 of 5** behaviour-base items and **0 of 4** status-base items. What it
+changes on that axis is magnitude, sometimes enormously — `fin17c` −2.48 → −15.18pp, `fin22d` −10.26 →
+−16.25pp, any digital payment +27.71 → +11.94pp, `fin17a` +15.21 → +19.45pp — with **zero** pp-only
+sign changes in either arm, so the log-odds twin never had to arbitrate. But the registered no-bar
+secondary on the **access** axis flipped **2 of 5** in the same behaviour arm (`fin17c` +6.48 →
+−9.04pp, `fin22b` +3.92 → −3.92pp), pp and twin agreeing on both. v8 read that as *axis-dependence*
+and handed it forward as the sharpest open question the ledger had. (U35.)
+
+**The axis explanation was then registered as a primary, and it is rejected too.** *(New in v9.)* Run
+across seven axes on a fixed nine-pair item family, with the fourteen education and access cells U35
+had already printed **excluded as peeked**, the denominator flips **6 of 45 = 13.3%** of the fresh
+cells against a registered bar of ≤ 2: income **1 of 9**, age **3 of 9**, labour force **2 of 9**,
+gender **0 of 9**, urbanicity **0 of 9**. The registered separation bar — the access axis's flip rate
+minus the mean fresh rate, ≥ +40pp — reads **+26.7pp** and fails. The peeked cells reproduce U35
+exactly (education 0 of 9, access 2 of 5), and against them the **age axis flips 3 of 9 = 33.3%
+against access's 2 of 5 = 40.0%**. **The access axis is not special.** The sharpest single cell is
+merchant payment on the account base by age: **+7.30pp → −0.02pp**, a gradient that simply vanishes on
+the conditional denominator.
+
+**What replaces it is arithmetic, and it is §8.10.** Two successive registered *mechanisms* — item
+type, then axis identity — have now been rejected on this question, and the account that survives
+needs neither: where an item is contained in its base, a gap flips exactly when the group's advantage
+in the conditioning behaviour exceeds its advantage in the item. Access flips more often than gender
+or urbanicity for one reason only — accountholders out-save the unbanked by far more than they
+out-perform them on any single saving *mode*. Stated as a within-country position (§10), not as a
+cross-economy association. Logged `discard`. (U35, U36; §8.10.)
+
+**B28's exposure map gains an axis, and it is one U34's screen could not see.** Recomputed over 59
+cells, eight sit below 5pp and fail B28. Seven are U34's own seven, reproduced exactly; **the eighth
+is `fin22d` on the ACCESS axis — −2.13pp pooled against 29.2% of 89 economies** — and U34's six
+demographic axes did not include access. The exposure is not confined to the axes the original screen
+happened to carry. (U36, Secondary 3.)
+
+**Two footings.** Six of nine registered population-denominator signs were correct; the three that came
+out the other way are reported as the opposite pattern and counted toward nothing (rule B15), and two
+of them are among U34's seven small-gap disagreements — the same fact seen twice. And rule B25's
+parent-beside-child principle is applied to a conditional base for the first time: Kish `neff` runs
+**67,226** on the population base against **33,689** (savers), **39,174** (borrowers) and **43,670**
+(accountholders), because a conditional denominator is a child frame in exactly the sense B25 was
+written for.
+
+*Caveats specific to this section.* Conditioning on account ownership conditions on an outcome, so the
+"absorbed" shares are a decomposition of observed rates and not a mediation estimate. Pension receipt
+is age-selected and agricultural receipt rural-selected, with no adjustment for either. Pooled
+statistics weight economies roughly equally rather than by population, so a pooled pp value describes
+the typical *module economy* and the within-country rows carry the within-country reading (§10). Note
+that the low-`neff` critique in §11 does **not** transfer to this section: the Kish `neff` of the
+*survey* weights inside these cells runs 569–5,128 against nominal 874–7,602 on the payment streams
+and **67,226 against 102,954** on the 98-economy module set, because it is a statement about
+population weights across economies, not about survey weights within them. Single cross-section: no
+statement here is a trend.
+
+### 9.7 A filtered block, decomposed: half instrument, half composition
+
+**New in v10, and it is the only registered result the digital-risk battery has ever produced.** §8.3
+records that the `fin48`/`fin49` block — twelve items, one identical 8,037-respondent sample — was
+excluded by a registered eligibility rule before any correlation was computed, on the ground that the
+sample is **61.1% unbanked against 26.2% in the file**. That exclusion was right and it was also
+incurious: a sample can look unbanked because the *questions* were put to unbanked adults, or because
+the *economies* that fielded the block are poorer. Those are different facts with different
+consequences, and re-weighting fixes only the second.
+
+**The −35.87pp gap splits almost exactly in half.** Decomposing the pooled asked-minus-file difference
+in account ownership into a term between economies and a term within them:
+
+| term | pp | share of the pooled gap |
+|---|---|---|
+| pooled asked − file | **−35.87** | 100% |
+| **BETWEEN** economies (which economies fielded it) | **−18.34** | 51.1% |
+| **WITHIN** economies (who inside them was asked) | **−17.53** | **48.9%** |
+
+The registered bar was a within share of **50%**, and the claim misses it by **1.1 percentage points**.
+The magnitude leg passes decisively on its own frame — **−26.77pp weighted / −23.32pp unweighted**,
+negative in **51 of 53** economies clearing the per-arm gate, 2,000-draw bootstrap **[−31.14, −17.14]**
+— and the registered falsification condition is not met (`female` +11.77 / −0.45 at `p_w` 0.677;
+`poorest-40` −7.21 / +7.42 at `p_w` 0.710). **Verdict `discard`**, and the reason it is a discard is
+worth more than the reason it nearly was not: the registration offered a **filtered instrument** and a
+**composition artifact** as alternatives, and the data returned both in equal measure. There was no
+branch for that.
+
+**What this means for anyone using the block.** Its published rates are **not** population rates and
+are **not** purely a country-mix effect either. Roughly half of the −35.87pp gap is selection *inside*
+the economy, which no re-weighting of economies can remove. The asked sample is also **9.48 years
+younger** than the file unweighted, so the filter is **not purely financial** — a leg outside the
+registered void condition, on which no verdict depends, and reported because it constrains the obvious
+guess about what the filter is. (U41.)
+
+**Two disclosures belong with the numbers, and both became rules.** The claim's two bars live on
+**different economy sets** — the magnitude bar on the **53** economies clearing the per-arm gate, the
+decomposition on all **82** that field the block, because a decomposition of a *pooled* figure cannot
+drop thin-armed economies without ceasing to decompose it. Most of the distance between −26.77pp and
+−17.53pp is that difference in frame, not a difference in finding, and the registration should have
+said so: rule **B36**. And the block's Kish effective n over its 53 qualifying economies is **3.94**,
+which is what makes the falsification legs read as they do — `female` **+11.77pp weighted against
+−0.45pp unweighted**, `rural` **−6.38 against +0.46**. **On a frame this thin the population-weighted
+mean is a statement about four countries**; what carries the evidence here is that 51 of 53 economies
+are individually negative and the unweighted mean is −23.32pp (§13 item 18).
+
+**B28 is unenforceable on the block's second claim, and is named as such.** The affirmative-count gap
+by connectivity inside the asked sample is computable under B28 in **6 of 82 fielding economies
+(7.3%)**, so under rule B29 the cell prints its qualifying count and is not reported as satisfied. The
+claim itself is a null with the **wrong sign** (−0.064 items against a registered +1.0) whose twelve
+items split **nine positive and three strongly negative** — mean **−0.53pp** against median **+2.02pp**,
+two aggregators of one set disagreeing about the sign, which is exactly the exposure rule **B33** was
+adopted for and is how the nine/three split behind a headline null was found at all. (U41.)
+
+## 10. Two objects, not one: where an item sits within a country, and how economies differ on it
+
+**Named as a section in v6; from v8 it has an instance inside the individual file and a measured
+boundary, and in v9 that boundary is re-measured on a repaired screen and replicated on a second
+denominator class; v10 adds §10.4, the first time the project has asked one of its own retired
+organising claims the within-country version of its own question.** The project has met this
+distinction **five** times in five different frames, three of
+them by accident, and it is the most transferable thing the loop has produced. Stated plainly: a
+**within-country regularity** — the disadvantaged group is behind, the rural side is ahead, this mode
+is more common — and a **cross-economy association** — economies with more of X have more of Y — are
+*separate objects*. One can be near-universal while the other is exactly zero, they can have
+**opposite signs**, and neither implies the other in either direction. Every design in this project
+measures one or the other, and until v6 the drafts had been letting the two share vocabulary.
+
+### 10.1 The last country frame, and rural disadvantage in the plural
+
+The `urbanicity` slice was the only frame of the panel's seven the ledger had never used. Its
+exploratory pass found **232 of 429 columns** populated on both sides for **77** developing-panel
+economies, **74** of them clearing a 50-economy floor — and, decisively, that it exists for **2024
+only**. It can never carry a Δ, a wave path or a long difference. Its value is that it converts a
+*pooled* gap into a **per-economy** gap, which is what turns "is rural disadvantage one thing?" from a
+phrase into a testable question. (E60x. With this pass all seven country frames have been used and the
+project's frame-level breadth frontier is closed.)
+
+**The registered single-factor claim is rejected: rural disadvantage is margin-specific.** On a B20
+fixed common set of **62** economies (15 dropped from the 77-economy union, 9.6% of its adult
+population; `neff` **6.2**), the per-economy urban-minus-rural **log-odds** gaps correlate:
+
+| pair | r_w [95%] | r_u [95%] | drop-top-5 | E4 retention | largest LOO | verdict |
+|---|---|---|---|---|---|---|
+| access ~ usage | **+0.934** [+0.814, +0.976] | **+0.940** [+0.899, +0.966] | +0.867 | 0.93 | China −0.038 | **pass** |
+| usage ~ welfare | **+0.693** [+0.265, +0.848] | **+0.368** [+0.211, +0.532] | +0.363 | 0.52 | China −0.239 | **pass** |
+| access ~ welfare | +0.623 [+0.081, +0.816] | **+0.277** [+0.118, +0.445] | **+0.064** | **0.10** | China −0.286 | **fail** |
+
+The pair that breaks the claim joins the **asset side to the welfare side**, and it fails on both
+lenses at once for two different reasons: the unweighted correlation is below the bar, and the
+weighted one is a big-country artifact under the standing magnitude rule — dropping five economies
+takes +0.623 to +0.064. **An economy's rural access gap says almost nothing about its rural resilience
+gap.** Any sentence in this literature using "rural disadvantage" in the singular is asserting
+something this frame rejects. (E60.)
+
+**Two supporting facts are worth the space.** First, the scale-free rule (§2, rule 4) makes this
+discard *stronger*: on **pp** gaps the same pair reads r_u **+0.321**, which would have cleared the
+bar, against the log-odds **+0.277**. That is the fourth time in this ledger a pp comparison between
+groups has flattered a result its scale-free twin does not support. Second, §8.6's two-sided stability
+statistics come back alarming on both sides here — fragility depth **2** (China, India → +0.242)
+against ascent depth **1** (Tanzania → +0.306). Neither lens is the stable one, again.
+
+### 10.2 Four demonstrations, in frames that share no data
+
+**(i) The country cross-section against the country Δ.** `fin22d` is counter-moving with the digital
+headline **across economies in 2024** at −0.557 / −0.400, and its **Δ→Δ** correlations across the three
+transitions are **+0.130 / −0.295 / +0.355**, with the only interval excluding zero pointing the
+opposite way and a 2014→2024 long difference of **+0.072**. Same item, same anchor, same frame; two
+designs; no relationship between the answers. (E57 against E59, §8.4.)
+
+**(ii) A near-universal within-country reversal with zero cross-economy signal.** In the urbanicity
+frame the urban side is ahead in **83.1% / 88.2% / 89.5%** of economies on access, usage and welfare —
+and ahead on `fin22d` in only **16.1%**, i.e. **the rural side is ahead on borrowing from family and
+friends in 83.9% of economies**. That is as close to a universal within-country fact as this data
+produces. The corresponding **per-economy gap correlates +0.045 / +0.026 / −0.256 (unweighted)** with
+the access, usage and welfare gaps, with every weighted interval containing zero and every drop-top-5
+flipping sign. **A near-universal level reversal produces no cross-economy association at all.**
+(E60 secondaries 1 and 2.)
+
+**(iii) The pooled respondent gap against the within-country one, with the sign reversing.** *(New in
+v8, and the first instance inside the individual file.)* On `fin17c` the pooled education gap across
+98 economies is **−2.48pp** while the same gap computed inside each economy is **positive in 77.5% of
+the 89** that qualify, median **+3.45pp**. The cross-economy composition term is named — `r(item rate,
+economy's educated share)` = **−0.473 / −0.481** — and it is the whole of the difference. This is the
+same separation as (i) and (ii), arriving in the frame the project had most reason to think was safe:
+§9.3's composition checks were run precisely because the loop suspected it could happen on the ruler's
+axes, and found it did not. The exposure is now bounded rather than anecdotal — 0 of 36 cells at a
+pooled |gap| of 5pp or more against 7 of 24 below it (§9.6) — which is what turns a demonstration into
+a rule (B28).
+(U33, U34.)
+
+**(iv) Two disjoint subpopulations of the same economies.** The `fin32` module asks the same five
+payment modes of two disjoint wage-receiver populations. **Orientation is invariant**: four of five
+modes fall in the same four-way class in both, and the fifth differs at a class boundary of 0.009.
+**Level is not**: the cross-subpopulation correlation of mode `c`'s levels is **+0.148 / +0.256**, the
+lowest of the five (the others run +0.296 to +0.473). The two populations agree on which way the mode
+points and barely agree on how much of it there is. This is the cleanest version of the separation
+because it holds the wave, the frame, the economies and the item fixed and varies only *whose* level
+is being measured. (E61 secondary 1, §8.2.)
+
+**The individual-level composition checks are the same distinction from the other side, and they are
+where the two objects do agree.** §9.3's wedges — +2.7pp, +2.2pp, +4.58pp and **+0.09pp** between a
+pooled gradient and the median within-economy one — are measurements of exactly how much of a pooled
+cross-economy statistic is a within-country fact. That they come back small is a *result about those
+items*, not a general property, and it is precisely why the check is run on every axis rather than
+assumed. Reading §9.3 and §10.2 together: for the micro usage margins the two objects nearly coincide;
+for `fin22d` in the urbanicity frame they are orthogonal.
+
+### 10.3 What follows for the rest of the paper
+
+Four things, all executed in this draft.
+
+1. **Rule 7 of §2.** No counter-moving claim in §8 may be worded as a within-country trajectory. The
+   phrase "as digital payment advances" does not appear in this draft outside quotations of earlier
+   drafts.
+2. **Every within-country share in §9 is reported beside its pooled figure**, and the difference is
+   named as a composition wedge rather than left implicit.
+3. **A design must state which object it is measuring, in its pre-registration.** Three of the four
+   demonstrations above were discovered by an experiment registered to test something else, which is
+   the diagnostic that this was not being stated. **Rule B28 adds the individual-level version**: a
+   pooled micro gradient must print its within-country same-sign share, and below 5pp it may not be a
+   keep without one (§9.6) — and **rule B29, new in v9, adds the clause B28 was missing**: where that
+   share cannot be computed the cell is named unenforceable with its qualifying-economy count, rather
+   than passing in silence (§9.4).
+
+**A fourth thing, and v9 is where it becomes possible.** This section is about two objects that are
+often confused. §8.10 is about a *third* distinction that had been confused with this one: **the item
+versus the base it is asked of.** They are separate problems with separate remedies — the within/between
+problem is solved by printing both readings, the containment problem by knowing what the denominator
+is — and until v9 the draft treated a denominator surprise as another instance of §10. It is not.
+A containment effect is arithmetic and has a closed form; the within/between separation is a fact
+about composition and does not.
+
+### 10.4 The organising claim this paper's title abandoned, measured within countries — and the two moves exclude each other
+
+**New in v10, and it closes a thread open since v2.** The paper's first draft was organised around
+"access converges, use diverges": account ownership gaps narrowing while usage gaps widen. v3 retired
+the motif because it failed on cohort and sex. What no draft did was ask the question **within
+countries** — does the *same economy* that narrowed its access gap widen its usage gap? — and the
+answer is stronger than the retirement was.
+
+Define, over 2014→2024 and on each of the five usable demographic axes, the **excess joint share**
+`phi = P(narrow access gap AND widen usage gap) − P(narrow) · P(widen)`: zero if the two moves are
+independent, positive if they go together, negative if they exclude each other. The sign was registered
+**positive** with a bar of +0.10, on log-odds gaps, on a B20 balanced set requiring both subgroups to
+report both margins in all four waves.
+
+**It comes back −0.1831 unweighted / −0.1365 weighted, bootstrap [−0.1982, −0.1598], negative on all
+five axes, with the percentage-point twin agreeing 5 of 5.** The conditional shares are what make it
+legible. Among economies that **narrowed** the access log-odds gap, the share that widened the usage
+gap is:
+
+| axis | among economies that narrowed access | among economies that did not |
+|---|---|---|
+| labour force | **3.2%** | 73.1–95.5% |
+| age | **8.3%** | (same range) |
+| gender | **9.7%** | |
+| education | **16.7%** | |
+| income | **21.1%** | |
+
+That is **57% to 92% of the arithmetic maximum exclusion** available given the marginals. **"Access
+converges while use diverges" is not merely unsupported within countries; the two movements are close
+to mutually exclusive there.** §8.10's containment arithmetic is the obvious candidate explanation —
+digital payment is contained in account ownership, the usage level sits at or below the access level in
+**100.0%** of economy × wave cells in 2014/2017/2021 and **99.2–100.0%** in 2024, and the two gap
+changes co-move at `r_u` **+0.854 to +0.927** — but that reading was computed **after** the primary was
+known, would be containment's first appearance on a **gap trajectory** rather than a level, and is
+filed as §14 item 4 rather than claimed here.
+
+**Three restrictions travel with this result.** It is a **within-country co-occurrence** statement under
+rule B22 and may not be worded as a cross-economy association. Only **one of the ten wave paths is
+monotone** (gender access, 0.444 → 0.391 → 0.283 → 0.170); the income access path *ends above where it
+started* (0.729 → 0.782 → 0.532 → **0.829**) and the education path is a hump — so a 2014→2024 difference
+here summarises a path that reverses at least once, which is what rule B16 exists to expose. And the
+`age_cat` weighted cell **flips sign under drop-top-5** (+0.077 → −0.119) on **China** alone, which holds
+29.9% of that cell's weight; the unweighted primary is negative on age like every other axis. Kish `neff`
+runs **5.72–5.80** against the parent frame's **7.52**. (E74, `discard` — the registered sign was
+positive and the registered alternative occurred.)
+
+**One correction to the ledger falls out of the same design, and it is not a correction to any draft.**
+E31 put on record in August 2026, as a direction rather than a claim, that the population-weighted mean
+log-odds **usage** gap widened on income (+0.100) and education (+0.056) over 2014→2024. On the
+economy-count statistic E34 later promoted to primary, the share of economies whose usage gap widened is
+**48.3%** and **56.5%**, and **no axis reaches 60%** (gender 46.8, income 48.3, education 56.5, age 35.5,
+labour force 43.3). Under rule B26 this re-audit could write a demotion and not a promotion, and it wrote
+one. It is not a replication failure: E31's shares are 2011→2024 and E74's are 2014→2024, different
+statistics on different windows. No sentence in this draft changes, because v3 already retired the motif
+E31's direction supported. (E74 Secondary 2.)
+
+## 11. Inference: what the ledger looks like under correction
+
+v2's Section 9 said the paper had no inference. It now has five ledger-wide audits — multiplicity,
+weighting, stability, reporting sets and micro coding schemes — plus a live demonstration
+that the pre-registration machinery catches a result a draft would otherwise have printed (Result 8),
+and **eight** results about the ledger's *own* instruments: a screen bounding the individual stream's
+exposure to a pooled/within sign reversal (Result 10), the first direct test of one of this project's
+rules' trigger conditions (Result 11), a registered statistic that was a lossy
+coarsening of its own mechanism (Result 12), a registration whose family rule excluded its own subject
+(Result 13), a silent mask defect that survived a pre-registration, a bootstrap and a distillation
+(Result 14), and — new in v10 — a design whose cells were populated by a rule that did not select the
+same members in every cell (Result 15), the first falsification leg in the ledger to fire and bar a
+primary that had passed (Result 16), an identification method that recovers a number and not a set
+(Result 17), and a rank aggregator that reported 1.0000 while a third of its own cells failed
+(Result 18). The first three
+audits were computed over **thirty-three association tests in six design families**, all recomputed
+from raw frames — **33 of 33 reproduced the correlation on record within 0.02**, which is the first
+thing such an audit should establish and rarely is.
+
+**A pattern across Results 12 to 18 that is worth naming before they are read one at a time.** All
+seven are failures of a **statistic to stand for the thing it was chosen to represent** — a class count
+for a continuous shift, a syntactic name for a mapping, a mask for a subgroup, a rule-populated family
+for a fixed one, a bar for the words a bar licenses, an arithmetic denominator for an asked set, a
+median for a distribution. None is a failure of arithmetic and none produced a wrong number. **Six of
+the seven were found by an experiment registered to do something else**, and that is the estimate a
+reader should carry of how many remain.
+
+**Result 1 — the effective sample size, not the nominal one, is what these tests have.** Median Kish
+`neff` is **7.2** against a median nominal n of **71**. Benjamini–Hochberg at q = 0.10 rejects **26 of
+33 on nominal n** and **1 of 33 on `neff`**. The single survivor is the SSA regional split of E1,
+whose `neff` is 9.5 *because* it excludes the giant economies. **No significance language may be
+attached to nominal n anywhere in this paper**, and none is.
+
+A related fact worth carrying because it is counter-intuitive: **a smaller subsample can have a larger
+effective n**. Splitting the developing panel regionally gives `neff` **9.4–9.5 inside SSA on 25–26
+economies** and **4.8–5.0 outside it on 28–33**, because SSA's population weight is spread across many
+economies while the rest concentrates in a few. The pooled figure of ~7 is an average over two very
+different weight structures, and regional splits are not uniformly worse-conditioned than the frame
+they come from. (E58.)
+
+**A demographic split is a different matter, and v7 measures it for the first time.** Inside the thin
+`pan_grp` slices — education, age, labour force — the subgroup cells run at nominal n of **30–55** and
+Kish `neff` of **3.5 to 5.6**, against the parent frame's customary **7.2** in the same windows.
+Splitting an economy's adults into two demographic halves does **not** split its population weight
+evenly, so a weighted subgroup correlation is decided by even fewer economies than the
+whole-population one it is being compared against — roughly half the effective information, not "a bit
+less". Any subgroup result in this project must now print its parent frame's `neff` beside its own
+(rule B25), because a child frame reads far better than it is when printed alone. (E66.)
+
+**Result 2 — that critique is about the weighted lens only.** An unweighted correlation over 77
+economies has `neff` = n = 77, because there are no weights to concentrate. The honest framing is that
+this project has been reporting the typical-*person* statistic as though it answered the
+typical-*economy* question — not that its associations are undersupported across the board. Two
+caveats survive under either lens: economies are not independent draws, and **regional clustering is
+unmodelled anywhere in this project**.
+
+**Result 3 — the weighting relocates results rather than inflating them, and it decides the
+keep/discard boundary in both directions.** The median de-weighting shift ledger-wide is **−0.051** —
+the weighted ledger is on average very slightly *stronger*. But at the level of individual cells the
+lens changes the verdict at roughly one case per handful of tests, in both directions: two ledger
+discards cross the threshold when de-weighted, and the ledger's best all-windows result (§5.3) is
+unweighted-only. **A low `neff` says the weights are concentrated; it does not say the result is
+fragile.** The clearest illustration is two cells with the identical `neff` of 7.2: one moves from
++0.198 to +0.726 on dropping China, the other reads +0.797 weighted, +0.815 unweighted, +0.821 under
+the jackknife, with a largest single leave-one-out of **Brazil at −0.042**. Effective n, the
+unweighted twin, the jackknife and the named leave-one-out are four different diagnostics answering
+four different questions. §8.2's `fin32_n33_34c`, at −0.518 / −0.463 with a retention of **0.99** and a
+largest leave-one-out of **Brazil +0.100**, is the newest well-conditioned cell at the same `neff`.
+
+**A lens/scale separation, new in v8 and the cleanest the ledger has produced.** The two critiques
+this project keeps applying — *the weighted lens can disagree with the unweighted one* (B9/B11) and
+*a percentage-point statistic can disagree with its scale-free twin* (B13) — are usually discussed
+together and had never been separated on one design. E68 separates them. On a 57-column rule-chosen
+family the weighted lens names 2014→17 the weakest window and the unweighted lens names 2017→21; that
+split survives **all three** declared anchors, survives drop-top-5 on both lenses, and survives the
+move to the log-odds twin — on which the weighted gap **grows** from +0.023 to **+0.119** while the
+unweighted lens still names 2017→21. **The disagreement is lens-dependent and not scale-dependent**,
+which is a thing the ledger could previously only assert. (E68; §5.4.)
+
+**Result 4 — the obvious defence of the weighted lens was registered and REJECTED.** If the weighted
+lens were simply detecting an association that is genuinely stronger among large economies, its
+disagreements with the unweighted lens would be informative rather than distortionary. That hypothesis
+was suggested by an unregistered pattern in §8.6's audit — within-tercile unweighted correlation
+rising with population size in 4 of 4 cells, mean top-minus-bottom **+0.253** — and was then registered
+**fresh on a different cell**: the six bivariate rails of §5 × three windows, eighteen cells, with the
+bar (mean Δr ≥ +0.15 and positive in ≥ 12 of 18) and the sign fixed in advance. It fails wide. Mean Δr
+is **+0.047**, positive in **9 of 18**, monotone across terciles in 3 of 18, bootstrap CI **[−0.074,
++0.162]**. The registered control is decisive: against a 1,000-draw null that splits economies **at
+random** rather than by population, the population split sits inside the null band ([−0.115, +0.108],
+`p_perm` **0.209**). Splitting by size does no more than splitting by nothing. **The de-weighting
+critique stands as written.** (E54. One labelled, unregistered observation is carried without being
+claimed: the window means are −0.113, +0.014 and **+0.240** for 2014→17, 2017→21 and 2021→24, with 5
+of 6 rails positive in the last window only — a subset of a failed primary, with no multiplicity
+control, and now also a subset of the family re-ruled in §5.1–§5.2.)
+
+**Result 5 — the stability diagnostics have been one-sided, and are no longer.** G6 and the named
+leave-one-out both look only at the *largest* economies, so the ledger has been able to say
+"the result survives dropping the giants" and has never been able to say anything about the small
+ones. The mirror statistic — how few small economies must be removed to move the *unweighted* verdict
+— was computed for the first time in §8.6 and gives **1** (Bulgaria) and **2** (Ukraine + Bulgaria)
+on the two cells whose lens split motivated the audit, against weighted fragility depths of 2–5 named
+economies. **Neither lens is the stable one.** Both depths are now reported wherever the lenses
+disagree, and the habit has since produced results in both directions: §8.1's `fin22d`, at a fragility
+depth of 14 and an ascent depth of 0, is well-conditioned on both sides; §10.1's rural access~welfare
+cell, at fragility depth 2 (China, India) and ascent depth 1 (Tanzania), is badly conditioned on both;
+§8.2's `fin32_33_34c` misses its class by 0.009 with an ascent depth of 1 (West Bank and Gaza); and
+§8.9's `fin17c` has **ascent depth 6** against a G6 view of −0.143, which is the informative case —
+deep on both sides means neither lens is being carried by a handful of economies, the two lenses
+simply disagree. Note also that the magnitude rule those depths supplement is a **ratio** and is only
+meaningful conditional on the association clearing its threshold: a 2014→17 cell with r = +0.054
+"passes" it at a retention of 11.17. (E52, E57, E58, E60, E61, E63.)
+
+**Result 6 — what survives everything.** Sixteen rows are **triple-clean**: BH-surviving on the
+bootstrap p, |r| ≥ 0.30 unweighted, and jackknife retention ≥ 0.5. Of the twenty kept association rows
+at audit time, 18 survive BH on the bootstrap p and the **only two failures were the two demotions
+already pending** — which is the closest thing to external validation the protocol has produced. Two
+cells added since the audit belong in the same class: `fin22d` (`p_boot` 0.002, BH-rejected in a
+six-test family) and `fin32_n33_34c` (`p_boot` 0.0000, BH-rejected in a thirteen-test family, in which
+11 of 13 items are rejected). **A caution the audit cannot supply itself:** BH rejection alone has
+never been sufficient in this project, and §8.9's `fin17c` is the clean counter-example — BH-rejected
+in its eight-test family, and failing the lens test, the jackknife, the retention rule and its
+bootstrap interval simultaneously.
+
+**Result 7 — the reporting-set audit, and the answer is unusually clean.** v4's §12 called this the
+largest known *unquantified* risk in the project. Two experiments have quantified it.
+
+*The sweep.* Every column used in a Δ or path claim was recomputed twice — once over whoever reports
+the item in each wave, once over the balanced set — across **137 column × transition cells over 57
+columns**. **78 of the 137 cells (56.9%) are exactly balanced.** The registered localization claim
+**failed**: 13.9% of cells are biased by ≥2pp against a <10% bar, and eight cells backing *kept*
+findings fail against a bar of zero. But the failure has a shape, and the shape is the result:
+
+| transition | cells biased ≥2pp | median discrepancy |
+|---|---|---|
+| 2011→14 | 0 of 6 | 0.000pp |
+| 2014→17 | 2 of 33 (6.1%) | 0.000pp |
+| 2017→21 | 1 of 43 (2.3%) | 0.000pp |
+| **2021→24** | **16 of 55 (29.1%)** | — |
+
+Mean |discrepancy| is **3.113pp on cells with a non-trivial drop against 0.085pp elsewhere**, and the
+registered mechanism check — that the bias points away from where the droppers sat — fires at **38 of
+40 (95.0%)**. **Three of the four transitions are clean; one is not.** (E55.)
+
+*The cause.* A second experiment asked whether the 2021→24 dropout is one block. As registered it
+**failed** (70.5% of non-trivially-dropping columns share the same dropper set, against an 80% bar) —
+but the failure is carried almost entirely by 13 columns that project documentation already records as
+unusable, and their exclusion was not declared in advance, so the verdict could not be taken from the
+cut. Among the **63 usable** columns there are only **three distinct dropper sets** and the figure is
+**87.3%**. The dropout is **one six-economy release block — Algeria, China, Iran, Mauritius, Russia,
+Ukraine, 31.4% of developing-panel adult population, all six present in the 2024 wave** — spanning
+**ten column families across the payments section** (`fin30`–`fin43`, `fing2p`, `g20_made` /
+`g20_received`) rather than one questionnaire module. That is a release-level rule, not a module-level
+one. **`g20_any` is the only column inside an affected family that stays stable, which is exactly why
+the headline-based ledger was safe and the first narrow-item path claim was not.** (E56.)
+
+*The block reached a second column family, and it reached it by accident.* B20's own rationale said
+the size of this risk across the ledger was unknown until a sweep ran. §8.1's `fin34c` per-wave series
+— printed in v5 and v6, and the basis of a sentence about *when* the counter-moving orientation
+appeared — turns out to be computed on the unbalanced set, and five of the same block are responsible.
+On the balanced 71-economy set the series is **−0.319 → −0.188 → −0.303 → −0.552** rather than
+**+0.034 → −0.430 → −0.688 → −0.552**, and the sentence does not survive. Two independent column
+families have now been hit, **both discovered by an experiment registered to do something else**,
+which is the honest statement of how much of the ledger has actually been checked. (E64 addendum.)
+
+*The sweep has since been extended from the columns the ledger uses to ALL of them, and it rejected
+its own registered sign.* **New in v9, and it is an upgrade rather than a correction.** E55's sweep
+covered 57 columns the ledger had used; the natural worry was that the ledger's column choice was
+itself a **selection** toward safe columns, which would mean the bound does not transfer to the
+untouched region — the region rule B2 now forces every future breadth experiment into. The audit
+re-ran the sweep over **all 429 country columns**, split **126 used / 303 untouched** by a detector
+read over the ledger *truncated at the registering cycle's own pre-registration*, with E55's
+eligibility rule carried unchanged: **88 eligible used columns / 206 cells** and **42 eligible
+untouched / 75 cells**, **281 cells** in total.
+
+| bar | used | untouched | verdict |
+|---|---|---|---|
+| median \|discrepancy\| | **0.0000pp** | 0.0555pp | **PASS** |
+| share of cells at \|discrepancy\| ≥ 2.0pp | 14.1% | 17.3% | **+3.3pp** against a +5.0pp bar — **FAIL** |
+| ⇒ | | | **the column choice is NOT a B20 selection** |
+
+**And the registered secondary turns the null into a result.** Every one of the untouched region's
+**13** above-bar cells is an **`_s` conditional-share column** — **13 of 13** — the class project
+documentation already records as unusable and on which no claim in this paper rests. Excluding it, the
+**61 non-`_s` untouched cells have a maximum |discrepancy| of 1.73pp**, a p90 of **0.72pp** and a
+median of **0.016pp**: **zero** cells above the bar, against the used region's **20 of 192 = 10.4%**
+and a maximum of **15.17pp**. The untouched region is not merely no worse than the region the ledger
+has mined — it is **an order of magnitude safer**, and the entire difference the headline bar measured
+runs through a column class that is off-limits anyway.
+
+**The direction is not surprising once seen, and the registered sign was still wrong, which is the
+point of registering it.** The ledger's used columns are the **headline** items, and the headline items
+are exactly the ones the six-economy release block reports in 2021 and not in 2024. The ledger did not
+select *safe* columns; it selected *prominent* ones, and here prominence and exposure went together.
+E55's "it is one window" shape also does **not** hold in the untouched region — above-bar cells run
+15.4% / 14.3% / 19.5% across the three later transitions rather than concentrating in 2021→24 — though
+there too the cells are entirely `_s`. The registered mechanism check holds in both regions: the
+discrepancy's sign follows `sign(retained mean − dropped mean)` at *t* in **58 of 60 = 96.7%** of used
+non-trivial-drop cells and **26 of 29 = 89.7%** of untouched ones, against E55's 38 of 40. Mean
+|discrepancy| on non-trivial-drop cells is **3.23pp (used)** and **5.35pp (untouched)** against
+0.08 / 0.21pp elsewhere. **The operational conclusion: B20 risk to future breadth cells is close to
+zero provided `_s` conditional columns stay excluded.** (E71.)
+
+*The block is now a design input rather than a discovery.* §8.2's fixed common set drops **five** of
+that same block — China, Iran, Ukraine, Algeria, Mauritius, i.e. the six minus Russia — and the
+pre-registration named them and their population shares before the correlation was computed. Every
+experiment in the last two cycles has done the same. That is what the rule was for.
+
+*What it changes.* Two standing keeps had their **aggregate wave-to-wave direction** wrong, and both
+are corrected in this draft: the wage rail (§2, Table 1) reads −3.21pp unbalanced and **+4.40pp
+balanced** over 2021→24, the largest non-trivial discrepancy in the audit, and the whole
+financial-health family flips the same way (§7). **The associations themselves are untouched** — a
+Δ→Δ correlation is balanced by construction through its pairwise-complete sample, and what it loses is
+*sample*, not balance: the wage rail runs on 77 economies (100% of panel population) in the two earlier
+windows and 71 (69%) in 2021→24.
+
+**Result 8 — the peek rule caught a live case, one cycle after the draft would have printed it.**
+*Added in v7, and the cleanest internal evidence the protocol has produced that pre-registration is
+doing work rather than decorating.*
+
+E64 (§8.9) reported, as an explicitly unregistered observation, that on the unweighted lens its four
+items' correlations with the digital-payment headline decline **monotonically across all four
+cross-sections — 12 of 12 consecutive comparisons**, with the negative control starting *positive* and
+ending counter-moving. The cycle's own wrap-up called it "the cycle's sharpest number". It was logged
+as unpromotable and written into the agenda as a design, exactly as the rules require.
+
+The registered form ran the next cycle. A **family rule fixed before any correlation was computed**
+admitted 27 items across four modules; E64's four were excluded **as peeked**, leaving a 23-item
+primary, and the bar was mean Spearman(wave index, r) ≤ **−0.50** with a permutation `p` ≤ 0.05 on
+each lens. The result:
+
+| family | mean Spearman (w / u) | `p_perm` (w / u) | monotone items |
+|---|---|---|---|
+| **23 items, chosen by rule** | **−0.061 / −0.217** | 0.320 / 0.036 | **0 of 23** on each lens |
+| 4 items, chosen by having looked | **−0.650 / −0.950** | 0.012 / 0.000 | 3 of 4 (unweighted) |
+
+**The rule-chosen family misses the magnitude bar by a factor of more than two on its better lens, and
+returns zero monotone items against 0.96 expected by chance. The peeked four clear it comfortably.**
+Against a second anchor the small unweighted tilt disappears entirely (mean −0.035 / −0.009). What
+survives is a **detectable but fifth-size** unweighted tendency for these cross-economy relationships
+to read weaker in later waves, and **no claim in this paper rests on it**.
+
+Two things make this worth a numbered result rather than a footnote. First, the interval between the
+observation and its refutation was **one cycle** — had the previous cycle's wrap-up not been bound to
+register the pattern rather than assert it, "12 of 12 monotone" would have appeared in this draft as a
+finding. Second, it is a demonstration on the project's own data of the specific mechanism the peek
+rule exists to block: a set selected by having looked at it passes a bar that a set chosen by a rule
+misses by a wide margin, with no dishonesty and no error anywhere in between. (E64, E65.)
+
+**Result 9 — an aggregated pass count can point the opposite way from its own evidence.** *Added in v7.*
+E66 tested whether the six §5 rails hold inside both halves of three demographic slices, in every
+window. Its raw headline was **9 of 18 rail × slice cells invariant**. **Every one of the nine rested
+on a single tested window**: the declared 30-economy coverage floor removed the two earlier
+transitions from every mobile-money rail inside the thin slices. The only two rails with genuine
+multi-window subgroup coverage — E12 in all three slices, E11 in two — **failed in both subgroups of
+every slice they were testable in**. So "half the rails are subpopulation-invariant" is not a weaker
+version of the truth; it points the other way from the only cells that could answer the question. The
+honest statement is that **no rail is demonstrated subpopulation-invariant under an all-windows design
+in any slice**. The registration happened to require per-cell window bookkeeping, which is the only
+reason this was visible; **rule B23 now requires it of every aggregated verdict**, in the form
+`k of N (of which j multi-window)`. (E66.)
+
+**Result 10 — the individual stream's exposure to a pooled/within sign reversal is measured, and it
+stops at the stream's own keep threshold.** *New in v8.* Every micro claim in this paper pools
+respondents across economies. A pooled gap and the same gap computed inside each economy are different
+statistics and can have **opposite signs**; §9.6 has a live case (−2.48pp pooled against a
+within-country majority that is positive in 77.5% of 89 economies). A rule-chosen screen of **60
+item × axis cells** — 12 full-base binary items × 6 demographic axes — finds the disagreement in
+**0 of 36** cells whose pooled gap reaches 5pp and **7 of 24** below it (**29.2%**), with **every**
+disagreement at |gap| < 2.5pp and the 2.5–5pp band clean at 0 of 7. The weakest large-gap cell still
+holds 52.3% of economies on the pooled sign. **All six cells behind standing micro keeps agree, so no
+correction is owed** — and they agree *because* they all cleared the stream's 5pp group-difference
+bar, which is the same number the exposure stops at. Nineteen micro keeps survived a screen nobody had
+run; rule B28 removes the reliance on that. Two disclosures belong with the result: the cell-level
+bootstrap **[+12.5, +50.0]pp** resamples **cells**, not economies, and is labelled as such; and one of
+the 60 cells had been printed by the experiment that provoked the screen — dropping it leaves the
+small stratum at **26.1%**, so the verdict does not rest on it. Under **B23**, every cell here has
+exactly one testable wave, so nothing in this result may be called replicated or invariant across
+time. (U33, U34.)
+
+**Two things v9 adds, and both of them strengthen it.** The screen's own labour-force axis was lost to
+a mask defect and has been recovered: repaired, it reads **0 of 47** above 5pp and **72 of 72 cells
+tested**, with all twelve recovered cells agreeing with their within-country majorities (§9.6, Result
+14). And **the 5pp boundary is not an artifact of the denominator the screen happened to use**: a
+registered replication on the **conditional** denominator — 54 cells, nine item/base pairs × six axes,
+a denominator class the original screen never covered — reads **0 of 28** disagreements at |gap| ≥ 5pp
+and **8 of 26 = 30.8%** below it, against the original's 0 of 36 and 7 of 24 = 29.2%. Both registered
+bars pass and the prediction was registered in advance. The disagreeing cells again concentrate on two
+item families. (U34 repair, U37 Arm B.)
+
+**Result 11 — a rule's trigger condition, tested rather than assumed.** *New in v8, and the ledger has
+not previously done this for any of its own rules.* B13 requires the log-odds twin "wherever the
+levels sit far from 50%" — a condition stated in words and never checked. E69 printed the wave-end
+levels for all eighteen rail cells and declared the trigger met where both ends of at least one column
+sit below 25pp or above 75pp: **met on 14, not met on 4**. The four are exactly the 2021→24 cells, in
+which both columns have climbed past 25pp. **All three pp/twin sign disagreements sit inside the
+fourteen and none inside the four.** The condition is doing the work the rule claims for it, and the
+cells where it does not hold are the cells where the two statistics agree anyway. A rule whose trigger
+has been tested is a different object from one whose trigger is merely plausible, and this project has
+twenty-odd rules of which exactly one is now in the first category. (E69.)
+
+**Result 12 — a registered statistic can be a lossy coarsening of its own mechanism, and fail while
+the mechanism passes.** *New in v9.* §8.10's country-level test registered its primary as a count of
+**class-crossings**: how often an item's four-way class moves down the scale when the screen is run on
+the conditional share instead of the population-denominator level. That primary **failed at 35.9%
+against a 60% bar**, with a 2,000-draw pair bootstrap of **[20.5%, 51.3%]** excluding the bar — while
+**both** registered mechanism legs **passed**, the mean fall in `r` being negative on all four
+readings (−0.199 / −0.144 / −0.188 / −0.139) and the closed-form leg reading **+0.593**. The two
+disagree for an arithmetic reason: the `aligned` band is **0.50 wide** and the mean fall is **0.199**,
+so **24 of 39 pairs move in the predicted direction at a mean `d_r_w` of −0.110 and never leave their
+class**. The noise is two-sided — one item changes class on a `d_r_w` of **−0.024** by straddling a
+boundary. The general statement, and it applies to every four-way screen in §8: **a class-crossing
+count is a derived, lossy summary of a continuous effect, and a bar set on it is not a bar on the
+mechanism.** Rule **B31** now requires the continuous statistic to be the registered one wherever the
+mechanism is continuous. The continuous readings themselves (89.7% of pairs fall at all; 69.2% fall by
+≥ 0.10) are **post-hoc, earn nothing, and are named in §8.10 so the next registration cannot inherit
+them.** (E72.)
+
+**Result 13 — a registration's family rule can exclude the registration's own subject, and the verdict
+still stands as run.** *New in v9.* An audit registered to decide whether the `fin22a` micro/country
+divergence (§9.5) is isolated or systemic defined its family as "every micro column with an
+identically-named country column". That rule selected **40 columns, all `con*`, all behind a question
+filter**, whose denominators differ from their country twins by construction — and **excluded every
+headline outcome the ledger analyses**, because those carry differently-named twins. **`fin22a` did
+not enter its own audit.** The registered bar was breached at **100.0% against 20%** and the verdict
+is **DISCARD**. Two things make this a numbered result rather than an embarrassment. First, the
+verdict was *not* rewritten after the answer was visible, which is the whole content of the peek rule:
+a test that cannot reach its subject is a discard, not a test to be respecified. Second, the lesson
+generalises past this cell and is now rule **B32** — **a registration must name its family by the
+mapping the ledger actually uses, not by a syntactic rule that is easy to write.** The ledger's own
+micro→country map was available, had been used by two previous experiments, and would have selected
+the right 17 columns. (U38.)
+
+**Result 14 — a mask that matched nothing survived a pre-registration, a bootstrap and a
+distillation.** *New in v9, and it is the most uncomfortable result in this section.* A standing micro
+keep defined "out of the labour force" as `emp_in == 0`. The column is coded **1/2**. The mask selected
+**zero respondents**, the experiment's entire labour-force axis disappeared, and its write-up
+attributed the twelve missing cells to two named gates — **both real, both in force, and neither
+fired**. The defect was found by accident a cycle later, in an experiment inheriting the same axis
+definition, and repaired the same day: **72 of 72 cells against 60 of 72, 0 of 47 against 0 of 36, and
+the verdict unchanged at KEEP** (§9.6). Three things follow.
+
+1. **The coding scheme is the file's default, not an unlucky column.** A ledger-wide detection pass
+   fixed in advance finds **`binary12` the majority scheme among two-valued micro items at 48 of 57 =
+   84.2%**. A 0/1 assumption is wrong on five sixths of them.
+2. **A second, inert instance exists in the harness itself.** Three of the ten columns the micro layer
+   declares "already coded 0/1" are categorical 1–5. No standing keep is affected — the experiments
+   that could have used them printed their value sets first — which is exactly why the instance is
+   worth recording: the practice that makes it inert is the practice the rule should require.
+3. **Naming a dropped cell is not the same as verifying why it dropped.** Rule B23 required the first
+   and not the second. Rule **B30** now requires both: detect the coding scheme rather than assume it,
+   print the observed value set, and compute the drop reason per cell rather than inferring it from
+   the gate list. (U34 repair, U36x, U38.)
+
+**Two findings from v2 were demoted to discards on this evidence and their sentences are deleted, not
+softened:** savings becoming a larger emergency-funds source where saving surged, and the
+"accounts-first" partial in which 2021 usage intensity predicted slower subsequent account growth.
+The latter reads **−0.654 / +0.591 / −0.595** across consecutive windows and **+0.106 unweighted** —
+it reverses between adjacent windows and reverses back. v2's convergence claim (2021 level predicting
+subsequent growth, +0.480) also carries a jackknife retention of 0.28 and a bootstrap p of 0.589 and
+is not used from v3 onward as evidence.
+
+**Result 15 — a design whose cells are populated by a RULE is not a repeated measurement, and the
+effect it measured belonged to the cells the rule added.** *New in v10, and it is correction 3 of this
+draft.* §8.10's mechanism was put to a 3-anchor × 4-wave grid whose cells were filled by a coverage
+rule: every `_s` pair eligible in that wave. The mechanism's sign held in **12 of 12** cells on both
+lenses. The **effect** — the mean fall in alignment among already-aligned pairs — came back **positive,
+the wrong sign, in three of eight fresh cells**. The diagnostic is the family: 2017 has **10** eligible
+pairs and 2021 has **15**, of which 9 and 14 survive into 2024 — the earlier sets are **nested** — but
+**2024 has 51, of which 37 report in no earlier wave**, and 18 of the 39 aligned pairs carrying the
+secondary at 2024 are consumer-protection columns that exist only in 2024. On the **six** pairs 2017 and
+2024 share, 2024 reads **−0.096** and fails its own bar; the pairs 2024 **adds** read **−0.296** with 89%
+passing. **The apparent strengthening across waves is a change of family, not a change of effect.** This
+is rule B20's argument — hold the denominator fixed and say what it is — one level up, applied to the
+**family** rather than the denominator, and rule **B34** now requires an all-cells or all-waves design to
+report whether its rule selects the same members in every cell, and to fix the family to the intersection
+or declare in advance that the cells are not comparable. Note that the ledger had never needed this before:
+**E75 is the first design in the project whose cells were populated by a coverage rule rather than fixed
+by hand.** (E75.)
+
+**Result 16 — a falsification leg fired for the first time in the ledger, and it barred a claim whose
+primary had passed.** *New in v10.* Registrations in this project have carried falsification legs since
+August; none had ever fired. E77's primary — a connectivity lift with a principled zero, constructed to
+remove the population-share term that would otherwise answer the question — passed at **exactly its
+registered need**: 6 of 8 letters against a requirement of 6, BH rejecting 6 of 8, every bootstrap clean,
+G6/E4 retention **0.69–0.98**. Falsification leg 1 passed at a **40.71pp** spread. **Leg 2 fired**: the
+two arms of the instrument carry **4.19 selections per online respondent against 1.63 offline**, a median
+ratio of **2.52** against a bar of **2.00**, with only **18 of 60 economies (30.0%)** inside it. Three
+things make this a numbered result.
+
+1. **Without the leg, this draft would carry a keep.** The sentence it would have carried — connected
+   adults report more digital risk — would have been asserted across two arms that are not asking the
+   same number of questions.
+2. **The leg is not a robustness check on the primary's magnitude; it is a check on whether the
+   primary's WORDS are available.** Every other gate in this project asks whether a number is stable.
+   This one asks whether the number means what the registration says it means, and it is the only gate
+   of that kind the ledger has.
+3. **It is registrable in general.** Rule **B37**: a screen comparing two populations on what is claimed
+   to be one instrument must register an instrument-comparability leg before the run. (E77.)
+
+**Result 17 — an arithmetic identification of a NUMBER cannot identify a SET, and the size of the match
+carries no information about which.** *New in v10, and it is correction 1 and correction 2 of this
+draft.* Dividing a published level by its published conditional share returns whatever the publisher
+divided by, to a fraction of a percentage point, **whether or not that is the set the questionnaire
+asked**. Four bases recovered that way have now been set-tested at respondent level across 14 item ×
+base pairs and 8 `con30` items:
+
+| base | arithmetic deviation | respondent-level status |
+|---|---|---|
+| `1 − fiaccount_t_d` | **0.287–0.729pp** (the worst match) | **EXACT** — Jaccard 1.0000 in all 57 economies |
+| `fin32` on `fin34a`/`fin34b` | 0.000pp | **EXACT** — 1.0000, min 1.0000, 90 economies |
+| `fin32` on `fin34c` | 0.000pp | **FAILS** — 0.4066; 59.34% of wage receivers never asked |
+| `fiaccount_t_d` | 0.000pp | correct **UPPER** bound — 8.05–8.97% of holders never asked |
+| `internet` | 0.11–1.16pp | correct **LOWER** bound — 6.3% of those asked are not users, max +22.03pp |
+
+**The family matched worst is the only one that set-identifies exactly, and the two matched at exactly
+zero contain both the best cell in the design and the worst.** The error also runs in **both**
+directions — the asked set can be a strict subset or a strict superset, and the arithmetic looks
+identical. Rule **B35**: a base recovered by aggregate arithmetic is a **denominator** claim and may not
+be worded as a **sample** claim until a respondent-level set test has been run. The method stays: it is
+cheap, it is the only tool that opened the largest module in the file, and what it produces is a
+**hypothesis about a set** that only the micro file can test. Two of the sets it points at are
+**unidentifiable from this file** — `fin34c`'s filter and `con`'s outer filter — and both hunts are on
+record so they are not repeated. (U39, U40; §8.11, §9.5.)
+
+**Result 18 — a rank aggregator can report a pass while a third of its own cells fail.** *New in v10.*
+Result 12 established that a **class count** is a lossy summary of a continuous effect. The same failure
+appears one rung up, in the **aggregator**. A standing micro keep's registered primary is a **median
+across items**; the same 14 numbers read median **1.0000** (registered, passes), mean **0.9333**, minimum
+**0.4066**, **9 of 14** items above the bar, and at the finest grain **711 of 1,041 item × economy cells
+= 68.3%**, with a cell-level p10 of **0.7751**. **The primary reads 1.0000 while 330 of 1,041 cells sit
+below the bar.** The verdict is not rewritten — rewriting a test after seeing its answer is what the peek
+rule prevents — and the keep is written narrowly with the split printed in full (§9.5). A second instance
+in the same fortnight: a registered item-gap null reads **mean −0.53pp against median +2.02pp**, two
+aggregators disagreeing about the **sign**, which is what exposed a nine-positive / three-negative item
+split behind a headline of zero (§9.7). Rule **B33** now requires the aggregator to be named in the
+registration and at least one magnitude-sensitive companion — mean, minimum, or the cell-level pass share
+— printed beside it, and forbids a rank aggregator from carrying a keep alone. **B31 named the statistic
+and did not name the aggregator; B33 is the missing half.** (U40, U41.)
+
+## 12. Forecasting: closed, and what closing it taught
+
+A parallel exercise asked how much of the 2024 cross-section is predictable from history ≤2021, with
+2024 quarantined inside the evaluator. Persistence (2024 = 2021) gives mean absolute errors of 5.58pp
+for account ownership, 6.68pp for resilience and 9.77pp for formal saving. The champion — a damped
+trend for saving, then shrinkage of each economy toward its region, income-group and indicator-tercile
+basin means at 10% per stage — gives **5.014 / 6.625 / 6.831pp**, i.e. skill over persistence of
+**10.1% / 0.8% / 30.1%**.
+
+**The stream is closed after 28 experiments and this section is final.** Three things it establishes:
+
+1. **Only saving is predicted better than the typical economy actually moves.** Against median
+   |actual Δ| of 3.405 / 5.761 / 9.234pp, resilience has **0.8% skill after twenty-eight experiments**
+   and account ownership's error exceeds the median move.
+2. **The champion is biased, not merely noisy** — signed error over MAE is 0.72 on saving and 0.49 on
+   resilience, both under-predicting, and the account and saving signed residuals correlate +0.624.
+   The bias is a broad upward 2021–24 level shift invisible to ≤2021 history, and any correction
+   fitted to it would be peek-informed and inadmissible.
+3. **Model selection on this panel does not survive the surge boundary.** There were **six
+   cross-validation-to-holdout non-transfers**, one of them after passing a screen designed
+   specifically to catch the previous five. At `neff` ≈ 7 the *shape* of a CV curve is no more
+   informative about the holdout than its argmin.
+
+The post-hoc account of all three is §5's repeat-mover result: consecutive-window Spearman of
+per-economy changes is ≤ +0.07 in all ten pairs and negative in eight. **Reopening this stream
+requires a change to the task**, not another mechanism on it; the one change worth making is an
+earlier holdout wave, which would give these three MAEs their first error bar.
+
+## 13. Limitations
+
+In the order a referee will raise them.
+
+1. **The paper's spine is one rail, and five of its six promotions did not survive the standard that
+   replaced the one granting them.** *(Rewritten in v8; v7 could only say the question was open.)*
+   **E14 alone is `keep-general`**; E10, E12 and E11 are `keep-partial` (two of three windows, nothing
+   opposing); E1 and E13 are `keep-window`, and E13 has a window opposing it at magnitude (§5.1–§5.3).
+   The ruling is stable under a change of statistic and was matched 6 of 6 against landing zones
+   registered a cycle in advance. Three residual weaknesses belong here rather than in §5: the six
+   rails are **correlated readings** (two shared columns across six cells), not six independent facts;
+   E13's demotion rests on a cell that **India alone moves by +0.607**; and **2011→14 is unreachable
+   for the entire spine**, so no rail here can ever be a four-window object.
+2. **Effective sample size.** The population-weighted results have a median `neff` of 7.2, and inside
+   a demographic subgroup slice **3.5–5.6** against the same parent frame (§11, Result 1). They are
+   descriptive regularities on about seven effective observations, and fewer than that in the
+   inequality panel. See §11 for what that does and does not imply — including that the obvious
+   defence of the weighted lens has been registered and rejected (Result 4), and that a *regional*
+   subsample can be better conditioned than the frame it comes from while a *demographic* one is
+   systematically worse.
+3. **Neither lens is the stable one.** The unweighted verdict on the cells where it has been measured
+   can turn on **one** small economy (§11, Result 5), and §10.1's rejected pair is badly conditioned on
+   both sides at once. The ledger's stability evidence before this year was one-sided by construction.
+4. **Cross-sectional and dynamic claims are different objects, and only one of them is established
+   for the cash margins.** All four counter-moving margins in §8 are 2024 cross-sections. The one put
+   to an all-windows Δ→Δ test **failed with a sign reversal** (§8.4), and the all-*waves* cross-sectional
+   promotion test promoted **0 of 3** (§8.9). No within-country retreat is claimed anywhere in this
+   draft, and none is supported. More generally, §10 shows a within-country regularity and a
+   cross-economy association can be near-universal and exactly zero simultaneously, so a claim must
+   state which it is.
+5. **Unbalanced reporting sets — quantified, and it has now bitten a second column family.** Across
+   137 column × transition cells the three earlier transitions are clean at a **median discrepancy of
+   exactly 0.000pp**; the 2021→24 transition biases **29.1%** of its cells by ≥2pp, through a single
+   **six-economy release block** spanning ten column families in the payments section. The effect on
+   *associations* is a loss of sample rather than a bias, but two aggregate directions in standing
+   keeps were wrong and are corrected here, and **a per-wave correlation series printed in two
+   successive drafts was overturned by the same block** (§8.1, §11 Result 7). Residual risk, and it is
+   the honest one: both discoveries were made by an experiment registered to do something else. **The
+   "not all 429" clause is discharged in v9 and the limitation is smaller than v8 could state it.** The
+   sweep now covers **all 429 columns and 281 column × transition cells**, and the registered
+   hypothesis that the untouched region is *more* exposed — which would have meant the bound does not
+   transfer to future breadth cells — was **rejected in sign**: outside the `_s` conditional-share
+   class, the untouched region holds **0 of 61** cells above the 2pp bar against the used region's
+   **20 of 192** (§11 Result 7). What remains is that the sweep still **cannot say why the block
+   exists**, and that the ledger's columns are exposed *because they are the prominent ones*, not
+   despite it.
+6. **Conditional-subsample denominators.** For any module asked of a subsample, the population
+   denominator gives *penetration × conditional rate*. This **manufactured** a clean counter-moving
+   classification in one module, **suppressed** an aligned one in another, and **strengthened** a
+   correct one in two more (§8.3, §8.9) — including the first case where the diluting base is itself a
+   receipt rate that co-moves with the anchor. Every screen result predating the rule should be read
+   with the question "on whose denominator?" `fin22d` (−0.582 / −0.534, same class) and both `fin32`
+   mode-`c` items (strengthening to −0.776 / −0.735 and −0.615 / −0.563) have been re-checked and pass;
+   `fin34c` passes on its conditional twin (−0.773 / −0.735, base factor +0.411 / +0.599); **`fin31d`
+   cannot be checked at all**, because the only candidate base in the repo is the anchor itself. The
+   question is open on exactly one of the four counter-moving margins, and it is open for want of a
+   questionnaire rather than for want of an experiment. A caution in the other direction, from §8.9:
+   inverting the denominator moved `fin17c`'s weighted reading by **−0.480** and its unweighted
+   reading by only −0.297, so **the dilution mechanism is real and it is not lens-neutral**. **v9 adds
+   the mechanism these observations are instances of** (§8.10) — where an item sits inside its base,
+   the base decides the sign, as an identity inside a measurable domain and a prediction outside it —
+   and with it a caution that cuts the other way: three of the four counter-moving margins read
+   **stronger** on their own base (`fin31d_s` → −0.730 / −0.713, `fin34c_s` → −0.605 / −0.696, and
+   `fin43c_s` moving from `independent` to counter-moving at −0.679 / −0.485). Under rule B26 those
+   readings earn nothing and are not used to support anything in §8. **v10 adds two restrictions to
+   that caution and neither is small.** First, those three numbers are readings of the published `_s`
+   **columns**, and an `_s` column is not the same object as the item divided by its own base:
+   constructed directly, `fin34c / fin32` reads **−0.773 / −0.735** on **71** economies at `neff` 7.2
+   against `fin34c_s`'s **−0.605 / −0.696** on **30** at `neff` 3.8 — same class, same sign, **0.168 /
+   0.039** apart, and the first time the project has measured a difference its own harness notes have
+   asserted since v5. Every entry in this project quoting an `_s` reading as though it were the item
+   conditionalised is quoting a different column. Second, **the direction of the shift is signed by the
+   base's alignment with the anchor**: dividing by a *negatively*-aligned base moves the correlation
+   **up**, by +0.45 to +0.76 on the sixteen `con31`/`con32` letters, so "the conditional reading is the
+   weaker one" is a fact about positively-aligned bases and is false on the other half of the file
+   (§8.10). The standing question "on whose denominator?" now needs "and is that base aligned with your
+   anchor?" attached to it. (E76, E77.)
+7. **Regional clustering is unmodelled** under either lens. Economies are not independent draws.
+8. **Almost everything at country level is contemporaneous co-movement.** Partialling contemporaneous
+   changes decomposes co-movement; it identifies nothing. The one class of design that would give
+   temporal ordering — level or change at *t* against subsequent change — has been tried seven times
+   and has never returned a keep (§5.5).
+9. **The 2021 base wave.** Fieldwork conditions and survey mode changed for many economies during the
+   pandemic, and most changes reported here difference against that wave.
+10. **Window dependence, four failed promotions, and five that were granted and withdrawn.** Twelve
+    country-level keeps are single-window claims and three more are `keep-partial`. **Every promotion
+    attempted since the sign-agreement rule was tightened has failed** — E43 via E44 (§6), E48b via
+    E50 (§8.3), E22 via E58 (§5.5), and the three cash margins via E64 (§8.9) — four for four, rather
+    than unattempted. And **of the promotions granted before that rule, five of six did not survive
+    re-ruling at the current standard** (§5.1–§5.2). The pattern is consistent enough to be a finding
+    about the data rather than about the loop: country-level change does not autocorrelate, so a
+    window claim is the default state of a Δ result here, not a temporary one. The corollary a reader
+    should carry is that **the one surviving general claim, E14, is a claim about two digitalization
+    margins moving together — not about the saving surge**, which no rail now reaches in every window.
+11. **Undocumented items, and two lines of work blocked by the same kind of gap.** §8's modules, and
+    the financial-health items in §7, are identified structurally from levels, coverage and the
+    harness's headline definitions; the repo has no questionnaire for them. This is not only a
+    labelling problem: §8.7's alternative explanation for the V-cluster — a 2024 questionnaire change
+    touching cash-side items together — is unfalsifiable without one, `fin31d`'s denominator check is
+    unidentifiable without one, and the corrected financial-health direction in §7 still supports no
+    welfare reading because the items' polarity is unknown. The consumer-protection and digital-risk
+    module — 133 country columns and 52 individual-level ones — has been **semantically
+    uninterpretable** in every draft from v5 to v8. **In v10 the module is open, and the blocker has
+    split into three pieces of which two are gone.** *Who was asked*: the module's **published
+    denominators** are recovered — `con30` divides by `internet` at a per-economy median deviation of
+    **0.11–1.16pp** and `con31`/`con32` by `1 − internet` at **3.91–11.29pp** — so the block is one
+    battery asked of two complementary populations, an online arm and an offline arm (§8.11). *How it
+    is shaped*: it is a multi-select battery, eight shares summing per economy to a median of
+    **459.26**, screened item by item and never aggregated. *What was asked*: **still unknown, and this
+    is the piece that needs a questionnaire.** **A correction against v9 lives exactly on the boundary
+    between the first piece and the third, and it is correction 1 of this draft.** v9 wrote that the
+    battery *is asked of* internet users. At respondent level every internet user is asked (median
+    `|B \ A| / |B|` = **0.0000**) but the asked set is **strictly wider**: a median **6.3%** of those
+    asked are not internet users, the asked-set share exceeds the column by a weighted per-economy
+    median of **+3.54pp** and a maximum of **+22.03pp**, and no conjunction of any two-valued column in
+    the micro file recovers the difference. **`internet` is the published denominator and a lower bound
+    on who was asked; the questionnaire filter is not identified by any column in the file.** A warning
+    attached to the same pass: `con11`, `con12`, `con14`, `con17` and `con18` share **one** asked set at
+    pairwise Jaccard 0.9747–0.9950 whose outer filter matches nothing in the file (best candidate
+    `1 − con23`, **0 of 5** clearing 0.95), and `con16` is **not** one of them — its asked set is exactly
+    `con14 == 1` at median Jaccard **1.0000**. Those six stay off-limits, and "unidentified" is now
+    "**unidentifiable from this file**". The `fin22a`
+    micro/country divergence remains in the blocked column: five declared candidates against two
+    declared twins all failed, the divergence is diffuse rather than blocked, the loop's own
+    construction is exonerated by four sibling items at 0.000pp, and an unregistered diagnostic now
+    puts it **alone above tolerance at rank 1 of 17** ledger-used columns (§9.5). Both remaining
+    blockers are documents, not data.
+12. **Micro design and module footing.** Survey design (PSU, strata) is not used, so any standard
+    errors on §9 will be understated unless it is; the intervals reported there are economy-cluster
+    bootstraps, which is the right unit but not the full design. Two of the four payment streams in
+    §9.4 are unverified on composition because no economy meets the cell-size rule on both sides.
+    **v9 measures how far that problem reaches, and it reaches further than v8 implied.** The
+    within-country same-sign share rule B28 requires is **not computable on 5 of the 10** standing
+    micro keeps that sit on conditional denominators, and the un-computable cells are the **largest**
+    gradients: §9.4's **+35.28pp** wage-stream result rests on **one** M2-qualifying economy and the
+    pension and agricultural streams on **zero**. Compliance is not the problem — **0 of 10** standing
+    keeps fail B28 where it can be evaluated, including the family's one sub-5pp cell at 69.8%. Reach
+    is: **50.0% against an 80% bar**. Rule B29 now requires such cells to be named unenforceable with
+    their qualifying-economy counts printed. **A reader should treat the four rows of §9.4's table as
+    pooled statements with, respectively, eight economies, one economy, and no economies of
+    within-country corroboration.** Two
+    modules have **no country twin** and their maps are therefore structural and not validated against
+    the country file. **The ruler is now complete at ten entries with an interval on every one** (§9.1)
+    — v6's item is discharged — and the discharge is itself a limitation worth reading: the two
+    entries that had no interval are the two whose published reading did not survive getting one.
+13. **No external covariates.** Nothing outside Findex enters — no GDP, no regulation — so competing
+    explanations cannot be held constant. Connectivity is the one exception and it is 2024-only.
+14. **Breadth is exhausted at the frame and module level, which changes the meaning of a "breadth"
+    experiment.** All four wave transitions and all seven country frames are used, and no untouched,
+    interpretable module remains at either level. Every future breadth cell is a **thin** cell rather
+    than an empty one, and thin cells are chosen by the researcher rather than forced by the coverage
+    instrument. The discipline that produced §8's screens is weaker from here on, and a reader should
+    treat post-2026-08-29 module choices as more discretionary than the ones before. The three thinnest
+    country frames were consumed in the cycle before this draft; on the country side the remaining thin
+    cells fail either the wave-path requirement or the economy floor, so the next genuinely new surface
+    is either the 2011→2014 transition or the micro file — and the 2011→2014 cell is itself nearly
+    exhausted: only **six** of the country file's 422 share-valued columns report ≥ 50 developing-panel
+    economies in all five waves, so any design posed there is a five-column family (§5.4). Since
+    2026-08-29 the loop has been taking thin **design** cells rather than thin modules, which is a
+    further step away from instrument-forced breadth: §9.6's two-denominator contrast was chosen as a
+    breadth cell on the grounds that it had appeared **twice as a secondary and never as a primary in
+    118 experiments**. That is a defensible thinness statistic and it is not the same kind of object as
+    an untouched module. **Two things v9 adds.** First, the risk that discretionary thin cells are also
+    *riskier* cells has been tested and rejected: the untouched region of the file is **no more**
+    B20-exposed than the mined region and, outside the `_s` class, is an order of magnitude safer
+    (§11 Result 7). Second, **the coverage instrument itself measures what the ledger has written
+    about, not what it has tested.** Country coverage has moved from 29% to **40%** and micro coverage
+    from 51% to **68%** across the nineteen experiments behind the last two drafts, and much of that
+    movement happened without columns being *analysed*, because mapping passes name columns in the log
+    and the detector counts names. A reader should not read the coverage percentage as a measure of
+    evidence. **Third, and new in v10: the last genuinely large empty cell has been consumed.** The
+    `con31`/`con32` blocks were 24 columns with zero ledger mentions, the largest contiguous untouched
+    block remaining in either file, and they were read in the cycle before this draft (§8.11). The
+    `con` module as a whole stands at **32 of 133 country columns used = 24.1%** and is still the
+    thinnest by ratio; after it no block of comparable size is left, and every future breadth cell is a
+    thin **design** cell chosen by the researcher.
+
+15. **The individual stream's pooled statistics have one measured failure mode and one unmeasured
+    one.** *(New in v8.)* A pooled gap can disagree in sign with its own within-country majority; the
+    exposure is bounded at **0 of 36** cells above 5pp against **7 of 24** below it, and all six cells
+    behind standing keeps agree (§9.6, §11 Result 10). Two limits on that reassurance: the screen
+    covers the **12 full-base binary items** and six axes, not every micro claim in §9 — conditional-base
+    items and the payment-stream gradients of §9.4 are outside it — and the screen's own interval
+    resamples **cells** rather than economies. Separately, **the denominator an item is asked on can
+    reverse the sign of a gap on the access axis while leaving the education axis alone**, so any micro
+    gap should be read with the question "on whose denominator, and on which axis?" attached — though
+    v9 removes the *axis* half of that question (§9.6: the axis explanation is rejected on 45 fresh
+    cells, 6 flips against a bar of 2, with **age** flipping more often than **access**) and replaces
+    it with the containment arithmetic of §8.10.
+
+16. **An interval that excludes zero and an effective sample of three are the same cell.** *(New in
+    v9.)* The largest single effect in §8.10's pair screen, `fin17dlm`, has a country bootstrap of
+    **−0.9245 with a 95% interval of [−1.2286, −0.5977]** — excluding zero comfortably, both stability
+    gates passing — on a nominal n of **31** and a **Kish effective n of 3.3**. Nothing about the
+    interval is wrong; it is the honest resampling distribution of a statistic computed on what is
+    effectively three economies. **A bootstrap interval and its effective n are read together or not at
+    all**, and a reader who takes only the interval from any cell in this paper will overstate every
+    result in it. This is the sharpest available illustration of §11 Result 1, which is otherwise a
+    median over the ledger.
+
+17. **The loop audits its own instruments at a rate of roughly one in three experiments, and almost
+    every audit finds something.** *(Opened in v9, extended in v10.)* The cycle behind v9 ran three:
+    the rule adopted for v8 cannot be evaluated on half the keeps it governs (item 12); a registered
+    test of the micro layer's measurement consistency selected a family that excluded its own subject
+    (§11 Result 13); and a standing keep's demographic axis had been deleted by a mask that matched
+    nothing, through a pre-registration and a distillation (§11 Result 14). The cycles behind v10 ran
+    four more: a base recovered by arithmetic is not the set that was asked, in two of four cases and
+    in both directions (§11 Result 17); a rule-populated family is not a repeated measurement, and the
+    effect it measured belonged to the cells it added (§11 Result 15); a rank aggregator reports a pass
+    while a third of its cells fail (§11 Result 18); and a falsification leg can bar a primary that
+    passed (§11 Result 16). **Six of the seven returned `discard`, and none changed a claim about the
+    data.** All seven changed what the ledger knows about its own reliability, and a reader is entitled
+    to treat the discovery rate as an estimate of what has not yet been found.
+
+18. **A population-weighted mean on a thin frame is a statement about four countries.** *(New in v10,
+    and it is §11 Result 1 arriving at its sharpest.)* The digital-risk block's 53 qualifying economies
+    carry a Kish effective n of **3.94**. What that does is visible in the same experiment's
+    falsification legs, which read **`female` +11.77pp weighted against −0.45pp unweighted** and
+    **`rural` −6.38 against +0.46** — sign disagreements on both, in a design whose primary is stable.
+    The primary survives not because the weighted mean is reliable but because **51 of 53 economies are
+    individually negative** and the unweighted mean is −23.32pp. Wherever this paper reports a weighted
+    figure on a frame of this kind, **the economy-count statistic is the one carrying the evidence**,
+    and a reader should look for it (§9.7).
+
+19. **This draft's corrections are all about the ledger's methods, and that is itself a limitation.**
+    *(New in v10.)* Three corrections are discharged here and none of them retracts a finding about
+    financial inclusion: v9 claimed to know *who* was asked a module's questions, claimed a general
+    identification tool, and claimed a general *size* for the containment effect. All three were claims
+    about what this project can do rather than about what the data say. Two readings of that are
+    available and a reader should hold both. The optimistic one is that the substantive ledger has now
+    survived seven distillations without a data-side retraction. The pessimistic one is that **the
+    project's errors concentrate exactly where it has the fewest external checks** — on its own
+    instruments, which nobody else has a reason to audit — and that the rate at which it finds them
+    (four instrument audits in ten experiments, three returning `discard`, six of the seven results in
+    §11 found by an experiment registered to do something else) is the only available estimate of how
+    many remain.
+
+20. **An `_s` conditional-share column is not the item divided by its own base, and the project has
+    quoted the two as one.** *(New in v10.)* `fin34c_s` reads **−0.605 / −0.696** on 30 economies at
+    `neff` 3.8; `fin34c / fin32`, constructed directly, reads **−0.773 / −0.735** on 71 economies at
+    `neff` 7.2. Same class, same sign, **0.168 / 0.039** apart, on sets where the smaller carries 70.8%
+    of the larger's adult population. The project's harness notes have said these are different items
+    since v5 and this is the first measurement of the difference. Every number in this paper and its
+    agenda that quotes an `_s` reading as though it were a conditional reading is quoting a different
+    column, and §8.10 now names the column beside each. (E76.)
+
+## 14. Extension agenda
+
+Stated as testable designs, in the order the evidence makes them valuable. **v9's items 1 and 2 are
+both closed** — the containment screen was re-registered on the continuous statistic and returned a
+mechanism without an effect (§8.10, §11 Result 15), and the counter-moving margins' own-base
+re-registration was run and discarded on one item and two gates (§8.9, Boundary 3) — as are v8's items
+1 and 2, v7's item 1, v6's items 1 and 3, v5's items 1, 2 and 3, v4's item 1 and v3's items 2, 3 and 6.
+**Four of the fourteen items below did not exist a cycle ago, and three of those four came out of a
+registered prediction that missed.**
+
+1. **Register the containment mechanism with its SIGN, on both halves of the file.** *(New, and the
+   sharpest thing the loop has that it cannot yet claim.)* §8.10(vi): dividing by a **positively**
+   aligned base moved every `con30` letter down; dividing by a **negatively** aligned base moved every
+   `con31`/`con32` letter up, by +0.45 to +0.76, and the sixteen registered counter-moving predictions
+   missed 16 of 16 for that reason. The registered form is a continuous statistic — `d_r` regressed on
+   `r(base, anchor)` across pairs, sign registered **negative**, with a magnitude bar — run on a family
+   containing bases of **both** signs, which no previous containment design has had. Note two
+   constraints: the reading above is post-hoc, so the family must be fixed by a rule stated in advance
+   and must not be the `con` block alone; and under B34 the registration must say whether the rule
+   selects the same pairs in every cell.
+2. **Re-register the three counter-moving margins on the item divided by its OWN base, not on the `_s`
+   twin, scoring support rather than alignment.** v9's version of this item quoted `_s` readings; §13
+   item 20 shows those are a different column, and E76 has since run the direct construction on two of
+   the three and found it passing every fresh gate. What is left is the wording problem the old item
+   named — the alignment scale measures **alignment, not support**, so for a counter-moving claim a
+   move *down* it is substantively a strengthening — plus the `fin22d` @2014 **China** result that
+   carried E76's discard. Register the **two-item** family `fin34c`/`fin32` and `fin32_n33_34c`/
+   `fin32_n33` with `fin22d` excluded **by the stated E4 reason and not by its answer**. And treat it
+   as a wording question: that family has already passed every registered condition in every cell, so
+   it may **not** be run as though its answer were unknown. **The honest alternative, and this draft's
+   preferred one, is to leave E76 as run and treat §8.9 Boundary 3's substance as the output.**
+3. **Cross-file item correspondence on the two digital-risk instruments.** *(New.)* Six of `con30`'s
+   eight letters concentrate among the connected while **`f` and `h` run negative**; nine of twelve
+   `fin48`/`fin49` items lean online while **three `fin48` items lean offline** (`fin48c` −15.72,
+   `fin48e` −13.17, `fin48d` −9.29). A stable minority runs against the grain in both instruments, on
+   two different files, one country-level and one micro. The design: **name the minority items in
+   advance on one instrument and test whether the same items run against the grain on the other.** The
+   ledger has never run a cross-file item correspondence, both blocks are 2024-only, and §8.11's
+   restriction applies throughout — nothing here says what any item asks.
+4. **Containment on gap TRAJECTORIES.** *(New.)* §10.4's exclusion result has an obvious containment
+   reading — the usage margin is contained in the access margin in 99.2–100% of economy × wave cells,
+   and the two gap changes co-move at `r_u` +0.854 to +0.927 — and it would be containment's first
+   appearance on a **trajectory** rather than a level. The numbers exist only in a post-hoc addendum,
+   so a re-registration on them would be a registration on peeked cells. The registrable form: *fix the
+   item/base family and the axes in advance, register the sign of the trajectory co-movement, and
+   require the containment share to be measured before any gap change is computed* — the U36x pattern,
+   which is what made the level version of this work.
+5. **Identify the `fin25e4*` block, then register a sign on it.** `fin25e4a` reads counter-moving on
+   both lenses on the log-odds twin with a bootstrap excluding zero and a BH rejection, and earns
+   **nothing** because no sign was registered on a block whose arithmetic could not be identified
+   (§8.9, Boundary 4). Identification first — the block sums to 47.12 against a base of 37.25 — and a
+   fresh registration second. This is the only live candidate for a fifth counter-moving margin.
+6. **The anchor question for cash margins** (§8.8, §8.9), still the family's sharpest vulnerability:
+   three of four counter-moving margins run against digital payment and not access, `fin43c` does the
+   reverse, `fin32`'s two disjoint subpopulations **swap** depending on the anchor, and substituting the
+   account headline inverts two of the three 2024 weighted readings with **India alone** worth six
+   tenths. A registered primary must name its anchor in advance, and `fin43c` carries four waves.
+   Note that E75 has since shown the **containment mechanism** to be near-perfectly anchor-invariant
+   (spread 0.041 / 0.059 at 2024), which sharpens the contrast: the arithmetic does not care which
+   anchor is used and the substantive classification does.
+7. **Re-register the `fin22a` isolation claim on the family the ledger actually uses.** The registered
+   version selected 40 filter-asked `con*` columns and excluded its own subject (§11 Result 13). The
+   right family is the ledger's own micro→country map — 17 columns — and the right statistic is
+   per-economy median and maximum |deviation| against the 1.0pp tolerance. The unregistered diagnostic
+   already shows what the answer will be (11 of 17 at exactly 0.000pp, `fin22a` alone above tolerance at
+   rank 1 of 17); it may not be claimed until it is registered, and the lineage must jump before it can
+   be.
+8. **What distinguishes `fin22d`/`fin22f` from `fin22b`/`fin22e`.** Two informal-borrowing items carry
+   a steep negative resource gradient and two run the other way, on both the access and the income
+   legs (§9.1). The obvious split is *interpersonal network* against *institutional-but-non-formal*,
+   and it is testable on the country file's `fin22` block as a four-way orientation screen within the
+   module, with the pairing registered in advance.
+9. **The subpopulation-invariance design, run on a second module.** §8.2's test — same items, two
+   disjoint populations, same economies — is the cleanest instrument the project has for separating an
+   item's orientation from its level, and it has been run once. `fin13`/`fin14` is one such block
+   (§8.3) and has never been asked this question. **`con30` against `con31` is now a second**, and
+   §8.11 shows what the design must carry to be readable there: an **instrument-comparability leg**
+   under rule B37, since those two arms differ by a factor of 2.52 in selections per respondent.
+10. **The payer-set ordering in access absorption** (§9.4): 69% for an institutional payer against ~30%
+    where the adult transacts directly, from a secondary that cleared its bar by 0.6pp. Register the
+    ordering in advance across the four streams — and note that under rule B29 three of those four
+    streams must be reported as **B28-unenforceable**, so the design should say in advance what it will
+    do with a pooled-only ordering.
+11. **Re-check which axis is the cleaner within-country one, on the standing usage margins.** §9.2
+    shows the education/income ordering flipping between two items. The drafts' habit of treating
+    education as primary rests on pooled pp size, which is the wrong statistic for the question. Cheap,
+    and it may reorder sentences six drafts repeat.
+12. **The access-minus-usage ordering** across five demographic axes (§9) needs a pre-registered
+    monotonicity statistic against an independent measure of how resource-linked each axis is — five
+    separate share tests are not an ordering claim.
+13. **The 2011→2014 transition, and it is nearly exhausted.** It is the thinnest wave transition in the
+    ledger (40 mentions against 327 for 2021→24) and it is the one window the §5 rails cannot reach on
+    their own columns — permanently, since the four columns they need report **zero** developing-panel
+    economies in 2011 (§5.1). Only **six** share-valued country columns report ≥ 50 economies in all
+    five waves, so any design posed there is a five-column family, and a registration should say so
+    rather than discover it afterwards (§5.4).
+14. **Obtain the questionnaire — and note that v10 both reduces the value of this item and shows why it
+    cannot be eliminated.** Five lines of work remain blocked on documents that are not in the repo: the
+    financial-health polarity (§7), the cash-margin labels (§8), `fin31d`'s denominator check (§13 item
+    6), §8.7's unfalsifiable alternative, and the `fin22a` divergence with the whole formal-borrowing
+    side of the micro `fin22` module (§9.5). The sixth — the consumer-protection module — has been
+    opened **without** one, by recovering its published denominators from levels alone (§8.11). **That
+    method is still the cheapest general tool the project has found, and correction 2 of this draft is
+    the restriction it must be used under: it recovers a DENOMINATOR, and two of the four bases it has
+    recovered are not the asked set** (§11 Result 17). What it produces is a hypothesis about a set,
+    testable only in the micro file, and the two sets it now points at — `fin34c`'s filter and `con`'s
+    outer filter — are **unidentifiable from this file**. A questionnaire is the only remaining route to
+    either, and to the content of every `con` item.
+15. **An earlier forecasting holdout** (train ≤2017, predict 2021) to give the champion MAEs their
+    first error bar. This is a validation of a closed result, not an attempt to beat it, and it is the
+    only condition under which that stream reopens.
+
+---
+
+## Appendix A — experiment ledger
+
+All 140 experiments, with verdicts, both lenses, effective n and parent finding, are in
+`findings.tsv`, indexed one line each in `LEDGER_INDEX.md`; the forecasting stream is in
+`results_prediction.tsv`; every pre-registration and verdict is in `RESEARCH_LOG.md` in chronological
+order.
+
+| stream | keeps | discards / other | total |
+|---|---|---|---|
+| Country level (E-series) | 27 | 63 | 90 |
+| Individual level (U-series) | 22 | 28 | 50 |
+| Forecasting (P-series) | champion final at P28 | 6 CV→holdout non-transfers | 28 |
+
+Status vocabulary and counts: `keep-general` (replicated across every tested transition with sign
+agreement, **1** — E14, and see §5.1–§5.2 for how it became one), `keep-general-unweighted` (1),
+`keep` (31), **`keep-partial`** (rule B24 — a Δ association clearing its threshold in some but not all
+tested transitions with no window opposing it at magnitude, **3**), `keep-window` (a kept association
+on one transition or one long-difference cell, **12**), `keep-exploratory` (the answer was peeked
+before registration, 1), `inconclusive` (a registered diagnostic whose fixed verdict rule returns
+neither branch, 2), `discard-weighted` (the two lenses disagree and the finding fails as registered,
+6), `discard` (65), `exploratory` (a mandatory mapping pass that can produce no keep, 18). **Forty-
+nine keeps from 122 registered tests and 18 mapping passes.**
+
+**Design families and their base rates**, which no single experiment shows and which should inform
+what gets registered next: `measurement` **37/3** (eighteen of the thirty-seven are exploratory passes
+that can produce no keep) · `micro-cross-section` 33/19 · `delta-delta` 19/9 · `audit` **18/6** ·
+`delta-delta-multi` 8/3 · `level-to-change` **7/0** · `gap-trajectory` **7/2** · `partial` 6/3 ·
+`level-cross-section` 2/1 · `distribution` 2/2 · `long-difference` 1/1. The `audit` and `measurement`
+families have grown fastest — **the ten experiments behind this draft are six `measurement`, two
+`audit`, one `gap-trajectory` and one `micro-cross-section`, and nine of the ten are `discard` or
+`exploratory`** — and it is where all seven of v10's new claims come from. Note what that costs: **one
+keep from ten experiments**, and the keep (U40) is the one whose registered statistic passed while a
+third of its evidence disagreed (§11 Result 18). That is the base rate a reader should hold in mind
+when any headline keep rate in this project is quoted.
+
+**Coverage state at this draft.** Country file **172 of 429 indicator columns (40%)**; micro file
+**130 of 192 (68%)**; **4 of 4** wave transitions used; **7 of 7** country frames used. No untouched,
+interpretable module remains at either level, and **the last large untouched block — `con31`/`con32`,
+24 columns with zero mentions — was read in the cycle before this draft** (§8.11). The `con` module
+stands at **32 of 133 country columns used = 24.1%**, still the thinnest by ratio. The caution of §13
+item 14 stands: the coverage instrument counts columns the ledger has *named*, not columns it has
+tested.
+
+Discards and inconclusives used in this paper as substantive findings: E2, E3, E15, E16, E17, E18,
+E20, E21, E26, E27, E31, E35, E36, E38, E44, E46, E48a, E49, E50, E51, E52, E54, E55, E56, E58, E59,
+E60, E62, E63, E64, E65, E66, E68, E70, E71, E72, **E73**, **E74**, **E75**, **E76**, **E77**, U1, U5,
+U6, U8, U12, U16, U21, U25, U26, U27, U28, U32, U33, U35, U36, U37, U38, **U39**, **U41**.
+**Sixty of them** — the discard column is where most of §§7–11 comes from, and the pattern is sharper
+in v10 than in any previous draft: **every one of the seven new results in this draft's front matter
+rests on a `discard` or an `exploratory`**, not one on a keep, and **three of the seven rest on a
+registered PREDICTION that missed** — E77's sixteen-of-sixteen miss is the source of §8.10(vi), E75's
+failed secondary is the source of correction 3, and U39's two missed predictions are the source of
+correction 1.
+
+## Appendix B — the correction record
+
+**v9's block was published at ZERO items and retires at THREE.** The run of two empty blocks ends, and
+where it ended is the informative part: **all three corrections are statements v9 made about the
+ledger's own METHOD, and none is a statement about the Findex panel.** They arrived in the cycle in
+which the loop first ran **respondent-level set tests** on identifications it had made by arithmetic,
+and in the cycle in which it first ran its own containment mechanism across a **grid of waves** rather
+than one cell. The block filled when a new instrument was pointed at old claims.
+
+| # | v9's error | discharged in |
+|---|---|---|
+| 1 | §1, §13 item 11 and the v9 headline list: **"the consumer-protection battery is asked of internet users."** | §8.11, §13 item 11 and §11 Result 17. Every internet user *is* asked (median `\|B \\ A\| / \|B\|` = **0.0000**) but the asked set is **strictly wider** — a median **6.3%** of those asked are not internet users, the asked-set share exceeds the column by a weighted median **+3.54pp**, p90 8.44, max **+22.03pp** (Zimbabwe 53.67 against 31.64), and no conjunction of any two-valued micro column recovers the difference. `internet` is the **published denominator** and a **lower bound on who was asked**; the filter is unidentifiable from this file. E73's screen is unaffected — its object is the published share, whose denominator is `internet` by construction (U39) |
+| 2 | §13 item 13: **"a module's conditioning base can be recovered arithmetically, from levels alone, without any document — the cheapest general tool the project has found,"** and §1's "has had its conditioning base recovered by arithmetic" | §2 rule 11, §9.5, §11 Result 17 and §14 item 14. The method recovers a **denominator**. Set-tested at respondent level across 14 item × base pairs: `1 − fiaccount_t_d` **exact** (Jaccard 1.0000 in all 57 economies), `fin32` **exact on two items and 0.4066 on a third**, `fiaccount_t_d` a correct **upper** bound missing 8.05–8.97%, `internet` a correct **lower** bound. **The size of the arithmetic match carries no information about the set** — the family matched worst is the only exact one — **and the error runs in both directions.** Rule **B35** (U40) |
+| 3 | §8.10: the containment **EFFECT** stated as a general property of the `_s` class — "dividing by the base reduces the item's alignment with the anchor" | §8.10(iii)–(iv), §11 Result 15. The **mechanism** is confirmed in **12 of 12** grid cells on both lenses with BH rejecting 9 of 12; the **effect's size** is not general. Of 2024's **51** eligible pairs **37** report in no earlier wave; on the **six** pairs 2017 and 2024 share, 2024 reads **−0.096** and would fail its own bar while the pairs 2024 adds read **−0.296**, and 2017's own reading of those six is **+0.048**. The registered primary missed by **0.007** on one lens of one cell, so the mechanism reading is post-hoc and earns nothing. Rule **B34** (E75) |
+
+**Two things v10 adds to §8.10 that are not corrections and should not be read as ones.** Containment
+is **arithmetic rather than financial** — confirmed out of sample on a module whose base is
+connectivity, mean `|r_w|` against the base falling **+0.848 → +0.237** with all seven items falling
+(E73) — and the mechanism has a **sign**: on a negatively-aligned base the shift runs **up**, by +0.45
+to +0.76, so the published level is the reading that looks null (E77). Both are post-hoc, both earn
+nothing, and both are §14 item 1.
+
+**v8's block closed at ZERO items and retired unchanged, and is carried for the record.** Of the nine
+experiments between v8 and v9, seven were `discard` or `exploratory` verdicts on questions v8 did not
+answer, one *strengthened* a v8 limitation and one repaired a ledger row without touching a claim.
+**v8 was behind, not wrong.**
+
+**One correction was written in that interval. It is a correction to the LEDGER, it was opened and
+discharged in the same cycle, and it never reached a draft.**
+
+| # | the error | where it was found | discharged |
+|---|---|---|---|
+| L1 | U34's write-up attributed **twelve** missing cells to "M2 or the 10-economy floor". Both gates were real, both were in force, and **neither had fired**: the labour-force axis was defined as `emp_in == 0` on a column coded **1/2**, so the mask matched zero respondents | by accident, in U36x, one cycle later, in an experiment that had inherited the same axis definition | same-day repair: **72 of 72 cells against 60 of 72**, **0 of 47** against 0 of 36, **+28.0pp** against +29.2pp, **verdict unchanged at KEEP**; the `findings.tsv` row carries both readings and, under B26, nothing was promoted (§9.6, §11 Result 14) |
+
+That correction is the reason two of this cycle's four new rules exist. It is recorded here rather
+than in the corrections-owed block because the block tracks statements **this draft's predecessor
+printed**, and v8 printed the cell counts without the false cause.
+
+**v7's block closed at two items, both discharged in v8, and is carried for the record.**
+
+| # | v7's error | discharged in |
+|---|---|---|
+| 1 | §5, §7 and §13 item 1: the spine printed as **six** `keep-general` rails, with the re-audit registered and unrun | §5.1–§5.3, rewritten around the ruling: **E14 `keep-general`; E10, E12, E11 `keep-partial`; E1, E13 `keep-window`**. E67 ruled it on percentage points on E28's and E30's own sets (max deviation 0.0005, every n identical, 6 of 6 landing zones matched); E69 re-ruled it on the log-odds twin and moved one further row (E1) |
+| 2 | §2 rule 4: "This rule has now fired four times" | §2 rule 4, corrected to **five** with the fifth named (E1's 2017→21 cell, pp +0.454 / +0.371 against twin −0.006 / −0.019), plus §11 Result 11 — the first direct test of B13's own trigger condition, met on 14 of 18 cells with all three sign disagreements inside them (E69) |
+
+**A restriction that v7 recorded and v8 can now close.** v7 wrote that §5's six-rail table was not
+*wrong* — every number was reproducible and the statuses were the ones `findings.tsv` carried — and
+that what it lacked was the standard those statuses were granted under. That is exactly what the
+re-audit supplied. Under rule B24's fourth clause this remains **a correction to the ledger and not to
+the world**: no claim about the data is retracted, `E28` and `E30` keep their own `keep` status, and
+what changed is which sentence the ledger is entitled to write.
+
+**Two v7 statements that v8 supersedes without either being an error, recorded so the distinction
+stays visible.** §5 explained the 2014→17 failures by E28's variance argument; §5.4 now reports that
+the argument does not generalise past the six cells it was invented for, so the explanation is
+withdrawn while the *observation* it explained stands. And §10 said the within/between distinction had
+been met "four times in four frames"; it is five, the fifth being the first inside the individual file
+and the first to be an outright sign reversal (§9.6, §10.2(iii)).
+
+**v6's two items, discharged in v7 and carried for the record.**
+
+| # | v6's error | discharged in |
+|---|---|---|
+| 1 | §9.1: the two `fin22d` liability rows read as *amplification*; the ruler printed as eight point estimates with six intervals | §9.1, rewritten as a **ten-entry grid with an interval on every entry**; the wording is now "no detectable absorption", and the one entry whose interval carries amplification — `welfare-B(income)`, −11.2% [−19.7, −3.5] — is named (U31) |
+| 2 | §8.1: the `fin34c` per-wave series computed on an **unbalanced** set, and the sentence "starts orthogonal and is counter-moving by 2017" built on it | §8.1, which prints both series side by side and deletes the sentence: on the balanced 71-economy set 2014 is already counter-moving and **2017 is the weakest wave** (E64) |
+
+**v5's three restrictions, discharged in v6 and carried for the record.**
+
+| # | v5 statement | what changed in v6 |
+|---|---|---|
+| 1 | §8.1: "It starts orthogonal and turns counter-moving as digital payment spreads" (`fin34c`) | Rewritten as a sequence of four **cross-sections**, and generalised into §2 rule 7 after E59 showed the Δ design reversing sign (§8.4). The series itself was then corrected again in v7 |
+| 2 | §8.1: three counter-moving margins, base rate "three from seven module passes" | Four from eight in v6; **four from ten** from v7 on, three of them from the nine passes using the identical instrument (§8.1) |
+| 3 | v5 and the agenda called the consumer-protection module "blocked" | It is **coverage-reachable and semantically uninterpretable** — a missing document, not missing data (§13 item 11) |
+
+**v4's two items, discharged in v5 and carried for the record.**
+
+| # | v4's error | discharged in |
+|---|---|---|
+| 1 | §12's reporting-set limitation stated as "unquantified" | §11 Result 7 and §13 item 5, rewritten |
+| 2 | Two standing keeps' aggregate 2021→24 direction is wrong on a balanced set | §2 Table 1 and §7 |
+
+**v3's item, discharged in v4 and carried for the record.**
+
+| # | v3's error | discharged in |
+|---|---|---|
+| 1 | §8's "2021→24 rebound": the quoted four-item paths are computed over an unbalanced economy set and the rebound is largely item-level attrition | v4 §8.4, now §8.7 |
+
+**v2's seven items, carried from v3's Appendix B for the record.**
+
+| # | v2's error | discharged in |
+|---|---|---|
+| 1 | Title and organising claim over-general: "access converges, use diverges" fails on cohort and sex | Title; §9 closing subsections |
+| 2 | §4 framed 2021–24 as a digital-inclusion window | §4 (rewritten as a balance-sheet window) |
+| 3 | The three-rails decomposition failed replication and is a window property | §5.5 (withdrawn as a general claim) |
+| 4 | §6's welfare "boundary" is measure-specific and weighting-dependent | §7 (demoted to a measure comparison) |
+| 5 | Two findings in use had been demoted to `discard` | §11 (sentences deleted) |
+| 6 | The missing inference now exists and is harsh | §11 |
+| 7 | §8 (forecasting) is final and should say so | §12 |
+
+**Material new in v10 that post-dates v9 entirely.** §8.9 Boundary 3's conditional re-run, which shows
+E64's all-waves rejection to be a denominator artifact and discards on one item and two gates (E76);
+§8.10 rebuilt as a mechanism/effect split with a measured grid, an out-of-sample non-financial case and
+a **sign** (E75, E73, E77); **§8.11, the whole of Program 7** — the `con` block's structure, both
+denominators, the online/offline arm identification, the screen, the connectivity lift and the
+falsification leg that barred it (E73x, E73, U39, E77x, E77); §9.5's respondent-level set tests of four
+arithmetic bases (U40); **§9.7, the `fin48`/`fin49` decomposition** (U41); **§10.4, the exclusion
+result** and E31's demotion (E74); §11 Results **15, 16, 17 and 18**; §13 items 6, 11 and 14 as
+rewritten and new items **18, 19 and 20**; §2 rules **11 and 12**; and §14 rewritten to fifteen items
+with four of them new.
+
+**Five protocol rules were adopted in the cycle that produced v10**, each with the experiment that
+forced it named. **B33** — where a primary aggregates cells, the registration must state the
+aggregator and print at least one magnitude-sensitive companion beside it, and a rank aggregator may
+not carry a keep alone (from U40's median of 1.0000 against 330 of 1,041 failing cells, and U41's item
+gaps reading mean −0.53pp against median +2.02pp). **B34** — an all-cells or all-waves design whose
+cells are populated by a rule must report whether the rule selects the same members in every cell, and
+either fix the family to the intersection or declare in advance that the cells are not comparable
+(from E75's nested-subset grid, in which 37 of 2024's 51 pairs report in no earlier wave). **B35** — a
+base recovered by aggregate arithmetic is a **denominator** claim and may not be worded as a **sample**
+claim until a respondent-level set test has been run (from U39's and U40's set tests, in which the
+error ran in both directions and the size of the arithmetic match predicted nothing). **B36** — where a
+registration carries more than one bar, each bar must name its own frame, and where the frames differ
+the registration must say why (from U41's two bars living on 53 and 82 economies). **B37** — a screen
+comparing two populations on what is claimed to be one instrument must register an
+instrument-comparability leg before the run (from E77's leg 2 firing at a selection ratio of 2.52 and
+barring a primary that had passed). Two existing rules gained clauses: **B30** now states that
+detecting a coding scheme and getting the **direction** right are two obligations rather than one, and
+that the file's majority scheme will not warn you when the direction is wrong (from a B30 slip inside
+the diagnostic written to honour B30); and **B32** now states that a gate written on the **union** of
+two sets must be accompanied by a gate on **each arm**, because a union gate cannot distinguish "the
+module was fielded and the sets differ" from "the module was never fielded" (from U39's rule admitting
+65 economies with `|A| = 0`, repaired in U40 where the per-arm drop counts proved not interchangeable).
+
+**What v10 deliberately does NOT say.** §8.10's mechanism reading, in every cell of E75's grid, earns
+nothing — the registered primary missed by 0.007. §8.10(vi)'s sign result earns nothing — it was
+reached after a registered prediction missed 16 of 16. §8.9 Boundary 3's conditional passes earn
+nothing — E76 discards on `fin22d` and E47, E57 and E61 keep their status. §10.4's containment reading
+of the exclusion result earns nothing — it is post-hoc on that design. §8.11's minority-item pattern in
+both digital-risk instruments earns nothing. **Five results the draft could have claimed, all printed,
+all counted as zero**, and four of the five are the material a reader is most likely to find
+interesting — which is the cost of the rule and is stated so the cost is visible.
+
+**Material new in v9 that post-dated v8 entirely.** §8.10, the containment mechanism, its closed form,
+its measured domain (41 of 41 where containment is exact, 12 of 18 where it is not) and its two
+country-level confirmations (U36x, U36, E70, E72x, E72); §8.9's Boundary 4, which closes the
+counter-moving family at four margins and renames its boundary *payment and liability instruments*
+(E70x, E70); §8.1's eleventh module pass and the withdrawal of the phrase "manual financial life";
+§9.4's measurement of B28's **reach**, which fails at 5 of 10 with the failures on the largest
+gradients (U37); §9.5's ledger-wide micro coding audit (`binary12` the majority scheme at 84.2%), the
+seventh M3 family check and the `fin22a` isolation diagnostic reported as unregistered (U36x, U38);
+§9.6's repair of U34's labour-force axis and the rejection of the axis explanation on 45 fresh cells
+(U34 repair, U36); §11 Result 7's extension to all 429 columns and 281 cells (E71); §11 Results 12, 13
+and 14; §13 items 5, 6, 11, 12 and 14 as rewritten, and new items 16 and 17; and §14, rewritten around
+a continuous re-registration, a newly registrable consumer-protection block and an identification
+method that needs no questionnaire.
+
+**Four protocol rules were adopted in the cycle that produced v9**, each with the experiment that
+forced it named: **B29** (a micro cell whose within-country same-sign share is not computable must be
+**named unenforceable** with its qualifying-economy count printed, rather than passing in silence —
+from U37's finding that B28 is unevaluable on half the keeps it governs, and on the largest of them);
+**B30** (detect a micro column's coding scheme and print its observed value set before using it, and
+compute a drop reason per cell rather than inferring it from the gate list — from the `emp_in` mask
+defect and U38's finding that the 0/1 assumption is wrong on 84.2% of two-valued items); **B31**
+(where the mechanism is continuous, the registered statistic must be the continuous one, with any
+class-crossing count declared as a derived, lossy summary of it — from E72's primary failing while
+both its mechanism legs passed); and **B32** (a registration must name its family by the mapping the
+ledger actually uses, not by a syntactic rule that is easy to write — from U38's family rule excluding
+its own subject). Rule **B18.2** also gained a worked example in both directions and a standing
+requirement that every wrap-up state the distillation count, the budget, the sum and the threshold as
+**four separate numbers**, after the rule was mis-executed once in a wrap-up that compared the sum
+against the firing count instead of against the threshold.
+
+**Material new in v8 that post-dates v7 entirely.** §5.1 and §5.2, the two rulings of the spine on
+E28's and E30's own economy sets, with 6 of 6 registered landing zones matched and the ruling stable
+under a change of statistic (E67, E69); §5.4, the rejection of "2014→17 is a weak window" as a
+weighted-lens reading of a selected family and the retirement of E28's variance argument as an
+*explanation* (E68); §9.5's extension of the micro identification rule to six families at 0.000pp
+median and maximum, leaving `fin22a` isolated (U33x, U34x); §9.6, the pooled/within sign reversal, the
+60-cell screen that bounds it at the stream's own 5pp keep bar, and the relocation of the denominator
+question from item type to **axis** (U33, U34, U35); §10.2(iii), the within/between separation's fifth
+instance and its first inside the individual file; and §11 Results 10 and 11.
+
+**Four protocol rules were adopted in the same cycle**, each with the experiment that forced it named:
+**B18.2** (the distillation trigger fires when the cycle's own budget would *reach* the threshold, not
+pass it — removing a one-experiment ambiguity that had to be adjudicated twice), **B26** (a re-audit
+that changes the *statistic* rather than the data may only tighten a status — from E69's asymmetry
+clause, which refused two promotions that ran the rails' way), **B27** (name the windows a selection
+touched, *including* windows touched by a promotion rule — from E68's self-corrected registration), and
+**B28** (every micro gradient claim prints its within-country same-sign share, and a sub-5pp gap needs
+one — from U34's bounding of the exposure U33 found).

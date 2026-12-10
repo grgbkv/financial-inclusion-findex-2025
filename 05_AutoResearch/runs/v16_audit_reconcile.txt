@@ -1,0 +1,4 @@
+pair set n 65 | named sub-M2 in set: 10
+all 65                   n  65  r_u +0.114  r_w -0.245  mean G_edu +1.13  mean G_age +0.51
+without the 10 sub-M2    n  55  r_u -0.272  r_w -0.421  mean G_edu +1.08  mean G_age +0.48
+the 10 sub-M2 only       n  10  r_u +0.749  r_w +0.767  mean G_edu +1.37  mean G_age +0.67

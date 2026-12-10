@@ -1,0 +1,56 @@
+================================================================================================================
+U30 — the FIFTH margin class of the access-absorption ruler: SAVING BEHAVIOUR (`saved`)
+================================================================================================================
+module base: 102954 respondents, 98 economies   Kish neff of pooled wgt = 67226
+B10: no significance language attaches to the nominal 102954.
+pooled weighted rate of `saved`: 49.37%   |  account-conditional subsample: 67131 respondents
+
+M3 — micro `saved` against the country file's `save_any_t_d` (tol 1.0pp)
+   {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 98}
+
+================================================================================================================
+PRIMARY — the three registered keep legs (registered sign: POSITIVE gap, LOW absorption)
+================================================================================================================
+
+LEG 1 — unconditional gradients in `saved`
+  saved, EDUCATION (educ>=2 minus educ==1)  55.88 vs  41.04 pp   gap +14.83pp   log-odds +0.598   n  67457/ 35073  M2 ok
+                                           boot pp [+11.83,+17.99]   boot log-odds [+0.476,+0.730]
+  saved, INCOME (richest40 minus poorest40)  59.20 vs  39.19 pp   gap +20.00pp   log-odds +0.811   n  46882/ 35363  M2 ok
+                                           boot pp [+18.22,+21.67]   boot log-odds [+0.739,+0.882]
+
+LEG 2 — the ruler statistic: absorption = 1 - conditional/unconditional
+  EDUCATION  unconditional +14.83pp   account-conditional +10.45pp   absorption   29.6%
+  INCOME     unconditional +20.00pp   account-conditional +18.30pp   absorption    8.5%
+  conditional-sample cell sizes checked below (M2).
+  saved | account==1, EDUCATION             65.06 vs  54.62 pp   gap +10.45pp   log-odds +0.437   n  49828/ 17067  M2 ok
+  saved | account==1, INCOME                69.56 vs  51.26 pp   gap +18.30pp   log-odds +0.776   n  34224/ 19676  M2 ok
+
+LEG 3 — reference check: `anydigpayment` on the SAME economy set and contrasts (U24's method)
+  EDUCATION  unconditional +27.71pp   account-conditional +11.94pp   absorption   56.9%   (standing: educ 56.9%, income 60.0%)
+  INCOME     unconditional +19.23pp   account-conditional  +7.70pp   absorption   60.0%   (standing: educ 56.9%, income 60.0%)
+
+----------------------------------------------------------------------------------------------------------------
+  LEG 1 gradients   PASS  (educ +14.83pp/+0.598, income +20.00pp/+0.811 vs bars +5.0pp/+0.20)
+  LEG 2 absorption  PASS  (educ 29.6%, income 8.5% vs bar <30%)
+  LEG 3 reference   PASS  (educ 56.9%, income 60.0% vs bar >=45%)
+
+  ==> KEEP — saving behaviour is the fifth margin class and it sits with the RESOURCE side of the ruler
+
+  RULER after this experiment:
+    usage(educ) 56.9%% · usage(income) 60.0%% · welfare(educ) 8.6%% · liability(educ) -2.0%% · liability(income) -8.9%%
+    NEW  saving(educ) 29.6% · saving(income) 8.5%
+
+================================================================================================================
+SECONDARY 1 (no bar) — within-country structure of the `saved` gradients
+================================================================================================================
+  EDUCATION  qualifying  89 of  98 economies   positive gap in  88 ( 98.9%)   median +21.00pp   IQR [+12.93, +27.05]   range -1.21 / +40.84
+  INCOME     qualifying  97 of  98 economies   positive gap in  95 ( 97.9%)   median +20.14pp   IQR [+15.07, +25.21]   range -6.41 / +37.58
+
+================================================================================================================
+SECONDARY 2 (no bar) — the same statistic on `borrowed` (the liability headline)
+================================================================================================================
+  base: 102954 respondents, 98 economies   pooled rate 58.25%
+  EDUCATION  unconditional  -2.19pp   account-conditional  -2.00pp   absorption    8.4%
+  borrowed, EDUCATION                       57.32 vs  59.51 pp   gap  -2.19pp   log-odds -0.090   n  67457/ 35073  M2 ok
+  INCOME     unconditional  +1.17pp   account-conditional  +0.70pp   absorption   39.8%
+  borrowed, INCOME                          58.68 vs  57.52 pp   gap  +1.17pp   log-odds +0.048   n  46882/ 35363  M2 ok

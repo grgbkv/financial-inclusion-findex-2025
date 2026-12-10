@@ -1,0 +1,31 @@
+========================================================================================================
+E142 — E140's within/between-region rule on E141 (education x fin32, 2014 -> 2024) — AUDIT, exploratory
+========================================================================================================
+set n 61; regions 6; economies per region: {'Sub-Saharan Africa (excluding high income)': 21, 'Latin America & Caribbean (excluding high income)': 14, 'Europe & Central Asia (excluding high income)': 11, 'East Asia & Pacific (excluding high income)': 6, 'South Asia (excluding high income)': 5, 'Middle East & North Africa (excluding high income)': 4}
+reproduction: r_u +0.517 vs registered +0.517 -> ok
+within-region r +0.315 [+0.037, +0.571]  (share of draws >= +0.30: 54%; > 0: 99%)
+between-region r (on 6 region means) +0.748
+CLASS (E140 rule): TRAIT
+SEC1 weighted within-region r (pop_adult, weighted region means) -0.058
+SEC2 leave-one-region-out within r: East Asia & Pacific (excluding high income) +0.245; Europe & Central Asia (excluding high income) +0.286; Latin America & Caribbean (excluding high income) +0.303; Middle East & North Africa (excluding high income) +0.329; South Asia (excluding high income) +0.351; Sub-Saharan Africa (excluding high income) +0.377
+
+SEC3 18-row family tally (E140's 17 + E141):
+cls
+not persistent    7
+TRAIT             7
+MIXED             2
+GEOGRAPHY         2
+cls         GEOGRAPHY  MIXED  TRAIT  not persistent
+axis                                               
+age_cat             1      1      1               1
+education           0      1      2               2
+gender              0      0      4               1
+laborforce          1      0      0               3
+
+fin32 column (axis: r_u / within [CI] / class):
+  gender     +0.703 / +0.570 [+0.294,+0.717] / TRAIT
+  laborforce +0.428 / +0.062 [-0.191,+0.333] / GEOGRAPHY
+  age_cat    +0.378 / +0.350 [+0.137,+0.564] / TRAIT
+  education  +0.517 / +0.315 [+0.037,+0.571] / TRAIT
+
+wrote e142_cells.csv

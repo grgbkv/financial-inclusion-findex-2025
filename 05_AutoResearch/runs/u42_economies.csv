@@ -1,0 +1,141 @@
+economy,N_e,n30,n31,n_inter,n_union,n30_all8,n31_all8,qualifies,drop_reason
+Albania,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Algeria,1007,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Argentina,1000,883,242,184,941,880,207,True,-
+Armenia,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Australia,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Austria,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Azerbaijan,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Bahrain,1015,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Bangladesh,1000,352,499,38,813,346,483,True,-
+Belgium,1002,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Belize,509,455,36,19,472,450,30,True,-
+Benin,1000,525,389,57,857,523,387,True,-
+Bolivia,1000,858,181,105,934,848,155,True,-
+Bosnia and Herzegovina,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Botswana,1000,685,335,75,945,676,297,True,-
+Brazil,1000,844,234,169,909,836,203,True,-
+Bulgaria,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Burkina Faso,1000,500,447,44,903,498,432,True,-
+Cambodia,1000,759,58,7,810,756,50,True,-
+Cameroon,1000,594,325,79,840,590,310,True,-
+Canada,1024,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Chad,1000,247,494,73,668,244,461,True,-
+Chile,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+China,4020,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Colombia,1000,839,165,82,922,836,142,True,-
+Comoros,1000,652,237,73,816,620,206,True,-
+"Congo, Dem. Rep.",1000,462,353,103,712,460,342,True,-
+"Congo, Rep.",1000,475,456,99,832,468,414,True,-
+Costa Rica,1003,890,132,85,937,885,109,True,-
+Cote d'Ivoire,1000,596,389,60,925,588,374,True,-
+Croatia,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Cyprus,1010,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Czechia,1003,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Denmark,1005,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Dominican Republic,1000,882,156,109,929,862,124,True,-
+Ecuador,1000,863,227,145,945,857,210,True,-
+"Egypt, Arab Rep.",1001,614,274,11,877,612,268,True,-
+El Salvador,1000,824,178,104,898,813,129,True,-
+Estonia,1006,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Eswatini,1051,697,351,70,978,679,303,True,-
+Ethiopia,1001,254,477,26,705,251,459,True,-
+Finland,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+France,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Gabon,1000,810,227,91,946,809,221,True,-
+"Gambia, The",1008,784,124,22,886,770,122,True,-
+Georgia,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Germany,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Ghana,1000,664,285,40,909,659,270,True,-
+Greece,1004,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Guatemala,1000,773,176,98,851,770,153,True,-
+Guinea,1000,499,484,106,877,497,466,True,-
+Honduras,1004,781,187,104,864,775,172,True,-
+"Hong Kong SAR, China",1006,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Hungary,1006,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Iceland,500,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+India,3000,1656,699,67,2288,1648,672,True,-
+Indonesia,1068,808,78,11,875,805,74,True,-
+"Iran, Islamic Rep.",1008,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Iraq,1000,856,145,43,958,817,115,True,-
+Ireland,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Israel,1001,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Italy,1001,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Japan,1008,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Jordan,1006,899,181,109,971,884,156,True,-
+Kazakhstan,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Kenya,1000,712,337,98,951,708,336,True,-
+"Korea, Rep.",1003,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Kosovo,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Kuwait,1003,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Kyrgyz Republic,1000,918,76,24,970,900,57,True,-
+Lao PDR,1000,707,174,13,868,689,150,True,-
+Latvia,1001,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Lebanon,1010,965,36,25,976,962,34,True,-
+Lesotho,1020,637,302,47,892,625,249,True,-
+Liberia,1001,390,494,117,767,389,488,True,-
+Libya,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Lithuania,1012,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Madagascar,1000,137,412,36,513,137,408,True,-
+Malawi,1000,269,476,70,675,268,466,True,-
+Malaysia,1000,898,53,10,941,891,49,True,-
+Mali,1002,652,333,76,909,648,330,True,-
+Malta,1006,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Mauritania,1000,765,208,54,919,764,204,True,-
+Mauritius,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Mexico,1050,804,233,131,906,801,210,True,-
+Moldova,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Mongolia,1000,936,64,11,989,930,56,True,-
+Montenegro,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Morocco,1014,722,263,33,952,709,249,True,-
+Mozambique,1008,473,444,119,798,472,422,True,-
+Namibia,1000,689,262,68,883,687,256,True,-
+Nepal,1000,657,211,24,844,654,204,True,-
+Netherlands,1004,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+New Zealand,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Nicaragua,1130,967,158,75,1050,955,146,True,-
+Niger,1000,315,348,34,629,315,343,True,-
+Nigeria,1000,579,412,62,929,574,370,True,-
+North Macedonia,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Norway,1007,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Oman,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Pakistan,1000,460,283,25,718,455,245,True,-
+Panama,1010,791,160,70,881,779,150,True,-
+Paraguay,1000,855,126,41,940,851,117,True,-
+Peru,1000,806,259,149,916,796,223,True,-
+Philippines,1000,759,110,29,840,756,106,True,-
+Poland,1003,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Portugal,1001,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Romania,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Russian Federation,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Saudi Arabia,1018,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Senegal,1000,821,203,77,947,818,197,True,-
+Serbia,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Sierra Leone,1001,425,292,36,681,420,283,True,-
+Singapore,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Slovak Republic,1001,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Slovenia,1001,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+South Africa,1000,678,234,44,868,671,202,True,-
+Spain,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Sri Lanka,1000,460,363,29,794,457,324,True,-
+Sweden,1004,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Switzerland,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+"Taiwan, China",1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Tajikistan,1000,735,142,11,866,703,116,True,-
+Tanzania,1000,271,624,73,822,269,611,True,-
+Thailand,1000,768,79,7,840,757,68,True,-
+Togo,1000,625,316,53,888,617,298,True,-
+Trinidad and Tobago,502,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Tunisia,1000,751,243,19,975,751,226,True,-
+Turkiye,1000,914,90,18,986,910,84,True,-
+Uganda,1000,516,469,105,880,516,455,True,-
+Ukraine,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+United Kingdom,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+United States,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Uruguay,1000,0,0,0,0,0,0,False,A30<30;A31<30;union<100
+Uzbekistan,1000,764,145,31,878,758,126,True,-
+"Venezuela, RB",1000,962,111,87,986,957,105,True,-
+Viet Nam,1000,891,114,22,983,891,108,True,-
+West Bank and Gaza,1000,959,90,64,985,954,85,True,-
+Zambia,1000,570,420,93,897,569,416,True,-
+Zimbabwe,1001,580,307,35,852,578,293,True,-

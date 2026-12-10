@@ -1,0 +1,55 @@
+============================================================================================================
+E156 — AGE gap (25+ minus 15-24) in fing2p, level persistence 2017 -> 2024, developing panel
+============================================================================================================
+B46 worked cell (made-up): A G17 +0.4 / G24 +0.3; B -0.2 / -0.1; C +0.1 / +0.2 -> r POSITIVE -> 'economies where adults 25+ out-received the young in government payments most in 2017 are broadly the same in 2024'.
+
+G3: DECLARED outside the registry (fing2p; as E112/E125)
+G4 fing2p 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fing2p 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fing2p 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 71, 'pop_share': 0.686}
+
+B20 balanced set (both cells 2017/2021/2024, pop): n 50 (developing panel 77)
+  dropped 27, 47.4% of dev pop; largest ['China', 'Pakistan', 'Nigeria']
+B51: sub-100 2024 age_cat economies in the set: 5 ['Albania', 'Bulgaria', 'Georgia', 'North Macedonia', 'Serbia']
+
+B16 / 74.2 — HEADLINE level path first (group all, same set, %; 2014 not fielded):
+  median 2017 22.1 2021 24.2 2024 25.0 | share up 2017->2021 64%; up 2021->2024 53%
+  25+ cell median 2017 24.1 2021 27.1 2024 27.4
+  15-24 cell median 2017 13.4 2021 15.1 2024 14.9
+gap path (log-odds median / pop-weighted mean; pp median; share 25+ ahead):
+  2017: +0.616 / +0.618   pp +7.53   ahead 84%
+  2021: +0.637 / +0.585   pp +10.13   ahead 84%
+  2024: +0.642 / +0.557   pp +9.83   ahead 91%
+PRIMARY set n 45; B25 Kish neff 4.41 of 45; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: India, Indonesia, Brazil, Mexico, Philippines
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(G2017, G2024)
+------------------------------------------------------------------------------------------------------------
+r_w +0.582 [+0.218,+0.809]   r_u +0.607 [+0.372,+0.776]
+G6/E4: r_w without top-5 +0.755, retention 1.30, ok True; r_u without top-5 +0.646
+lens passes: w True  u True
+VERDICT (primary): KEEP
+PREDICTION (LESS persistent than the age account gap on this set, r_u +0.331, n 45, min separation 0.05): r_u +0.607 -> diff +0.276 -> MISS
+  (secondary decay check) adjacent r_u +0.629, +0.590 mean +0.610 vs 7-year +0.607 -> diff +0.002
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 cross-wave matrix (upper w / lower u):
+  2017:    .    +0.616  +0.582 
+  2021: +0.629     .    +0.641 
+  2024: +0.607  +0.590     .   
+SEC2 B13 pp twin r(P17, P24): w +0.460  u +0.661
+SEC3 move medians (log-odds gap): 17->21 -0.041, 21->24 +0.023
+SEC4 B12 largest LOO: w -0.143 (Egypt, Arab Rep.); u +0.054 (Tajikistan); LOO u range [+0.565, +0.662]
+SEC5 region-demeaned r_u +0.367
+SEC6 B51 with the 5 sub-100 economies (n 50): w +0.594  u +0.624
+SEC7 Kish neff 4.41 of 45
+SEC8 restatement r(G_item, G_account) per wave (u / w), n 45 with account cells: 2017 +0.569 / +0.648; 2021 +0.505 / +0.586; 2024 +0.522 / +0.531
+     missing account cells: []
+     account-gap persistence on this set r(GA17, GA24): u +0.331 w +0.242
+SEC9 restatement r(G_item, G_g20_received) per wave (u / w), n 43: 2017 +0.830 / +0.863; 2021 +0.685 / +0.645; 2024 +0.803 / +0.805
+     g20_received-gap persistence on this set r(GB17, GB24): u +0.406 w +0.263
+
+wrote e156_cells.csv

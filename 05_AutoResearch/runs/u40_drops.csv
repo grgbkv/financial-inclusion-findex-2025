@@ -1,0 +1,920 @@
+family,item,economy,nA,nB,reason
+A_fiaccount,fin5,Algeria,0,472,A<30
+A_fiaccount,fin5,Australia,0,984,A<30
+A_fiaccount,fin5,Austria,0,997,A<30
+A_fiaccount,fin5,Bahrain,0,875,A<30
+A_fiaccount,fin5,Belgium,0,986,A<30
+A_fiaccount,fin5,Canada,0,1006,A<30
+A_fiaccount,fin5,Chile,0,837,A<30
+A_fiaccount,fin5,China,0,3559,A<30
+A_fiaccount,fin5,Cyprus,0,986,A<30
+A_fiaccount,fin5,Czechia,0,949,A<30
+A_fiaccount,fin5,Denmark,0,1000,A<30
+A_fiaccount,fin5,Estonia,0,998,A<30
+A_fiaccount,fin5,Finland,0,999,A<30
+A_fiaccount,fin5,France,0,992,A<30
+A_fiaccount,fin5,Germany,0,995,A<30
+A_fiaccount,fin5,Greece,0,951,A<30
+A_fiaccount,fin5,"Hong Kong SAR, China",0,989,A<30
+A_fiaccount,fin5,Hungary,0,898,A<30
+A_fiaccount,fin5,Iceland,0,499,A<30
+A_fiaccount,fin5,"Iran, Islamic Rep.",0,921,A<30
+A_fiaccount,fin5,Ireland,0,987,A<30
+A_fiaccount,fin5,Israel,0,925,A<30
+A_fiaccount,fin5,Italy,0,929,A<30
+A_fiaccount,fin5,Japan,0,995,A<30
+A_fiaccount,fin5,"Korea, Rep.",0,974,A<30
+A_fiaccount,fin5,Kuwait,0,792,A<30
+A_fiaccount,fin5,Latvia,0,974,A<30
+A_fiaccount,fin5,Libya,0,341,A<30
+A_fiaccount,fin5,Lithuania,0,1003,A<30
+A_fiaccount,fin5,Malta,0,974,A<30
+A_fiaccount,fin5,Mauritius,0,927,A<30
+A_fiaccount,fin5,Netherlands,0,993,A<30
+A_fiaccount,fin5,New Zealand,0,985,A<30
+A_fiaccount,fin5,Norway,0,1000,A<30
+A_fiaccount,fin5,Oman,0,780,A<30
+A_fiaccount,fin5,Portugal,0,944,A<30
+A_fiaccount,fin5,Russian Federation,0,857,A<30
+A_fiaccount,fin5,Saudi Arabia,0,789,A<30
+A_fiaccount,fin5,Singapore,0,984,A<30
+A_fiaccount,fin5,Slovak Republic,0,909,A<30
+A_fiaccount,fin5,Slovenia,0,991,A<30
+A_fiaccount,fin5,Spain,0,982,A<30
+A_fiaccount,fin5,Sweden,0,998,A<30
+A_fiaccount,fin5,Switzerland,0,981,A<30
+A_fiaccount,fin5,"Taiwan, China",0,970,A<30
+A_fiaccount,fin5,Trinidad and Tobago,0,372,A<30
+A_fiaccount,fin5,Ukraine,0,914,A<30
+A_fiaccount,fin5,United Kingdom,0,993,A<30
+A_fiaccount,fin5,United States,0,981,A<30
+A_fiaccount,fin5,Uruguay,0,742,A<30
+A_fiaccount,fin6,Algeria,0,472,A<30
+A_fiaccount,fin6,Australia,0,984,A<30
+A_fiaccount,fin6,Austria,0,997,A<30
+A_fiaccount,fin6,Bahrain,0,875,A<30
+A_fiaccount,fin6,Belgium,0,986,A<30
+A_fiaccount,fin6,Canada,0,1006,A<30
+A_fiaccount,fin6,Chile,0,837,A<30
+A_fiaccount,fin6,China,0,3559,A<30
+A_fiaccount,fin6,Cyprus,0,986,A<30
+A_fiaccount,fin6,Czechia,0,949,A<30
+A_fiaccount,fin6,Denmark,0,1000,A<30
+A_fiaccount,fin6,Estonia,0,998,A<30
+A_fiaccount,fin6,Finland,0,999,A<30
+A_fiaccount,fin6,France,0,992,A<30
+A_fiaccount,fin6,Germany,0,995,A<30
+A_fiaccount,fin6,Greece,0,951,A<30
+A_fiaccount,fin6,"Hong Kong SAR, China",0,989,A<30
+A_fiaccount,fin6,Hungary,0,898,A<30
+A_fiaccount,fin6,Iceland,0,499,A<30
+A_fiaccount,fin6,"Iran, Islamic Rep.",0,921,A<30
+A_fiaccount,fin6,Ireland,0,987,A<30
+A_fiaccount,fin6,Israel,0,925,A<30
+A_fiaccount,fin6,Italy,0,929,A<30
+A_fiaccount,fin6,Japan,0,995,A<30
+A_fiaccount,fin6,"Korea, Rep.",0,974,A<30
+A_fiaccount,fin6,Kuwait,0,792,A<30
+A_fiaccount,fin6,Latvia,0,974,A<30
+A_fiaccount,fin6,Libya,0,341,A<30
+A_fiaccount,fin6,Lithuania,0,1003,A<30
+A_fiaccount,fin6,Malta,0,974,A<30
+A_fiaccount,fin6,Mauritius,0,927,A<30
+A_fiaccount,fin6,Netherlands,0,993,A<30
+A_fiaccount,fin6,New Zealand,0,985,A<30
+A_fiaccount,fin6,Norway,0,1000,A<30
+A_fiaccount,fin6,Oman,0,780,A<30
+A_fiaccount,fin6,Portugal,0,944,A<30
+A_fiaccount,fin6,Russian Federation,0,857,A<30
+A_fiaccount,fin6,Saudi Arabia,0,789,A<30
+A_fiaccount,fin6,Singapore,0,984,A<30
+A_fiaccount,fin6,Slovak Republic,0,909,A<30
+A_fiaccount,fin6,Slovenia,0,991,A<30
+A_fiaccount,fin6,Spain,0,982,A<30
+A_fiaccount,fin6,Sweden,0,998,A<30
+A_fiaccount,fin6,Switzerland,0,981,A<30
+A_fiaccount,fin6,"Taiwan, China",0,970,A<30
+A_fiaccount,fin6,Trinidad and Tobago,0,372,A<30
+A_fiaccount,fin6,Ukraine,0,914,A<30
+A_fiaccount,fin6,United Kingdom,0,993,A<30
+A_fiaccount,fin6,United States,0,981,A<30
+A_fiaccount,fin6,Uruguay,0,742,A<30
+A_fiaccount,fin9a,Australia,0,984,A<30
+A_fiaccount,fin9a,Austria,0,997,A<30
+A_fiaccount,fin9a,Bahrain,0,875,A<30
+A_fiaccount,fin9a,Belgium,0,986,A<30
+A_fiaccount,fin9a,Canada,0,1006,A<30
+A_fiaccount,fin9a,Chile,0,837,A<30
+A_fiaccount,fin9a,Cyprus,0,986,A<30
+A_fiaccount,fin9a,Czechia,0,949,A<30
+A_fiaccount,fin9a,Denmark,0,1000,A<30
+A_fiaccount,fin9a,Estonia,0,998,A<30
+A_fiaccount,fin9a,Finland,0,999,A<30
+A_fiaccount,fin9a,France,0,992,A<30
+A_fiaccount,fin9a,Germany,0,995,A<30
+A_fiaccount,fin9a,Greece,0,951,A<30
+A_fiaccount,fin9a,"Hong Kong SAR, China",0,989,A<30
+A_fiaccount,fin9a,Hungary,0,898,A<30
+A_fiaccount,fin9a,Iceland,0,499,A<30
+A_fiaccount,fin9a,Ireland,0,987,A<30
+A_fiaccount,fin9a,Israel,0,925,A<30
+A_fiaccount,fin9a,Italy,0,929,A<30
+A_fiaccount,fin9a,Japan,0,995,A<30
+A_fiaccount,fin9a,"Korea, Rep.",0,974,A<30
+A_fiaccount,fin9a,Kuwait,0,792,A<30
+A_fiaccount,fin9a,Latvia,0,974,A<30
+A_fiaccount,fin9a,Lithuania,0,1003,A<30
+A_fiaccount,fin9a,Malta,0,974,A<30
+A_fiaccount,fin9a,Netherlands,0,993,A<30
+A_fiaccount,fin9a,New Zealand,0,985,A<30
+A_fiaccount,fin9a,Norway,0,1000,A<30
+A_fiaccount,fin9a,Portugal,0,944,A<30
+A_fiaccount,fin9a,Russian Federation,0,857,A<30
+A_fiaccount,fin9a,Singapore,0,984,A<30
+A_fiaccount,fin9a,Slovak Republic,0,909,A<30
+A_fiaccount,fin9a,Slovenia,0,991,A<30
+A_fiaccount,fin9a,Spain,0,982,A<30
+A_fiaccount,fin9a,Sweden,0,998,A<30
+A_fiaccount,fin9a,Switzerland,0,981,A<30
+A_fiaccount,fin9a,"Taiwan, China",0,970,A<30
+A_fiaccount,fin9a,Trinidad and Tobago,0,372,A<30
+A_fiaccount,fin9a,United Kingdom,0,993,A<30
+A_fiaccount,fin9a,United States,0,981,A<30
+A_fiaccount,fin9a,Uruguay,0,742,A<30
+A_fiaccount,fin9b,Australia,0,984,A<30
+A_fiaccount,fin9b,Austria,0,997,A<30
+A_fiaccount,fin9b,Bahrain,0,875,A<30
+A_fiaccount,fin9b,Belgium,0,986,A<30
+A_fiaccount,fin9b,Canada,0,1006,A<30
+A_fiaccount,fin9b,Chile,0,837,A<30
+A_fiaccount,fin9b,Cyprus,0,986,A<30
+A_fiaccount,fin9b,Czechia,0,949,A<30
+A_fiaccount,fin9b,Denmark,0,1000,A<30
+A_fiaccount,fin9b,Estonia,0,998,A<30
+A_fiaccount,fin9b,Finland,0,999,A<30
+A_fiaccount,fin9b,France,0,992,A<30
+A_fiaccount,fin9b,Germany,0,995,A<30
+A_fiaccount,fin9b,Greece,0,951,A<30
+A_fiaccount,fin9b,"Hong Kong SAR, China",0,989,A<30
+A_fiaccount,fin9b,Hungary,0,898,A<30
+A_fiaccount,fin9b,Iceland,0,499,A<30
+A_fiaccount,fin9b,Ireland,0,987,A<30
+A_fiaccount,fin9b,Israel,0,925,A<30
+A_fiaccount,fin9b,Italy,0,929,A<30
+A_fiaccount,fin9b,Japan,0,995,A<30
+A_fiaccount,fin9b,"Korea, Rep.",0,974,A<30
+A_fiaccount,fin9b,Kuwait,0,792,A<30
+A_fiaccount,fin9b,Latvia,0,974,A<30
+A_fiaccount,fin9b,Lithuania,0,1003,A<30
+A_fiaccount,fin9b,Malta,0,974,A<30
+A_fiaccount,fin9b,Netherlands,0,993,A<30
+A_fiaccount,fin9b,New Zealand,0,985,A<30
+A_fiaccount,fin9b,Norway,0,1000,A<30
+A_fiaccount,fin9b,Portugal,0,944,A<30
+A_fiaccount,fin9b,Russian Federation,0,857,A<30
+A_fiaccount,fin9b,Singapore,0,984,A<30
+A_fiaccount,fin9b,Slovak Republic,0,909,A<30
+A_fiaccount,fin9b,Slovenia,0,991,A<30
+A_fiaccount,fin9b,Spain,0,982,A<30
+A_fiaccount,fin9b,Sweden,0,998,A<30
+A_fiaccount,fin9b,Switzerland,0,981,A<30
+A_fiaccount,fin9b,"Taiwan, China",0,970,A<30
+A_fiaccount,fin9b,Trinidad and Tobago,0,372,A<30
+A_fiaccount,fin9b,United Kingdom,0,993,A<30
+A_fiaccount,fin9b,United States,0,981,A<30
+A_fiaccount,fin9b,Uruguay,0,742,A<30
+B_unbanked,fin11_2,Algeria,0,535,A<30
+B_unbanked,fin11_2,Australia,0,16,A<30 and B<30
+B_unbanked,fin11_2,Austria,0,3,A<30 and B<30
+B_unbanked,fin11_2,Bahrain,0,140,A<30
+B_unbanked,fin11_2,Belgium,0,16,A<30 and B<30
+B_unbanked,fin11_2,Benin,0,731,A<30
+B_unbanked,fin11_2,Botswana,0,464,A<30
+B_unbanked,fin11_2,Burkina Faso,0,750,A<30
+B_unbanked,fin11_2,Cameroon,0,755,A<30
+B_unbanked,fin11_2,Canada,0,18,A<30 and B<30
+B_unbanked,fin11_2,Chad,0,801,A<30
+B_unbanked,fin11_2,Chile,0,163,A<30
+B_unbanked,fin11_2,China,0,461,A<30
+B_unbanked,fin11_2,Comoros,0,530,A<30
+B_unbanked,fin11_2,"Congo, Dem. Rep.",0,801,A<30
+B_unbanked,fin11_2,"Congo, Rep.",0,825,A<30
+B_unbanked,fin11_2,Cote d'Ivoire,0,788,A<30
+B_unbanked,fin11_2,Cyprus,0,24,A<30 and B<30
+B_unbanked,fin11_2,Czechia,0,54,A<30
+B_unbanked,fin11_2,Denmark,0,5,A<30 and B<30
+B_unbanked,fin11_2,Estonia,0,8,A<30 and B<30
+B_unbanked,fin11_2,Eswatini,0,514,A<30
+B_unbanked,fin11_2,Finland,0,1,A<30 and B<30
+B_unbanked,fin11_2,France,0,8,A<30 and B<30
+B_unbanked,fin11_2,Gabon,0,660,A<30
+B_unbanked,fin11_2,"Gambia, The",0,647,A<30
+B_unbanked,fin11_2,Germany,0,5,A<30 and B<30
+B_unbanked,fin11_2,Ghana,0,544,A<30
+B_unbanked,fin11_2,Greece,0,53,A<30
+B_unbanked,fin11_2,Guinea,0,801,A<30
+B_unbanked,fin11_2,"Hong Kong SAR, China",0,17,A<30 and B<30
+B_unbanked,fin11_2,Hungary,0,108,A<30
+B_unbanked,fin11_2,Iceland,0,1,A<30 and B<30
+B_unbanked,fin11_2,"Iran, Islamic Rep.",0,87,A<30
+B_unbanked,fin11_2,Ireland,0,13,A<30 and B<30
+B_unbanked,fin11_2,Israel,0,76,A<30
+B_unbanked,fin11_2,Italy,0,72,A<30
+B_unbanked,fin11_2,Japan,0,13,A<30 and B<30
+B_unbanked,fin11_2,Kenya,0,520,A<30
+B_unbanked,fin11_2,"Korea, Rep.",0,29,A<30 and B<30
+B_unbanked,fin11_2,Kuwait,0,211,A<30
+B_unbanked,fin11_2,Latvia,0,27,A<30 and B<30
+B_unbanked,fin11_2,Lesotho,0,608,A<30
+B_unbanked,fin11_2,Liberia,0,865,A<30
+B_unbanked,fin11_2,Libya,0,659,A<30
+B_unbanked,fin11_2,Lithuania,0,9,A<30 and B<30
+B_unbanked,fin11_2,Madagascar,0,903,A<30
+B_unbanked,fin11_2,Malawi,0,852,A<30
+B_unbanked,fin11_2,Mali,0,785,A<30
+B_unbanked,fin11_2,Malta,0,32,A<30
+B_unbanked,fin11_2,Mauritania,0,663,A<30
+B_unbanked,fin11_2,Mauritius,0,73,A<30
+B_unbanked,fin11_2,Mongolia,15,15,A<30 and B<30
+B_unbanked,fin11_2,Mozambique,0,625,A<30
+B_unbanked,fin11_2,Namibia,0,322,A<30
+B_unbanked,fin11_2,Netherlands,0,11,A<30 and B<30
+B_unbanked,fin11_2,New Zealand,0,15,A<30 and B<30
+B_unbanked,fin11_2,Niger,0,832,A<30
+B_unbanked,fin11_2,Norway,0,7,A<30 and B<30
+B_unbanked,fin11_2,Oman,0,220,A<30
+B_unbanked,fin11_2,Portugal,0,57,A<30
+B_unbanked,fin11_2,Russian Federation,0,143,A<30
+B_unbanked,fin11_2,Saudi Arabia,0,229,A<30
+B_unbanked,fin11_2,Senegal,0,458,A<30
+B_unbanked,fin11_2,Sierra Leone,0,819,A<30
+B_unbanked,fin11_2,Singapore,0,16,A<30 and B<30
+B_unbanked,fin11_2,Slovak Republic,0,92,A<30
+B_unbanked,fin11_2,Slovenia,0,10,A<30 and B<30
+B_unbanked,fin11_2,South Africa,0,217,A<30
+B_unbanked,fin11_2,Spain,0,18,A<30 and B<30
+B_unbanked,fin11_2,Sweden,0,6,A<30 and B<30
+B_unbanked,fin11_2,Switzerland,0,19,A<30 and B<30
+B_unbanked,fin11_2,"Taiwan, China",0,30,A<30
+B_unbanked,fin11_2,Tanzania,0,751,A<30
+B_unbanked,fin11_2,Togo,0,624,A<30
+B_unbanked,fin11_2,Trinidad and Tobago,0,130,A<30
+B_unbanked,fin11_2,Uganda,0,673,A<30
+B_unbanked,fin11_2,Ukraine,0,86,A<30
+B_unbanked,fin11_2,United Kingdom,0,7,A<30 and B<30
+B_unbanked,fin11_2,United States,0,19,A<30 and B<30
+B_unbanked,fin11_2,Uruguay,0,258,A<30
+B_unbanked,fin11_2,Zambia,0,665,A<30
+B_unbanked,fin11_2,Zimbabwe,0,742,A<30
+B_unbanked,fin11a,Algeria,0,535,A<30
+B_unbanked,fin11a,Australia,0,16,A<30 and B<30
+B_unbanked,fin11a,Austria,0,3,A<30 and B<30
+B_unbanked,fin11a,Bahrain,0,140,A<30
+B_unbanked,fin11a,Belgium,0,16,A<30 and B<30
+B_unbanked,fin11a,Benin,0,731,A<30
+B_unbanked,fin11a,Botswana,0,464,A<30
+B_unbanked,fin11a,Burkina Faso,0,750,A<30
+B_unbanked,fin11a,Cameroon,0,755,A<30
+B_unbanked,fin11a,Canada,0,18,A<30 and B<30
+B_unbanked,fin11a,Chad,0,801,A<30
+B_unbanked,fin11a,Chile,0,163,A<30
+B_unbanked,fin11a,China,0,461,A<30
+B_unbanked,fin11a,Comoros,0,530,A<30
+B_unbanked,fin11a,"Congo, Dem. Rep.",0,801,A<30
+B_unbanked,fin11a,"Congo, Rep.",0,825,A<30
+B_unbanked,fin11a,Cote d'Ivoire,0,788,A<30
+B_unbanked,fin11a,Cyprus,0,24,A<30 and B<30
+B_unbanked,fin11a,Czechia,0,54,A<30
+B_unbanked,fin11a,Denmark,0,5,A<30 and B<30
+B_unbanked,fin11a,Estonia,0,8,A<30 and B<30
+B_unbanked,fin11a,Eswatini,0,514,A<30
+B_unbanked,fin11a,Finland,0,1,A<30 and B<30
+B_unbanked,fin11a,France,0,8,A<30 and B<30
+B_unbanked,fin11a,Gabon,0,660,A<30
+B_unbanked,fin11a,"Gambia, The",0,647,A<30
+B_unbanked,fin11a,Germany,0,5,A<30 and B<30
+B_unbanked,fin11a,Ghana,0,544,A<30
+B_unbanked,fin11a,Greece,0,53,A<30
+B_unbanked,fin11a,Guinea,0,801,A<30
+B_unbanked,fin11a,"Hong Kong SAR, China",0,17,A<30 and B<30
+B_unbanked,fin11a,Hungary,0,108,A<30
+B_unbanked,fin11a,Iceland,0,1,A<30 and B<30
+B_unbanked,fin11a,"Iran, Islamic Rep.",0,87,A<30
+B_unbanked,fin11a,Ireland,0,13,A<30 and B<30
+B_unbanked,fin11a,Israel,0,76,A<30
+B_unbanked,fin11a,Italy,0,72,A<30
+B_unbanked,fin11a,Japan,0,13,A<30 and B<30
+B_unbanked,fin11a,Kenya,0,520,A<30
+B_unbanked,fin11a,"Korea, Rep.",0,29,A<30 and B<30
+B_unbanked,fin11a,Kuwait,0,211,A<30
+B_unbanked,fin11a,Latvia,0,27,A<30 and B<30
+B_unbanked,fin11a,Lesotho,0,608,A<30
+B_unbanked,fin11a,Liberia,0,865,A<30
+B_unbanked,fin11a,Libya,0,659,A<30
+B_unbanked,fin11a,Lithuania,0,9,A<30 and B<30
+B_unbanked,fin11a,Madagascar,0,903,A<30
+B_unbanked,fin11a,Malawi,0,852,A<30
+B_unbanked,fin11a,Mali,0,785,A<30
+B_unbanked,fin11a,Malta,0,32,A<30
+B_unbanked,fin11a,Mauritania,0,663,A<30
+B_unbanked,fin11a,Mauritius,0,73,A<30
+B_unbanked,fin11a,Mongolia,15,15,A<30 and B<30
+B_unbanked,fin11a,Mozambique,0,625,A<30
+B_unbanked,fin11a,Namibia,0,322,A<30
+B_unbanked,fin11a,Netherlands,0,11,A<30 and B<30
+B_unbanked,fin11a,New Zealand,0,15,A<30 and B<30
+B_unbanked,fin11a,Niger,0,832,A<30
+B_unbanked,fin11a,Norway,0,7,A<30 and B<30
+B_unbanked,fin11a,Oman,0,220,A<30
+B_unbanked,fin11a,Portugal,0,57,A<30
+B_unbanked,fin11a,Russian Federation,0,143,A<30
+B_unbanked,fin11a,Saudi Arabia,0,229,A<30
+B_unbanked,fin11a,Senegal,0,458,A<30
+B_unbanked,fin11a,Sierra Leone,0,819,A<30
+B_unbanked,fin11a,Singapore,0,16,A<30 and B<30
+B_unbanked,fin11a,Slovak Republic,0,92,A<30
+B_unbanked,fin11a,Slovenia,0,10,A<30 and B<30
+B_unbanked,fin11a,South Africa,0,217,A<30
+B_unbanked,fin11a,Spain,0,18,A<30 and B<30
+B_unbanked,fin11a,Sweden,0,6,A<30 and B<30
+B_unbanked,fin11a,Switzerland,0,19,A<30 and B<30
+B_unbanked,fin11a,"Taiwan, China",0,30,A<30
+B_unbanked,fin11a,Tanzania,0,751,A<30
+B_unbanked,fin11a,Togo,0,624,A<30
+B_unbanked,fin11a,Trinidad and Tobago,0,130,A<30
+B_unbanked,fin11a,Uganda,0,673,A<30
+B_unbanked,fin11a,Ukraine,0,86,A<30
+B_unbanked,fin11a,United Kingdom,0,7,A<30 and B<30
+B_unbanked,fin11a,United States,0,19,A<30 and B<30
+B_unbanked,fin11a,Uruguay,0,258,A<30
+B_unbanked,fin11a,Zambia,0,665,A<30
+B_unbanked,fin11a,Zimbabwe,0,742,A<30
+B_unbanked,fin11b,Algeria,0,535,A<30
+B_unbanked,fin11b,Australia,0,16,A<30 and B<30
+B_unbanked,fin11b,Austria,0,3,A<30 and B<30
+B_unbanked,fin11b,Bahrain,0,140,A<30
+B_unbanked,fin11b,Belgium,0,16,A<30 and B<30
+B_unbanked,fin11b,Benin,0,731,A<30
+B_unbanked,fin11b,Botswana,0,464,A<30
+B_unbanked,fin11b,Burkina Faso,0,750,A<30
+B_unbanked,fin11b,Cameroon,0,755,A<30
+B_unbanked,fin11b,Canada,0,18,A<30 and B<30
+B_unbanked,fin11b,Chad,0,801,A<30
+B_unbanked,fin11b,Chile,0,163,A<30
+B_unbanked,fin11b,China,0,461,A<30
+B_unbanked,fin11b,Comoros,0,530,A<30
+B_unbanked,fin11b,"Congo, Dem. Rep.",0,801,A<30
+B_unbanked,fin11b,"Congo, Rep.",0,825,A<30
+B_unbanked,fin11b,Cote d'Ivoire,0,788,A<30
+B_unbanked,fin11b,Cyprus,0,24,A<30 and B<30
+B_unbanked,fin11b,Czechia,0,54,A<30
+B_unbanked,fin11b,Denmark,0,5,A<30 and B<30
+B_unbanked,fin11b,Estonia,0,8,A<30 and B<30
+B_unbanked,fin11b,Eswatini,0,514,A<30
+B_unbanked,fin11b,Finland,0,1,A<30 and B<30
+B_unbanked,fin11b,France,0,8,A<30 and B<30
+B_unbanked,fin11b,Gabon,0,660,A<30
+B_unbanked,fin11b,"Gambia, The",0,647,A<30
+B_unbanked,fin11b,Germany,0,5,A<30 and B<30
+B_unbanked,fin11b,Ghana,0,544,A<30
+B_unbanked,fin11b,Greece,0,53,A<30
+B_unbanked,fin11b,Guinea,0,801,A<30
+B_unbanked,fin11b,"Hong Kong SAR, China",0,17,A<30 and B<30
+B_unbanked,fin11b,Hungary,0,108,A<30
+B_unbanked,fin11b,Iceland,0,1,A<30 and B<30
+B_unbanked,fin11b,"Iran, Islamic Rep.",0,87,A<30
+B_unbanked,fin11b,Ireland,0,13,A<30 and B<30
+B_unbanked,fin11b,Israel,0,76,A<30
+B_unbanked,fin11b,Italy,0,72,A<30
+B_unbanked,fin11b,Japan,0,13,A<30 and B<30
+B_unbanked,fin11b,Kenya,0,520,A<30
+B_unbanked,fin11b,"Korea, Rep.",0,29,A<30 and B<30
+B_unbanked,fin11b,Kuwait,0,211,A<30
+B_unbanked,fin11b,Latvia,0,27,A<30 and B<30
+B_unbanked,fin11b,Lesotho,0,608,A<30
+B_unbanked,fin11b,Liberia,0,865,A<30
+B_unbanked,fin11b,Libya,0,659,A<30
+B_unbanked,fin11b,Lithuania,0,9,A<30 and B<30
+B_unbanked,fin11b,Madagascar,0,903,A<30
+B_unbanked,fin11b,Malawi,0,852,A<30
+B_unbanked,fin11b,Mali,0,785,A<30
+B_unbanked,fin11b,Malta,0,32,A<30
+B_unbanked,fin11b,Mauritania,0,663,A<30
+B_unbanked,fin11b,Mauritius,0,73,A<30
+B_unbanked,fin11b,Mongolia,15,15,A<30 and B<30
+B_unbanked,fin11b,Mozambique,0,625,A<30
+B_unbanked,fin11b,Namibia,0,322,A<30
+B_unbanked,fin11b,Netherlands,0,11,A<30 and B<30
+B_unbanked,fin11b,New Zealand,0,15,A<30 and B<30
+B_unbanked,fin11b,Niger,0,832,A<30
+B_unbanked,fin11b,Norway,0,7,A<30 and B<30
+B_unbanked,fin11b,Oman,0,220,A<30
+B_unbanked,fin11b,Portugal,0,57,A<30
+B_unbanked,fin11b,Russian Federation,0,143,A<30
+B_unbanked,fin11b,Saudi Arabia,0,229,A<30
+B_unbanked,fin11b,Senegal,0,458,A<30
+B_unbanked,fin11b,Sierra Leone,0,819,A<30
+B_unbanked,fin11b,Singapore,0,16,A<30 and B<30
+B_unbanked,fin11b,Slovak Republic,0,92,A<30
+B_unbanked,fin11b,Slovenia,0,10,A<30 and B<30
+B_unbanked,fin11b,South Africa,0,217,A<30
+B_unbanked,fin11b,Spain,0,18,A<30 and B<30
+B_unbanked,fin11b,Sweden,0,6,A<30 and B<30
+B_unbanked,fin11b,Switzerland,0,19,A<30 and B<30
+B_unbanked,fin11b,"Taiwan, China",0,30,A<30
+B_unbanked,fin11b,Tanzania,0,751,A<30
+B_unbanked,fin11b,Togo,0,624,A<30
+B_unbanked,fin11b,Trinidad and Tobago,0,130,A<30
+B_unbanked,fin11b,Uganda,0,673,A<30
+B_unbanked,fin11b,Ukraine,0,86,A<30
+B_unbanked,fin11b,United Kingdom,0,7,A<30 and B<30
+B_unbanked,fin11b,United States,0,19,A<30 and B<30
+B_unbanked,fin11b,Uruguay,0,258,A<30
+B_unbanked,fin11b,Zambia,0,665,A<30
+B_unbanked,fin11b,Zimbabwe,0,742,A<30
+B_unbanked,fin11c,Algeria,0,535,A<30
+B_unbanked,fin11c,Australia,0,16,A<30 and B<30
+B_unbanked,fin11c,Austria,0,3,A<30 and B<30
+B_unbanked,fin11c,Bahrain,0,140,A<30
+B_unbanked,fin11c,Belgium,0,16,A<30 and B<30
+B_unbanked,fin11c,Benin,0,731,A<30
+B_unbanked,fin11c,Botswana,0,464,A<30
+B_unbanked,fin11c,Burkina Faso,0,750,A<30
+B_unbanked,fin11c,Cameroon,0,755,A<30
+B_unbanked,fin11c,Canada,0,18,A<30 and B<30
+B_unbanked,fin11c,Chad,0,801,A<30
+B_unbanked,fin11c,Chile,0,163,A<30
+B_unbanked,fin11c,China,0,461,A<30
+B_unbanked,fin11c,Comoros,0,530,A<30
+B_unbanked,fin11c,"Congo, Dem. Rep.",0,801,A<30
+B_unbanked,fin11c,"Congo, Rep.",0,825,A<30
+B_unbanked,fin11c,Cote d'Ivoire,0,788,A<30
+B_unbanked,fin11c,Cyprus,0,24,A<30 and B<30
+B_unbanked,fin11c,Czechia,0,54,A<30
+B_unbanked,fin11c,Denmark,0,5,A<30 and B<30
+B_unbanked,fin11c,Estonia,0,8,A<30 and B<30
+B_unbanked,fin11c,Eswatini,0,514,A<30
+B_unbanked,fin11c,Finland,0,1,A<30 and B<30
+B_unbanked,fin11c,France,0,8,A<30 and B<30
+B_unbanked,fin11c,Gabon,0,660,A<30
+B_unbanked,fin11c,"Gambia, The",0,647,A<30
+B_unbanked,fin11c,Germany,0,5,A<30 and B<30
+B_unbanked,fin11c,Ghana,0,544,A<30
+B_unbanked,fin11c,Greece,0,53,A<30
+B_unbanked,fin11c,Guinea,0,801,A<30
+B_unbanked,fin11c,"Hong Kong SAR, China",0,17,A<30 and B<30
+B_unbanked,fin11c,Hungary,0,108,A<30
+B_unbanked,fin11c,Iceland,0,1,A<30 and B<30
+B_unbanked,fin11c,"Iran, Islamic Rep.",0,87,A<30
+B_unbanked,fin11c,Ireland,0,13,A<30 and B<30
+B_unbanked,fin11c,Israel,0,76,A<30
+B_unbanked,fin11c,Italy,0,72,A<30
+B_unbanked,fin11c,Japan,0,13,A<30 and B<30
+B_unbanked,fin11c,Kenya,0,520,A<30
+B_unbanked,fin11c,"Korea, Rep.",0,29,A<30 and B<30
+B_unbanked,fin11c,Kuwait,0,211,A<30
+B_unbanked,fin11c,Latvia,0,27,A<30 and B<30
+B_unbanked,fin11c,Lesotho,0,608,A<30
+B_unbanked,fin11c,Liberia,0,865,A<30
+B_unbanked,fin11c,Libya,0,659,A<30
+B_unbanked,fin11c,Lithuania,0,9,A<30 and B<30
+B_unbanked,fin11c,Madagascar,0,903,A<30
+B_unbanked,fin11c,Malawi,0,852,A<30
+B_unbanked,fin11c,Mali,0,785,A<30
+B_unbanked,fin11c,Malta,0,32,A<30
+B_unbanked,fin11c,Mauritania,0,663,A<30
+B_unbanked,fin11c,Mauritius,0,73,A<30
+B_unbanked,fin11c,Mongolia,15,15,A<30 and B<30
+B_unbanked,fin11c,Mozambique,0,625,A<30
+B_unbanked,fin11c,Namibia,0,322,A<30
+B_unbanked,fin11c,Netherlands,0,11,A<30 and B<30
+B_unbanked,fin11c,New Zealand,0,15,A<30 and B<30
+B_unbanked,fin11c,Niger,0,832,A<30
+B_unbanked,fin11c,Norway,0,7,A<30 and B<30
+B_unbanked,fin11c,Oman,0,220,A<30
+B_unbanked,fin11c,Portugal,0,57,A<30
+B_unbanked,fin11c,Russian Federation,0,143,A<30
+B_unbanked,fin11c,Saudi Arabia,0,229,A<30
+B_unbanked,fin11c,Senegal,0,458,A<30
+B_unbanked,fin11c,Sierra Leone,0,819,A<30
+B_unbanked,fin11c,Singapore,0,16,A<30 and B<30
+B_unbanked,fin11c,Slovak Republic,0,92,A<30
+B_unbanked,fin11c,Slovenia,0,10,A<30 and B<30
+B_unbanked,fin11c,South Africa,0,217,A<30
+B_unbanked,fin11c,Spain,0,18,A<30 and B<30
+B_unbanked,fin11c,Sweden,0,6,A<30 and B<30
+B_unbanked,fin11c,Switzerland,0,19,A<30 and B<30
+B_unbanked,fin11c,"Taiwan, China",0,30,A<30
+B_unbanked,fin11c,Tanzania,0,751,A<30
+B_unbanked,fin11c,Togo,0,624,A<30
+B_unbanked,fin11c,Trinidad and Tobago,0,130,A<30
+B_unbanked,fin11c,Uganda,0,673,A<30
+B_unbanked,fin11c,Ukraine,0,86,A<30
+B_unbanked,fin11c,United Kingdom,0,7,A<30 and B<30
+B_unbanked,fin11c,United States,0,19,A<30 and B<30
+B_unbanked,fin11c,Uruguay,0,258,A<30
+B_unbanked,fin11c,Zambia,0,665,A<30
+B_unbanked,fin11c,Zimbabwe,0,742,A<30
+B_unbanked,fin11d,Algeria,0,535,A<30
+B_unbanked,fin11d,Australia,0,16,A<30 and B<30
+B_unbanked,fin11d,Austria,0,3,A<30 and B<30
+B_unbanked,fin11d,Bahrain,0,140,A<30
+B_unbanked,fin11d,Belgium,0,16,A<30 and B<30
+B_unbanked,fin11d,Benin,0,731,A<30
+B_unbanked,fin11d,Botswana,0,464,A<30
+B_unbanked,fin11d,Burkina Faso,0,750,A<30
+B_unbanked,fin11d,Cameroon,0,755,A<30
+B_unbanked,fin11d,Canada,0,18,A<30 and B<30
+B_unbanked,fin11d,Chad,0,801,A<30
+B_unbanked,fin11d,Chile,0,163,A<30
+B_unbanked,fin11d,China,0,461,A<30
+B_unbanked,fin11d,Comoros,0,530,A<30
+B_unbanked,fin11d,"Congo, Dem. Rep.",0,801,A<30
+B_unbanked,fin11d,"Congo, Rep.",0,825,A<30
+B_unbanked,fin11d,Cote d'Ivoire,0,788,A<30
+B_unbanked,fin11d,Cyprus,0,24,A<30 and B<30
+B_unbanked,fin11d,Czechia,0,54,A<30
+B_unbanked,fin11d,Denmark,0,5,A<30 and B<30
+B_unbanked,fin11d,Estonia,0,8,A<30 and B<30
+B_unbanked,fin11d,Eswatini,0,514,A<30
+B_unbanked,fin11d,Finland,0,1,A<30 and B<30
+B_unbanked,fin11d,France,0,8,A<30 and B<30
+B_unbanked,fin11d,Gabon,0,660,A<30
+B_unbanked,fin11d,"Gambia, The",0,647,A<30
+B_unbanked,fin11d,Germany,0,5,A<30 and B<30
+B_unbanked,fin11d,Ghana,0,544,A<30
+B_unbanked,fin11d,Greece,0,53,A<30
+B_unbanked,fin11d,Guinea,0,801,A<30
+B_unbanked,fin11d,"Hong Kong SAR, China",0,17,A<30 and B<30
+B_unbanked,fin11d,Hungary,0,108,A<30
+B_unbanked,fin11d,Iceland,0,1,A<30 and B<30
+B_unbanked,fin11d,"Iran, Islamic Rep.",0,87,A<30
+B_unbanked,fin11d,Ireland,0,13,A<30 and B<30
+B_unbanked,fin11d,Israel,0,76,A<30
+B_unbanked,fin11d,Italy,0,72,A<30
+B_unbanked,fin11d,Japan,0,13,A<30 and B<30
+B_unbanked,fin11d,Kenya,0,520,A<30
+B_unbanked,fin11d,"Korea, Rep.",0,29,A<30 and B<30
+B_unbanked,fin11d,Kuwait,0,211,A<30
+B_unbanked,fin11d,Latvia,0,27,A<30 and B<30
+B_unbanked,fin11d,Lesotho,0,608,A<30
+B_unbanked,fin11d,Liberia,0,865,A<30
+B_unbanked,fin11d,Libya,0,659,A<30
+B_unbanked,fin11d,Lithuania,0,9,A<30 and B<30
+B_unbanked,fin11d,Madagascar,0,903,A<30
+B_unbanked,fin11d,Malawi,0,852,A<30
+B_unbanked,fin11d,Mali,0,785,A<30
+B_unbanked,fin11d,Malta,0,32,A<30
+B_unbanked,fin11d,Mauritania,0,663,A<30
+B_unbanked,fin11d,Mauritius,0,73,A<30
+B_unbanked,fin11d,Mongolia,15,15,A<30 and B<30
+B_unbanked,fin11d,Mozambique,0,625,A<30
+B_unbanked,fin11d,Namibia,0,322,A<30
+B_unbanked,fin11d,Netherlands,0,11,A<30 and B<30
+B_unbanked,fin11d,New Zealand,0,15,A<30 and B<30
+B_unbanked,fin11d,Niger,0,832,A<30
+B_unbanked,fin11d,Norway,0,7,A<30 and B<30
+B_unbanked,fin11d,Oman,0,220,A<30
+B_unbanked,fin11d,Portugal,0,57,A<30
+B_unbanked,fin11d,Russian Federation,0,143,A<30
+B_unbanked,fin11d,Saudi Arabia,0,229,A<30
+B_unbanked,fin11d,Senegal,0,458,A<30
+B_unbanked,fin11d,Sierra Leone,0,819,A<30
+B_unbanked,fin11d,Singapore,0,16,A<30 and B<30
+B_unbanked,fin11d,Slovak Republic,0,92,A<30
+B_unbanked,fin11d,Slovenia,0,10,A<30 and B<30
+B_unbanked,fin11d,South Africa,0,217,A<30
+B_unbanked,fin11d,Spain,0,18,A<30 and B<30
+B_unbanked,fin11d,Sweden,0,6,A<30 and B<30
+B_unbanked,fin11d,Switzerland,0,19,A<30 and B<30
+B_unbanked,fin11d,"Taiwan, China",0,30,A<30
+B_unbanked,fin11d,Tanzania,0,751,A<30
+B_unbanked,fin11d,Togo,0,624,A<30
+B_unbanked,fin11d,Trinidad and Tobago,0,130,A<30
+B_unbanked,fin11d,Uganda,0,673,A<30
+B_unbanked,fin11d,Ukraine,0,86,A<30
+B_unbanked,fin11d,United Kingdom,0,7,A<30 and B<30
+B_unbanked,fin11d,United States,0,19,A<30 and B<30
+B_unbanked,fin11d,Uruguay,0,258,A<30
+B_unbanked,fin11d,Zambia,0,665,A<30
+B_unbanked,fin11d,Zimbabwe,0,742,A<30
+B_unbanked,fin11e,Algeria,0,535,A<30
+B_unbanked,fin11e,Australia,0,16,A<30 and B<30
+B_unbanked,fin11e,Austria,0,3,A<30 and B<30
+B_unbanked,fin11e,Bahrain,0,140,A<30
+B_unbanked,fin11e,Belgium,0,16,A<30 and B<30
+B_unbanked,fin11e,Benin,0,731,A<30
+B_unbanked,fin11e,Botswana,0,464,A<30
+B_unbanked,fin11e,Burkina Faso,0,750,A<30
+B_unbanked,fin11e,Cameroon,0,755,A<30
+B_unbanked,fin11e,Canada,0,18,A<30 and B<30
+B_unbanked,fin11e,Chad,0,801,A<30
+B_unbanked,fin11e,Chile,0,163,A<30
+B_unbanked,fin11e,China,0,461,A<30
+B_unbanked,fin11e,Comoros,0,530,A<30
+B_unbanked,fin11e,"Congo, Dem. Rep.",0,801,A<30
+B_unbanked,fin11e,"Congo, Rep.",0,825,A<30
+B_unbanked,fin11e,Cote d'Ivoire,0,788,A<30
+B_unbanked,fin11e,Cyprus,0,24,A<30 and B<30
+B_unbanked,fin11e,Czechia,0,54,A<30
+B_unbanked,fin11e,Denmark,0,5,A<30 and B<30
+B_unbanked,fin11e,Estonia,0,8,A<30 and B<30
+B_unbanked,fin11e,Eswatini,0,514,A<30
+B_unbanked,fin11e,Finland,0,1,A<30 and B<30
+B_unbanked,fin11e,France,0,8,A<30 and B<30
+B_unbanked,fin11e,Gabon,0,660,A<30
+B_unbanked,fin11e,"Gambia, The",0,647,A<30
+B_unbanked,fin11e,Germany,0,5,A<30 and B<30
+B_unbanked,fin11e,Ghana,0,544,A<30
+B_unbanked,fin11e,Greece,0,53,A<30
+B_unbanked,fin11e,Guinea,0,801,A<30
+B_unbanked,fin11e,"Hong Kong SAR, China",0,17,A<30 and B<30
+B_unbanked,fin11e,Hungary,0,108,A<30
+B_unbanked,fin11e,Iceland,0,1,A<30 and B<30
+B_unbanked,fin11e,"Iran, Islamic Rep.",0,87,A<30
+B_unbanked,fin11e,Ireland,0,13,A<30 and B<30
+B_unbanked,fin11e,Israel,0,76,A<30
+B_unbanked,fin11e,Italy,0,72,A<30
+B_unbanked,fin11e,Japan,0,13,A<30 and B<30
+B_unbanked,fin11e,Kenya,0,520,A<30
+B_unbanked,fin11e,"Korea, Rep.",0,29,A<30 and B<30
+B_unbanked,fin11e,Kuwait,0,211,A<30
+B_unbanked,fin11e,Latvia,0,27,A<30 and B<30
+B_unbanked,fin11e,Lesotho,0,608,A<30
+B_unbanked,fin11e,Liberia,0,865,A<30
+B_unbanked,fin11e,Libya,0,659,A<30
+B_unbanked,fin11e,Lithuania,0,9,A<30 and B<30
+B_unbanked,fin11e,Madagascar,0,903,A<30
+B_unbanked,fin11e,Malawi,0,852,A<30
+B_unbanked,fin11e,Mali,0,785,A<30
+B_unbanked,fin11e,Malta,0,32,A<30
+B_unbanked,fin11e,Mauritania,0,663,A<30
+B_unbanked,fin11e,Mauritius,0,73,A<30
+B_unbanked,fin11e,Mongolia,15,15,A<30 and B<30
+B_unbanked,fin11e,Mozambique,0,625,A<30
+B_unbanked,fin11e,Namibia,0,322,A<30
+B_unbanked,fin11e,Netherlands,0,11,A<30 and B<30
+B_unbanked,fin11e,New Zealand,0,15,A<30 and B<30
+B_unbanked,fin11e,Niger,0,832,A<30
+B_unbanked,fin11e,Norway,0,7,A<30 and B<30
+B_unbanked,fin11e,Oman,0,220,A<30
+B_unbanked,fin11e,Portugal,0,57,A<30
+B_unbanked,fin11e,Russian Federation,0,143,A<30
+B_unbanked,fin11e,Saudi Arabia,0,229,A<30
+B_unbanked,fin11e,Senegal,0,458,A<30
+B_unbanked,fin11e,Sierra Leone,0,819,A<30
+B_unbanked,fin11e,Singapore,0,16,A<30 and B<30
+B_unbanked,fin11e,Slovak Republic,0,92,A<30
+B_unbanked,fin11e,Slovenia,0,10,A<30 and B<30
+B_unbanked,fin11e,South Africa,0,217,A<30
+B_unbanked,fin11e,Spain,0,18,A<30 and B<30
+B_unbanked,fin11e,Sweden,0,6,A<30 and B<30
+B_unbanked,fin11e,Switzerland,0,19,A<30 and B<30
+B_unbanked,fin11e,"Taiwan, China",0,30,A<30
+B_unbanked,fin11e,Tanzania,0,751,A<30
+B_unbanked,fin11e,Togo,0,624,A<30
+B_unbanked,fin11e,Trinidad and Tobago,0,130,A<30
+B_unbanked,fin11e,Uganda,0,673,A<30
+B_unbanked,fin11e,Ukraine,0,86,A<30
+B_unbanked,fin11e,United Kingdom,0,7,A<30 and B<30
+B_unbanked,fin11e,United States,0,19,A<30 and B<30
+B_unbanked,fin11e,Uruguay,0,258,A<30
+B_unbanked,fin11e,Zambia,0,665,A<30
+B_unbanked,fin11e,Zimbabwe,0,742,A<30
+B_unbanked,fin11f,Algeria,0,535,A<30
+B_unbanked,fin11f,Australia,0,16,A<30 and B<30
+B_unbanked,fin11f,Austria,0,3,A<30 and B<30
+B_unbanked,fin11f,Bahrain,0,140,A<30
+B_unbanked,fin11f,Belgium,0,16,A<30 and B<30
+B_unbanked,fin11f,Benin,0,731,A<30
+B_unbanked,fin11f,Botswana,0,464,A<30
+B_unbanked,fin11f,Burkina Faso,0,750,A<30
+B_unbanked,fin11f,Cameroon,0,755,A<30
+B_unbanked,fin11f,Canada,0,18,A<30 and B<30
+B_unbanked,fin11f,Chad,0,801,A<30
+B_unbanked,fin11f,Chile,0,163,A<30
+B_unbanked,fin11f,China,0,461,A<30
+B_unbanked,fin11f,Comoros,0,530,A<30
+B_unbanked,fin11f,"Congo, Dem. Rep.",0,801,A<30
+B_unbanked,fin11f,"Congo, Rep.",0,825,A<30
+B_unbanked,fin11f,Cote d'Ivoire,0,788,A<30
+B_unbanked,fin11f,Cyprus,0,24,A<30 and B<30
+B_unbanked,fin11f,Czechia,0,54,A<30
+B_unbanked,fin11f,Denmark,0,5,A<30 and B<30
+B_unbanked,fin11f,Estonia,0,8,A<30 and B<30
+B_unbanked,fin11f,Eswatini,0,514,A<30
+B_unbanked,fin11f,Finland,0,1,A<30 and B<30
+B_unbanked,fin11f,France,0,8,A<30 and B<30
+B_unbanked,fin11f,Gabon,0,660,A<30
+B_unbanked,fin11f,"Gambia, The",0,647,A<30
+B_unbanked,fin11f,Germany,0,5,A<30 and B<30
+B_unbanked,fin11f,Ghana,0,544,A<30
+B_unbanked,fin11f,Greece,0,53,A<30
+B_unbanked,fin11f,Guinea,0,801,A<30
+B_unbanked,fin11f,"Hong Kong SAR, China",0,17,A<30 and B<30
+B_unbanked,fin11f,Hungary,0,108,A<30
+B_unbanked,fin11f,Iceland,0,1,A<30 and B<30
+B_unbanked,fin11f,"Iran, Islamic Rep.",0,87,A<30
+B_unbanked,fin11f,Ireland,0,13,A<30 and B<30
+B_unbanked,fin11f,Israel,0,76,A<30
+B_unbanked,fin11f,Italy,0,72,A<30
+B_unbanked,fin11f,Japan,0,13,A<30 and B<30
+B_unbanked,fin11f,Kenya,0,520,A<30
+B_unbanked,fin11f,"Korea, Rep.",0,29,A<30 and B<30
+B_unbanked,fin11f,Kuwait,0,211,A<30
+B_unbanked,fin11f,Latvia,0,27,A<30 and B<30
+B_unbanked,fin11f,Lesotho,0,608,A<30
+B_unbanked,fin11f,Liberia,0,865,A<30
+B_unbanked,fin11f,Libya,0,659,A<30
+B_unbanked,fin11f,Lithuania,0,9,A<30 and B<30
+B_unbanked,fin11f,Madagascar,0,903,A<30
+B_unbanked,fin11f,Malawi,0,852,A<30
+B_unbanked,fin11f,Mali,0,785,A<30
+B_unbanked,fin11f,Malta,0,32,A<30
+B_unbanked,fin11f,Mauritania,0,663,A<30
+B_unbanked,fin11f,Mauritius,0,73,A<30
+B_unbanked,fin11f,Mongolia,15,15,A<30 and B<30
+B_unbanked,fin11f,Mozambique,0,625,A<30
+B_unbanked,fin11f,Namibia,0,322,A<30
+B_unbanked,fin11f,Netherlands,0,11,A<30 and B<30
+B_unbanked,fin11f,New Zealand,0,15,A<30 and B<30
+B_unbanked,fin11f,Niger,0,832,A<30
+B_unbanked,fin11f,Norway,0,7,A<30 and B<30
+B_unbanked,fin11f,Oman,0,220,A<30
+B_unbanked,fin11f,Portugal,0,57,A<30
+B_unbanked,fin11f,Russian Federation,0,143,A<30
+B_unbanked,fin11f,Saudi Arabia,0,229,A<30
+B_unbanked,fin11f,Senegal,0,458,A<30
+B_unbanked,fin11f,Sierra Leone,0,819,A<30
+B_unbanked,fin11f,Singapore,0,16,A<30 and B<30
+B_unbanked,fin11f,Slovak Republic,0,92,A<30
+B_unbanked,fin11f,Slovenia,0,10,A<30 and B<30
+B_unbanked,fin11f,South Africa,0,217,A<30
+B_unbanked,fin11f,Spain,0,18,A<30 and B<30
+B_unbanked,fin11f,Sweden,0,6,A<30 and B<30
+B_unbanked,fin11f,Switzerland,0,19,A<30 and B<30
+B_unbanked,fin11f,"Taiwan, China",0,30,A<30
+B_unbanked,fin11f,Tanzania,0,751,A<30
+B_unbanked,fin11f,Togo,0,624,A<30
+B_unbanked,fin11f,Trinidad and Tobago,0,130,A<30
+B_unbanked,fin11f,Uganda,0,673,A<30
+B_unbanked,fin11f,Ukraine,0,86,A<30
+B_unbanked,fin11f,United Kingdom,0,7,A<30 and B<30
+B_unbanked,fin11f,United States,0,19,A<30 and B<30
+B_unbanked,fin11f,Uruguay,0,258,A<30
+B_unbanked,fin11f,Zambia,0,665,A<30
+B_unbanked,fin11f,Zimbabwe,0,742,A<30
+C_wage,fin34a,Algeria,0,0,A<30 and B<30
+C_wage,fin34a,Australia,0,0,A<30 and B<30
+C_wage,fin34a,Austria,0,0,A<30 and B<30
+C_wage,fin34a,Bahrain,0,0,A<30 and B<30
+C_wage,fin34a,Belgium,0,0,A<30 and B<30
+C_wage,fin34a,Canada,0,0,A<30 and B<30
+C_wage,fin34a,Chile,0,0,A<30 and B<30
+C_wage,fin34a,China,0,0,A<30 and B<30
+C_wage,fin34a,Cyprus,0,0,A<30 and B<30
+C_wage,fin34a,Czechia,0,0,A<30 and B<30
+C_wage,fin34a,Denmark,0,0,A<30 and B<30
+C_wage,fin34a,Estonia,0,0,A<30 and B<30
+C_wage,fin34a,Finland,0,0,A<30 and B<30
+C_wage,fin34a,France,0,0,A<30 and B<30
+C_wage,fin34a,Germany,0,0,A<30 and B<30
+C_wage,fin34a,Greece,0,0,A<30 and B<30
+C_wage,fin34a,"Hong Kong SAR, China",0,0,A<30 and B<30
+C_wage,fin34a,Hungary,0,0,A<30 and B<30
+C_wage,fin34a,Iceland,0,0,A<30 and B<30
+C_wage,fin34a,"Iran, Islamic Rep.",0,0,A<30 and B<30
+C_wage,fin34a,Ireland,0,0,A<30 and B<30
+C_wage,fin34a,Israel,0,0,A<30 and B<30
+C_wage,fin34a,Italy,0,0,A<30 and B<30
+C_wage,fin34a,Japan,0,0,A<30 and B<30
+C_wage,fin34a,"Korea, Rep.",0,0,A<30 and B<30
+C_wage,fin34a,Kuwait,0,0,A<30 and B<30
+C_wage,fin34a,Latvia,0,0,A<30 and B<30
+C_wage,fin34a,Libya,0,0,A<30 and B<30
+C_wage,fin34a,Lithuania,0,0,A<30 and B<30
+C_wage,fin34a,Malta,0,0,A<30 and B<30
+C_wage,fin34a,Mauritius,0,0,A<30 and B<30
+C_wage,fin34a,Netherlands,0,0,A<30 and B<30
+C_wage,fin34a,New Zealand,0,0,A<30 and B<30
+C_wage,fin34a,Norway,0,0,A<30 and B<30
+C_wage,fin34a,Oman,0,0,A<30 and B<30
+C_wage,fin34a,Portugal,0,0,A<30 and B<30
+C_wage,fin34a,Russian Federation,0,0,A<30 and B<30
+C_wage,fin34a,Saudi Arabia,0,0,A<30 and B<30
+C_wage,fin34a,Singapore,0,0,A<30 and B<30
+C_wage,fin34a,Slovak Republic,0,0,A<30 and B<30
+C_wage,fin34a,Slovenia,0,0,A<30 and B<30
+C_wage,fin34a,Spain,0,0,A<30 and B<30
+C_wage,fin34a,Sweden,0,0,A<30 and B<30
+C_wage,fin34a,Switzerland,0,0,A<30 and B<30
+C_wage,fin34a,"Taiwan, China",0,0,A<30 and B<30
+C_wage,fin34a,Trinidad and Tobago,0,0,A<30 and B<30
+C_wage,fin34a,Ukraine,0,0,A<30 and B<30
+C_wage,fin34a,United Kingdom,0,0,A<30 and B<30
+C_wage,fin34a,United States,0,0,A<30 and B<30
+C_wage,fin34a,Uruguay,0,0,A<30 and B<30
+C_wage,fin34b,Algeria,0,0,A<30 and B<30
+C_wage,fin34b,Australia,0,0,A<30 and B<30
+C_wage,fin34b,Austria,0,0,A<30 and B<30
+C_wage,fin34b,Bahrain,0,0,A<30 and B<30
+C_wage,fin34b,Belgium,0,0,A<30 and B<30
+C_wage,fin34b,Canada,0,0,A<30 and B<30
+C_wage,fin34b,Chile,0,0,A<30 and B<30
+C_wage,fin34b,China,0,0,A<30 and B<30
+C_wage,fin34b,Cyprus,0,0,A<30 and B<30
+C_wage,fin34b,Czechia,0,0,A<30 and B<30
+C_wage,fin34b,Denmark,0,0,A<30 and B<30
+C_wage,fin34b,Estonia,0,0,A<30 and B<30
+C_wage,fin34b,Finland,0,0,A<30 and B<30
+C_wage,fin34b,France,0,0,A<30 and B<30
+C_wage,fin34b,Germany,0,0,A<30 and B<30
+C_wage,fin34b,Greece,0,0,A<30 and B<30
+C_wage,fin34b,"Hong Kong SAR, China",0,0,A<30 and B<30
+C_wage,fin34b,Hungary,0,0,A<30 and B<30
+C_wage,fin34b,Iceland,0,0,A<30 and B<30
+C_wage,fin34b,"Iran, Islamic Rep.",0,0,A<30 and B<30
+C_wage,fin34b,Ireland,0,0,A<30 and B<30
+C_wage,fin34b,Israel,0,0,A<30 and B<30
+C_wage,fin34b,Italy,0,0,A<30 and B<30
+C_wage,fin34b,Japan,0,0,A<30 and B<30
+C_wage,fin34b,"Korea, Rep.",0,0,A<30 and B<30
+C_wage,fin34b,Kuwait,0,0,A<30 and B<30
+C_wage,fin34b,Latvia,0,0,A<30 and B<30
+C_wage,fin34b,Libya,0,0,A<30 and B<30
+C_wage,fin34b,Lithuania,0,0,A<30 and B<30
+C_wage,fin34b,Malta,0,0,A<30 and B<30
+C_wage,fin34b,Mauritius,0,0,A<30 and B<30
+C_wage,fin34b,Netherlands,0,0,A<30 and B<30
+C_wage,fin34b,New Zealand,0,0,A<30 and B<30
+C_wage,fin34b,Norway,0,0,A<30 and B<30
+C_wage,fin34b,Oman,0,0,A<30 and B<30
+C_wage,fin34b,Portugal,0,0,A<30 and B<30
+C_wage,fin34b,Russian Federation,0,0,A<30 and B<30
+C_wage,fin34b,Saudi Arabia,0,0,A<30 and B<30
+C_wage,fin34b,Singapore,0,0,A<30 and B<30
+C_wage,fin34b,Slovak Republic,0,0,A<30 and B<30
+C_wage,fin34b,Slovenia,0,0,A<30 and B<30
+C_wage,fin34b,Spain,0,0,A<30 and B<30
+C_wage,fin34b,Sweden,0,0,A<30 and B<30
+C_wage,fin34b,Switzerland,0,0,A<30 and B<30
+C_wage,fin34b,"Taiwan, China",0,0,A<30 and B<30
+C_wage,fin34b,Trinidad and Tobago,0,0,A<30 and B<30
+C_wage,fin34b,Ukraine,0,0,A<30 and B<30
+C_wage,fin34b,United Kingdom,0,0,A<30 and B<30
+C_wage,fin34b,United States,0,0,A<30 and B<30
+C_wage,fin34b,Uruguay,0,0,A<30 and B<30
+C_wage,fin34c,Algeria,0,0,A<30 and B<30
+C_wage,fin34c,Australia,0,0,A<30 and B<30
+C_wage,fin34c,Austria,0,0,A<30 and B<30
+C_wage,fin34c,Bahrain,0,0,A<30 and B<30
+C_wage,fin34c,Belgium,0,0,A<30 and B<30
+C_wage,fin34c,Canada,0,0,A<30 and B<30
+C_wage,fin34c,Chile,0,0,A<30 and B<30
+C_wage,fin34c,China,0,0,A<30 and B<30
+C_wage,fin34c,Croatia,28,533,A<30
+C_wage,fin34c,Cyprus,0,0,A<30 and B<30
+C_wage,fin34c,Czechia,0,0,A<30 and B<30
+C_wage,fin34c,Denmark,0,0,A<30 and B<30
+C_wage,fin34c,Estonia,0,0,A<30 and B<30
+C_wage,fin34c,Finland,0,0,A<30 and B<30
+C_wage,fin34c,France,0,0,A<30 and B<30
+C_wage,fin34c,Germany,0,0,A<30 and B<30
+C_wage,fin34c,Greece,0,0,A<30 and B<30
+C_wage,fin34c,"Hong Kong SAR, China",0,0,A<30 and B<30
+C_wage,fin34c,Hungary,0,0,A<30 and B<30
+C_wage,fin34c,Iceland,0,0,A<30 and B<30
+C_wage,fin34c,"Iran, Islamic Rep.",0,0,A<30 and B<30
+C_wage,fin34c,Ireland,0,0,A<30 and B<30
+C_wage,fin34c,Israel,0,0,A<30 and B<30
+C_wage,fin34c,Italy,0,0,A<30 and B<30
+C_wage,fin34c,Japan,0,0,A<30 and B<30
+C_wage,fin34c,"Korea, Rep.",0,0,A<30 and B<30
+C_wage,fin34c,Kuwait,0,0,A<30 and B<30
+C_wage,fin34c,Latvia,0,0,A<30 and B<30
+C_wage,fin34c,Libya,0,0,A<30 and B<30
+C_wage,fin34c,Lithuania,0,0,A<30 and B<30
+C_wage,fin34c,Malta,0,0,A<30 and B<30
+C_wage,fin34c,Mauritius,0,0,A<30 and B<30
+C_wage,fin34c,Mongolia,24,559,A<30
+C_wage,fin34c,Montenegro,23,457,A<30
+C_wage,fin34c,Netherlands,0,0,A<30 and B<30
+C_wage,fin34c,New Zealand,0,0,A<30 and B<30
+C_wage,fin34c,North Macedonia,22,433,A<30
+C_wage,fin34c,Norway,0,0,A<30 and B<30
+C_wage,fin34c,Oman,0,0,A<30 and B<30
+C_wage,fin34c,Portugal,0,0,A<30 and B<30
+C_wage,fin34c,Russian Federation,0,0,A<30 and B<30
+C_wage,fin34c,Saudi Arabia,0,0,A<30 and B<30
+C_wage,fin34c,Singapore,0,0,A<30 and B<30
+C_wage,fin34c,Slovak Republic,0,0,A<30 and B<30
+C_wage,fin34c,Slovenia,0,0,A<30 and B<30
+C_wage,fin34c,Spain,0,0,A<30 and B<30
+C_wage,fin34c,Sweden,0,0,A<30 and B<30
+C_wage,fin34c,Switzerland,0,0,A<30 and B<30
+C_wage,fin34c,"Taiwan, China",0,0,A<30 and B<30
+C_wage,fin34c,Trinidad and Tobago,0,0,A<30 and B<30
+C_wage,fin34c,Ukraine,0,0,A<30 and B<30
+C_wage,fin34c,United Kingdom,0,0,A<30 and B<30
+C_wage,fin34c,United States,0,0,A<30 and B<30
+C_wage,fin34c,Uruguay,0,0,A<30 and B<30

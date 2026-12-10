@@ -1,0 +1,52 @@
+============================================================================================================
+U74 — matched mobile-money age gap vs mobile-money maturity, cross-half, developing 2024 micro
+============================================================================================================
+B46 worked cell: A mobile 15%, G*_mob -2; B 40%, +3; C 70%, +8 -> r POSITIVE -> 'where mobile money is more widespread, adults stand further ahead of comparable young people in holding it'.
+complete case 76,547 of 77,893 (1.73% dropped)
+M2 set: 63 (structural registered 63)
+
+M3 (B62) — micro vs country file, 2024, on the M2 set:
+   headline account_mob  vs mobileaccount_t_d : n 63, median |dev| 0.000, max 0.000
+   ages 15-24 account_mob  vs age_cat mobileaccount_t_d : n 63, median |dev| 0.000
+   age 25+    account_mob  vs age_cat mobileaccount_t_d : n 63, median |dev| 0.000
+   headline account      vs account_t_d       : n 63, median |dev| 0.000, max 0.000
+   ages 15-24 account      vs age_cat account_t_d       : n 63, median |dev| 0.000
+   age 25+    account      vs age_cat account_t_d       : n 63, median |dev| 0.000
+   M3 ok True
+
+Kish neff (pop_adult) 7.21 of 63
+median X (micro mobile level) 35.1%; median G*_mob +2.41 (U72: +2.41)
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — cross-half r(X, G*_mob), mean over 10 seeds
+------------------------------------------------------------------------------------------------------------
+  seed 74: r_u +0.295  r_w +0.026
+  seed 75: r_u +0.318  r_w +0.094
+  seed 76: r_u +0.269  r_w +0.003
+  seed 77: r_u +0.241  r_w -0.036
+  seed 78: r_u +0.225  r_w -0.070
+  seed 79: r_u +0.260  r_w +0.030
+  seed 80: r_u +0.279  r_w +0.054
+  seed 81: r_u +0.293  r_w +0.049
+  seed 82: r_u +0.274  r_w +0.020
+  seed 83: r_u +0.275  r_w +0.020
+MEAN r_u +0.273 (range +0.225 to +0.318)   MEAN r_w +0.019 (range -0.070 to +0.094)
+bootstrap CI (seed 74 split, 2,000 economy draws): r_u [+0.095, +0.466]  r_w [-0.280, +0.401]  (seed-74 point: u +0.295 w +0.026)
+G6/E4 (seed 74): top-5 IND, IDN, BRA, PAK, NGA; r_w without +0.273, retention 10.47, ok True; r_u without +0.341
+lens passes: u False  w False   M3 True
+VERDICT (primary): DISCARD
+PREDICTION (attenuation, sep 0.05): naive r_u +0.309 - cross-half mean +0.273 = +0.036 -> UNINFORMATIVE
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 naive full-sample: r_u +0.309  r_w +0.036; with country headline (SEEN +0.31): r_u +0.310
+SEC2 B53 split-half reliability of G*_mob (mean over seeds) +0.626, Spearman-Brown +0.770
+SEC2 B53 split-half reliability of X mobile level (mean over seeds) +0.985, Spearman-Brown +0.993
+SEC3 Spearman cross-half mean +0.323
+SEC4 region-demeaned cross-half r_u mean +0.079  (regions 6)
+SEC5 B12 largest LOO on naive r_u: +0.047 (BRA)
+SEC6 raw (unmatched) G_mob cross-half r_u mean +0.243
+SEC7 G*_mob median by mobile-level tercile: low (X 14%) -2.17, mid (X 35%) +5.26, high (X 53%) +4.81
+
+wrote u74_economies.csv

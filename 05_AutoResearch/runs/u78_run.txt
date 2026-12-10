@@ -1,0 +1,37 @@
+============================================================================================================
+U78 — credit-card borrowing and the country twin of micro fin22a, 2024, all economies
+============================================================================================================
+B30 fin22a value set [1.0, 2.0, 3.0, 4.0]  null 41136
+B30 fin22a_1 value set [1.0, 2.0, 3.0, 4.0]  null 114523
+B30 fin7 value set [1.0, 2.0, 3.0, 4.0]  null 133865
+B30 fin8 value set [1.0, 2.0, 3.0, 4.0]  null 90782
+B30 borrowed value set [0.0, 1.0]  null 41136
+
+ANCHOR borrowed vs borrow_any_t_d: n 98, median |dev| 0.000pp, p90 0.000, max 0.000 -> ok True
+
+GRID (n / median |dev| / p90 / max / signed median, pp):
+  C1 fin22a (U77)            x fin22a            : n  98  med   2.932  p90  11.469  max  30.167  signed  -2.932  
+  C1 fin22a (U77)            x fin22a_22a1_22g_d : n  98  med   4.523  p90  16.760  max  31.077  signed  -4.523  
+  D1 fin22a|fin8             x fin22a            : n  98  med  12.736  p90  35.172  max  53.920  signed +12.736  OVERSHOOT
+  D1 fin22a|fin8             x fin22a_22a1_22g_d : n  98  med  11.845  p90  34.965  max  53.920  signed +11.646  OVERSHOOT
+  D2 fin22a|fin7             x fin22a            : n  98  med   2.722  p90  11.138  max  26.279  signed  +1.094  OVERSHOOT
+  D2 fin22a|fin7             x fin22a_22a1_22g_d : n  98  med   3.151  p90  15.419  max  27.278  signed  -1.032  
+  D3 fin22a|(fin8&fin7)      x fin22a            : n  98  med   2.172  p90  10.677  max  29.004  signed  -0.648  
+  D3 fin22a|(fin8&fin7)      x fin22a_22a1_22g_d : n  98  med   3.637  p90  15.118  max  30.003  signed  -2.898  
+  D4 fin22a|fin8|fin22a_1    x fin22a            : n  98  med  18.051  p90  35.688  max  53.920  signed +18.051  OVERSHOOT
+  D4 fin22a|fin8|fin22a_1    x fin22a_22a1_22g_d : n  98  med  12.763  p90  34.965  max  53.920  signed +12.763  OVERSHOOT
+  D5 fin22a|fin7|fin22a_1    x fin22a            : n  98  med   4.576  p90  16.905  max  26.295  signed  +2.034  OVERSHOOT
+  D5 fin22a|fin7|fin22a_1    x fin22a_22a1_22g_d : n  98  med   2.521  p90  10.959  max  25.079  signed  +0.948  OVERSHOOT
+
+CLASSIFICATION: UNRESOLVED
+B15 direction check (signed median vs fin22a >= C1's -2.932): D1 fin22a|fin8 +12.736 ok; D2 fin22a|fin7 +1.094 ok; D3 fin22a|(fin8&fin7) -0.648 ok; D4 fin22a|fin8|fin22a_1 +18.051 ok; D5 fin22a|fin7|fin22a_1 +2.034 ok
+overshooting codings (signed median > +0.5pp): ['D1 fin22a|fin8', 'D2 fin22a|fin7', 'D4 fin22a|fin8|fin22a_1', 'D5 fin22a|fin7|fin22a_1']
+
+SECONDARIES (no bars):
+  identity fin7==1: borrowing base n 90 med|dev| 0.000 p90 0.000; all-respondent base n 90 med|dev| 0.000 p90 0.000; micro median 2.94% country median 4.66%
+  identity fin8==1: borrowing base n 90 med|dev| 0.000 p90 0.000; all-respondent base n 90 med|dev| 0.000 p90 0.000; micro median 12.43% country median 22.39%
+  best coding vs fin22a (D3 fin22a|(fin8&fin7)) signed dev by income: High income -10.11 (n 6); Low income +0.44 (n 16); Lower middle income +0.83 (n 40); Upper middle income -3.74 (n 36)
+  C1 by income: High income -12.12; Low income -0.63; Lower middle income -1.46; Upper middle income -5.43
+  best coding: share micro below country 59%; r(micro, country) +0.6849
+
+wrote u78_grid.csv, u78_economies.csv

@@ -1,0 +1,176 @@
+============================================================================================================
+E89 — the four wave-depth-4 country `fin` columns on a DELTA->DELTA all-windows design
+     agenda item 42.4 · PAPER_DRAFT_v13 section 14 item 23
+============================================================================================================
+
+B46 — THE WORKED CELL, printed before anything is computed:
+   d_item = (+5, +1, -2), d_anchor = (+10, +2, -4)  ->  r = +1.00   >= +0.30 and POSITIVE  ->  PASS
+   The inequality and the English agree.
+
+============================================================================================================
+B44 — THE FAMILY'S DETECTOR IS PINNED, AND THE SET DIFFERENCE IS PRINTED
+============================================================================================================
+column                    mentions @60bc461    mentions @2d73561
+fin37_39_acc                              0                    6
+fin37_39a                                 0                    6
+fin37_39b                                 0                    6
+fin42_acc                                 0                    6
+
+   untouched at the pinned revision 60bc461 : 4 of 4  ['fin37_39_acc', 'fin37_39a', 'fin37_39b', 'fin42_acc']
+   untouched at the B1 gate revision 2d73561 : 0 of 4  []
+   SET DIFFERENCE (pin \ gate) = ['fin37_39_acc', 'fin37_39a', 'fin37_39b', 'fin42_acc']
+   The difference is NON-EMPTY BY CONSTRUCTION and was declared in the registration:
+   E87x/E87/E88 wrote all four names into the log on 2026-09-25. The family is fixed to the
+   pinned revision; the gate figure is reported, not used.
+
+============================================================================================================
+B45 — FRESHNESS AT CELL GRAIN: which RELATION does each committed artifact record?
+============================================================================================================
+artifact                       relation recorded                                    family cols
+e71_cells.csv                  aggregate reporting-set delta (no correlation)       fin37_39_acc fin37_39a fin37_39b fin42_acc
+e72x_bases.csv                 implied-base arithmetic match (no correlation)       fin37_39_acc fin37_39a
+e79_grid.csv                   cross-sectional level x anchor correlation/class     fin37_39_acc fin37_39a fin37_39b fin42_acc
+e85_grid.csv                   cross-sectional level x anchor correlation/class     fin37_39_acc fin37_39a fin37_39b fin42_acc
+e87_classes.csv                four-way class table by anchor                       fin37_39_acc fin37_39a fin37_39b fin42_acc
+e87_grid.csv                   cross-sectional level x anchor correlation/class     fin37_39_acc fin37_39a fin37_39b fin42_acc
+e87x_family.csv                unclassified schema                                  fin37_39_acc fin37_39a fin37_39b fin42_acc
+e87x_map.csv                   unclassified schema                                  fin37_39_acc fin37_39a fin37_39b fin42_acc
+e88_grid.csv                   partial / shrink on a conditioner                    fin37_39_acc fin37_39a fin37_39b fin42_acc
+e88_l1_triples.csv             rank statistic over cells                            fin37_39b fin42_acc
+
+   artifacts naming at least one family column : 10
+   artifacts recording a DELTA->DELTA relation : 0
+   => every (item, anchor, window) DELTA->DELTA cell below is FRESH. Being NAMED excludes
+      nothing (B45); the peeked cross-sectional classes are the REASON for the predicted
+      sign and are not evidence for the primary.
+
+============================================================================================================
+B20 — ONE FIXED BALANCED ECONOMY SET PER ITEM (item + all three anchors, all four waves)
+============================================================================================================
+fin37_39_acc     reported  77  balanced  71  dropped  6  dropped pop share  0.314  largest dropped: China
+fin37_39a        reported  77  balanced  71  dropped  6  dropped pop share  0.314  largest dropped: China
+fin37_39b        reported  77  balanced  71  dropped  6  dropped pop share  0.314  largest dropped: China
+fin42_acc        reported  77  balanced  71  dropped  6  dropped pop share  0.314  largest dropped: China
+
+   dropped economies per item:
+     fin37_39_acc     ['Algeria', 'China', 'Iran, Islamic Rep.', 'Mauritius', 'Russian Federation', 'Ukraine']
+     fin37_39a        ['Algeria', 'China', 'Iran, Islamic Rep.', 'Mauritius', 'Russian Federation', 'Ukraine']
+     fin37_39b        ['Algeria', 'China', 'Iran, Islamic Rep.', 'Mauritius', 'Russian Federation', 'Ukraine']
+     fin42_acc        ['Algeria', 'China', 'Iran, Islamic Rep.', 'Mauritius', 'Russian Federation', 'Ukraine']
+
+============================================================================================================
+B16 — PATH BEFORE SPAN: the four wave levels on each item's own balanced set (pp, weighted)
+============================================================================================================
+column               2014     2017     2021     2024  2014->2024  monotone?
+fin37_39_acc         4.57     5.72     9.39    11.76       +7.20  yes
+fin37_39a            3.51     4.71     7.57    10.51       +7.00  yes
+fin37_39b            0.24     0.47     2.72     2.41       +2.17  NO  <-- non-monotone
+fin42_acc            2.21     2.75     2.75     3.95       +1.74  NO  <-- non-monotone
+g20_any             26.77    34.50    42.78    50.10      +23.33  yes
+account_t_d         44.46    58.51    62.51    69.72      +25.25  yes
+save_any_t_d        46.16    41.44    35.39    44.90       -1.26  NO  <-- non-monotone
+
+============================================================================================================
+THE DELTA->DELTA GRID.  4 items x 3 anchors x 3 windows, pp and the B13 log-odds twin
+============================================================================================================
+
+item             anchor         win           n   neff      r_w      r_u   twin_w   twin_u               CI_w pass
+fin37_39_acc     g20_any        2014->17     71   7.22   +0.640   +0.642   +0.731   +0.713    [+0.442,+0.801] both
+fin37_39_acc     g20_any        2017->21     71   7.22   +0.480   +0.326   +0.555   +0.512    [+0.119,+0.700] both
+fin37_39_acc     g20_any        2021->24     71   7.22   +0.603   +0.341   +0.682   +0.553    [+0.234,+0.769] both
+fin37_39_acc     account_t_d    2014->17     71   7.22   +0.256   +0.514   +0.395   +0.668    [-0.063,+0.703] u
+fin37_39_acc     account_t_d    2017->21     71   7.22   +0.253   +0.189   +0.376   +0.479    [+0.039,+0.428] -
+fin37_39_acc     account_t_d    2021->24     71   7.22   +0.559   +0.321   +0.721   +0.470    [+0.279,+0.717] both
+fin37_39_acc     save_any_t_d   2014->17     71   7.22   +0.085   +0.215   +0.307   +0.355    [-0.320,+0.535] -
+fin37_39_acc     save_any_t_d   2017->21     71   7.22   +0.304   +0.267   +0.229   +0.135    [+0.013,+0.467] w
+fin37_39_acc     save_any_t_d   2021->24     71   7.22   +0.544   +0.133   +0.655   +0.327    [+0.056,+0.728] w
+fin37_39a        g20_any        2014->17     71   7.22   +0.460   +0.525   +0.604   +0.600    [+0.050,+0.704] both
+fin37_39a        g20_any        2017->21     71   7.22   +0.451   +0.288   +0.441   +0.434    [+0.098,+0.685] w
+fin37_39a        g20_any        2021->24     71   7.22   +0.568   +0.289   +0.565   +0.482    [+0.133,+0.756] w
+fin37_39a        account_t_d    2014->17     71   7.22   +0.056   +0.394   +0.251   +0.585    [-0.250,+0.546] u
+fin37_39a        account_t_d    2017->21     71   7.22   +0.298   +0.181   +0.409   +0.448    [+0.075,+0.486] -
+fin37_39a        account_t_d    2021->24     71   7.22   +0.521   +0.275   +0.657   +0.405    [+0.166,+0.708] w
+fin37_39a        save_any_t_d   2014->17     71   7.22   +0.056   +0.249   +0.284   +0.401    [-0.304,+0.529] -
+fin37_39a        save_any_t_d   2017->21     71   7.22   +0.349   +0.277   +0.123   +0.126    [+0.021,+0.528] w
+fin37_39a        save_any_t_d   2021->24     71   7.22   +0.533   +0.088   +0.587   +0.267    [+0.012,+0.738] w
+fin37_39b        g20_any        2014->17     71   7.22   +0.487   +0.471   +0.384   +0.436    [+0.309,+0.641] both
+fin37_39b        g20_any        2017->21     71   7.22   +0.539   +0.283   +0.668   +0.458    [+0.231,+0.728] w
+fin37_39b        g20_any        2021->24     71   7.22   +0.406   +0.282   +0.720   +0.497    [+0.204,+0.665] w
+fin37_39b        account_t_d    2014->17     71   7.22   +0.125   +0.380   +0.077   +0.400    [-0.129,+0.536] u
+fin37_39b        account_t_d    2017->21     71   7.22   +0.293   +0.097   +0.557   +0.382    [+0.073,+0.558] -
+fin37_39b        account_t_d    2021->24     71   7.22   +0.384   +0.256   +0.717   +0.473    [+0.240,+0.710] w
+fin37_39b        save_any_t_d   2014->17     71   7.22   +0.162   +0.060   +0.119   +0.029    [-0.175,+0.423] -
+fin37_39b        save_any_t_d   2017->21     71   7.22   +0.365   +0.187   +0.470   +0.090    [+0.130,+0.707] w
+fin37_39b        save_any_t_d   2021->24     71   7.22   +0.359   +0.235   +0.631   +0.360    [+0.119,+0.611] w
+fin42_acc        g20_any        2014->17     71   7.22   +0.577   +0.577   +0.559   +0.635    [+0.367,+0.772] both
+fin42_acc        g20_any        2017->21     71   7.22   +0.264   +0.241   +0.385   +0.362    [-0.014,+0.538] -
+fin42_acc        g20_any        2021->24     71   7.22   +0.598   +0.432   +0.542   +0.474    [+0.276,+0.789] both
+fin42_acc        account_t_d    2014->17     71   7.22   +0.267   +0.486   +0.274   +0.579    [-0.025,+0.638] u
+fin42_acc        account_t_d    2017->21     71   7.22   +0.311   +0.228   +0.408   +0.300    [+0.091,+0.531] w
+fin42_acc        account_t_d    2021->24     71   7.22   +0.580   +0.430   +0.480   +0.461    [+0.271,+0.766] both
+fin42_acc        save_any_t_d   2014->17     71   7.22   +0.160   +0.077   +0.334   +0.218    [-0.085,+0.360] -
+fin42_acc        save_any_t_d   2017->21     71   7.22   +0.376   +0.127   +0.454   +0.140    [+0.071,+0.589] w
+fin42_acc        save_any_t_d   2021->24     71   7.22   +0.587   +0.426   +0.577   +0.466    [+0.397,+0.766] both
+
+============================================================================================================
+PRIMARY (all-windows, B14) — r(d item, d g20_any) >= +0.30 on BOTH lenses in ALL THREE windows
+============================================================================================================
+fin37_39_acc     windows tested 3  weighted pass 3/3  unweighted pass 3/3  min r_w +0.480  min r_u +0.326  ->  PASS
+fin37_39a        windows tested 3  weighted pass 3/3  unweighted pass 1/3  min r_w +0.451  min r_u +0.288  ->  FAIL
+fin37_39b        windows tested 3  weighted pass 3/3  unweighted pass 1/3  min r_w +0.406  min r_u +0.282  ->  FAIL
+fin42_acc        windows tested 3  weighted pass 2/3  unweighted pass 2/3  min r_w +0.264  min r_u +0.241  ->  FAIL
+
+B23 pass count: 1 of 4 items (of which 4 multi-window — every cell has three tested windows by construction)
+B33 aggregator NAMED: the primary is a CONJUNCTION over windows, aggregated to a COUNT over
+   items.  Magnitude companions: mean r_w over the 12 primary-anchor cells +0.506; min +0.264; max +0.640; mean r_u +0.391
+
+KEEP CONDITION (>= 1 item clearing all three windows on both lenses): MET
+
+============================================================================================================
+SECONDARY 1 (long difference, B14's other branch) — 2014->2024, path printed above (B16)
+============================================================================================================
+item                n   neff      r_w      r_u   twin_w   twin_u  droptop   ret                  largest LOO  mono pass
+fin37_39_acc       71   7.22   +0.414   +0.302   +0.456   +0.488   +0.397  0.96              Thailand -0.099   yes PASS
+fin37_39a          71   7.22   +0.304   +0.182   +0.169   +0.295   +0.249  0.82              Thailand -0.113   yes FAIL
+fin37_39b          71   7.22   +0.151   +0.258   +0.202   +0.351   +0.256  1.69                Brazil +0.124    NO FAIL
+fin42_acc          71   7.22   +0.490   +0.538   +0.438   +0.604   +0.666  1.36               Nigeria +0.119    NO PASS
+
+   SECONDARY 1 pass count: 2 of 4
+
+============================================================================================================
+SECONDARY 2 (B13 extension) — the LOG-ODDS twin, and where it disagrees in SIGN with pp
+============================================================================================================
+   cells computed                        : 36
+   cells where twin and pp DISAGREE in sign (weighted lens) : 0 (0.0%)
+
+============================================================================================================
+B39 — WHICH TERM OF THE GRID: variance decomposition of r_w over item x anchor x window
+============================================================================================================
+   balanced cells: 36 · total var(r_w) = 0.0285
+     anchor x window     81.66% of the variance in r_w
+     item x window       48.53% of the variance in r_w
+     window              35.82% of the variance in r_w
+     item x anchor       31.44% of the variance in r_w
+     anchor              25.83% of the variance in r_w
+     item                 3.04% of the variance in r_w
+   The PRIMARY tests the ITEM main effect at the primary anchor, with windows as an
+   all-must-pass conjunction. Anchors are NOT aggregated (B39).
+
+============================================================================================================
+VERDICT
+============================================================================================================
+   PRIMARY (all-windows, both lenses, all 3 windows, >= 1 of 4 items) : PASS   (1 of 4)
+   SECONDARY 1 (2014->2024 long difference)                          : 2 of 4
+   SECONDARY 2 (log-odds twin sign agreement)                        : 36 of 36 cells agree
+   B9/B11 lens split on the primary (weighted-only or unweighted-only): ['fin37_39a', 'fin37_39b']
+
+   REGISTERED STATUS: discard-weighted
+
+   B22: this measures CROSS-ECONOMY variation in the co-movement of two changes. No
+   within-country position claim is made and none may be read off it.
+   B10: no significance language is attached to nominal n anywhere above.
+   B43(c): the columns' SEMANTICS are inferred from the naming convention and are
+   marked (untested) — no questionnaire is in this repo, and E87x established that the
+   `fin37_39` block does NOT sum to 1 (row-sum median 0.1311), so it is not a decomposition.
+
+written: e89_grid.csv, e89_longdiff.csv

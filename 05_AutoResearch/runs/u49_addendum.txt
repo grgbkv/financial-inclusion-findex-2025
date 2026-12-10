@@ -1,0 +1,88 @@
+================================================================================================================
+U49 ADDENDUM — POST-HOC, LABELLED, EARNS NOTHING. The verdict stands as run.
+================================================================================================================
+
+================================================================================================================
+1. WHAT RELATION DOES EACH EXCLUDING ARTIFACT ACTUALLY RECORD?
+================================================================================================================
+artifact               relation                                  excludes?  what it holds
+u38_addendum.csv       MICRO-vs-COUNTRY deviation                      YES  17 mapped micro/country pairs, median and max |dev| in pp
+u38_addendum.txt       MICRO-vs-COUNTRY deviation                      YES  the same table in prose
+u48_addendum.txt       MICRO-vs-COUNTRY deviation                      YES  14 columns, ask_med and max |dev| pp, the reading item 40.4 came from
+u33_addendum.txt       MICRO-vs-COUNTRY deviation                      YES  fin17b / fin17e / fin17f on two denominators — NOT in the registration's hand-written list of 22
+e72x_bases.csv         COUNTRY-level implied-base arithmetic            NO  level / share -> implied base, matched against a named COUNTRY column; no micro file is read anywhere in it
+e72x_addendum.txt      COUNTRY-level implied-base arithmetic            NO  the same, in prose
+
+   The defect: clause 2 tested `does this file's header contain med_dev / max_dev / m3`.
+   `e72x_bases.csv`'s header contains `med_dev_pp` and records a COUNTRY-only statistic.
+   26 candidates were excluded by it and by its prose twin, and by nothing else.
+
+================================================================================================================
+2. THE CORRECTED EXCLUSION SET
+================================================================================================================
+   candidates                                    : 74
+   excluded BY THE RUN                           : 51
+   correctly excluded (a micro-vs-country dev)   : 25
+     = the registration's 22, plus fin17b / fin17e / fin17f from u33_addendum.txt,
+       which the hand-written list MISSED — the detector found 3 real ones
+   OVER-excluded (by a country-only statistic)   : 26
+     ['fin11a', 'fin11b', 'fin11c', 'fin11d', 'fin11e', 'fin11f', 'fin13f', 'fin14a', 'fin14b', 'fin14d', 'fin24d1', 'fin24d2', 'fin28', 'fin29', 'fin31a', 'fin31b', 'fin31d', 'fin32', 'fin34a', 'fin34b', 'fin34c', 'fin37', 'fin38', 'fin43c', 'fin9a', 'fin9b']
+   fresh family AS RUN                           : 23
+   fresh family CORRECTED                        : 49
+
+================================================================================================================
+3. THE PRIMARY ON THE CORRECTED FAMILY — POST-HOC, EARNING NOTHING
+================================================================================================================
+   corrected frame: 46 pairs entering (of 49 corrected-fresh)
+   rho = -0.8076   2,000-draw interval [-0.9133, -0.6389]
+   AS RUN, for comparison: rho = -0.9040 on 20 pairs, interval [-0.9599, -0.7219]
+
+   ask_med >= 99.99: 8 pairs, M3 pass 8, mean dev 0.000pp, max dev 0.000pp
+   ask_med <  99.99: 38 pairs, M3 pass 0, mean dev 28.209pp, min dev 5.300pp
+   separation margin = +5.300pp
+
+   HIGH-ask FAILS on the corrected family (0):
+   LOW-ask PASSES on the corrected family (0): []
+
+   The DIRECTION and the MAGNITUDE of the finding are unchanged by the repair; what the
+   repair changes is how many pairs the registered number was computed on. That is the
+   reason this is reported and the verdict is not re-run: nothing turns on it, which is
+   exactly when a defect of this kind should be written down.
+
+================================================================================================================
+4. WHY BOTH RECODINGS GIVE THE SAME FIVE PASSES (the leg-1 result, explained structurally)
+================================================================================================================
+col           n non-null   value 1   value 2   DK (3)   RF (4)  DK+RF share
+fin42              91901     13885     77841      107       68       0.190%
+fin30              91901     46048     45609      175       69       0.266%
+fh2a               91901     15759     75907      120      115       0.256%
+fin22f             91901     26397     65222      218       64       0.307%
+fin24c            102954     24335     78206      329       84       0.401%
+fin26a             67915     25560     42164       95       96       0.281%
+fin10              53308     11798     41216      171      123       0.552%
+fin22c             16444      5989     10430       16        9       0.152%
+
+   The five exact reproducers are not exact because DK/RF is absent — DK/RF is present in
+   all of them — they are exact because their asked set IS the population the country file
+   publishes on, and the country file evidently places DK/RF in the denominator as a `no`.
+   Leg 1 (DK/RF dropped) still passes the same five because the country file's own
+   convention is being reproduced in the pass cases and missed by miles in the fail cases,
+   where the gap is 5-68pp of DENOMINATOR and a few tenths of a point of DK/RF cannot
+   close it. B35: this is a statement about DENOMINATORS, not about who was asked.
+
+================================================================================================================
+5. CANDIDATE RULE, recorded and not adopted this cycle (the item-34.5 precedent)
+================================================================================================================
+   A freshness or peek-exclusion detector must be keyed on the RELATION a committed
+   artifact records, and the registration must name, per artifact, WHICH relation that is.
+   A schema word is not a relation: `med_dev_pp` appears in a country-only implied-base
+   table and in a micro-versus-country M3 table, and the two exclude different things.
+   B45 moved the grain from COLUMN to CELL; this moves it from CELL-BY-SCHEMA-WORD to
+   CELL-BY-RELATION, which is what B45's own text already says and its first
+   implementation did not do.
+
+   And the symmetric half, which is the part worth having: the run's detector found THREE
+   correct exclusions the registration's hand-written list had MISSED (fin17b, fin17e,
+   fin17f, in u33_addendum.txt). A mechanical excluder and a hand list fail in opposite
+   directions, and a registration should carry BOTH and print the difference — which is
+   what B44 already requires and what caught this.

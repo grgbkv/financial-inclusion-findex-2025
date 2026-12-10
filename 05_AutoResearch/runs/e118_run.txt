@@ -1,0 +1,61 @@
+============================================================================================================
+E118 — education fund gap (fin24aP) vs age gap in own-savings-as-main-source (fin24sav), 2021 country file
+============================================================================================================
+B46 worked cell: A LG 1.5, D_sav -3; B LG 0.5, D_sav +4; C LG 1.0, D_sav +1 -> r NEGATIVE -> 'where the education fund gap is widest, the young are most nearly level with or ahead of 25+ on own savings'.
+
+G3: {'gate': 'G3_variant', 'ok': False, 'concept': 'resilience', 'role': 'UNREGISTERED'} (declared reading: 'possible to come up with emergency funds')
+G3: fin24sav DECLARED 'main source of emergency funds: savings', outside the registry
+G4 fin24aP 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+group2 labels seen: ['age 25+', 'ages 15-24', 'prim edu or less', 'secondary edu or more']
+
+B57 set 2021 n 52 (structural 52); 2024 n 56 (structural 56)
+  2021: dropped 25 of the developing panel, 12.5% of dev pop; largest ['Bangladesh', 'Egypt, Arab Rep.', 'Turkiye', 'Thailand', 'Tanzania']
+B25/B6 Kish neff 5.83 of 52; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: China, India, Indonesia, Brazil, Pakistan
+medians 2021: LG +1.200  D_cap -1.64pp  D_sav +0.78pp  D_fam -12.38pp
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(LG_2021, D_sav_2021), registered sign NEGATIVE, bar -0.37 (B54 substitute)
+------------------------------------------------------------------------------------------------------------
+r_w +0.203 [-0.392,+0.456]   r_u -0.222 [-0.452,+0.010]
+G6/E4: r_w without top-5 -0.309, retention -1.52, ok False; r_u without top-5 -0.277
+lens passes: w False  u False
+VERDICT (primary): DISCARD
+
+------------------------------------------------------------------------------------------------------------
+PREDICTION (B56) — r_u(LG, D_sav) - r_u(LG, D_fam), 2021
+------------------------------------------------------------------------------------------------------------
+r_u sav -0.222  fam -0.099  difference -0.123 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+2021: n 52, Kish 5.83
+   r(LG, D_cap  ) n 52  w -0.605  u -0.487
+   r(LG, D_sav  ) n 52  w +0.203  u -0.222
+   r(LG, D_fam  ) n 52  w -0.619  u -0.099
+   r(LG, D_work ) n 47  w +0.473  u -0.141
+   D_bor    n 13 < 30, not printed
+   D_sell   n 10 < 30, not printed
+   partial r(LG, D_sav | D_cap)  w +0.503  u +0.146
+2024 [SEEN via U68 micro twin]: n 56, Kish 5.18
+   r(LG, D_cap  ) n 56  w -0.439  u -0.334
+   r(LG, D_sav  ) n 56  w -0.332  u -0.221
+   r(LG, D_fam  ) n 56  w +0.075  u +0.131
+   r(LG, D_work ) n 51  w -0.407  u -0.296
+   D_bor    n 11 < 30, not printed
+   D_sell   n 23 < 30, not printed
+   partial r(LG, D_sav | D_cap)  w -0.080  u -0.003
+
+both-wave set n 44:
+   2021: r(LG, D_sav) w +0.154  u -0.225
+   2024: r(LG, D_sav) w -0.299  u -0.161
+B50 adjacent-wave r (2021 -> 2024) on the 44: LG u +0.349  D_sav u +0.400  D_fam u +0.450
+B51: sub-100 2024 age_cat/education economies: in 2021 set 9 ['Albania', 'Bulgaria', 'Congo, Dem. Rep.', 'Kazakhstan', 'Moldova', 'North Macedonia', 'Russian Federation', 'Serbia', 'Ukraine']; in 2024 set 11
+   2021 primary without them (n 43): w +0.211  u -0.224
+   2024 calibration without them (n 45): u -0.348
+region-demeaned 2021 r_u -0.076
+B12 LOO r_u range [-0.282, -0.187]
+
+wrote e118_cells.csv

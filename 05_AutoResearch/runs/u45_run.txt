@@ -1,0 +1,125 @@
+==========================================================================================================
+U45 -- are the two arms of the `con1` FORK comparable populations?  (first B37 leg on a FORK)
+micro 2024, 144,090 respondents, 140 economies
+==========================================================================================================
+
+----------------------------------------------------------------------------------------------------------
+B30 clause 1 + addendum -- every column's OBSERVED value set, and the DERIVED affirmative
+----------------------------------------------------------------------------------------------------------
+   con1             values [np.int64(1), np.int64(2), np.int64(3), np.int64(4)] non-null 1.0000
+   account          values [np.int64(0), np.int64(1)]         non-null 1.0000
+   anydigpayment    values [np.float64(0.0), np.float64(1.0)] non-null 0.7145
+   saved            values [np.float64(0.0), np.float64(1.0)] non-null 0.7145
+   internet_use     values [np.int64(0), np.int64(1)]         non-null 1.0000
+   female           values [np.int64(1), np.int64(2)]         non-null 1.0000
+   educ             values [np.float64(1.0), np.float64(2.0), np.float64(3.0)] non-null 0.9959
+   inc_q            values [np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0)] non-null 0.9929
+
+   DERIVED recodings, each justified from the observed values (B30 addendum: the scheme
+   and the DIRECTION are two obligations):
+      con1 arms       : ARM A = {con1 == 1}; ARM B = {con1 non-null and != 1}.  Derived from
+                        U44's observed routing, not from a coding convention.
+      account / anydigpayment / saved / internet_use : `binary01`, affirmative = 1.
+      female          : coded 1/2 -- `binary12`, and the AFFIRMATIVE (woman) is 2, as U34
+                        and U36 derived.  A 0/1 assumption here would match nobody.
+      educ            : 1/2/3 ordinal; high education = 3.
+      inc_q           : 1..5 quintiles; rich-60 = {4, 5}.
+
+----------------------------------------------------------------------------------------------------------
+CLAIM A -- FRAME (B36: this bar's own frame).  M2 per arm; B32 addendum: EACH ARM gated,
+           never their union.  B30 clause 2: the drop reason is COMPUTED per arm.
+----------------------------------------------------------------------------------------------------------
+   economies fielding con1                          : 140
+   dropped, arm A < 100 only                          : 0
+   dropped, arm B < 100 only                          : 89
+   dropped, BOTH arms < 100                           : 0
+   QUALIFYING under the registered per-arm rule     : 51
+   respondents in the qualifying set                : 56,376  (arm A 45,707  arm B 10,669)
+   pooled weighted arm-B share of the qualifying set: 0.2193
+
+----------------------------------------------------------------------------------------------------------
+CLAIM A -- the pooled weighted ARM B minus ARM A gap on the seven registered characteristics
+           (B33: the aggregator is a POOLED WEIGHTED GAP; per-economy companions printed)
+           (B13 extension: the log-odds twin beside every pp gap)
+----------------------------------------------------------------------------------------------------------
+   characteristic    arm A pp  arm B pp    gap pp   logodds  econ  same-sign  |gap|>=5
+   account              64.19     28.50    -35.69   -1.5034    51     1.0000       YES
+   anydigpayment        55.23     18.02    -37.21   -1.7250    51     0.9804       YES
+   saved                55.41     30.17    -25.24   -1.0564    51     0.9804       YES
+   internet_use         64.37     15.35    -49.01   -2.2984    51     1.0000       YES
+   female               50.95     39.64    -11.32   -0.4587    51     0.7843       YES
+   educ_high             8.85      0.84     -8.01   -2.4399    51     0.9804       YES
+   inc_rich60           43.72     27.62    -16.09   -0.7106    50     1.0000       YES
+
+   B29 -- cells where the within-country same-sign share is NOT computable are named with
+          their qualifying-economy count:
+      none -- all 7 characteristics computable, 50-51 economies each
+
+   B33 -- the per-economy gap distribution behind every pooled figure:
+   characteristic        mean    median       min       max   share |gap|>=5pp
+   account             -32.38    -32.85    -56.70     -1.50                   
+   anydigpayment       -32.43    -33.34    -59.22      0.76                   
+   saved               -24.96    -24.38    -44.75      4.78                   
+   internet_use        -41.90    -40.74    -78.50     -7.48                   
+   female              -10.34     -8.25    -69.42      9.55                   
+   educ_high            -6.12     -4.54    -18.83      0.00                   
+   inc_rich60          -17.42    -18.03    -30.85     -5.32                   
+
+   B13 extension -- pp and log-odds twin AGREE IN SIGN on 7 of 7 characteristics. Where they disagree the pp version is the artifact.
+
+   BAR component 1: >= 3 characteristics at |gap| >= 5pp      7 of 7   PASS
+   BAR component 2: account / anydigpayment / internet_use all NEGATIVE  PASS  (signs account -35.69, anydigpayment -37.21, internet_use -49.01)
+   BAR component 3: each of those three at same-sign share >= 0.60  PASS  (account 1.0000, anydigpayment 0.9804, internet_use 1.0000)
+   -> CLAIM A PASS   [registered prediction PASS with the three digital gaps NEGATIVE -> HIT]
+   B22: Claim A is a WITHIN-POPULATION COMPOSITION statement -- who is in each arm. It is
+        not a cross-economy association and is not worded as one.
+
+----------------------------------------------------------------------------------------------------------
+CLAIM B -- FRAME (B36: a DIFFERENT frame from Claim A's, and the difference is necessary)
+----------------------------------------------------------------------------------------------------------
+   pan_dev group=='all' 2024 economies                : 77
+   intersected with economies fielding con1 in micro  : 77
+   Claim A's frame, for contrast (B36)                : 51 economies, per-arm respondent-gated
+   p_B on Claim B's frame: median 12.62pp  [1.66, 54.17]
+
+   B10 / B25 -- Kish effective n, this frame against the PARENT frame it was cut from:
+      PARENT pan_dev group=='all' 2024 : neff 7.17 on nominal n 76
+
+----------------------------------------------------------------------------------------------------------
+CLAIM B -- the ROUTING RATE p_B against three anchors (B38: at least two anchors)
+----------------------------------------------------------------------------------------------------------
+   anchor              n    neff       r_w       r_u            class  droptop5 r_w  E4 ret                  largest LOO
+   g20_any            76    7.17   -0.7473   -0.4794   counter-moving       -0.4810    0.64              China (+0.2208)
+   account_t_d        77    7.52   -0.2688   -0.5283       mixed-lens       -0.5910    2.20              India (-0.5398)
+   save_any_t_d       76    7.17   -0.6703   -0.0589       mixed-lens       -0.0620    0.09              China (+0.2984)
+
+   B6 -- 2000-draw country bootstrap on r_w(p_B, g20_any): point -0.7473  95% [-0.8734, -0.3418]  (2000 usable draws)
+        interval EXCLUDES zero
+        share of draws <= -0.30: 0.9860
+
+   BAR component 1: r_w <= -0.30 AND r_u <= -0.30 against g20_any   -0.7473 / -0.4794   PASS
+   BAR component 2: bootstrap excludes 0                        PASS
+   BAR component 3: G6 sign-stable on dropping the top 5        PASS
+   BAR component 4: E4 retention >= 0.50                        0.64  PASS
+   B12: largest single leave-one-out is China at +0.2208
+   -> CLAIM B PASS   [registered prediction PASS, sign NEGATIVE -> HIT; observed sign NEGATIVE]
+
+   B38 -- the class of p_B across the three anchors: g20_any counter-moving, account_t_d mixed-lens, save_any_t_d mixed-lens
+        classes are NOT shared across the three anchors -- ANCHOR-SPECIFIC, and worded as such
+   B22: Claim B is CROSS-ECONOMY VARIATION. It is not a within-country statement.
+
+==========================================================================================================
+VERDICT (registered rule: keep iff BOTH Claim A's bar and Claim B's bar clear)
+==========================================================================================================
+   CLAIM A (arms are not comparable; arm B the less-included tail)   PASS
+   CLAIM B (the routing rate is counter-moving with g20_any)         PASS
+   => KEEP
+
+   THE CONSEQUENCE, stated in the registration before any of this was visible:
+   if the routing rate is counter-moving with the anchor at magnitude, then ANY country
+   column whose affirmative answers can only come from arm B inherits a counter-moving
+   component FROM THE ROUTING ALONE, independent of what the question asks.  That is a
+   WORDING demotion owed against E78, never a status change (B26, declared in advance).
+   M1 all statistics weighted.  M2 100 respondents per arm per economy.  M3 not applicable
+   to Claim A (the arm masks are skip logic, not a published rate).
+   B14/B16/B20-path: not engaged -- single-wave micro, no delta, no wave path.

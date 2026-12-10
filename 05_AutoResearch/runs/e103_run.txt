@@ -1,0 +1,26 @@
+============================================================================================================
+E103 — is the 2024 within-country age gap in account ownership smaller where 65+ are a larger share of 25+?
+============================================================================================================
+B46 worked cell: 25-64 70%, 65+ 64%, p15-24 55%; S 10% -> G .620, S 25% -> G .577 (negative, ~.04 per 15 pts).
+pan_grp developing age_cat 2024 economies with both cells: 77
+B30 account [0, 1]
+B20: analysis set 77 economies; dropped 0 (no micro or no pop): ; dropped pop share 0.000
+
+Kish neff 7.52 of 77 (parent pan_dev 2024 7.52, B25)
+S (65+ share of 25+) median 11.8%  range 3.6-30.4%
+
+PRIMARY r_w(S,G) -0.455 [-0.687,-0.042]   r_u +0.053 [-0.274,+0.347]  n 77
+  G6: {'gate': 'G6_jackknife', 'ok': True, 'r_full': -0.455, 'r_droptop': -0.452, 'n': 77}; E4 retention >= 0.5: True
+  legs {'a r_w<=-.30': True, 'b r_u<=-.30': False, 'c CI(r_u) upper<0': False, 'd G6+E4': True}
+VERDICT: DISCARD
+
+PREDICTION mechanical channel small: weighted mean G_micro - G'_micro -0.0842 (unweighted -0.0644); Spearman 0.9718 -> HIT
+
+SECONDARIES (no bars)
+  SEC1 B50 adjacent-wave r of G (2021 vs 2024) on 77 of the set: r_u +0.648  r_w +0.682
+  SEC2 B51: 6 of 77 economies have a sub-100 2024 age_cat cell (Albania, Bulgaria, Georgia, North Macedonia, Serbia, Ukraine); without them r_w -0.490  r_u -0.157 (n 71)
+  SEC3 partial on logit headline account: r_u -0.001  r_w -0.530;  r_u(S,H) +0.337  r_u(H,G) +0.159
+  SEC4 mechanism leg: r_u(S, G_micro 25+) +0.053   r_u(S, G'_micro 25-64) +0.158
+  SEC5 micro vs country G: r_u +1.0000  max |diff| 0.0000
+  SEC6 B6 r_w interval above; Kish neff 7.52
+  SEC7 B12 LOO largest move of r_w +0.102 (India)

@@ -1,0 +1,221 @@
+======================================================================================================================
+U48x -- EXPLORATORY structural mapping pass on the UNTOUCHED micro columns (REPAIRED SCOPE)
+Structure only: NO correlation, NO class.  Earns nothing.
+======================================================================================================================
+
+----------------------------------------------------------------------------------------------------------------------
+CLAUSE 0 (THE REPAIR) -- the usage detector reads the ledger at git revision 94e541d,
+the last commit BEFORE this cycle's pre-registration.  coverage.py itself is UNMODIFIED.
+----------------------------------------------------------------------------------------------------------------------
+   ledger corpus at 94e541d: 1,816,777 characters (findings.tsv, RESEARCH_LOG.md, results_prediction.tsv)
+   ledger corpus at HEAD      : 1,836,114 characters (+19,337, this cycle's own pre-registration)
+   micro columns (excluding ids/weights)                    : 192
+   touched by the ledger at 94e541d                        : 158 (82.3%)
+   UNTOUCHED                                                : 34
+   touched at HEAD (the defect U47 hit)                     : 192 of 192
+
+   REGISTERED CROSS-CHECK against the 34 columns the B1 gate recorded:
+      in the gate list and not returned : 0  
+      returned and not in the gate list : 0  
+      -> MATCH -- the repair reproduces the gate exactly
+
+   module composition of the 34 (the arithmetic correction the registration declared):
+      fin        21
+      con        6
+      fin49      3
+      fin11      2
+      fin14      1
+      fin48      1
+   EXCLUDED with the reason declared at registration         : 10
+      con19, con22, con31c, con31d, con31f, con31g, fin48b, fin49b, fin49c, fin49e
+      (the `con` routing-fork and digital-risk families E82/U45/U46/E83 have just worked;
+       B3's breadth purpose is not served by re-entering them)
+   U48 SCOPE                                                : 24 columns
+      fin2, fin3, fin4, fin7, fin8, fin11_0, fin11_1, fin14c, fin15, fin16, fin18, fin19, fin20, fin21, fin23, fin26b, fin27, fin35, fin36, fin36a, fin40, fin41, fin41a, fin45
+
+----------------------------------------------------------------------------------------------------------------------
+B30 -- value set, detected scheme, affirmative code, denominator, asked share, M2 economies
+----------------------------------------------------------------------------------------------------------------------
+col          n_nonmiss n_econ M2 econ ask_med% distinct scheme         aff   aff%  twin  values
+fin2            144090    140     140    100.0        4 findex 1=yes 2=no   1   54.4    no  1, 2, 3, 4
+fin3             53308     98      95     45.7        4 findex 1=yes 2=no   1   66.0   yes  1, 2, 3, 4
+fin4             53308     98      95     45.7        4 findex 1=yes 2=no   1   63.3    no  1, 2, 3, 4
+fin7             10225     90      34      8.9        4 findex 1=yes 2=no   1   56.5   yes  1, 2, 3, 4
+fin8             53308     98      95     45.7        4 findex 1=yes 2=no   1   59.2   yes  1, 2, 3, 4
+fin11_0          22273     58      54     37.4        4 findex 1=yes 2=no   1    3.3   yes  1, 2, 3, 4
+fin11_1          22273     58      54     37.4        4 findex 1=yes 2=no   1   16.4   yes  1, 2, 3, 4
+fin14c           15100     36      35     35.5        4 findex 1=yes 2=no   1   31.2   yes  1, 2, 3, 4
+fin15            15100     36      35     35.5        4 findex 1=yes 2=no   1   18.9   yes  1, 2, 3, 4
+fin16            15100     36      35     35.5        4 findex 1=yes 2=no   1   14.3   yes  1, 2, 3, 4
+fin18            63399     98      98     64.2        4 findex 1=yes 2=no   1   21.1    no  1, 2, 3, 4
+fin19           102954     98      98    100.0        4 findex 1=yes 2=no   1   16.3   yes  1, 2, 3, 4
+fin20           102954     98      98    100.0        4 findex 1=yes 2=no   1    9.4   yes  1, 2, 3, 4
+fin21             9691     98      35      6.0        4 findex 1=yes 2=no   1   73.7   yes  1, 2, 3, 4
+fin23            56300     98      98     55.3        4 findex 1=yes 2=no   1    7.3    no  1, 2, 3, 4
+fin26b           67915     98      98     65.9        4 findex 1=yes 2=no   1   30.3   yes  1, 2, 3, 4
+fin27            20594     98      62     13.9        5 findex 1=yes 2=no   1   48.7    no  1, 2, 3, 4, 5
+fin35            18570     90      70     17.6        4 findex 1=yes 2=no   1   22.5   yes  1, 2, 3, 4
+fin36            18570     90      70     17.6        5 findex 1=yes 2=no   1   26.5    no  1, 2, 3, 4, 5
+fin36a              36      1       0      3.6        2 findex 1=yes 2=no   1   91.7   yes  1, 2
+fin40            11711     90      42      8.4        5 findex 1=yes 2=no   1   49.9    no  1, 2, 3, 4, 5
+fin41            11711     90      42      8.4        4 findex 1=yes 2=no   1   15.8   yes  1, 2, 3, 4
+fin41a             970      5       2      8.4        5 findex 1=yes 2=no   1   80.5    no  1, 2, 3, 4, 5
+fin45           102954     98      98    100.0        8 CONTINUOUS/MULTI   -      -    no  1, 2, 3, 4, 5, 6, 7, 8
+
+   'ask_med%' is the median over economies that field the column of the share of that economy's
+   respondents for whom it is non-missing -- the asked-set rate the B42 leg partials out.
+   'twin' = a country-file column of the SAME NAME exists (M3 is then available).
+   U48x ENDS HERE.  Nothing above is an outcome and no status rests on it.
+
+======================================================================================================================
+U48 -- REGISTERED four-way orientation screen, with a PROSPECTIVE B42 LEG
+pan_dev-free frame: the 2024 country file's group=='all' rows.  Anchors ['g20_any', 'account_t_d', 'save_any_t_d']
+(primary ['g20_any', 'account_t_d']; save_any_t_d reported under B38).
+OBJECT MEASURED (B22): CROSS-ECONOMY VARIATION.  Single wave, cross-sectional.
+======================================================================================================================
+
+----------------------------------------------------------------------------------------------------------------------
+FAMILY -- three eligibility clauses, drop reason COMPUTED per column (B30 clause 2)
+----------------------------------------------------------------------------------------------------------------------
+   economies carrying all three anchors and pop_adult in 2024 : 98
+   ELIGIBLE                                                   : 21 columns
+      fin2, fin3, fin4, fin7, fin8, fin11_0, fin11_1, fin14c, fin15, fin16, fin18, fin19, fin20, fin21, fin23, fin26b, fin27, fin35, fin36, fin40, fin41
+   DROPPED, with the reason computed                           : 3
+      fin36a       clause 2: 0 economies at n>=100 < 30
+      fin41a       clause 2: 2 economies at n>=100 < 30
+      fin45        clause 1: scheme CONTINUOUS/MULTI, 8 distinct values
+
+----------------------------------------------------------------------------------------------------------------------
+THE STATISTIC -- per-economy weighted share of the affirmative code over the column's OWN
+non-missing denominator (agenda item 9.1 / U26 precedent).  The {1,2}-only denominator is a
+declared COMPANION and decides nothing.  B34: the economy set is fixed per ITEM and held
+identical across all three anchors.
+----------------------------------------------------------------------------------------------------------------------
+   cells computed: 21 items x 3 anchors = 63
+
+item           n   neff   ask%  rate%     g20_any   cls  account_t_d   cls  save_any_t_   cls
+fin36         70   6.20   19.5   27.7   -0.507/-0.545 count  -0.524/-0.633 count  -0.426/-0.255 mixed
+fin23         98   8.01   57.2    6.3   -0.471/-0.140 mixed  -0.235/-0.255 indep  -0.292/+0.319 mixed
+fin40         42   3.77   17.6   55.8   -0.253/-0.614 mixed  -0.835/-0.625 mixed  -0.037/-0.445 mixed
+fin35         70   6.20   19.5   22.9   -0.210/-0.225 indep  -0.366/-0.347 count  +0.396/+0.410 align
+fin41         42   3.77   17.6   12.3   +0.074/-0.234 indep  -0.375/-0.351 count  +0.528/+0.311 align
+fin18         98   8.01   65.3   20.9   +0.203/+0.145 indep  -0.174/+0.054 indep  +0.556/+0.532 align
+fin14c        35  11.03   41.9   29.1   +0.296/-0.096 indep  +0.120/-0.161 indep  +0.413/+0.035 mixed
+fin11_0       54   6.01   43.1    2.1   +0.436/+0.436 align  +0.041/+0.327 mixed  +0.165/+0.090 indep
+fin7          34   3.83   12.5   55.1   +0.511/+0.369 align  +0.355/+0.359 align  +0.495/+0.524 align
+fin4          95   7.89   42.7   61.6   +0.523/+0.329 align  +0.351/+0.312 align  +0.239/-0.234 indep
+fin11_1       54   6.01   43.1   17.6   +0.563/+0.421 align  +0.324/+0.500 align  +0.211/+0.225 indep
+fin16         35  11.03   41.9   15.8   +0.631/+0.645 align  +0.442/+0.523 align  +0.394/+0.481 align
+fin21         35   3.42   12.9   74.7   +0.636/+0.076 mixed  +0.071/+0.071 indep  +0.674/-0.080 mixed
+fin8          95   7.89   42.7   54.4   +0.665/+0.249 mixed  +0.306/+0.236 mixed  +0.804/+0.397 mixed
+fin15         35  11.03   41.9   23.0   +0.730/+0.537 align  +0.567/+0.399 align  +0.762/+0.598 align
+fin3          95   7.89   42.7   63.7   +0.772/+0.662 align  +0.221/+0.552 mixed  +0.747/+0.234 mixed
+fin27         62   5.24   19.1   38.3   +0.772/+0.481 align  +0.420/+0.501 align  +0.503/+0.042 mixed
+fin26b        98   8.01   62.5   22.8   +0.796/+0.435 align  +0.444/+0.441 align  +0.731/+0.054 mixed
+fin19         98   8.01  100.0   11.2   +0.806/+0.572 mixed  +0.521/+0.599 align  +0.763/+0.175 mixed
+fin20         98   8.01  100.0    5.8   +0.807/+0.416 mixed  +0.417/+0.257 mixed  +0.781/+0.445 align
+fin2          98   8.01  100.0   31.5   +0.882/+0.683 mixed  +0.698/+0.765 align  +0.638/+0.031 mixed
+
+----------------------------------------------------------------------------------------------------------------------
+SECONDARY 1 (no bar) -- the four-way class distribution per anchor, and ANCHOR-SPECIFIC classes
+----------------------------------------------------------------------------------------------------------------------
+   g20_any         aligned 9  counter-moving 1  independent 4  mixed-lens 7
+   account_t_d     aligned 9  counter-moving 3  independent 4  mixed-lens 5
+   save_any_t_d    aligned 7  independent 3  mixed-lens 11
+
+   B38: a class held against only ONE anchor is ANCHOR-SPECIFIC and earns no keep.
+      fin2         g20_any:mixed-lens | account_t_d:aligned | save_any_t_d:mixed-lens   ANCHOR-SPECIFIC
+      fin3         g20_any:aligned | account_t_d:mixed-lens | save_any_t_d:mixed-lens   ANCHOR-SPECIFIC
+      fin4         g20_any:aligned | account_t_d:aligned | save_any_t_d:independent   ANCHOR-SPECIFIC
+      fin11_0      g20_any:aligned | account_t_d:mixed-lens | save_any_t_d:independent   ANCHOR-SPECIFIC
+      fin11_1      g20_any:aligned | account_t_d:aligned | save_any_t_d:independent   ANCHOR-SPECIFIC
+      fin14c       g20_any:independent | account_t_d:independent | save_any_t_d:mixed-lens   ANCHOR-SPECIFIC
+      fin18        g20_any:independent | account_t_d:independent | save_any_t_d:aligned   ANCHOR-SPECIFIC
+      fin19        g20_any:mixed-lens | account_t_d:aligned | save_any_t_d:mixed-lens   ANCHOR-SPECIFIC
+      fin20        g20_any:mixed-lens | account_t_d:mixed-lens | save_any_t_d:aligned   ANCHOR-SPECIFIC
+      fin21        g20_any:mixed-lens | account_t_d:independent | save_any_t_d:mixed-lens   ANCHOR-SPECIFIC
+      fin23        g20_any:mixed-lens | account_t_d:independent | save_any_t_d:mixed-lens   ANCHOR-SPECIFIC
+      fin26b       g20_any:aligned | account_t_d:aligned | save_any_t_d:mixed-lens   ANCHOR-SPECIFIC
+      fin27        g20_any:aligned | account_t_d:aligned | save_any_t_d:mixed-lens   ANCHOR-SPECIFIC
+      fin35        g20_any:independent | account_t_d:counter-moving | save_any_t_d:aligned   ANCHOR-SPECIFIC
+      fin36        g20_any:counter-moving | account_t_d:counter-moving | save_any_t_d:mixed-lens   ANCHOR-SPECIFIC
+      fin41        g20_any:independent | account_t_d:counter-moving | save_any_t_d:aligned   ANCHOR-SPECIFIC
+   items whose class is SHARED across all three anchors: 5 of 21
+
+----------------------------------------------------------------------------------------------------------------------
+SECONDARY 3 (no bar) -- B41's TWO MANDATORY COMPANIONS on the cross-anchor agreement rate
+----------------------------------------------------------------------------------------------------------------------
+   agree_anchor over all 63 item x anchor-pair triples : 28 = 0.4444
+   B41 (i)  of those agreements, BOTH cells `mixed-lens` : 12 of 28 = 0.4286   (0.1905 of all triples)
+   B41 (ii) agree_anchor with `mixed-lens` cells EXCLUDED: 16 of 29 = 0.5517
+   `mixed-lens` is an ABSORBING class: two cells that both fail lens agreement count as
+   agreeing though they share nothing but instability.
+
+======================================================================================================================
+REGISTERED PRIMARY -- KEEP requires ALL FIVE legs on the SAME item.  SIGN REGISTERED NEGATIVE.
+======================================================================================================================
+   LEG 1  counter-moving on BOTH lenses against BOTH primary anchors (B23 depth 21 items tested): 1
+      fin36
+
+----------------------------------------------------------------------------------------------------------------------
+LEGS 2, 3, 5 (G6/E4/B12 · economy bootstrap · the prospective B42 partial)
+----------------------------------------------------------------------------------------------------------------------
+
+   --- fin36 (n=70, neff=6.20)
+      g20_any         r_w -0.5074 r_u -0.5449  LEG2 droptop5 -0.6846 (E4 retention 1.35) -> PASS
+                      B12 largest LOO India -0.0377
+                      LEG3 bootstrap [-0.6794, -0.3722] p_boot 0.0000 -> PASS
+                      LEG5 (B42) asked-set partial -0.1417 / -0.1346 [r(item,ask) -0.536, r(anchor,ask) +0.818] -> FAIL
+                      companion, {1,2}-only denominator: -0.5066 / -0.5356 (counter-moving)
+      account_t_d     r_w -0.5237 r_u -0.6333  LEG2 droptop5 -0.7495 (E4 retention 1.43) -> PASS
+                      B12 largest LOO Nigeria -0.0734
+                      LEG3 bootstrap [-0.7572, -0.2907] p_boot 0.0020 -> PASS
+                      LEG5 (B42) asked-set partial -0.4350 / -0.3134 [r(item,ask) -0.536, r(anchor,ask) +0.330] -> PASS
+                      companion, {1,2}-only denominator: -0.5416 / -0.6288 (counter-moving)
+
+----------------------------------------------------------------------------------------------------------------------
+LEG 4 -- BENJAMINI-HOCHBERG at q = 0.10 over the screen's OWN family, declared in advance
+----------------------------------------------------------------------------------------------------------------------
+   family size (item x primary anchor): 42 cells; BH rejects 20 at q=0.10
+   (500-draw economy bootstraps for the family-wide p; the primary's own cells use 2,000)
+      fin2         g20_any         r_w +0.8819  p 0.0020  REJECTED
+      fin27        g20_any         r_w +0.7723  p 0.0020  REJECTED
+      fin20        g20_any         r_w +0.8074  p 0.0020  REJECTED
+      fin19        g20_any         r_w +0.8056  p 0.0020  REJECTED
+      fin16        g20_any         r_w +0.6314  p 0.0020  REJECTED
+      fin11_0      g20_any         r_w +0.4359  p 0.0020  REJECTED
+      fin36        g20_any         r_w -0.5074  p 0.0020  REJECTED
+      fin26b       g20_any         r_w +0.7962  p 0.0020  REJECTED
+      fin2         account_t_d     r_w +0.6978  p 0.0020  REJECTED
+      fin3         g20_any         r_w +0.7720  p 0.0020  REJECTED
+      fin40        account_t_d     r_w -0.8347  p 0.0020  REJECTED
+      fin36        account_t_d     r_w -0.5237  p 0.0040  REJECTED
+
+----------------------------------------------------------------------------------------------------------------------
+SECONDARY 2 (no bar) -- M3 where a country-file column of the SAME NAME exists (tol 1.0pp)
+----------------------------------------------------------------------------------------------------------------------
+   fin3         max |dev| 62.4892pp over 98 economies -> FAIL
+   fin7         max |dev| 83.5394pp over 90 economies -> FAIL
+   fin8         max |dev| 60.7974pp over 90 economies -> FAIL
+   fin11_0      max |dev| 28.1920pp over 57 economies -> FAIL
+   fin11_1      max |dev| 44.1116pp over 57 economies -> FAIL
+   fin14c       max |dev| 39.9498pp over 36 economies -> FAIL
+   fin15        max |dev| 35.3676pp over 36 economies -> FAIL
+   fin16        max |dev| 43.6796pp over 36 economies -> FAIL
+   fin19        max |dev| 0.0000pp over 98 economies -> PASS
+   fin20        max |dev| 0.0000pp over 98 economies -> PASS
+   fin21        max |dev| 99.8465pp over 98 economies -> FAIL
+   fin26b       max |dev| 33.0751pp over 98 economies -> FAIL
+   fin35        max |dev| 52.0074pp over 90 economies -> FAIL
+   fin41        max |dev| 71.3921pp over 90 economies -> FAIL
+
+======================================================================================================================
+VERDICT (rule fixed at registration)
+======================================================================================================================
+   fin36        LEG1 PASS · LEG2 PASS · LEG3 PASS · LEG4 PASS · LEG5 FAIL  ->  fails
+
+   -> DISCARD as registered.
+   Descriptive cross-economy variation statement on the 2024 wave only (B22); no trend
+   language, nothing causal, no within-country position claim.
+
+Committed artifacts: u48x_structure.csv, u48_cells.csv, u48_bh.csv

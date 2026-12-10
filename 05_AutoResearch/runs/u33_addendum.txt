@@ -1,0 +1,28 @@
+========================================================================================================
+(A) U33x addendum — M3 on the POPULATION denominator for the conditional columns (U25x's fix)
+========================================================================================================
+col                   denominator  econ  median|dev|   max|dev|
+fin17b                  own block    77       27.298     59.375
+fin17b   population (module base)    77        0.000      0.000
+fin17e                  own block    98       19.812     61.177
+fin17e   population (module base)    98        0.000      0.000
+fin17f                  own block    98       18.208     44.770
+fin17f   population (module base)    98        0.000      0.000
+
+========================================================================================================
+(B) UNREGISTERED, POST-HOC — the pooled/within sign reversal, on both denominators
+========================================================================================================
+  education gap, ALL adults          economies  89 (M2 drops  9)  negative  20 =  22.5%  median  +3.45pp  mean  +3.57pp
+  education gap, SAVERS only         economies  45 (M2 drops 53)  negative  35 =  77.8%  median  -7.49pp  mean  -7.03pp
+  access gap, ALL adults             economies  89 (M2 drops  9)  negative   4 =   4.5%  median  +7.00pp  mean  +8.59pp
+  access gap, SAVERS only            economies  47 (M2 drops 51)  negative  23 =  48.9%  median  +0.19pp  mean  -2.43pp
+
+========================================================================================================
+(C) UNREGISTERED, POST-HOC — the composition term (B22: this one IS cross-economy)
+========================================================================================================
+  across the 98 module economies: r(fin17c rate, educ2plus) = -0.473 weighted / -0.481 unweighted
+  across the 98 module economies: r(fin17c rate, account  ) = -0.064 weighted / -0.095 unweighted
+  across the 98 module economies: r(fin17c rate, saved    ) = +0.630 weighted / +0.625 unweighted
+
+  Read strictly as a cross-economy statement (B22): economies differing in this way,
+  not adults. It is offered only to name the composition term behind the pooled/within split.

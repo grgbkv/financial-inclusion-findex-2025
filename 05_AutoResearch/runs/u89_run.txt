@@ -1,0 +1,53 @@
+============================================================================================================
+U89 — the young's (15-24) ANY-DIGITAL-PAYMENT (anydigpayment) gap vs adults 25+ within developing economies, young reweighted to 25+ sex/education (DFL)
+============================================================================================================
+B46 worked cell (made-up): 25+ 60, young 50, young at 25+ sex/educ mix 48 -> D +10, A -2, R +12 (share 1.2) -> 'the young pay digitally less often, and none of it lines up with sex/education; KEEP if CIs hold'.
+B30 anydigpayment value set [0.0, 1.0]  null 41136
+B30 account value set [0, 1]  null 0
+B30 educ value set [1.0, 2.0, 3.0]  null 588
+B30 female value set [1, 2]  null 0
+B30 inc_q value set [1.0, 2.0, 3.0, 4.0, 5.0]  null 1020
+B30 emp_in value set [1.0, 2.0]  null 4020
+B30 internet_use value set [0, 1]  null 0
+twin candidate g20_any: C1 age cells median |dev| 0.000pp (196 cells)
+COUNTRY TWIN chosen: g20_any (median |dev| 0.000pp) -> IDENTIFIED
+M3 coding y_c1: 196 cells, median |dev| 0.000pp
+M3 coding y_c2: 196 cells, median |dev| 0.000pp
+PRIMARY coding chosen on M3 only: y_c1
+income-group map missing for economies: []
+coding check: account rate among anydigpayment == 1 = 0.9968 (digital payment implies an account)
+M3 (B62) age cells vs country age_cat-frame g20_any 2024: 196 cells / 98 economies; median |dev| 0.000pp, p90 0.000, max 0.000 -> OK
+   HI: median |dev| 0.000pp (n 98)
+   LO: median |dev| 0.000pp (n 98)
+all with anydigpayment/age/wgt 102,954; complete case on PRE+DOWN 97,517 (5.28% dropped)
+economies entering (both cells >= 30): 96 of 96
+M3 headline: {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 96}
+developing economies 90 (high-income 6); M2 82 of 90; below M2: ['Albania', 'Belize', 'Bulgaria', 'Georgia', 'Montenegro', 'North Macedonia', 'Serbia', 'Ukraine']
+Kish neff (B6): economy-cluster 86.1 of 90; respondent-level 60,184 of 91,525
+
+raw D +8.64pp (unweighted-econ mean +8.39); log-odds D +0.421; 25+ / young pooled rate 52.3 / 43.6%
+PRIMARY  R_pre +10.27pp [+8.25,+12.31]   A_pre -1.63pp [-2.72,-0.47]   residual share R/D 1.189
+  (c) log-odds residual +0.496 [+0.392,+0.593] (of log-odds D +0.421)
+  (d) B28 breadth R_pre,e > 0: 70 of 82 = 0.854
+  (e) unweighted R_pre +9.26pp
+  B61 per-economy medians: D +6.88  A_pre -1.76  R_pre +9.72 (economies with D >= 3pp: 61 of 90)
+  legs {'a D>=3 & R/D>=.60': True, 'b R CI lower>0': np.True_, 'c logit residual CI lower>0': np.True_, 'd breadth>=.60': True, 'e unweighted R>0': True}
+VERDICT (primary): KEEP
+P1 D +8.64pp vs +3pp (registered: adults 25+ ahead by >= 3pp) -> HIT
+P2 emp_in alone +3.32pp vs inc_q alone +0.21pp (min separation 0.5pp) -> HIT
+
+SECONDARIES (no bars)
+  SEC1 FULL A +0.71pp -> residual +7.94pp (share absorbed 0.082)
+  SEC2 alone: female -0.15  educ -1.60  inc_q +0.21  emp_in +3.32  internet_use -3.39
+  SEC3 M2 economies with D < 0 (young ahead): 19 of 82
+  SEC4 high-income n 6: D +9.11  A_pre +5.64  A_full +7.60
+  SEC8 access-absorption (not pre-determined): PRE + account A +8.62pp -> residual +0.02pp (share absorbed 0.998)
+  SEC5 share of LO weight at cap 0.0036; uncapped A_pre -1.59
+  SEC6 LOO largest move of A_pre +0.25pp (India); without top-5 (India, Indonesia, Brazil, Pakistan, Nigeria): D +9.04 A_pre -1.25 share -0.138
+       pop_adult-weighted: D +4.43  A_pre -4.76  R_pre +9.19
+  SEC7 B53 split-half D: r +0.652, Spearman-Brown +0.789 (n 82)
+  SEC7 B53 split-half A_pre: r +0.505, Spearman-Brown +0.671 (n 82)
+  SEC7 B53 split-half R_pre: r +0.523, Spearman-Brown +0.686
+  SEC9 mirror not engaged (D +8.64 > -3pp)
+
+wrote u89_economies.csv

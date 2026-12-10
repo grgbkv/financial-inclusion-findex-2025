@@ -1,0 +1,211 @@
+/Users/georgybkv/Desktop/FindexAnalysis-autoresearch/05_AutoResearch/harness.py:101: RuntimeWarning: invalid value encountered in scalar divide
+  return float(cov / (sx * sy)), int(len(x))
+/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+======================================================================================================================
+E61x — EXPLORATORY mapping pass: the thin `fin32` wage-payments module (developing panel)
+======================================================================================================================
+column                           2011          2014          2017          2021          2024
+fin32                          --/  0      28.4/ 77      28.2/ 77      31.0/ 77      33.0/ 71
+fin32_33                       --/  0       4.9/ 77       4.3/ 77       3.3/ 77       4.3/ 71
+fin32_33_34a                   --/  0       2.2/ 77       3.1/ 77       2.5/ 77       3.2/ 71
+fin32_33_34a_s                 --/  0      86.9/  1      86.6/  4      86.2/  7      83.1/  9
+fin32_33_34b                   --/  0       0.1/ 77       0.6/ 77       0.7/ 77       1.4/ 71
+fin32_33_34b_s                 --/  0        --/  0        --/  0        --/  0      72.1/  1
+fin32_33_34c                   --/  0       1.4/ 77       0.8/ 77       0.5/ 77       0.7/ 71
+fin32_33_34c_s                 --/  0      73.3/  2        --/  0        --/  0        --/  0
+fin32_33_34d                   --/  0       1.7/ 77       0.2/ 77       0.1/ 77       0.0/ 71
+fin32_33_34d_s                 --/  0      77.1/  3        --/  0        --/  0        --/  0
+fin32_33_acc                   --/  0       3.4/ 77       3.4/ 77       2.7/ 77       3.4/ 71
+fin32_33_acc_s                 --/  0      85.1/  8      91.7/  7      89.4/  7      91.3/ 10
+fin32_acc                      --/  0      12.0/ 77      14.4/ 77      19.6/ 77      16.4/ 71
+fin32_acc_s                    --/  0      53.4/ 37      60.9/ 47      74.2/ 45      53.3/ 52
+fin32_n33                      --/  0      23.5/ 77      23.9/ 77      16.0/ 77      28.8/ 71
+fin32_n33_34a                  --/  0       6.1/ 77      10.0/ 77       6.5/ 77      10.8/ 71
+fin32_n33_34a_s                --/  0      59.0/ 11      58.0/ 20      61.9/ 29      68.6/ 28
+fin32_n33_34b                  --/  0       0.3/ 77       3.3/ 77       2.4/ 77       6.8/ 71
+fin32_n33_34b_s                --/  0        --/  0      36.9/  2      40.2/  5      48.2/ 13
+fin32_n33_34c                  --/  0      14.5/ 77      11.0/ 77       7.1/ 77      14.5/ 71
+fin32_n33_34c_s                --/  0      66.7/ 36      60.3/ 34      63.8/ 30      62.2/ 23
+fin32_n33_34d                  --/  0       4.3/ 77       0.8/ 77       0.2/ 77       0.1/ 71
+fin32_n33_34d_s                --/  0      54.2/  7        --/  0        --/  0        --/  0
+fin32_n33_acc                  --/  0       8.7/ 77      11.6/ 77       7.5/ 77      13.0/ 71
+fin32_n33_acc_s                --/  0      48.9/ 23      64.6/ 26      65.9/ 33      53.5/ 37
+
+(cell = weighted developing-panel level pp / number of economies reporting)
+
+ELIGIBLE (>=3 waves at >=70 economies): 14 columns
+   fin32, fin32_33, fin32_33_34a, fin32_33_34b, fin32_33_34c, fin32_33_34d, fin32_33_acc, fin32_acc, fin32_n33, fin32_n33_34a, fin32_n33_34b, fin32_n33_34c, fin32_n33_34d, fin32_n33_acc
+
+SCREEN FAMILY (base `fin32` excluded, carried as the BASE FACTOR): 13 items
+   fin32_33, fin32_33_34a, fin32_33_34b, fin32_33_34c, fin32_33_34d, fin32_33_acc, fin32_acc, fin32_n33, fin32_n33_34a, fin32_n33_34b, fin32_n33_34c, fin32_n33_34d, fin32_n33_acc
+   prior-mention positive control in the family: fin32_acc (E10/E24 rail)
+   structure: the SAME five modes on two DISJOINT wage-receiver subpopulations,
+   `fin32_33_*` and `fin32_n33_*`, whose levels sum to the `fin32` base.
+
+======================================================================================================================
+SECONDARY 4 (no bar) — four-wave weighted path of every screened column
+======================================================================================================================
+  fin32_33               2014:  4.85  2017:  4.26  2021:  3.27  2024:  4.28
+  fin32_33_34a           2014:  2.24  2017:  3.09  2021:  2.49  2024:  3.25
+  fin32_33_34b           2014:  0.13  2017:  0.61  2021:  0.65  2024:  1.36
+  fin32_33_34c           2014:  1.44  2017:  0.79  2021:  0.50  2024:  0.75
+  fin32_33_34d           2014:  1.67  2017:  0.19  2021:  0.05  2024:  0.03
+  fin32_33_acc           2014:  3.35  2017:  3.37  2021:  2.65  2024:  3.45
+  fin32_acc              2014: 12.04  2017: 14.36  2021: 19.64  2024: 16.43
+  fin32_n33              2014: 23.51  2017: 23.92  2021: 15.97  2024: 28.76
+  fin32_n33_34a          2014:  6.07  2017: 10.01  2021:  6.52  2024: 10.81
+  fin32_n33_34b          2014:  0.26  2017:  3.27  2021:  2.35  2024:  6.76
+  fin32_n33_34c          2014: 14.45  2017: 10.98  2021:  7.10  2024: 14.48
+  fin32_n33_34d          2014:  4.30  2017:  0.76  2021:  0.18  2024:  0.10
+  fin32_n33_acc          2014:  8.73  2017: 11.62  2021:  7.47  2024: 12.98
+
+======================================================================================================================
+B20 DENOMINATOR — fixed common set
+======================================================================================================================
+  fixed common set: 71 economies (all 13 screened items + both anchors + nested bases)
+  anchor-only set : 76 economies; 5 drop
+  dropped economies (28.8% of 2024 developing-panel adult population): China (25.9%), Iran, Islamic Rep. (1.5%), Ukraine (0.7%), Algeria (0.7%), Mauritius (0.0%)
+  Kish neff of the fixed set = 7.2 against nominal n = 71 (B10: no significance language attaches to the nominal n)
+
+======================================================================================================================
+E61 — four-way orientation screen, 2024 developing-panel cross-section (PRIMARY vs g20_any)
+======================================================================================================================
+item                    r_w      r_u  class (all-adult denom)        G6 droptop  boot [2.5,97.5]      p_boot
+fin32_33             +0.340   +0.421  aligned                          +0.197  [+0.082,+0.587]   0.0080
+                       largest LOO (B12): Brazil -0.082                       nested denom /fin32_33: +nan/+nan -> na
+fin32_33_34a         +0.528   +0.524  aligned                          +0.446  [+0.298,+0.720]   0.0000
+                       largest LOO (B12): Brazil -0.094                       nested denom /fin32_33: +0.591/+0.510 -> aligned
+fin32_33_34b         +0.616   +0.524  aligned                          +0.509  [+0.352,+0.781]   0.0000
+                       largest LOO (B12): Brazil -0.114                       nested denom /fin32_33: +0.602/+0.376 -> aligned
+fin32_33_34c         -0.372   -0.291  mixed-lens(counter-moving/independent)   -0.459  [-0.590,-0.199]   0.0000
+                       largest LOO (B12): Pakistan -0.064                     nested denom /fin32_33: -0.615/-0.563 -> counter-moving
+fin32_33_34d         -0.014   +0.094  independent                      -0.012  [-0.158,+0.124]   0.8790
+                       largest LOO (B12): Brazil +0.042                       nested denom /fin32_33: -0.097/+0.070 -> independent
+fin32_33_acc         +0.504   +0.512  aligned                          +0.419  [+0.279,+0.697]   0.0000
+                       largest LOO (B12): Brazil -0.088                       nested denom /fin32_33: +0.620/+0.583 -> aligned
+fin32_acc            +0.830   +0.769  mixed-lens(restatement/aligned)   +0.799  [+0.735,+0.901]   0.0000
+                       largest LOO (B12): Brazil -0.038                       nested denom /fin32: +0.802/+0.781 -> mixed-lens(restatement/aligned)
+fin32_n33            +0.258   +0.523  mixed-lens(independent/aligned)   +0.501  [+0.026,+0.544]   0.0330
+                       largest LOO (B12): India +0.100                        nested denom /fin32_n33: +nan/+nan -> na
+fin32_n33_34a        +0.702   +0.632  aligned                          +0.632  [+0.529,+0.833]   0.0000
+                       largest LOO (B12): Brazil -0.062                       nested denom /fin32_n33: +0.705/+0.578 -> aligned
+fin32_n33_34b        +0.791   +0.721  aligned                          +0.810  [+0.626,+0.921]   0.0000
+                       largest LOO (B12): Pakistan +0.056                     nested denom /fin32_n33: +0.772/+0.617 -> aligned
+fin32_n33_34c        -0.518   -0.463  counter-moving                   -0.511  [-0.723,-0.285]   0.0000
+                       largest LOO (B12): Brazil +0.100                       nested denom /fin32_n33: -0.776/-0.735 -> counter-moving
+fin32_n33_34d        +0.177   +0.232  independent                      +0.259  [-0.080,+0.436]   0.1860
+                       largest LOO (B12): Kazakhstan -0.074                   nested denom /fin32_n33: +0.093/+0.120 -> independent
+fin32_n33_acc        +0.789   +0.754  aligned                          +0.758  [+0.681,+0.888]   0.0000
+                       largest LOO (B12): Viet Nam +0.048                     nested denom /fin32_n33: +0.813/+0.786 -> mixed-lens(restatement/aligned)
+
+BH at q=0.10 over this module's own 13-test family: rejects 11 of 13 -> fin32_33, fin32_33_34a, fin32_33_34b, fin32_33_34c, fin32_33_acc, fin32_acc, fin32_n33, fin32_n33_34a, fin32_n33_34b, fin32_n33_34c, fin32_n33_acc
+   fin32_33_34a       p_boot 0.0000  vs critical 0.0077  REJECT
+   fin32_33_34b       p_boot 0.0000  vs critical 0.0154  REJECT
+   fin32_33_34c       p_boot 0.0000  vs critical 0.0231  REJECT
+   fin32_33_acc       p_boot 0.0000  vs critical 0.0308  REJECT
+   fin32_acc          p_boot 0.0000  vs critical 0.0385  REJECT
+   fin32_n33_34a      p_boot 0.0000  vs critical 0.0462  REJECT
+   fin32_n33_34b      p_boot 0.0000  vs critical 0.0538  REJECT
+   fin32_n33_34c      p_boot 0.0000  vs critical 0.0615  REJECT
+   fin32_n33_acc      p_boot 0.0000  vs critical 0.0692  REJECT
+   fin32_33           p_boot 0.0080  vs critical 0.0769  REJECT
+   fin32_n33          p_boot 0.0330  vs critical 0.0846  REJECT
+   fin32_n33_34d      p_boot 0.1860  vs critical 0.0923  -
+   fin32_33_34d       p_boot 0.8790  vs critical 0.1000  -
+
+BASE FACTOR r(fin32, g20_any): weighted +0.411 / unweighted +0.599
+  sub-base r(fin32_33, g20_any): weighted +0.340 / unweighted +0.421
+  sub-base r(fin32_n33, g20_any): weighted +0.258 / unweighted +0.523
+
+B21 — ascent depth (fewest greedy removals lifting |r_u| over 0.30), lens-split items:
+   fin32_33_34c       ascent depth 1  West Bank and Gaza | G6 fragility view: droptop5 -0.459 (India, Indonesia, ...)
+   fin32_acc          ascent depth 0  - | G6 fragility view: droptop5 +0.799 (India, Indonesia, ...)
+   fin32_n33          ascent depth 0  - | G6 fragility view: droptop5 +0.501 (India, Indonesia, ...)
+
+======================================================================================================================
+E61 — four-way orientation screen, 2024 developing-panel cross-section (SECONDARY 2 vs account_t_d)
+======================================================================================================================
+item                    r_w      r_u  class (all-adult denom)        G6 droptop  boot [2.5,97.5]      p_boot
+fin32_33             -0.141   +0.380  mixed-lens(independent/aligned)   +0.184  [-0.469,+0.571]   0.8140
+                       largest LOO (B12): India +0.514                        nested denom /fin32_33: +nan/+nan -> na
+fin32_33_34a         +0.026   +0.506  mixed-lens(independent/aligned)   +0.454  [-0.338,+0.740]   0.8660
+                       largest LOO (B12): India +0.571                        nested denom /fin32_33: +0.291/+0.592 -> mixed-lens(independent/aligned)
+fin32_33_34b         +0.150   +0.428  mixed-lens(independent/aligned)   +0.444  [-0.220,+0.740]   0.4670
+                       largest LOO (B12): India +0.457                        nested denom /fin32_33: +0.493/+0.245 -> mixed-lens(aligned/independent)
+fin32_33_34c         -0.427   -0.330  counter-moving                   -0.473  [-0.663,-0.210]   0.0000
+                       largest LOO (B12): Pakistan -0.096                     nested denom /fin32_33: -0.355/-0.595 -> counter-moving
+fin32_33_34d         +0.093   +0.085  independent                      -0.021  [-0.096,+0.310]   0.4800
+                       largest LOO (B12): India -0.104                        nested denom /fin32_33: +0.531/+0.098 -> mixed-lens(aligned/independent)
+fin32_33_acc         +0.007   +0.480  mixed-lens(independent/aligned)   +0.411  [-0.342,+0.693]   0.9150
+                       largest LOO (B12): India +0.549                        nested denom /fin32_33: +0.337/+0.607 -> aligned
+fin32_acc            +0.442   +0.757  aligned                          +0.810  [+0.172,+0.887]   0.0030
+                       largest LOO (B12): India +0.390                        nested denom /fin32: +0.296/+0.760 -> mixed-lens(independent/aligned)
+fin32_n33            +0.601   +0.572  aligned                          +0.522  [+0.204,+0.782]   0.0000
+                       largest LOO (B12): India -0.217                        nested denom /fin32_n33: +nan/+nan -> na
+fin32_n33_34a        +0.477   +0.674  aligned                          +0.686  [+0.280,+0.822]   0.0000
+                       largest LOO (B12): India +0.249                        nested denom /fin32_n33: +0.373/+0.657 -> aligned
+fin32_n33_34b        +0.484   +0.626  aligned                          +0.748  [+0.283,+0.853]   0.0000
+                       largest LOO (B12): India +0.226                        nested denom /fin32_n33: +0.304/+0.472 -> aligned
+fin32_n33_34c        +0.083   -0.383  mixed-lens(independent/counter-moving)   -0.504  [-0.720,+0.467]   0.8650
+                       largest LOO (B12): India -0.631                        nested denom /fin32_n33: -0.346/-0.716 -> counter-moving
+fin32_n33_34d        +0.017   +0.227  independent                      +0.270  [-0.185,+0.332]   0.6770
+                       largest LOO (B12): India +0.140                        nested denom /fin32_n33: -0.062/+0.125 -> independent
+fin32_n33_acc        +0.514   +0.752  aligned                          +0.772  [+0.300,+0.869]   0.0000
+                       largest LOO (B12): India +0.263                        nested denom /fin32_n33: +0.362/+0.773 -> aligned
+
+BH at q=0.10 over this module's own 13-test family: rejects 6 of 13 -> fin32_33_34c, fin32_acc, fin32_n33, fin32_n33_34a, fin32_n33_34b, fin32_n33_acc
+   fin32_33_34c       p_boot 0.0000  vs critical 0.0077  REJECT
+   fin32_n33          p_boot 0.0000  vs critical 0.0154  REJECT
+   fin32_n33_34a      p_boot 0.0000  vs critical 0.0231  REJECT
+   fin32_n33_34b      p_boot 0.0000  vs critical 0.0308  REJECT
+   fin32_n33_acc      p_boot 0.0000  vs critical 0.0385  REJECT
+   fin32_acc          p_boot 0.0030  vs critical 0.0462  REJECT
+   fin32_33_34b       p_boot 0.4670  vs critical 0.0538  -
+   fin32_33_34d       p_boot 0.4800  vs critical 0.0615  -
+   fin32_n33_34d      p_boot 0.6770  vs critical 0.0692  -
+   fin32_33           p_boot 0.8140  vs critical 0.0769  -
+   fin32_n33_34c      p_boot 0.8650  vs critical 0.0846  -
+   fin32_33_34a       p_boot 0.8660  vs critical 0.0923  -
+   fin32_33_acc       p_boot 0.9150  vs critical 0.1000  -
+
+BASE FACTOR r(fin32, account_t_d): weighted +0.578 / unweighted +0.625
+  sub-base r(fin32_33, account_t_d): weighted -0.141 / unweighted +0.380
+  sub-base r(fin32_n33, account_t_d): weighted +0.601 / unweighted +0.572
+
+B21 — ascent depth (fewest greedy removals lifting |r_u| over 0.30), lens-split items:
+   fin32_33           ascent depth 0  - | G6 fragility view: droptop5 +0.184 (India, Indonesia, ...)
+   fin32_33_34a       ascent depth 0  - | G6 fragility view: droptop5 +0.454 (India, Indonesia, ...)
+   fin32_33_34b       ascent depth 0  - | G6 fragility view: droptop5 +0.444 (India, Indonesia, ...)
+   fin32_33_acc       ascent depth 0  - | G6 fragility view: droptop5 +0.411 (India, Indonesia, ...)
+   fin32_n33_34c      ascent depth 0  - | G6 fragility view: droptop5 -0.504 (India, Indonesia, ...)
+
+======================================================================================================================
+REGISTERED PRIMARY VERDICT
+======================================================================================================================
+  counter-moving on BOTH lenses           : ['fin32_n33_34c']
+  ... also passing G6 sign + E4 retention + interval excluding zero: ['fin32_n33_34c']
+  ... also surviving BH at q=0.10          : ['fin32_n33_34c']
+  REGISTERED SIGN was NEGATIVE, predicted on fin32_33_34c and fin32_n33_34c:
+     fin32_33_34c       r_w -0.372  r_u -0.291  -> mixed-lens(counter-moving/independent)
+     fin32_n33_34c      r_w -0.518  r_u -0.463  -> counter-moving
+
+  ==> KEEP
+
+======================================================================================================================
+SECONDARY 1 (registered bar >=4 of 5) — SUBPOPULATION INVARIANCE of the orientation class
+======================================================================================================================
+  mode 34a   fin32_33: +0.528/+0.524 aligned                      | fin32_n33: +0.702/+0.632 aligned                       MATCH
+            cross-subpopulation r(fin32_33_34a, fin32_n33_34a): weighted +0.386 / unweighted +0.551
+  mode 34b   fin32_33: +0.616/+0.524 aligned                      | fin32_n33: +0.791/+0.721 aligned                       MATCH
+            cross-subpopulation r(fin32_33_34b, fin32_n33_34b): weighted +0.473 / unweighted +0.634
+  mode 34c   fin32_33: -0.372/-0.291 mixed-lens(counter-moving/independent) | fin32_n33: -0.518/-0.463 counter-moving                DIFFER
+            cross-subpopulation r(fin32_33_34c, fin32_n33_34c): weighted +0.148 / unweighted +0.256
+  mode 34d   fin32_33: -0.014/+0.094 independent                  | fin32_n33: +0.177/+0.232 independent                   MATCH
+            cross-subpopulation r(fin32_33_34d, fin32_n33_34d): weighted +0.296 / unweighted +0.478
+  mode acc   fin32_33: +0.504/+0.512 aligned                      | fin32_n33: +0.789/+0.754 aligned                       MATCH
+            cross-subpopulation r(fin32_33_acc, fin32_n33_acc): weighted +0.330 / unweighted +0.491
+
+  modes matching class: 4 of 5  -> INVARIANT as registered (bar: >=4 of 5)

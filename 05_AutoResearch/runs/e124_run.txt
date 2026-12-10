@@ -1,0 +1,51 @@
+============================================================================================================
+E124 — labour-force gap in digital payments (g20_any), level persistence 2014 -> 2024, developing panel
+============================================================================================================
+B46 worked cell: A G14 +0.9 / G24 +0.8; B +0.2 / +0.3; C +0.5 / +0.6 -> r POSITIVE -> 'economies where workers out-paid non-workers digitally most in 2014 are broadly the same ones in 2024'.
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'digital_payment', 'role': 'headline'}
+G4 g20_any 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 g20_any 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 g20_any 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 g20_any 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 76, 'pop_share': 0.974}
+
+B20 balanced set (both cells 2014/2017/2021/2024, pop): n 60 (developing panel 77)
+  dropped 17, 39.5% of dev pop; largest ['China', 'Pakistan', 'Bangladesh']
+B51: sub-100 2024 laborforce economies in the set: 0 []
+
+B16 / 74.2 — HEADLINE level path first (group all, same set, %):
+  median 2014 29.4 2017 39.1 2021 48.4 2024 53.5 | share up 2017->2021 85%; up 2014->2017 83%; up 2021->2024 63%
+gap path (log-odds median / pop-weighted mean; pp median; share in-LF ahead):
+  2014: +1.130 / +0.923   pp +21.79   ahead 100%
+  2017: +0.904 / +0.753   pp +18.81   ahead 98%
+  2021: +0.959 / +0.792   pp +19.91   ahead 98%
+  2024: +1.074 / +0.857   pp +22.26   ahead 100%
+PRIMARY set n 60; B25 Kish neff 5.80 of 60; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: India, Indonesia, Brazil, Nigeria, Mexico
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(G2014, G2024)
+------------------------------------------------------------------------------------------------------------
+r_w +0.231 [-0.062,+0.478]   r_u +0.223 [+0.009,+0.431]
+G6/E4: r_w without top-5 +0.140, retention 0.61, ok True; r_u without top-5 +0.198
+lens passes: w False  u False
+VERDICT (primary): DISCARD
+PREDICTION (decay, min separation 0.05): adjacent r_u +0.548, +0.562, +0.503 mean +0.538 vs 10-year +0.223 -> diff +0.315 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 cross-wave matrix (upper w / lower u):
+  2014:    .    +0.565  +0.490  +0.231 
+  2017: +0.548     .    +0.638  +0.641 
+  2021: +0.323  +0.562     .    +0.493 
+  2024: +0.223  +0.685  +0.503     .   
+SEC2 B13 pp twin r(P14, P24): w +0.263  u +0.241
+SEC3 step check (log-odds gap medians of moves): 14->17 -0.151, 17->21 +0.017, 21->24 +0.072; step +0.056
+SEC4 B12 largest LOO: w -0.101 (Indonesia); u -0.039 (North Macedonia); LOO u range [+0.184, +0.250]
+SEC5 region-demeaned r_u +0.024
+SEC6 B51 with the 0 sub-100 economies (n 60): w +0.231  u +0.223
+SEC8 item 79.1 comparison: E123 education r(G14,G24) on its own set: u +0.159  w +0.425
+SEC7 Kish neff 5.80 of 60
+
+wrote e124_cells.csv

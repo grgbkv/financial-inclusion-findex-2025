@@ -1,0 +1,19 @@
+============================================================================================================
+E113 — 2014 education fund gap (fin24aP) vs 2024 education formal-saving gap (fin17a_17a1_d) | 2014 saving gap
+============================================================================================================
+B46 worked cell: A GF 1.2, GS14 0.8 -> GS24 1.4; B 0.3, 0.8 -> 0.6; C 0.7, 0.5 -> 0.6 -> partial POSITIVE -> 'lagged most on funds in 2014, fell further behind on formal saving by 2024'.
+
+G3: {'gate': 'G3_variant', 'ok': False, 'concept': 'resilience', 'role': 'UNREGISTERED'} (declared reading: 'possible to come up with emergency funds')
+G3: {'gate': 'G3_variant', 'ok': False, 'concept': 'saving', 'role': 'UNREGISTERED'} (2014 = saved at a financial institution; mobile arm later; disclosed)
+G4 fin24aP 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin17a_17a1_d 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin17a_17a1_d 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin17a_17a1_d 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin17a_17a1_d 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 76, 'pop_share': 0.974}
+
+B20 balanced set (fund 2014, saving 2014/2024 both cells, pop): n 37 (developing panel 77)
+  dropped 40, 21.7% of dev pop; largest ['Pakistan', 'Bangladesh', 'Russian Federation']
+ABORT: set < 40

@@ -1,0 +1,135 @@
+================================================================================================
+E75 -- the containment / base-inheritance mechanism on the CONTINUOUS statistic (B31)
+agenda item 26.1 / PAPER_DRAFT_v9.md s14 item 1. Subject parent E72, position 3 of 3 (CAPS).
+================================================================================================
+
+FAMILY (B32, E72x's own): 147 `_s` columns having a same-named level twin.
+Implied base per economy = level / share (E70x/E72x arithmetic). Under item 29.4 this is a
+DENOMINATOR claim; nothing here asserts who was asked.
+
+G3 -- anchors declared:
+  g20_any          {'gate': 'G3_variant', 'ok': True, 'concept': 'digital_payment', 'role': 'headline'}
+  account_t_d      {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+  save_any_t_d     {'gate': 'G3_variant', 'concept': 'saving (any)', 'role': 'headline-by-convention, no INDICATORS entry'}
+
+================================================================================================
+PER-CELL TABLE. `PEEKED` = E72's own cell, excluded from the primary by construction.
+`below floor` = fewer than 10 eligible pairs; NAMED, not silently passed (B29).
+================================================================================================
+
+anchor         wave  pairs rho_mech_w rho_mech_u dr_mean_w dr_med_w dr_min_w dr_max_w pass_w dr_mean_u n_al  status
+g20_any        2014      5     +0.926     +0.538    -0.436   -0.231   -1.152   +0.074   0.67    -0.080    3  below floor -- NOT TESTABLE (5 pairs)
+account_t_d    2014      5     +0.979     +0.648    -1.015   -1.015   -1.015   -1.015   1.00    -0.026    1  below floor -- NOT TESTABLE (5 pairs)
+save_any_t_d   2014      5     +0.405     +0.969    -0.741   -0.844   -1.028   -0.248   1.00    -0.671    4  below floor -- NOT TESTABLE (5 pairs)
+g20_any        2017     10     +0.720     +0.467    +0.048   +0.091   -0.276   +0.224   0.17    -0.112    6  FRESH -- enters the primary
+account_t_d    2017     10     +0.454     +0.461    +0.044   +0.100   -0.301   +0.276   0.25    -0.078    4  FRESH -- enters the primary
+save_any_t_d   2017     10     +0.904     +0.972    -0.403   -0.425   -0.470   -0.313   1.00      +nan    3  FRESH -- enters the primary
+g20_any        2021     15     +0.513     +0.293    +0.117   +0.065   -0.258   +0.509   0.17    -0.080   12  FRESH -- enters the primary
+account_t_d    2021     15     +0.498     +0.350    -0.000   +0.014   -0.292   +0.158   0.22    -0.070    9  FRESH -- enters the primary
+save_any_t_d   2021     15     +0.762     +0.934    -0.128   -0.174   -0.273   +0.024   0.60    -0.329    5  FRESH -- enters the primary
+g20_any        2024     51     +0.729     +0.770    -0.199   -0.187   -0.925   +0.412   0.69    -0.142   39  PEEKED (reproduction check only)
+account_t_d    2024     51     +0.748     +0.824    -0.237   -0.132   -0.888   +0.223   0.67    -0.216   15  FRESH -- enters the primary
+save_any_t_d   2024     51     +0.707     +0.829    -0.170   +0.004   -1.107   +0.200   0.35    -0.275   23  FRESH -- enters the primary
+
+FRESH CELLS ENTERING THE PRIMARY: 8 -- g20_any@2017, account_t_d@2017, save_any_t_d@2017, g20_any@2021, account_t_d@2021, save_any_t_d@2021, account_t_d@2024, save_any_t_d@2024
+
+================================================================================================
+PRIMARY (continuous, B31): rho_mech = corr over pairs of r(base,anchor) with
+  [ r(level,anchor) - r(share,anchor) ].  REGISTERED SIGN POSITIVE. Bar +0.30, BOTH lenses,
+  in EVERY fresh cell (all-cells rule, not a majority).
+================================================================================================
+
+cell                     rho_w   rho_u             boot_w 95%  p_boot_w   neff  G6 rho_w  verdict
+g20_any@2017            +0.720  +0.467 [  +0.320,  +0.966]    0.0220    7.2    +0.455  PASS both
+account_t_d@2017        +0.454  +0.461 [  -0.504,  +0.863]    0.1750    7.2    +0.458  PASS both
+save_any_t_d@2017       +0.904  +0.972 [  +0.730,  +0.979]    0.0000    7.2    +0.527  PASS both
+g20_any@2021            +0.513  +0.293 [  +0.196,  +0.796]    0.0020    7.4    +0.293  weighted only
+account_t_d@2021        +0.498  +0.350 [  +0.051,  +0.800]    0.0260    7.4    +0.250  PASS both
+save_any_t_d@2021       +0.762  +0.934 [  +0.572,  +0.897]    0.0000    7.4    +0.913  PASS both
+account_t_d@2024        +0.748  +0.824 [  +0.591,  +0.852]    0.0000    7.5    +0.797  PASS both
+save_any_t_d@2024       +0.707  +0.829 [  +0.590,  +0.803]    0.0000    7.5    +0.799  PASS both
+
+B23 tested-cell depth: 8 fresh cells tested of 12 in the grid; 3 below the pair floor and NAMED, 1 PEEKED.
+DERIVED SUMMARY (declared LOSSY, B31): primary passes 7 of 8 fresh cells on both lenses; bootstrap excludes zero in 7 of 8.
+
+B7 -- Benjamini-Hochberg at q=0.10 over the 12-cell family: rejects 9 of 12 testable, critical p 0.0750.
+     g20_any@2014  account_t_d@2014*  save_any_t_d@2014  g20_any@2017*  account_t_d@2017  save_any_t_d@2017*  g20_any@2021*  account_t_d@2021*  save_any_t_d@2021*  g20_any@2024*  account_t_d@2024*  save_any_t_d@2024*
+
+================================================================================================
+SECONDARY 1 (continuous): mean d_r over pairs whose LEVEL is aligned/restatement
+  (r_level >= +0.30). REGISTERED SIGN NEGATIVE, bar <= -0.10, both lenses, every fresh cell.
+B33 COMPANIONS (candidate rule 29.7, adopted voluntarily): mean / median / min / max / share.
+================================================================================================
+
+cell                   n_al  mean_w   med_w   min_w   max_w pass_w  mean_u   med_u   min_u   max_u pass_u  verdict
+g20_any@2017              6  +0.048  +0.091  -0.276  +0.224   0.17  -0.112  -0.122  -0.228  +0.017   0.50  unweighted only
+account_t_d@2017          4  +0.044  +0.100  -0.301  +0.276   0.25  -0.078  -0.097  -0.198  +0.059   0.50  FAIL both
+save_any_t_d@2017         3  -0.403  -0.425  -0.470  -0.313   1.00    +nan    +nan    +nan    +nan    nan  weighted only
+g20_any@2021             12  +0.117  +0.065  -0.258  +0.509   0.17  -0.080  -0.075  -0.400  +0.143   0.33  FAIL both
+account_t_d@2021          9  -0.000  +0.014  -0.292  +0.158   0.22  -0.070  -0.052  -0.460  +0.176   0.33  FAIL both
+save_any_t_d@2021         5  -0.128  -0.174  -0.273  +0.024   0.60  -0.329  -0.275  -0.477  -0.234   1.00  PASS both
+account_t_d@2024         15  -0.237  -0.132  -0.888  +0.223   0.67  -0.216  -0.178  -0.821  +0.050   0.71  PASS both
+save_any_t_d@2024        23  -0.170  +0.004  -1.107  +0.200   0.35  -0.275  -0.239  -1.044  +0.239   0.60  PASS both
+
+DERIVED SUMMARY (LOSSY): SECONDARY 1 passes 3 of 8 fresh cells on both lenses.
+
+================================================================================================
+SECONDARY 2 (anchor invariance): max-minus-min rho_mech across the three anchors, per wave.
+  Registered bar: spread <= 0.35 in each wave holding >= 10 pairs.
+================================================================================================
+
+wave   pairs        g20_any    account_t_d   save_any_t_d  spread_w  spread_u  verdict
+2014       5             --             --             --        --        --  below floor -- NOT TESTABLE
+2017      10         +0.720         +0.454         +0.904     0.450     0.511  FAIL
+2021      15         +0.513         +0.498         +0.762     0.264     0.640  FAIL
+2024      51         +0.729         +0.748         +0.707     0.041     0.059  PASS
+
+================================================================================================
+E72's OWN (superseded) CLASS-CROSSING STATISTIC, recomputed on each cell for comparability.
+Reported under B31 as the declared LOSSY summary of the continuous primary; earns nothing.
+================================================================================================
+
+cell                   eligible  moved DOWN   share   (E72 read 35.9% at g20_any@2024)
+g20_any@2017                  6           2   0.333
+account_t_d@2017              4           0   0.000
+save_any_t_d@2017             3           3   1.000
+g20_any@2021                 12           1   0.083
+account_t_d@2021              9           1   0.111
+save_any_t_d@2021             5           1   0.200
+g20_any@2024                 39          15   0.385  <- PEEKED
+account_t_d@2024             15           5   0.333
+save_any_t_d@2024            23           5   0.217
+
+================================================================================================
+B6 / B10 / B12 -- the single largest-|d_r| pair in the largest fresh cell, on ECONOMIES.
+================================================================================================
+
+Cell account_t_d@2024; headline pair `fin6m` (largest |d_r_w| = -0.888).
+  r_level_w +0.569 -> r_share_w -0.319; base~anchor r_w +0.926
+  economies n = 48, Kish neff = 4.7 (pan_dev parent frame neff in 2024 = 7.5) -- B25
+  2,000-draw ECONOMY bootstrap on r(share, anchor): [-0.691, +0.394]
+  B12 largest single leave-one-out: Egypt, Arab Rep. +0.229
+  B10: no significance language attaches to the nominal economy count anywhere in this file.
+
+================================================================================================
+B16 -- the WAVE PATH of each cell statistic (no long difference is claimed; printed anyway)
+================================================================================================
+  g20_any          rho_mech_w  2014/2017/2021/2024 =   --   +0.720 +0.513 +0.729
+                   mean d_r_w  2014/2017/2021/2024 =   --   +0.048 +0.117 -0.199
+  account_t_d      rho_mech_w  2014/2017/2021/2024 =   --   +0.454 +0.498 +0.748
+                   mean d_r_w  2014/2017/2021/2024 =   --   +0.044 -0.000 -0.237
+  save_any_t_d     rho_mech_w  2014/2017/2021/2024 =   --   +0.904 +0.762 +0.707
+                   mean d_r_w  2014/2017/2021/2024 =   --   -0.403 -0.128 -0.170
+
+================================================================================================
+REGISTERED KEEP CONDITIONS
+================================================================================================
+  1. rho_mech >= +0.30 on BOTH lenses in EVERY fresh cell ......... FAIL  (7/8)
+  2. SECONDARY 1 mean d_r <= -0.10 both lenses, every fresh cell .. FAIL  (3/8)
+  3. pair bootstrap excludes zero in every fresh cell ............. FAIL  (7/8)
+  4. SECONDARY 2 anchor spread <= 0.35 in every testable wave ..... FAIL  (1/3)
+
+  VERDICT: DISCARD as registered.
+
+  B22: every number above measures CROSS-ECONOMY variation within a single year.
+  No within-country or temporal reading is admissible.

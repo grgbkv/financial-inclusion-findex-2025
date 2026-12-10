@@ -1,0 +1,10 @@
+========================================================================================================
+U30 — B6 ADDENDUM (post-verdict, disclosed): economy-cluster bootstrap on the ABSORPTION ratio
+========================================================================================================
+  saved, EDUCATION (point 29.6%)     absorption point / boot 95% [9.8%, 53.1%]  share of draws below the 30% bar: 49.6%
+  saved, INCOME (point 8.5%)         absorption point / boot 95% [0.5%, 17.2%]  share of draws below the 30% bar: 100.0%
+  anydigpayment, EDUCATION (point 56.9%) absorption point / boot 95% [37.9%, 72.3%]  share of draws below the 30% bar: 0.3%
+  anydigpayment, INCOME (point 60.0%) absorption point / boot 95% [47.9%, 70.4%]  share of draws below the 30% bar: 0.0%
+
+The registered verdict was evaluated on the point estimates and is unchanged. This interval
+qualifies the EDUCATION leg, which cleared its <30% bar by 0.4pp.

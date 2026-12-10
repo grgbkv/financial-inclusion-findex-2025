@@ -1,0 +1,146 @@
+====================================================================================================
+U41 -- the fin48/fin49 digital-risk battery: representativeness (CLAIM A) and content (CLAIM B)
+2024 single-wave cross-section. Micro gates M1/M2/M3, per-arm gating under item 28.4 / B32.
+====================================================================================================
+
+----------------------------------------------------------------------------------------------------
+B30 CLAUSE 1 -- observed value set of every one of the twelve columns, and the AFFIRMATIVE code
+COMPUTED rather than assumed (clause: getting the scheme and the DIRECTION right are two
+obligations, and the file's majority scheme will not warn you about the second).
+----------------------------------------------------------------------------------------------------
+column      non-null observed value set                 scheme      affirm=1 share
+fin48a          8037 {1, 2, 3, 4}                       1234                34.17%
+fin48b          8037 {1, 2, 3, 4}                       1234                22.74%
+fin48c          8037 {1, 2, 3, 4}                       1234                34.22%
+fin48d          8037 {1, 2, 3, 4}                       1234                36.00%
+fin48e          8037 {1, 2, 3, 4}                       1234                35.45%
+fin48f          8037 {1, 2, 3, 4}                       1234                18.18%
+fin49a          8037 {1, 2, 3, 4}                       1234                27.32%
+fin49b          8037 {1, 2, 3, 4}                       1234                32.10%
+fin49c          8037 {1, 2, 3, 4}                       1234                41.23%
+fin49d          8036 {1, 2, 3, 4}                       1234                34.92%
+fin49e          8037 {1, 2, 3, 4}                       1234                31.91%
+fin49f          8037 {1, 2, 3, 4}                       1234                22.04%
+
+AFFIRMATIVE MAPPING ADOPTED, stated as a rule: code 1 is affirmative, codes 2/3/4 are not.
+This is the code that is affirmative under BOTH of the file's schemes (B30, adopted from item 28.5).
+
+ASKED SET: 8037 respondents of 144090 (5.58%), in 82 economies of 140.
+
+----------------------------------------------------------------------------------------------------
+PER-ARM GATE (item 28.4, folded into B32): |asked| >= 30 AND |not asked| >= 30.
+A union gate cannot tell 'fielded and the arms differ' from 'never fielded'.
+----------------------------------------------------------------------------------------------------
+   economies in the file                      : 140
+   economies that NEVER fielded the block     : 58
+   economies failing the ASKED arm (<30)      : 87
+   economies failing the NOT-ASKED arm (<30)  : 0
+   QUALIFYING under both arms                 : 53
+   asked-arm n among qualifiers: min 33 median 91 max 538
+
+----------------------------------------------------------------------------------------------------
+CLAIM A (PRIMARY) -- within-economy difference asked minus not-asked, in pp.
+REGISTERED SIGN NEGATIVE. Bar: mean d_e <= -5.0pp on BOTH lenses, AND the within term >= 50% of
+the pooled asked-vs-file difference. Falsification leg: female / age / urbanicity / inc_q.
+----------------------------------------------------------------------------------------------------
+
+PRIMARY (account)
+   qualifying economies 53   Kish neff 3.94
+   within-economy d_e : mean_w -26.77pp   mean_u -23.32pp   median -22.05   min -57.85   max +8.78
+   B33 companions     : share of economies with d_e < 0 = 96.2% (51 of 53)
+   bootstrap (2000)   : weighted [-31.14, -17.14]  p_w 0.0000
+   pooled asked-vs-file -35.87pp = BETWEEN -18.34pp + WITHIN -17.53pp   -> within share 48.9%
+   B28/B29 reach      : both arms >= M2 (100) in 23 of 53 economies (43.4%)
+
+FALSIFICATION LEG -- four rule-chosen columns the battery has no reason to select on.
+(value sets: female [np.int64(1), np.int64(2)], urbanicity [np.float64(1.0), np.float64(2.0)], inc_q [np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0)])
+
+FALSIF female (_female)
+   qualifying economies 53   Kish neff 3.94
+   within-economy d_e : mean_w +11.77pp   mean_u -0.45pp   median -1.34   min -29.30   max +29.91
+   B33 companions     : share of economies with d_e < 0 = 54.7% (29 of 53)
+   bootstrap (2000)   : weighted [-10.49, +22.64]  p_w 0.6770
+   pooled asked-vs-file -1.87pp = BETWEEN -0.40pp + WITHIN -1.48pp   -> within share 78.8%
+   B28/B29 reach      : both arms >= M2 (100) in 23 of 53 economies (43.4%)
+
+FALSIF rural (_rural)
+   qualifying economies 53   Kish neff 3.94
+   within-economy d_e : mean_w -6.38pp   mean_u +0.46pp   median +1.86   min -32.96   max +21.37
+   B33 companions     : share of economies with d_e < 0 = 45.3% (24 of 53)
+   bootstrap (2000)   : weighted [-11.28, +4.71]  p_w 0.4580
+   pooled asked-vs-file +13.60pp = BETWEEN +12.22pp + WITHIN +1.38pp   -> within share 10.1%
+   B28/B29 reach      : both arms >= M2 (100) in 23 of 53 economies (43.4%)
+
+FALSIF poorest-40 (_poorest40)
+   qualifying economies 53   Kish neff 3.94
+   within-economy d_e : mean_w -7.21pp   mean_u +7.42pp   median +7.41   min -21.24   max +29.68
+   B33 companions     : share of economies with d_e < 0 = 28.3% (15 of 53)
+   bootstrap (2000)   : weighted [-15.72, +10.30]  p_w 0.7100
+   pooled asked-vs-file +6.10pp = BETWEEN -0.31pp + WITHIN +6.41pp   -> within share 105.0%
+   B28/B29 reach      : both arms >= M2 (100) in 23 of 53 economies (43.4%)
+
+FALSIF age (years, not pp) (_age)
+   qualifying economies 53   Kish neff 3.94
+   within-economy d_e : mean_w +186.28pp   mean_u -948.25pp   median -948.76   min -2792.15   max +1418.65
+   B33 companions     : share of economies with d_e < 0 = 92.5% (49 of 53)
+   bootstrap (2000)   : weighted [-1229.93, +899.34]  p_w 0.7430
+   pooled asked-vs-file -1267.29pp = BETWEEN -574.60pp + WITHIN -692.69pp   -> within share 54.7%
+   B28/B29 reach      : both arms >= M2 (100) in 23 of 53 economies (43.4%)
+
+CONTEXT (not a registered leg): the same statistic on internet_use and anydigpayment.
+
+CONTEXT internet_use (_inet)
+   qualifying economies 53   Kish neff 3.94
+   within-economy d_e : mean_w -12.94pp   mean_u -4.97pp   median -4.77   min -35.73   max +24.81
+   B33 companions     : share of economies with d_e < 0 = 62.3% (33 of 53)
+   bootstrap (2000)   : weighted [-19.06, +2.60]  p_w 0.1440
+   pooled asked-vs-file -30.07pp = BETWEEN -24.95pp + WITHIN -5.12pp   -> within share 17.0%
+   B28/B29 reach      : both arms >= M2 (100) in 23 of 53 economies (43.4%)
+
+CONTEXT anydigpayment (anydigpayment)
+   qualifying economies 53   Kish neff 3.94
+   within-economy d_e : mean_w -24.74pp   mean_u -21.39pp   median -21.12   min -51.52   max +4.17
+   B33 companions     : share of economies with d_e < 0 = 92.5% (49 of 53)
+   bootstrap (2000)   : weighted [-29.16, -14.69]  p_w 0.0000
+   pooled asked-vs-file -22.13pp = BETWEEN -6.26pp + WITHIN -15.87pp   -> within share 71.7%
+   B28/B29 reach      : both arms >= M2 (100) in 23 of 53 economies (43.4%)
+
+----------------------------------------------------------------------------------------------------
+CLAIM B (SECONDARY) -- affirmative count over the twelve items (0-12), split by internet_use,
+within the asked sample. REGISTERED SIGN POSITIVE. Bar: gap >= 1.0 item.
+----------------------------------------------------------------------------------------------------
+   asked sample 8037;  internet_use==1 3682;  internet_use==0 4355;  internet_use missing 0
+   M2 (unweighted cell floor 100): online arm PASS, offline arm PASS
+   weighted mean affirmative count: online 3.672   offline 3.736   GAP -0.064 items
+   Kish neff: online 2387.1 of 3682; offline 2809.4 of 4355
+   bootstrap (2000, respondent) [-0.201, +0.084]
+
+   B33 magnitude companions -- the per-item pp gaps behind the count:
+   item        online %  offline %    gap pp    n_on   n_off
+   fin48a         36.88      30.66     +6.21    3682    4355
+   fin48b         25.70      22.95     +2.74    3682    4355
+   fin48c         25.98      41.70    -15.72    3682    4355
+   fin48d         31.96      41.25     -9.29    3682    4355
+   fin48e         29.35      42.51    -13.17    3682    4355
+   fin48f         18.43      17.87     +0.56    3682    4355
+   fin49a         27.21      26.40     +0.81    3682    4355
+   fin49b         34.51      28.34     +6.16    3682    4355
+   fin49c         42.77      38.81     +3.96    3682    4355
+   fin49d         36.96      32.97     +3.99    3681    4355
+   fin49e         34.65      28.60     +6.06    3682    4355
+   fin49f         22.83      21.54     +1.29    3682    4355
+   item gaps: mean -0.53pp  median +2.02  min -15.72  max +6.21  positive 9 of 12
+
+   B28/B29 WITHIN-COUNTRY SAME-SIGN SHARE: computable in 6 of 82 economies fielding the block (both arms >= M2 = 100).
+   same-sign share 50.0% of 6; median +0.126 items
+
+====================================================================================================
+VERDICT ARITHMETIC
+====================================================================================================
+  CLAIM A bar (<= -5.0pp both lenses)      : PASS (mean_w -26.77, mean_u -23.32)
+  CLAIM A within-share (>= 50%)            : FAIL (48.9%)
+  CLAIM A bootstrap excludes zero          : PASS
+  CLAIM A falsification leg                : PASS (largest of female/poorest-40 |mean_w| = 11.77pp against account's 26.77pp)
+  CLAIM B bar (>= 1.0 items, sign POSITIVE): FAIL (-0.064)
+
+  => CLAIM A DISCARD ; CLAIM B DISCARD

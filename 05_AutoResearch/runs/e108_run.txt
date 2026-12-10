@@ -1,0 +1,54 @@
+============================================================================================================
+E108 — 2011 -> 2024 persistence of the gender log-odds gap in account ownership, developing panel
+============================================================================================================
+B46 worked cell: A 0.9/0.8, B 0.1/0.2, C 0.5/0.4 -> ranking kept -> r POSITIVE -> 'wider in 2011, wider in 2024'.
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+G4 2011: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+
+balanced gender set n 66 (E107 printed 66)
+B51: sub-100 2024 gender economies in the set: 0 []
+PRIMARY set n 66; B25 Kish neff 6.80 of 66; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: China, India, Indonesia, Brazil, Pakistan
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(G2011, G2024)
+------------------------------------------------------------------------------------------------------------
+r_w +0.627 [+0.098,+0.908]   r_u +0.696 [+0.498,+0.815]
+G6/E4: r_w without top-5 +0.778, retention 1.24, ok True; r_u without top-5 +0.675
+lens passes: w True  u True
+VERDICT (primary): KEEP
+PREDICTION: r_u +0.696 > +0.304 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 5x5 cross-wave matrix (upper w, lower u):
+             2011     2014     2017     2021     2024
+    2011      ---   +0.866   +0.765   +0.333   +0.627
+    2014   +0.755      ---   +0.767   +0.323   +0.531
+    2017   +0.767   +0.813      ---   +0.617   +0.772
+    2021   +0.551   +0.597   +0.659      ---   +0.679
+    2024   +0.696   +0.704   +0.743   +0.523      ---
+     lag-1 mean r_w +0.732  r_u +0.688  (4 pairs)
+     lag-2 mean r_w +0.620  r_u +0.703  (3 pairs)
+     lag-3 mean r_w +0.432  r_u +0.628  (2 pairs)
+     lag-4 mean r_w +0.627  r_u +0.696  (1 pairs)
+     decay lag-1 minus lag-4 (w) +0.105 [-0.192,+0.562] -> consistent with a stable trait plus wave noise
+     decay lag-1 minus lag-4 (u) -0.008 [-0.148,+0.155] -> consistent with a stable trait plus wave noise
+SEC2 B16 path: median G +0.322 / +0.330 / +0.379 / +0.461 / +0.338; pop-weighted mean G +0.517 / +0.466 / +0.462 / +0.309 / +0.251
+     median pp gap +5.91 / +6.41 / +7.89 / +8.65 / +6.55
+SEC3 B13 pp twin r(Gpp2011, Gpp2024): w +0.320  u +0.486
+SEC4 B12 largest LOO: w +0.193 (India)  u -0.042 (Pakistan)
+SEC5 Kish neff 6.80 (above)
+SEC6 region-demeaned r_u(G2011, G2024) +0.591; regions {'Sub-Saharan Africa (excluding high income)': 19, 'Europe & Central Asia (excluding high income)': 15, 'Latin America & Caribbean (excluding high income)': 14, 'East Asia & Pacific (excluding high income)': 7, 'Middle East & North Africa (excluding high income)': 6, 'South Asia (excluding high income)': 5}
+     within Europe & Central Asia (excluding high in n 15  r_u +0.611
+     within Latin America & Caribbean (excluding hig n 14  r_u +0.451
+     within Sub-Saharan Africa (excluding high incom n 19  r_u +0.232
+SEC7 partial r_u(G2011, G2024 | logit headline 2011, 2024) +0.653
+
+wrote e108_cells.csv

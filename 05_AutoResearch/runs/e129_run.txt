@@ -1,0 +1,51 @@
+============================================================================================================
+E129 — education gap (sec+ vs prim-) in fin22b borrowing, level persistence 2014 -> 2024, developing panel
+============================================================================================================
+B46 worked cell: A G14 +1.2 / G24 +1.0; B +0.3 / +0.4; C +0.7 / +0.8 -> r POSITIVE -> 'economies where the more-educated led the less-educated most on fin22b borrowing in 2014 are broadly the same ones in 2024'.
+
+G3: DECLARED outside the registry (fin22b = borrowing-source item b; family/friends under standard numbering, unverified)
+G4 fin22b 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin22b 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin22b 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin22b 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 76, 'pop_share': 0.974}
+
+B20 balanced set (both cells 2014/2017/2021/2024, pop): n 69 (developing panel 77)
+  dropped 8, 8.0% of dev pop; largest ['Brazil', 'Russian Federation', 'Argentina']
+B51: sub-100 2024 education economies in the set: 7 ['Armenia', 'Cambodia', 'Congo, Dem. Rep.', 'Georgia', 'Kazakhstan', 'Moldova', 'Ukraine']
+
+B16 / 74.2 — HEADLINE level path first (group all, same set, %):
+  median 2014 28.9 2017 26.8 2021 31.2 2024 35.4 | share up 2017->2021 77%; up 2014->2017 44%; up 2021->2024 56%
+gap path (log-odds median / pop-weighted mean; pp median; share sec+ ahead):
+  2014: +0.042 / -0.103   pp +0.84   sec+ ahead 56%
+  2017: +0.160 / -0.115   pp +2.77   sec+ ahead 69%
+  2021: +0.093 / -0.235   pp +2.01   sec+ ahead 58%
+  2024: +0.225 / +0.055   pp +3.53   sec+ ahead 73%
+PRIMARY set n 62; B25 Kish neff 6.11 of 62; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: China, India, Indonesia, Pakistan, Nigeria
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(G2014, G2024)
+------------------------------------------------------------------------------------------------------------
+r_w +0.131 [-0.156,+0.512]   r_u +0.291 [+0.072,+0.499]
+G6/E4: r_w without top-5 +0.201, retention 1.54, ok True; r_u without top-5 +0.261
+lens passes: w False  u False
+VERDICT (primary): DISCARD
+PREDICTION (decay, min separation 0.05): adjacent r_u +0.469, +0.645, +0.534 mean +0.549 vs 10-year +0.291 -> diff +0.259 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 cross-wave matrix (upper w / lower u):
+  2014:    .    +0.196  +0.093  +0.131 
+  2017: +0.469     .    +0.817  +0.683 
+  2021: +0.373  +0.645     .    +0.558 
+  2024: +0.291  +0.549  +0.534     .   
+SEC2 B13 pp twin r(P14, P24): w +0.099  u +0.322
+SEC3 step check (log-odds gap medians of moves): 14->17 +0.122, 17->21 -0.041, 21->24 +0.094; step -0.149
+SEC4 B12 largest LOO: w +0.197 (India); u +0.056 (Uzbekistan); LOO u range [+0.250, +0.347]
+SEC5 region-demeaned r_u +0.244
+SEC6 B51 with the 7 sub-100 economies (n 69): w +0.102  u +0.127
+SEC8 cross-item r_u(G_fin22b, G_borrow_any [E127 cells]) per wave (n 62): 2014 +0.779, 2017 +0.769, 2021 +0.838, 2024 +0.714
+SEC7 Kish neff 6.11 of 62
+
+wrote e129_cells.csv

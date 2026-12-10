@@ -1,0 +1,56 @@
+============================================================================================================
+E141 — EDUCATION gap (sec+ minus prim-) in fin32, level persistence 2014 -> 2024, developing panel
+============================================================================================================
+B46 worked cell: A G14 +1.8 / G24 +1.6; B +0.6 / +0.8; C +1.2 / +1.1 -> r POSITIVE -> 'economies where the secondary-educated out-received the primary-educated in wage payments most in 2014 are broadly the same in 2024'.
+
+G3: DECLARED outside the registry (fin32; as E112/E125)
+G4 fin32 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin32 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin32 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin32 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 71, 'pop_share': 0.686}
+
+B20 balanced set (both cells 2014/2017/2021/2024, pop): n 67 (developing panel 77)
+  dropped 10, 33.5% of dev pop; largest ['China', 'Russian Federation', 'Iran, Islamic Rep.']
+B51: sub-100 2024 education economies in the set: 6 ['Armenia', 'Cambodia', 'Congo, Dem. Rep.', 'Georgia', 'Kazakhstan', 'Moldova']
+
+B16 / 74.2 — HEADLINE level path first (group all, same set, %):
+  median 2014 23.7 2017 26.9 2021 25.8 2024 29.3 | share up 2017->2021 51%; up 2014->2017 64%; up 2021->2024 64%
+gap path (log-odds median / pop-weighted mean; pp median; share sec+ ahead):
+  2014: +0.814 / +0.452   pp +12.18   ahead 93%
+  2017: +0.831 / +0.649   pp +15.44   ahead 100%
+  2021: +0.780 / +0.570   pp +13.98   ahead 98%
+  2024: +0.970 / +0.586   pp +16.64   ahead 100%
+PRIMARY set n 61; B25 Kish neff 6.43 of 61; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: India, Indonesia, Brazil, Pakistan, Nigeria
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(G2014, G2024)
+------------------------------------------------------------------------------------------------------------
+r_w +0.604 [+0.252,+0.791]   r_u +0.517 [+0.298,+0.692]
+G6/E4: r_w without top-5 +0.520, retention 0.86, ok True; r_u without top-5 +0.503
+lens passes: w True  u True
+VERDICT (primary): KEEP
+PREDICTION (MORE persistent than E138 laborforce r_u +0.428, min separation 0.05): r_u +0.517 -> diff +0.089 -> HIT
+  (secondary decay check) adjacent r_u +0.673, +0.528, +0.626 mean +0.609 vs 10-year +0.517 -> diff +0.092
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 cross-wave matrix (upper w / lower u):
+  2014:    .    +0.766  +0.592  +0.604 
+  2017: +0.673     .    +0.615  +0.636 
+  2021: +0.382  +0.528     .    +0.680 
+  2024: +0.517  +0.625  +0.626     .   
+SEC2 B13 pp twin r(P14, P24): w +0.694  u +0.682
+SEC3 step check (log-odds gap medians of moves): 14->17 +0.012, 17->21 -0.046, 21->24 +0.149; step -0.127
+SEC4 B12 largest LOO: w +0.092 (Pakistan); u +0.042 (Argentina); LOO u range [+0.476, +0.558]
+SEC5 region-demeaned r_u +0.315
+SEC6 B51 with the 6 sub-100 economies (n 67): w +0.580  u +0.208
+SEC7 Kish neff 6.43 of 61
+SEC8 restatement r(G_item, G_account) per wave (u / w), n 58 with account cells: 2014 +0.464 / +0.081; 2017 +0.421 / +0.239; 2021 +0.507 / +0.705; 2024 +0.550 / +0.622
+     missing account cells: ['Guinea', 'Madagascar', 'Niger']
+     account-gap persistence on this set r(GA14, GA24): u +0.433 w +0.329
+SEC9 restatement r(G_item, G_g20_received) per wave (u / w), n 40: 2014 +0.397 / +0.006; 2017 +0.274 / +0.316; 2021 +0.336 / +0.749; 2024 +0.521 / +0.668
+     g20_received-gap persistence on this set r(GB14, GB24): u +0.257 w +0.468
+
+wrote e141_cells.csv

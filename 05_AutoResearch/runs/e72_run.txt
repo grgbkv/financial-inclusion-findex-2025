@@ -1,0 +1,149 @@
+============================================================================================
+E72x — EXPLORATORY structural mapping of the `_s` conditional-share COLUMN CLASS
+============================================================================================
+`_s` columns in the country file        : 147
+  of which an identically-named LEVEL twin exists: 147
+developing panel, 2024                  : 77 economies
+
+--- E72x.1  wave coverage (developing panel; economies reporting) ---
+pair                           lvl 11/14/17/21/24         shr 11/14/17/21/24
+con17b/con17b_s                        0/0/0/0/60                 0/0/0/0/60
+con19/con19_s                          0/0/0/0/60                 0/0/0/0/60
+con11/con11_s                          0/0/0/0/60                 0/0/0/0/60
+con12d/con12d_s                        0/0/0/0/60                 0/0/0/0/60
+con14/con14_s                          0/0/0/0/60                 0/0/0/0/60
+con16/con16_s                          0/0/0/0/60                 0/0/0/0/60
+con17a/con17a_s                        0/0/0/0/60                 0/0/0/0/60
+con18/con18_s                          0/0/0/0/60                 0/0/0/0/60
+con30c/con30c_s                        0/0/0/0/60                 0/0/0/0/59
+fin28_29/fin28_29_s                   0/0/0/74/71                0/0/0/48/59
+fin31d/fin31d_s                     0/77/77/77/71              0/69/67/61/59
+con27/con27_s                          0/0/0/0/60                 0/0/0/0/58
+con30a/con30a_s                        0/0/0/0/60                 0/0/0/0/57
+con30b/con30b_s                        0/0/0/0/60                 0/0/0/0/57
+con30d/con30d_s                        0/0/0/0/60                 0/0/0/0/57
+con30e/con30e_s                        0/0/0/0/60                 0/0/0/0/54
+fin9a/fin9a_s                          0/0/0/0/71                 0/0/0/0/53
+con26d/con26d_s                        0/0/0/0/60                 0/0/0/0/53
+fin32_acc/fin32_acc_s               0/77/77/77/71              0/37/47/45/52
+fin5m/fin5m_s                          0/0/0/0/71                 0/0/0/0/52
+... 147 pairs total; 51 have >= 30 economies on the SHARE in 2024
+
+--- E72x.2  implied base  (base_implied = level / share, per economy) ---
+identification: does the implied base match a NAMED column in the file?
+pair                        n  base_med     IQR       best match  med|dev|
+con26w/con26w_s            20     65.41   28.36         internet      0.00
+fin6lm/fin6lm_s            24     58.63   33.90    fiaccount_t_d      0.00
+fin6w/fin6w_s              30     75.18   23.62    fiaccount_t_d      0.00
+fin5w/fin5w_s              14     80.17   15.95    fiaccount_t_d      0.00
+fin9a/fin9a_s              53     56.30   38.86    fiaccount_t_d      0.00
+fin6m/fin6m_s              48     59.69   34.51    fiaccount_t_d      0.00
+fin5m/fin5m_s              52     56.92   37.43    fiaccount_t_d      0.00
+fin9b/fin9b_s              50     58.59   35.73    fiaccount_t_d      0.00
+fin34b/fin34b_s            19     32.01   12.81            fin32      0.00
+con26d/con26d_s            53     70.71   39.80         internet      0.00
+con27/con27_s              58     69.41   39.20         internet      0.00
+fin5lm/fin5lm_s            19     63.95   31.00    fiaccount_t_d      0.00
+fin34c/fin34c_s            30     29.44    9.01            fin32      0.00
+fin32_acc/fin32_acc_s      52     31.82   10.44            fin32      0.00
+fin34a/fin34a_s            42     32.30   12.49            fin32      0.00
+con29/con29_s              16     80.45   15.25         internet      0.00
+con30f/con30f_s            12     81.12   16.48         internet      0.11
+con30g/con30g_s            45     73.73   40.12         internet      0.22
+
+IDENTIFIED (implied base within 1.0pp of a named column): 30 of 99 pairs
+  1-fiaccount_t_d, fiaccount_t_d, fin32, internet
+UNIDENTIFIED: 69 pairs — the base is a question filter not published as its own column (expected; this is what a conditional share IS).
+
+--- E72x.3  eligibility for E72 (level + share + anchor all present, >= 30) ---
+ELIGIBLE PAIRS: 51
+  by module: con30:7, fin31:4, fin34:2, fin32:2, fing2:2, fin28:2, fin9:2, fin6:2, fin17:2, fin24:2, con17:2, con28:2, con31:2, fin43:1, fin37:1, fin27:1, fin29:1, fin11:1, fin5:1, fin25:1, con11:1, con12:1, con14:1, con16:1, con18:1, con19:1, con20:1, con21:1, con26:1, con27:1, con32:1
+E72x rules nothing and computes no association with the anchor.
+
+============================================================================================
+E72 — REGISTERED: does the four-way screen classify the ITEM or its BASE?
+============================================================================================
+anchor g20_any | pan_dev | 2024 only | per-pair fixed common set | thresholds .80/.30
+
+pairs screened: 51
+
+--- E72.0  class distribution, LEVEL vs SHARE ---
+clsS         aligned  counter-moving  independent  mixed-lens
+clsL                                                         
+aligned           18               0            4           4
+independent        1               2            1           3
+mixed-lens         3               3            7           3
+restatement        2               0            0           0
+
+--- E72.1  REGISTERED PRIMARY: family = pairs whose LEVEL scores >= 3 (restatement or aligned) ---
+family size: 39 of 51 eligible pairs
+  SHARE scores strictly LOWER :  14  ( 35.9%)
+  SHARE scores the SAME       :  24
+  SHARE scores HIGHER         :   1
+  registered bar: >= 60% falling, direction DOWN
+  PRIMARY: FAIL
+
+--- E72.2  REGISTERED SECONDARY 1: mean r(share) - r(level), all four readings ---
+  pp weighted                  mean d_r = -0.1990   NEGATIVE
+  pp unweighted                mean d_r = -0.1444   NEGATIVE
+  log-odds twin weighted       mean d_r = -0.1881   NEGATIVE
+  log-odds twin unweighted     mean d_r = -0.1385   NEGATIVE
+  registered: NEGATIVE on all four -> PASS
+
+--- E72.3  REGISTERED SECONDARY 2 (the mechanism): corr( r_w(base,anchor), r_w(level) - r_w(share) ) ---
+  r = +0.5931  over 39 pairs   registered sign: POSITIVE
+  SECONDARY 2: PASS
+
+--- E72.4  B6 bootstrap over PAIRS (2000 draws) on the primary share ---
+  observed 35.9%   95% CI [20.5%, 51.3%]   bar 60%  -> CI excludes the bar
+
+--- E72.5  B6 COUNTRY bootstrap on the largest-|dr| pair (2000 draws) ---
+  pair fin17dlm/fin17dlm_s   n = 31   Kish n_eff = 3.3
+  d_r_w = -0.9245   95% CI [-1.2286, -0.5977]   EXCLUDES zero
+  G6 level: {'gate': 'G6_jackknife', 'ok': True, 'r_full': 0.644, 'r_droptop': 0.47, 'n': 31}
+  G6 share: {'gate': 'G6_jackknife', 'ok': True, 'r_full': -0.28, 'r_droptop': -0.587, 'n': 31}
+
+--- E72.6  B21: pairs where the two lenses disagree (mixed-lens) ---
+  mixed-lens cells: 23 of 51 pairs (LEVEL 16, SHARE 10)
+
+--- E72.7  B26 asymmetry: pairs whose LEVEL twin backs a standing keep ---
+  fin31d       LEVEL -0.343/-0.273 -> mixed-lens     | SHARE -0.730/-0.713 -> counter-moving  DEMOTION CANDIDATE
+  fin34c       LEVEL -0.062/-0.465 -> mixed-lens     | SHARE -0.605/-0.696 -> counter-moving  DEMOTION CANDIDATE
+  fin43c       LEVEL -0.027/-0.264 -> independent    | SHARE -0.679/-0.485 -> counter-moving  DEMOTION CANDIDATE
+  fin32_acc    LEVEL +0.823/+0.732 -> mixed-lens     | SHARE +0.799/+0.724 -> aligned         DEMOTION CANDIDATE
+  fin34a       LEVEL +0.763/+0.647 -> aligned        | SHARE +0.720/+0.519 -> aligned         reported only (B26: no promotion)
+  fin31a       LEVEL +0.751/+0.636 -> aligned        | SHARE +0.719/+0.647 -> aligned         reported only (B26: no promotion)
+  fin31b       LEVEL +0.859/+0.732 -> mixed-lens     | SHARE +0.810/+0.629 -> mixed-lens      reported only (B26: no promotion)
+
+--- E72.8  the twenty largest FALLS (level -> share), with both readings ---
+pair                        n   r_w L   r_w S       d           clsL           clsS
+fin17dlm/fin17dlm_s        31  +0.644  -0.280  -0.925     mixed-lens     mixed-lens
+fin17dm/fin17dm_s          35  +0.838  +0.129  -0.709     mixed-lens    independent
+con30b/con30b_s            57  +0.489  -0.072  -0.561     mixed-lens    independent
+con27/con27_s              58  +0.527  +0.001  -0.525        aligned    independent
+con30c/con30c_s            59  +0.411  -0.035  -0.446     mixed-lens    independent
+con30a/con30a_s            57  +0.427  +0.014  -0.414     mixed-lens    independent
+fin6m/fin6m_s              48  +0.510  +0.115  -0.394        aligned    independent
+con26d/con26d_s            53  +0.449  +0.065  -0.384     mixed-lens    independent
+con12d/con12d_s            60  +0.582  +0.223  -0.358        aligned     mixed-lens
+fin27a/fin27a_s            32  +0.779  +0.426  -0.352        aligned     mixed-lens
+con19/con19_s              60  +0.554  +0.202  -0.352        aligned    independent
+con28m/con28m_s            38  +0.637  +0.367  -0.269        aligned     mixed-lens
+fing2p_fin/fing2p_fin_s    32  +0.637  +0.378  -0.258        aligned        aligned
+fin5m/fin5m_s              52  +0.719  +0.487  -0.232        aligned        aligned
+con11/con11_s              60  +0.570  +0.339  -0.231        aligned        aligned
+fin6w/fin6w_s              30  +0.859  +0.635  -0.224    restatement        aligned
+fin9a/fin9a_s              53  +0.310  +0.095  -0.216        aligned    independent
+con30d/con30d_s            57  +0.480  +0.276  -0.204     mixed-lens    independent
+fin37_38_39_acc/fin37_38_39_acc_s   30  +0.588  +0.384  -0.203        aligned        aligned
+fing2p_acc/fing2p_acc_s    38  +0.637  +0.450  -0.187        aligned        aligned
+
+============================================================================================
+E72 VERDICT
+============================================================================================
+  PRIMARY    (>= 60% of level-aligned pairs fall a class): 35.9%  FAIL
+  SECONDARY1 (mean d_r negative on all four readings)          : PASS
+  SECONDARY2 (fall larger where the base is more aligned)      : PASS
+  VERDICT: DISCARD   (keep requires PRIMARY and SECONDARY1; SECONDARY2 is the mechanism leg)
+
+per-pair table written to e72_pairs.csv

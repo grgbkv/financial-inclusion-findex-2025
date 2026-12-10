@@ -1,0 +1,32 @@
+============================================================================================================
+E147 — GENDER gap in fing2p, partial persistence 2017 -> 2024 net of the gender account gap (GA17, GA24)
+============================================================================================================
+B46 worked cell (made-up): raw r +0.64, residual r +0.15 -> DISCARD -> 'the persistence is the account gap's'.
+G4 fing2p 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fing2p 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fing2p 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 71, 'pop_share': 0.686}
+E146 set reproduced: n 50 (expected 50; sub-100 dropped 0)
+economies missing an account cell (dropped): []; PRIMARY n 50
+B25 Kish neff 4.48 of 50
+
+B16 paths (same set): gap median pp / log-odds; account gap log-odds median
+  2017: fing2p men 21.8 women 21.4  pp +2.07  G +0.128  GA +0.339
+  2021: fing2p men 26.3 women 23.9  pp +0.45  G +0.037  GA +0.367
+  2024: fing2p men 28.2 women 25.3  pp +0.59  G +0.036  GA +0.274
+
+raw (E146 reproduction) r_w +0.416 r_u +0.641
+------------------------------------------------------------------------------------------------------------
+PRIMARY partial r_w +0.708 [+0.249,+0.849]   partial r_u +0.509 [+0.290,+0.675]  (draws ok 2000/2000)
+G6/E4 top-5 (India, Indonesia, Brazil, Mexico, Philippines): partial r_w without +0.487, retention 0.69, ok True; r_u without +0.451
+lens passes: w True  u True  -> VERDICT (primary): KEEP
+PREDICTION partial r_u +0.509 vs +0.30 -> MISS
+
+SECONDARIES (no bars)
+  SEC1 share of raw retained: u 0.79  w 1.70
+  SEC2 partial on GA17 only: u +0.440 w +0.407; GA24 only: u +0.461 w +0.363
+  SEC3 control g20_received gap (n 48): u +0.433 w +0.543
+  SEC4 LOO partial r_u range [+0.465, +0.537]
+  SEC5 region-demeaned partial r_u +0.410
+  SEC6 account-gap persistence r(GA17, GA24) u +0.689 w +0.593
+
+wrote e147_cells.csv

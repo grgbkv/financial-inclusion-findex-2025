@@ -1,0 +1,31 @@
+================================================================================================================
+E86 POST-HOC ADDENDUM -- E85's OWN statistic on E86's fresh family.  Earns nothing.
+================================================================================================================
+   cells: 93
+   E85 STATISTIC 1  agree_wave (class identical in all three waves) : 31 of 93 = 0.3333      [E85: 15 of 30 = 0.5000]
+   E85 STATISTIC 2  B41(i)  of those agreements, ALL THREE mixed    : 12 of 31 = 0.3871   [E85: 3 of 15 = 0.2000]
+   E85 STATISTIC 3  B41(ii) agree_wave, mixed-lens cells EXCLUDED   : 19 of 23 = 0.8261   [E85: 12 of 13 = 0.9231]
+
+   WHY THE TWO NUMBERS DIFFER, stated as arithmetic:
+   E85's statistic 3 conditions the DENOMINATOR on the outcome -- a cell that starts clean and
+   TURNS `mixed-lens` leaves the denominator instead of counting as a failure.  E86's registered
+   hold_CLEAN keeps it and scores it a failure, which is what a forward-looking CRITERION needs.
+   cells CLEAN at 2014 that TURN `mixed-lens` later                 : 32 of 55 = 0.5818
+   those cells are E85's excluded denominator and E86's failures.
+   E86 hold_CLEAN reproduced here                                   : 19 of 55 = 0.3455
+   of the CLEAN failures, how many fail ONLY by turning mixed-lens  : 32 of 36
+
+   E85's number is therefore NOT wrong and E85's KEEP does not move -- its registered primary
+   was median `range_wave`, not this share (B31 declared the class summary LOSSY at the time).
+   What E86 withdraws is the READING in agenda item 39.4/39.5 that 12 of 13 licenses a stability
+   CRITERION.  On the same family, E85's statistic and E86's differ by +0.4806.
+
+----------------------------------------------------------------------------------------------------------------
+SECOND POST-HOC READING -- the thin-frame cell B25 owes a word on
+----------------------------------------------------------------------------------------------------------------
+   fin32_acc_s          x account_t_d     nominal n  31, Kish neff 2.81 -- against the parent pan_dev frame's customary 7.2 (B25)
+   fin32_acc_s          x g20_any         nominal n  31, Kish neff 2.81 -- against the parent pan_dev frame's customary 7.2 (B25)
+   fin32_acc_s          x save_any_t_d    nominal n  31, Kish neff 2.81 -- against the parent pan_dev frame's customary 7.2 (B25)
+   These cells sit in both partitions and are NOT excluded; the primary is recomputed
+   without them as a robustness reading only:
+      cells 90; hold_CLEAN 19 of 54 = 0.3519; hold_DIRTY 0.3333; margin +0.0185   (verdict UNCHANGED)

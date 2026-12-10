@@ -1,0 +1,36 @@
+============================================================================================================
+U60 — U58's matched residual gender gap against the 2024 men-minus-women wage-receipt gap (fin32)
+============================================================================================================
+B46 worked cell: A +15pp/+12, B +2pp/+3, C +8pp/+7 -> r POSITIVE -> 'larger wage gap, larger matched deficit'.
+B30: fin32 men range 0.132-0.666 (a 0-1 share; x100 below)
+u58 developing economies 91 (registered 91)
+missing X or pop: 7 (Algeria, Ethiopia, Iran, Islamic Rep., Libya, Mauritius, Russian Federation, Ukraine)
+n 84; Kish neff (pop_adult) 7.65
+X range +3.2 to +44.3pp, median +14.8; economies with women ahead (X<0): 0
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY
+------------------------------------------------------------------------------------------------------------
+r_w +0.391 [-0.175,+0.757]   r_u +0.455 [+0.198,+0.650]
+G6 top-5 India, Indonesia, Brazil, Pakistan, Nigeria: r_w without +0.380 (retention 0.97, ok True); r_u without +0.427
+B13 log-odds twin r(logit fin32 gap, LR_PRE): w +0.529  u +0.543
+lens passes (a+b+c+d per lens) {'w': np.False_, 'u': True}
+VERDICT (primary): KEEP-UNWEIGHTED
+PREDICTION: partial r_u | headline +0.440 vs raw +0.455 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 women's share among wage receivers (equal-sex-size approx.) vs R_PRE: r_w -0.647  r_u -0.609 (expected sign negative); range 0.11-0.48
+SEC2 raw D against X: r_w +0.334  r_u +0.389
+SEC3 region-demeaned r_u +0.349
+     within East Asia & Pacific (excluding high inco n  8  r_u -0.198
+     within Europe & Central Asia (excluding high in n 16  r_u +0.493
+     within Latin America & Caribbean (excluding hig n 16  r_u +0.314
+     within Sub-Saharan Africa (excluding high incom n 32  r_u +0.255
+SEC4 B12 largest LOO: u -0.070 (Pakistan)  w -0.342 (Pakistan)
+SEC5 X vs emp_in absorption increment (A_PRE+emp_in - A_PRE): r_w +0.737  r_u +0.603
+SEC6 reliability (cited, U59 SEC1): split-half +0.70, Spearman-Brown +0.83; X taken as reliable -> disattenuated r_u +0.500 (classical-error assumption named, B47)
+     partial r_u(X, R_PRE | headline) +0.440; r_u(X, H) -0.134
+
+wrote u60_economies.csv

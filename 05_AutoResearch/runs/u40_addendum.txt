@@ -1,0 +1,51 @@
+====================================================================================================
+U40 ADDENDUM (POST-HOC — earns nothing; the registered verdict stands as run)
+====================================================================================================
+
+-- 1. THE REGISTERED PRIMARY IS A RANK AGGREGATOR. Same 14 numbers, four aggregators --
+   median of item medians (REGISTERED PRIMARY) = 1.0000   -> passes 0.95
+   mean   of item medians                      = 0.9333
+   minimum item median                         = 0.4066  (fin34c)
+   items at J_med >= 0.95                      = 9 of 14
+   ITEM x ECONOMY cells at J >= 0.95           = 711 of 1041 = 68.3%
+   cell-level median J = 1.0000; p10 = 0.7751; min = 0.0632
+   The registered primary reads 1.0000 while 5 of 14 items and 330 of 1041 cells are below the bar.
+
+-- 2. THE DIRECTION OF THE MISS, per family (this is U39's lesson re-measured) --
+   A_fiaccount  base = fiaccount_t_d       leak_in 0.0805-0.0897 | leak_out 0.0000-0.0000
+   B_unbanked   base = 1 - fiaccount_t_d   leak_in 0.0000-0.0000 | leak_out 0.0000-0.0000
+   C_wage       base = fin32               leak_in 0.0000-0.5934 | leak_out 0.0000-0.0000
+   leak_in  > 0 with leak_out = 0  =>  the ASKED SET IS STRICTLY NARROWER than the base.
+   U39's `con` result was the mirror: leak_in = 0 with the asked set strictly WIDER.
+
+-- 3. HUNT: what set IS asked fin5 / fin6 / fin9a / fin9b? --
+   fin5:
+      account_fin==1                     median J = 0.9103  (n_ec 90)
+      account==1                         median J = 0.8334  (n_ec 90)
+      account_fin==1 & account_mob!=1    median J = 0.5851  (n_ec 88)
+      account_fin==1 & fin4_like         median J = 0.9103  (n_ec 90)
+      dig_account==1                     median J = 0.5271  (n_ec 90)
+   fin9a:
+      account_fin==1                     median J = 0.9195  (n_ec 98)
+      account==1                         median J = 0.8504  (n_ec 98)
+      account_fin==1 & account_mob!=1    median J = 0.6119  (n_ec 96)
+      account_fin==1 & fin4_like         median J = 0.9195  (n_ec 98)
+      dig_account==1                     median J = 0.5563  (n_ec 98)
+
+-- 4. HUNT: what set is asked fin34c? (registered base fin32 gives J_med 0.4066) --
+   fin32 answered (non-null)    median J = 0.0929  (n_ec 86)
+   fin32 == 1                   median J = 0.4066  (n_ec 86)
+   fin32 == 2                   median J = 0.0000  (n_ec 86)
+   fin34a answered              median J = 0.4066  (n_ec 86)
+   fin33 answered               median J = 0.4066  (n_ec 86)
+   fin33 == 1                   median J = 0.0436  (n_ec 78)
+   receive_wages == 1           median J = 0.0039  (n_ec 86)
+
+-- 5. SECONDARY 2's max failure, named --
+   fin34c, five worst economies (weighted asked share minus country fin32, pp):
+     Poland                 d =  -49.386pp   J = 0.1254   |A| = 70  |B| = 558
+     Kazakhstan             d =  -49.009pp   J = 0.1291   |A| = 78  |B| = 604
+     Bulgaria               d =  -48.068pp   J = 0.1320   |A| = 64  |B| = 485
+     Serbia                 d =  -46.082pp   J = 0.0632   |A| = 30  |B| = 475
+     Malaysia               d =  -39.201pp   J = 0.1912   |A| = 83  |B| = 434
+====================================================================================================

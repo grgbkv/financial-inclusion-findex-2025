@@ -1,0 +1,87 @@
+====================================================================================================
+U40 — respondent-level SET test of E72x's three FINANCIAL base identifications
+144,090 respondents / 140 economies, 2024. PRIMARY = median-of-item-medians Jaccard, bar >= 0.95
+====================================================================================================
+
+-- B30 CLAUSE 1: observed value set of every column used, printed BEFORE use --
+  account_fin  n_nonnull= 144090  values=[0.0, 1.0]  scheme=binary01
+  fin11_2      n_nonnull=  22273  values=[1.0, 2.0, 3.0, 4.0]  scheme=other:1,2,3,4
+  fin11a       n_nonnull=  22273  values=[1.0, 2.0, 3.0, 4.0]  scheme=other:1,2,3,4
+  fin11b       n_nonnull=  22273  values=[1.0, 2.0, 3.0, 4.0]  scheme=other:1,2,3,4
+  fin11c       n_nonnull=  22273  values=[1.0, 2.0, 3.0, 4.0]  scheme=other:1,2,3,4
+  fin11d       n_nonnull=  22273  values=[1.0, 2.0, 3.0, 4.0]  scheme=other:1,2,3,4
+  fin11e       n_nonnull=  22273  values=[1.0, 2.0, 3.0, 4.0]  scheme=other:1,2,3,4
+  fin11f       n_nonnull=  22273  values=[1.0, 2.0, 3.0, 4.0]  scheme=other:1,2,3,4
+  fin32        n_nonnull=  91901  values=[1.0, 2.0, 3.0, 4.0]  scheme=other:1,2,3,4
+  fin34a       n_nonnull=  28059  values=[1.0, 2.0, 3.0, 4.0]  scheme=other:1,2,3,4
+  fin34b       n_nonnull=  28059  values=[1.0, 2.0, 3.0, 4.0]  scheme=other:1,2,3,4
+  fin34c       n_nonnull=   9749  values=[1.0, 2.0, 3.0, 4.0]  scheme=other:1,2,3,4
+  fin5         n_nonnull=  44605  values=[1.0, 2.0, 3.0, 4.0, 5.0, 6.0]  scheme=other:1,2,3,4,5,6
+  fin6         n_nonnull=  44605  values=[1.0, 2.0, 3.0, 4.0, 5.0, 6.0]  scheme=other:1,2,3,4,5,6
+  fin9a        n_nonnull=  53308  values=[1.0, 2.0, 3.0, 4.0]  scheme=other:1,2,3,4
+  fin9b        n_nonnull=  53308  values=[1.0, 2.0, 3.0, 4.0]  scheme=other:1,2,3,4
+  B30 clause 3: `micro.py` declares `account_fin` already 0/1. That declaration is
+  EVIDENCE, not authority; the observed values govern and read binary01.
+
+-- PER-ITEM SET TEST (per-arm qualifying rule |A| >= 30 AND |B| >= 30) --
+
+  FAMILY A_fiaccount: base = fiaccount_t_d (account holders)
+  item       n_ec   J_med   J_p10   J_min  leak_in  leak_out  >=0.95   B30 drop reasons
+  fin5         90  0.9103  0.7990  0.5655   0.0897    0.0000      no   A<30:50 B<30:0 both:0
+  fin6         90  0.9103  0.7990  0.5655   0.0897    0.0000      no   A<30:50 B<30:0 both:0
+  fin9a        98  0.9195  0.7990  0.5655   0.0805    0.0000      no   A<30:42 B<30:0 both:0
+  fin9b        98  0.9195  0.7990  0.5655   0.0805    0.0000      no   A<30:42 B<30:0 both:0
+
+  FAMILY B_unbanked: base = 1 - fiaccount_t_d (the unbanked)
+  item       n_ec   J_med   J_p10   J_min  leak_in  leak_out  >=0.95   B30 drop reasons
+  fin11_2      57  1.0000  1.0000  1.0000   0.0000    0.0000     YES   A<30:83 B<30:28 both:28
+  fin11a       57  1.0000  1.0000  1.0000   0.0000    0.0000     YES   A<30:83 B<30:28 both:28
+  fin11b       57  1.0000  1.0000  1.0000   0.0000    0.0000     YES   A<30:83 B<30:28 both:28
+  fin11c       57  1.0000  1.0000  1.0000   0.0000    0.0000     YES   A<30:83 B<30:28 both:28
+  fin11d       57  1.0000  1.0000  1.0000   0.0000    0.0000     YES   A<30:83 B<30:28 both:28
+  fin11e       57  1.0000  1.0000  1.0000   0.0000    0.0000     YES   A<30:83 B<30:28 both:28
+  fin11f       57  1.0000  1.0000  1.0000   0.0000    0.0000     YES   A<30:83 B<30:28 both:28
+
+  FAMILY C_wage: base = fin32 (wage receivers)
+  item       n_ec   J_med   J_p10   J_min  leak_in  leak_out  >=0.95   B30 drop reasons
+  fin34a       90  1.0000  1.0000  1.0000   0.0000    0.0000     YES   A<30:50 B<30:50 both:50
+  fin34b       90  1.0000  1.0000  1.0000   0.0000    0.0000     YES   A<30:50 B<30:50 both:50
+  fin34c       86  0.4066  0.1530  0.0632   0.5934    0.0000      no   A<30:54 B<30:50 both:50
+
+-- PRIMARY: median across 14 items of the per-item median Jaccard = 1.0000  (bar >= 0.95) --
+   bootstrap 95% CI (1,000 item draws): [0.9195, 1.0000]
+   DERIVED SUMMARY (declared lossy, B31): 9 of 14 items at J_med >= 0.95 (A 0/4 · B 7/7 · C 2/3)
+
+-- SECONDARY 1: direction of the leak --
+   median leak_in  |B\A|/|B| = 0.0000   (registered <= 0.02) -> PASS
+   median leak_out |A\B|/|A| = 0.0000   (registered <= 0.05) -> PASS
+   U39's `con` reading for comparison: leak_in 0.0000 with a materially WIDER asked set.
+
+-- SECONDARY 2: the NUMBER/SET separation, measured directly --
+   median across items of the per-economy median |weighted asked share - country base| = 0.000pp  (registered <= 1.0) -> PASS
+   max over all item x economy cells = 49.386pp  (registered <= 5.0) -> FAIL
+   U39's `con` readings: +3.54pp median, +22.03pp max (Zimbabwe).
+   item       |d| median pp  |d| max pp  worst economy
+   fin5               3.446      11.389  Tajikistan
+   fin6               3.446      11.389  Tajikistan
+   fin9a              3.290      11.389  Tajikistan
+   fin9b              3.290      11.389  Tajikistan
+   fin11_2            0.000       0.000  Serbia
+   fin11a             0.000       0.000  Serbia
+   fin11b             0.000       0.000  Serbia
+   fin11c             0.000       0.000  Serbia
+   fin11d             0.000       0.000  Serbia
+   fin11e             0.000       0.000  Serbia
+   fin11f             0.000       0.000  Serbia
+   fin34a             0.000       0.000  Kyrgyz Republic
+   fin34b             0.000       0.000  Kyrgyz Republic
+   fin34c            14.760      49.386  Poland
+
+====================================================================================================
+REGISTERED VERDICT RULE: primary median Jaccard >= 0.95 AND both SECONDARY 1 legs pass.
+  primary 1.0000 -> pass
+  leak_in 0.0000 -> pass
+  leak_out 0.0000 -> pass
+  REGISTERED PREDICTION (B15) was PASS: HIT
+  VERDICT: KEEP
+====================================================================================================

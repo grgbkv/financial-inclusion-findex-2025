@@ -1,0 +1,173 @@
+======================================================================================================================
+E64 — all-waves cross-sectional promotion test of the counter-moving family
+======================================================================================================================
+B20 DENOMINATOR — one fixed economy set used in EVERY wave
+  per-wave sets (all 4 items + both anchors): 2014:77, 2017:77, 2021:77, 2024:71
+  FIXED COMMON SET (present in all four waves): 71 economies
+  2024 anchor-only set: 76 economies; 5 drop
+  dropped (28.8% of 2024 developing-panel adult population): China (25.9%), Iran, Islamic Rep. (1.5%), Ukraine (0.7%), Algeria (0.7%), Mauritius (0.0%)
+
+======================================================================================================================
+SECONDARY 2 (no bar, B16) — weighted level path on the FIXED SET, beside the r path below
+======================================================================================================================
+  g20_any            2014: 26.77  2017: 34.50  2021: 42.78  2024: 50.10
+  account_t_d        2014: 44.46  2017: 58.51  2021: 62.51  2024: 69.72
+  fin34c             2014: 14.65  2017: 13.14  2021: 10.47  2024: 15.23
+  fin22d             2014: 17.23  2017: 12.33  2021: 19.76  2024: 22.87
+  fin32_n33_34c      2014: 12.96  2017: 12.18  2021:  9.85  2024: 14.48
+  fin31d             2014: 41.70  2017: 33.88  2021: 26.95  2024: 26.58
+
+  Kish neff per wave on the fixed set (B10 — no significance language on nominal n):
+     2014  neff   7.1  against nominal n = 71
+     2017  neff   7.1  against nominal n = 71
+     2021  neff   7.1  against nominal n = 71
+     2024  neff   7.2  against nominal n = 71
+
+======================================================================================================================
+E64 — four independent cross-sections, PRIMARY vs g20_any
+======================================================================================================================
+
+  fin34c           [standing keep E47]
+     wave        r_w      r_u  class                            G6 droptop  boot [2.5,97.5]       p_boot
+     2014     -0.319   -0.171  mixed-lens(counter-moving/independent)     -0.279  [-0.520,-0.058]   0.0150
+               largest LOO (B12): Bangladesh -0.062
+               B21 ascent depth 6  Benin, Burkina Faso, Iraq, Mali, Sierra Leone, Togo
+     2017     -0.188   -0.301  mixed-lens(independent/counter-moving)     -0.392  [-0.494,+0.036]   0.1000
+               largest LOO (B12): Indonesia -0.065
+               B21 ascent depth 0  -
+     2021     -0.303   -0.373  counter-moving                       -0.409  [-0.634,-0.029]   0.0370
+               largest LOO (B12): India -0.177
+     2024     -0.552   -0.486  counter-moving                       -0.553  [-0.748,-0.324]   0.0000
+               largest LOO (B12): Brazil +0.096
+
+  fin22d           [standing keep E57]
+     wave        r_w      r_u  class                            G6 droptop  boot [2.5,97.5]       p_boot
+     2014     -0.322   -0.244  mixed-lens(counter-moving/independent)     -0.080  [-0.629,+0.141]   0.2000
+               largest LOO (B12): Brazil +0.205
+               B21 ascent depth 1  Kenya
+     2017     -0.281   -0.327  mixed-lens(independent/counter-moving)     -0.383  [-0.570,+0.058]   0.0930
+               largest LOO (B12): Pakistan -0.149
+               B21 ascent depth 0  -
+     2021     -0.265   -0.405  mixed-lens(independent/counter-moving)     -0.406  [-0.592,+0.146]   0.2180
+               largest LOO (B12): India +0.149
+               B21 ascent depth 0  -
+     2024     -0.407   -0.436  counter-moving                       -0.446  [-0.642,-0.128]   0.0020
+               largest LOO (B12): Indonesia -0.071
+
+  fin32_n33_34c    [standing keep E61]
+     wave        r_w      r_u  class                            G6 droptop  boot [2.5,97.5]       p_boot
+     2014     -0.298   -0.076  independent                          -0.177  [-0.508,-0.003]   0.0490
+               largest LOO (B12): Pakistan +0.061
+     2017     -0.171   -0.272  independent                          -0.342  [-0.444,+0.054]   0.1240
+               largest LOO (B12): Indonesia -0.062
+     2021     -0.304   -0.335  counter-moving                       -0.358  [-0.638,-0.001]   0.0490
+               largest LOO (B12): India -0.161
+     2024     -0.518   -0.463  counter-moving                       -0.511  [-0.731,-0.289]   0.0000
+               largest LOO (B12): Brazil +0.100
+
+  fin31d           [REGISTERED NEGATIVE CONTROL (predicted to FAIL)]
+     wave        r_w      r_u  class                            G6 droptop  boot [2.5,97.5]       p_boot
+     2014     +0.217   +0.284  independent                          -0.081  [-0.154,+0.520]   0.2740
+               largest LOO (B12): Brazil -0.128
+     2017     +0.068   +0.051  independent                          -0.166  [-0.293,+0.371]   0.7700
+               largest LOO (B12): Thailand -0.096
+     2021     -0.181   -0.154  independent                          -0.234  [-0.504,+0.097]   0.1660
+               largest LOO (B12): India -0.165
+     2024     -0.401   -0.358  counter-moving                       -0.372  [-0.585,-0.197]   0.0000
+               largest LOO (B12): Bangladesh -0.052
+
+======================================================================================================================
+E64 — four independent cross-sections, SECONDARY 1 (no bar) vs account_t_d
+======================================================================================================================
+
+  fin34c           [standing keep E47]
+     wave        r_w      r_u  class                            G6 droptop  boot [2.5,97.5]       p_boot
+     2014     -0.193   -0.143  independent                          -0.140  [-0.427,+0.116]   0.1870
+               largest LOO (B12): Pakistan +0.089
+     2017     -0.201   -0.230  independent                          -0.296  [-0.460,+0.112]   0.2160
+               largest LOO (B12): Pakistan -0.093
+     2021     -0.519   -0.323  counter-moving                       -0.358  [-0.704,-0.204]   0.0010
+               largest LOO (B12): India +0.111
+     2024     +0.024   -0.416  mixed-lens(independent/counter-moving)     -0.549  [-0.722,+0.390]   0.9840
+               largest LOO (B12): India -0.597
+               B21 ascent depth 0  -
+
+  fin22d           [standing keep E57]
+     wave        r_w      r_u  class                            G6 droptop  boot [2.5,97.5]       p_boot
+     2014     -0.152   -0.329  mixed-lens(independent/counter-moving)     -0.149  [-0.569,+0.207]   0.3730
+               largest LOO (B12): India -0.186
+               B21 ascent depth 0  -
+     2017     +0.018   -0.322  mixed-lens(independent/counter-moving)     -0.404  [-0.509,+0.392]   0.7740
+               largest LOO (B12): India -0.236
+               B21 ascent depth 0  -
+     2021     +0.179   -0.426  mixed-lens(independent/counter-moving)     -0.437  [-0.436,+0.524]   0.7210
+               largest LOO (B12): India -0.337
+               B21 ascent depth 0  -
+     2024     +0.036   -0.522  mixed-lens(independent/counter-moving)     -0.536  [-0.661,+0.369]   0.9880
+               largest LOO (B12): India -0.566
+               B21 ascent depth 0  -
+
+  fin32_n33_34c    [standing keep E61]
+     wave        r_w      r_u  class                            G6 droptop  boot [2.5,97.5]       p_boot
+     2014     -0.108   -0.017  independent                          -0.042  [-0.404,+0.270]   0.5080
+               largest LOO (B12): Pakistan +0.128
+     2017     -0.142   -0.193  independent                          -0.240  [-0.411,+0.187]   0.3900
+               largest LOO (B12): Pakistan -0.077
+     2021     -0.499   -0.276  mixed-lens(counter-moving/independent)     -0.298  [-0.704,-0.124]   0.0100
+               largest LOO (B12): India +0.102
+               B21 ascent depth 1  Niger
+     2024     +0.083   -0.383  mixed-lens(independent/counter-moving)     -0.504  [-0.724,+0.443]   0.9000
+               largest LOO (B12): India -0.631
+               B21 ascent depth 0  -
+
+  fin31d           [REGISTERED NEGATIVE CONTROL (predicted to FAIL)]
+     wave        r_w      r_u  class                            G6 droptop  boot [2.5,97.5]       p_boot
+     2014     +0.184   +0.395  mixed-lens(independent/aligned)      +0.179  [-0.143,+0.555]   0.2580
+               largest LOO (B12): India +0.114
+               B21 ascent depth 0  -
+     2017     -0.127   +0.114  independent                          -0.066  [-0.463,+0.364]   0.7010
+               largest LOO (B12): India +0.219
+     2021     -0.402   -0.082  mixed-lens(counter-moving/independent)     -0.163  [-0.619,-0.020]   0.0400
+               largest LOO (B12): India +0.150
+               B21 ascent depth >6  -
+     2024     -0.268   -0.205  independent                          -0.263  [-0.507,+0.003]   0.0520
+               largest LOO (B12): Bangladesh -0.057
+
+======================================================================================================================
+REGISTERED VERDICT — the all-waves bar: r_w <= -0.30 AND r_u <= -0.30 AND interval excluding zero, in EVERY one of the four waves
+======================================================================================================================
+
+  fin34c           registered: NEGATIVE in all four waves
+     2014  FAIL  r_w -0.319  r_u -0.171  boot [-0.520,-0.058]  -> mixed-lens(counter-moving/independent)
+     2017  FAIL  r_w -0.188  r_u -0.301  boot [-0.494,+0.036]  -> mixed-lens(independent/counter-moving)
+     2021  PASS  r_w -0.303  r_u -0.373  boot [-0.634,-0.029]  -> counter-moving
+     2024  PASS  r_w -0.552  r_u -0.486  boot [-0.748,-0.324]  -> counter-moving
+     ==> 2 of 4 waves clear the bar; stays at its 2024 cross-sectional status; the failing waves are recorded as TESTED AND FAILED
+
+  fin22d           registered: NEGATIVE in all four waves
+     2014  FAIL  r_w -0.322  r_u -0.244  boot [-0.629,+0.141]  -> mixed-lens(counter-moving/independent)
+     2017  FAIL  r_w -0.281  r_u -0.327  boot [-0.570,+0.058]  -> mixed-lens(independent/counter-moving)
+     2021  FAIL  r_w -0.265  r_u -0.405  boot [-0.592,+0.146]  -> mixed-lens(independent/counter-moving)
+     2024  PASS  r_w -0.407  r_u -0.436  boot [-0.642,-0.128]  -> counter-moving
+     ==> 1 of 4 waves clear the bar; stays at its 2024 cross-sectional status; the failing waves are recorded as TESTED AND FAILED
+
+  fin32_n33_34c    registered: NEGATIVE in all four waves
+     2014  FAIL  r_w -0.298  r_u -0.076  boot [-0.508,-0.003]  -> independent
+     2017  FAIL  r_w -0.171  r_u -0.272  boot [-0.444,+0.054]  -> independent
+     2021  PASS  r_w -0.304  r_u -0.335  boot [-0.638,-0.001]  -> counter-moving
+     2024  PASS  r_w -0.518  r_u -0.463  boot [-0.731,-0.289]  -> counter-moving
+     ==> 2 of 4 waves clear the bar; stays at its 2024 cross-sectional status; the failing waves are recorded as TESTED AND FAILED
+
+  fin31d           registered: PREDICTED TO FAIL (registered negative control)
+     2014  FAIL  r_w +0.217  r_u +0.284  boot [-0.154,+0.520]  -> independent
+     2017  FAIL  r_w +0.068  r_u +0.051  boot [-0.293,+0.371]  -> independent
+     2021  FAIL  r_w -0.181  r_u -0.154  boot [-0.504,+0.097]  -> independent
+     2024  PASS  r_w -0.401  r_u -0.358  boot [-0.585,-0.197]  -> counter-moving
+     ==> 1 of 4 waves clear the bar; control behaves as registered
+
+----------------------------------------------------------------------------------------------------------------------
+  standing keeps promoted : NONE
+  standing keeps unchanged: ['fin34c', 'fin22d', 'fin32_n33_34c']
+  negative control fin31d: FAILED as registered
+
+  ==> REGISTERED READING: no standing counter-moving margin holds its orientation in every wave, so the counter-moving margins are a property of the 2024 cross-section and the drafts' section 8 must say so. This is a cross-economy statement about four separate years (B22) and carries no trend language.

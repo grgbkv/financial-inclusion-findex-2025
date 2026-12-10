@@ -1,0 +1,63 @@
+============================================================================================================
+E145 — gender fin22b cell construction by wave (exploratory audit; agenda 92.2)
+============================================================================================================
+B46 worked cell: fin22b all 30 / men 32 / women 28 -> s 0.50; account all 60 / men 64 / women 56 -> s 0.50 -> |diff| 0 -> consistent; fin22b all 34 outside [27.5, 32.5] -> bracket fail.
+G3: DECLARED outside the registry (fin22b, borrow_any_t_d; as E135); account: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+
+E135 balanced set reproduced from e135_cells.csv: n 69
+reproduction of E135 G_y (max |diff| over 4 waves): 0.00005 OK
+
+B16/B60 — median level paths on E135's set (%; all / men / women):
+  fin22b          2014: 28.8 / 29.4 / 27.4  2017: 27.0 / 28.7 / 24.6  2021: 31.3 / 32.8 / 31.1  2024: 35.1 / 36.6 / 33.7
+  account_t_d     2014: 33.8 / 37.4 / 33.4  2017: 45.3 / 51.4 / 40.3  2021: 51.7 / 58.2 / 47.4  2024: 57.4 / 63.6 / 54.5
+  borrow_any_t_d  2014: 47.4 / 48.8 / 45.0  2017: 44.6 / 47.1 / 42.4  2021: 48.2 / 49.8 / 47.5  2024: 62.7 / 63.7 / 58.5
+
+------------------------------------------------------------------------------------------------------------
+CONSTRUCTION STATISTICS (all reporting developing economies per item x wave)
+------------------------------------------------------------------------------------------------------------
+  fin22b          2014: n  71  bracket fail  0 (0.0%)  implied men share median 0.490 IQR 0.015 (n 27)
+  fin22b          2017: n  75  bracket fail  0 (0.0%)  implied men share median 0.490 IQR 0.021 (n 38)
+  fin22b          2021: n  77  bracket fail  0 (0.0%)  implied men share median 0.485 IQR 0.016 (n 49)
+  fin22b          2024: n  76  bracket fail  0 (0.0%)  implied men share median 0.487 IQR 0.024 (n 52)
+  account_t_d     2014: n  74  bracket fail  0 (0.0%)  implied men share median 0.490 IQR 0.016 (n 59)
+  account_t_d     2017: n  77  bracket fail  0 (0.0%)  implied men share median 0.489 IQR 0.023 (n 66)
+  account_t_d     2021: n  77  bracket fail  0 (0.0%)  implied men share median 0.486 IQR 0.027 (n 57)
+  account_t_d     2024: n  77  bracket fail  0 (0.0%)  implied men share median 0.485 IQR 0.022 (n 61)
+  borrow_any_t_d  2014: n  77  bracket fail  0 (0.0%)  implied men share median 0.487 IQR 0.015 (n 44)
+  borrow_any_t_d  2017: n  77  bracket fail  0 (0.0%)  implied men share median 0.490 IQR 0.024 (n 52)
+  borrow_any_t_d  2021: n  77  bracket fail  0 (0.0%)  implied men share median 0.485 IQR 0.023 (n 55)
+  borrow_any_t_d  2024: n  76  bracket fail  0 (0.0%)  implied men share median 0.488 IQR 0.021 (n 49)
+
+(ii) median |s_fin22b - s_acct| (pp) per wave, |gap| >= 3pp on both items (5pp in brackets):
+  2014: median 0.00pp  p75 0.00  share > 10pp 0.0%  (n 22)   [5pp: median 0.00, n 11]
+  2017: median 0.00pp  p75 0.00  share > 10pp 0.0%  (n 34)   [5pp: median 0.00, n 19]
+  2021: median 0.00pp  p75 0.00  share > 10pp 0.0%  (n 36)   [5pp: median 0.00, n 20]
+  2024: median 0.00pp  p75 0.00  share > 10pp 0.0%  (n 42)   [5pp: median 0.00, n 27]
+
+(iii)/(iv) within-wave r_u of the fin22b gender log-odds gap with account_t_d / borrow_any_t_d gaps:
+  2014: vs account r_u +0.050 (n 68);  vs borrow_any r_u +0.647 (n 71)
+  2017: vs account r_u +0.159 (n 75);  vs borrow_any r_u +0.489 (n 75)
+  2021: vs account r_u +0.167 (n 77);  vs borrow_any r_u +0.583 (n 77)
+  2024: vs account r_u +0.215 (n 76);  vs borrow_any r_u +0.644 (n 76)
+
+------------------------------------------------------------------------------------------------------------
+CLASSIFICATION
+------------------------------------------------------------------------------------------------------------
+  2014: (a) s-diff 0.00 vs max other 0.00 -> False;  (b) bracket fail 0.0% vs max other 0.0% -> False
+  2017: (a) s-diff 0.00 vs max other 0.00 -> False;  (b) bracket fail 0.0% vs max other 0.0% -> False
+  2021: (a) s-diff 0.00 vs max other 0.00 -> False;  (b) bracket fail 0.0% vs max other 0.0% -> False
+  2024: (a) s-diff 0.00 vs max other 0.00 -> False;  (b) bracket fail 0.0% vs max other 0.0% -> False
+CLASSIFICATION: CONSISTENT
+COHERENCE READING: floor min(2014, 2024) - 0.15 = +0.494; 2017 +0.489, 2021 +0.583 -> LOW-COHERENCE-1721 (2017)
+
+------------------------------------------------------------------------------------------------------------
+SECONDARY — E135's matrix cells dropping economies flagged in 2017 or 2021
+------------------------------------------------------------------------------------------------------------
+  flagged in 2017/2021: 0 of 69 ()
+  r(G17, G21): all u +0.184 w -0.413  |  unflagged n 69 u +0.184 w -0.413
+  r(G14, G24): all u +0.358 w +0.308  |  unflagged n 69 u +0.358 w +0.308
+  r(G14, G17): all u +0.052 w +0.209  |  unflagged n 69 u +0.052 w +0.209
+  r(G21, G24): all u +0.412 w +0.465  |  unflagged n 69 u +0.412 w +0.465
+
+Limitation: subgroup cell respondent n is not in the country file; cell sampling noise cannot be measured directly.
+wrote e145_cells.csv

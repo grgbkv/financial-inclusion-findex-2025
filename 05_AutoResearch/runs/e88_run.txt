@@ -1,0 +1,97 @@
+======================================================================================================================
+E88 -- agenda item 37.2: is the SHRINK a partial produces predicted by |r(anchor, cond)| ALONE?
+pan_dev, group=='all', wave 2024.  Grid = 34 items x 7 conditioners x 3 anchors (B39/B34).
+B14/B16 not engaged (single wave).  B20 denominator clause engaged.  B23: every cell depth 1.
+B26 DECLARED IN ADVANCE: no status of any existing finding moves.  E82's and U48's numbers all
+stand; the most this experiment can write against them is a WORDING obligation.
+======================================================================================================================
+
+----------------------------------------------------------------------------------------------------------------------
+CLAUSE 0 -- the pinned detector, and the grid's factors
+----------------------------------------------------------------------------------------------------------------------
+   pin 60bc461; FAMILY R rebuilt by the rule: 34 items (E87 registered 34)
+   ANCHORS (3)      : g20_any, account_t_d, save_any_t_d
+   CONDITIONERS (7) : fiaccount_t_d, mobileaccount_t_d, borrow_any_t_d, merchant_pay, internet, inactive_t_d, dig_acc
+   B34: no conditioner is an anchor, so every (item, conditioner) triple carries ALL THREE
+   anchors by construction and the rule selects the same members in every cell.
+
+----------------------------------------------------------------------------------------------------------------------
+THE GRID -- one fixed economy set per (item, conditioner) triple, identical across anchors
+----------------------------------------------------------------------------------------------------------------------
+   cells : 708  (34 items x 7 conditioners x 3 anchors)
+   triples (item x conditioner) : 236
+   dropped : 2 (every reason COMPUTED, B30 clause 2)
+      fixed triple set n=<floor < floor 40             2
+      conditioners losing triples: mobileaccount_t_d 2
+   economy-set size across cells: min 41  median 71  max 76
+   Kish neff across cells       : min 4.73  median 7.22  max 17.52   || PARENT FRAME pan_dev 2024 neff 7.52 (B25)
+
+   (iv) ALGEBRAIC CONTROL (a correctness check on the implementation, not a result):
+      unweighted partial reproduced by direct residualisation on 60 sampled cells: max |diff| 7.08e-16
+
+----------------------------------------------------------------------------------------------------------------------
+PRIMARY L1 -- the ANCHOR main effect (B39's named term).  Within a triple r_ic is CONSTANT.
+Registered: mean within-triple Spearman(|r_ac|, shrink) >= +0.50, SIGN POSITIVE (B15).
+Eligibility registered in advance: |r_ia| >= 0.1 at ALL THREE anchors.
+----------------------------------------------------------------------------------------------------------------------
+   lens r_w:  eligible triples 151 of 236   (dropped for |r_ia| < 0.1 at some anchor: 85)
+      AGGREGATOR NAMED (B33) = MEAN : +0.2715   bar +0.50   FAIL
+      magnitude-sensitive companions: median +0.5000   min -1.0000   max +1.0000
+      cell-level pass share (Spearman = +1.0)   : 0.3311  (50 of 151)
+      share with Spearman > 0                   : 0.6490
+      2,000-draw bootstrap over TRIPLES, 95%    : [+0.1556, +0.3874]   draws clearing the bar 0.0000
+   lens r_u:  eligible triples 158 of 236   (dropped for |r_ia| < 0.1 at some anchor: 78)
+      AGGREGATOR NAMED (B33) = MEAN : +0.2880   bar +0.50   FAIL
+      magnitude-sensitive companions: median +0.5000   min -1.0000   max +1.0000
+      cell-level pass share (Spearman = +1.0)   : 0.3418  (54 of 158)
+      share with Spearman > 0                   : 0.6709
+      2,000-draw bootstrap over TRIPLES, 95%    : [+0.1771, +0.3924]   draws clearing the bar 0.0000
+
+----------------------------------------------------------------------------------------------------------------------
+PRIMARY L2 -- the word "ALONE".  Registered: sp_A - sp_C >= 0, SIGN POSITIVE (B15).
+----------------------------------------------------------------------------------------------------------------------
+   lens r_w:  cells 708
+      marginal Spearman(shrink, |r_ac|) +0.2559   Spearman(shrink, |r_ic|) +0.4883
+      sp_A = rho(shrink, |r_ac| . |r_ic|) : +0.1893
+      sp_C = rho(shrink, |r_ic| . |r_ac|) : +0.4628
+      sp_A - sp_C                         : -0.2736   bar >= 0   FAIL
+      2,000-draw ITEM-CLUSTERED bootstrap, 95% : [-0.3837, -0.1535]   draws >= 0: 0.0000
+   lens r_u:  cells 708
+      marginal Spearman(shrink, |r_ac|) +0.2756   Spearman(shrink, |r_ic|) +0.4065
+      sp_A = rho(shrink, |r_ac| . |r_ic|) : +0.2412
+      sp_C = rho(shrink, |r_ic| . |r_ac|) : +0.3863
+      sp_A - sp_C                         : -0.1451   bar >= 0   FAIL
+      2,000-draw ITEM-CLUSTERED bootstrap, 95% : [-0.2602, -0.0218]   draws >= 0: 0.0130
+
+----------------------------------------------------------------------------------------------------------------------
+B39 -- variance decomposition of `shrink` over the balanced sub-grid
+----------------------------------------------------------------------------------------------------------------------
+   balanced sub-grid: 32 items x 7 conditioners x 3 anchors = 672 cells
+   lens r_w:  SS total 33.0880   grand mean shrink +0.0329
+      main effects   item 0.1507   conditioner 0.0522   ANCHOR 0.0041
+      interactions   item x cond +0.3262   item x anchor +0.1422   cond x anchor +0.0803
+   lens r_u:  SS total 26.1626   grand mean shrink +0.0317
+      main effects   item 0.1014   conditioner 0.0707   ANCHOR 0.0323
+      interactions   item x cond +0.3976   item x anchor +0.1280   cond x anchor +0.0921
+
+----------------------------------------------------------------------------------------------------------------------
+CONTEXT, EARNING NOTHING (B26) -- what E82 and U48 published, beside this grid's answer
+----------------------------------------------------------------------------------------------------------------------
+   E82 (agenda item 37.2), three points on the `con1` routing rate:
+      r(account_t_d, con1) -0.0142  ->  shrink +0.0599, retention  1.4143
+      r(save_any_t_d, con1) +0.4035 ->  loses 2 of 5 cells
+      r(g20_any, con1)     +0.5631  ->  class_loss 1.0000, all 13 cells
+   U48 (agenda item 40.5), retention vs |r(anchor, asked-set)| across 21 micro items:
+      Spearman -0.6726 (g20_any) / -0.4297 (account_t_d) / -0.0239 (save_any_t_d)
+   Both readings order the ANCHOR term correctly.  Neither computed r_ic.  This grid's own
+   r_ic spread is printed below, because it is the quantity the two readings held fixed:
+      |r_ic_w| across 708 cells: min 0.0015  p25 0.1726  median 0.3461  p75 0.5861  max 0.9729
+      |r_ic_u| across 708 cells: min 0.0000  p25 0.1456  median 0.3188  p75 0.5222  max 0.9248
+
+======================================================================================================================
+L1 (anchor main effect, mean within-triple Spearman >= +0.50, both lenses): FAIL   [r_w +0.2715, r_u +0.2880]
+L2 ("ALONE": sp_A - sp_C >= 0, both lenses): FAIL   [r_w -0.2736, r_u -0.1451]
+VERDICT: DISCARD as registered.  Under B31 the passing leg is a DESCRIPTION of its own
+margin and earns nothing toward item 37.2, which required BOTH.
+======================================================================================================================
+committed artifacts: e88_grid.csv, e88_l1_triples.csv

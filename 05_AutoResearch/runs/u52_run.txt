@@ -1,0 +1,57 @@
+============================================================================================================
+U52 — sampling-error share of the 2024 cross-economy variance of within-country gaps (micro)
+============================================================================================================
+B46 worked cell: SE^2 ~ 0.03, Var(G) ~ 0.20 -> N = 0.15 <= 0.30 -> 'sampling error is about one seventh of the cross-economy spread of the 2024 education gap'.
+
+B30 coding: educ [1.0, 2.0, 3.0] | emp_in [1.0, 2.0] | age min/max 15 100 | account [0, 1]
+
+============================================================================================================
+AXIS education: n 65
+============================================================================================================
+M3 subgroup rates vs country file 2024: max |dev| 0.00pp over 65 economies x 2 cells -> ok; median |dev| 0.00pp
+SEC3 micro G vs country G 2024: r_u +1.0000  max |diff| 0.000
+Kish neff (economy pop weights) 6.77 (parent 7.52, B25); cells: min n median 266, <100 in 6
+Var(G) u 0.2059 w 0.1123 | mean SE^2 u 0.1089 w 0.0635
+PRIMARY N_w 0.565 [0.239,1.639]  rho 0.435  | N2 (deff 2) 1.130 | delta-method N 0.384
+PRIMARY N_u 0.529 [0.199,1.258]  rho 0.471  | N2 (deff 2) 1.058 | delta-method N 0.327
+  -> axis passes: False  OPPOSITE
+  delta vs bootstrap SE^2: median ratio 0.97
+  SEC2 top-3 SE^2: Ukraine 3.996 (cells 991/7), Mongolia 0.225 (cells 739/260), Thailand 0.141 (cells 337/658)
+  SEC2 M2-floor (both cells >= 100, n 59): N_w 0.283 N_u 0.229
+  SEC1 bridge (w): rho 0.435 vs E96 r(G2021,G2024) +0.438 (rho - r = -0.003); lag-1 mean +0.605 (rho - lag1 = -0.170)
+  SEC1 bridge (u): rho 0.471 vs E96 r(G2021,G2024) +0.441 (rho - r = +0.030); lag-1 mean +0.490 (rho - lag1 = -0.019)
+
+============================================================================================================
+AXIS age_cat: n 66
+============================================================================================================
+M3 subgroup rates vs country file 2024: max |dev| 0.00pp over 66 economies x 2 cells -> ok; median |dev| 0.00pp
+SEC3 micro G vs country G 2024: r_u +1.0000  max |diff| 0.000
+Kish neff (economy pop weights) 6.80 (parent 7.52, B25); cells: min n median 200, <100 in 6
+Var(G) u 0.3903 w 0.2200 | mean SE^2 u 0.0711 w 0.0526
+PRIMARY N_w 0.239 [0.162,0.504]  rho 0.761  | N2 (deff 2) 0.479 | delta-method N 0.225
+PRIMARY N_u 0.182 [0.119,0.288]  rho 0.818  | N2 (deff 2) 0.364 | delta-method N 0.156
+  -> axis passes: False
+  delta vs bootstrap SE^2: median ratio 0.97
+  SEC2 top-3 SE^2: Ukraine 0.657 (cells 935/65), Mongolia 0.366 (cells 805/195), Bulgaria 0.225 (cells 950/50)
+  SEC2 M2-floor (both cells >= 100, n 60): N_w 0.231 N_u 0.196
+  SEC1 bridge (w): rho 0.761 vs E96 r(G2021,G2024) +0.706 (rho - r = +0.054); lag-1 mean +0.616 (rho - lag1 = +0.145)
+  SEC1 bridge (u): rho 0.818 vs E96 r(G2021,G2024) +0.652 (rho - r = +0.166); lag-1 mean +0.565 (rho - lag1 = +0.253)
+
+============================================================================================================
+AXIS laborforce: n 61
+============================================================================================================
+M3 subgroup rates vs country file 2024: max |dev| 0.00pp over 61 economies x 2 cells -> ok; median |dev| 0.00pp
+SEC3 micro G vs country G 2024: r_u +1.0000  max |diff| 0.000
+Kish neff (economy pop weights) 7.03 (parent 7.52, B25); cells: min n median 407, <100 in 0
+Var(G) u 0.2457 w 0.1531 | mean SE^2 u 0.0498 w 0.0354
+PRIMARY N_w 0.231 [0.157,0.473]  rho 0.769  | N2 (deff 2) 0.463 | delta-method N 0.220
+PRIMARY N_u 0.202 [0.132,0.357]  rho 0.798  | N2 (deff 2) 0.405 | delta-method N 0.183
+  -> axis passes: False
+  delta vs bootstrap SE^2: median ratio 0.94
+  SEC2 top-3 SE^2: Mongolia 0.338 (cells 639/361), North Macedonia 0.127 (cells 432/568), Thailand 0.114 (cells 735/265)
+  SEC2 M2-floor (both cells >= 100, n 61): N_w 0.231 N_u 0.202
+  SEC1 bridge (w): rho 0.769 vs E96 r(G2021,G2024) +0.512 (rho - r = +0.257); lag-1 mean +0.510 (rho - lag1 = +0.259)
+  SEC1 bridge (u): rho 0.798 vs E96 r(G2021,G2024) +0.529 (rho - r = +0.268); lag-1 mean +0.526 (rho - lag1 = +0.272)
+
+============================================================================================================
+VERDICT: 0 of 3 axes pass -> DISCARD

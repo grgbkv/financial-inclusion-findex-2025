@@ -1,0 +1,61 @@
+============================================================================================================
+E117 — 2014 gender fund gap (fin24aP) vs 2024 gender any-saving gap (save_any_t_d) | 2014+2017 saving gaps
+============================================================================================================
+B46 worked cell: A GF14 0.6, GS14 0.2, GS17 0.2 -> GS24 0.5; B 0.1, 0.2, 0.2 -> 0.1; C 0.3, 0.1, 0.2 -> 0.2 -> partial POSITIVE -> 'where women lagged men most on funds in 2014, they sat further behind on saving in 2024 than their 2014 and 2017 saving gaps ordered'.
+
+G3: {'gate': 'G3_variant', 'ok': False, 'concept': 'resilience', 'role': 'UNREGISTERED'} (declared reading: 'possible to come up with emergency funds')
+G3: {'gate': 'G3_variant', 'ok': False, 'concept': 'saved_formally', 'role': 'UNREGISTERED'} (DECLARED: any saving, a concept outside the registry; not the formal-saving headline)
+G4 fin24aP 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 save_any_t_d 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 save_any_t_d 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 save_any_t_d 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 save_any_t_d 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 76, 'pop_share': 0.974}
+
+B20 balanced set (fund 2014, saving 2014/2017/2024 both cells, pop): n 76 (developing panel 77)
+  dropped 1, 2.6% of dev pop; largest ['Russian Federation']
+B51: sub-100 2024 gender economies in the set: 0 []
+PRIMARY set n 76; B25 Kish neff 7.17 of 76; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: China, India, Indonesia, Brazil, Pakistan
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — two-wave-control partial r(GF2014, GS2024 | GS2017, GS2014)  [B55 form]
+------------------------------------------------------------------------------------------------------------
+partial r_w +0.390 [-0.272,+0.687]   partial r_u +0.050 [-0.218,+0.297]
+G6/E4: r_w without top-5 +0.095, retention 0.24, ok False; r_u without top-5 -0.032
+lens passes: w False  u False
+VERDICT (primary): DISCARD
+E114-form single-control split partial (| GS2017, unbarred): w +0.644  u +0.134
+NAIVE twin (| GS2014, unbarred): w +0.292  u +0.054
+PREDICTION (B55 direction, min separation 0.05): two-wave r_u +0.050 vs single-control r_u +0.134 (diff +0.084) -> HIT  (weighted +0.390 vs +0.644, disclosed)
+B52 saving gap adjacent-wave r (same set) 2014->2017: w +0.516 u +0.540;  2017->2021 (n 76) u +0.379
+reverse split partial r_u(GS2014, GF2024 | GF2017) (n 76): -0.149  (printed only)
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 raw r(GF14, GS24) w +0.579 u +0.228 | contemporaneous r(GF14, GS14) w +0.552 u +0.382 | r(GF24, GS24) (n 76) w +0.424 u +0.148 | saving persistence r(GS14, GS24) w +0.763 u +0.483; r(GS17, GS24) w +0.509 u +0.526
+SEC2 B16 path (n / median / pop-weighted mean of the log-odds gap; pp median):
+     GS saving 2014: n 76  +0.177 / +0.225   (pp median +3.82)
+     GS saving 2017: n 76  +0.238 / +0.330   (pp median +5.27)
+     GS saving 2021: n 76  +0.178 / +0.125   (pp median +4.33)
+     GS saving 2024: n 76  +0.220 / +0.220   (pp median +4.78)
+     GF fund 2014: n 76  +0.327 / +0.313   (pp median +7.78)
+     GF fund 2017: n 76  +0.465 / +0.451   (pp median +11.43)
+     GF fund 2021: n 76  +0.480 / +0.254   (pp median +4.91)
+     GF fund 2024: n 76  +0.327 / +0.263   (pp median +2.28)
+SEC3 B13 pp twin partial: w +0.417  u +0.089
+SEC4 partial | GS2017 and gender account gap 2014 (n 73): w +0.425  u +0.083
+SEC4b partial | GS2017, GS2014 and 2014 account gap (n 73): w +0.296  u +0.029
+SEC5 adjacent window 2014->2017 naive partial r(GF2014, GS2017 | GS2014) n 76: w -0.331  u +0.020  (printed only; B14)
+SEC5 adjacent window 2017->2021 naive partial r(GF2017, GS2021 | GS2017) n 76: w +0.536  u +0.141  (printed only; B14)
+SEC5 adjacent window 2021->2024 naive partial r(GF2021, GS2024 | GS2021) n 76: w +0.268  u +0.098  (printed only; B14)
+SEC6 B12 largest LOO: w -0.312 (China); u -0.060 (Pakistan)
+SEC7 region-demeaned partial r_u -0.044
+SEC8 Kish neff 7.17 of 76 (parent pan_dev 2024 7.52)
+SEC9 B50 fund gap adjacent-wave r 2014->2017 (n 76): u +0.466
+SEC10 B51 primary with the 0 sub-100 economies included (n 76): w +0.390  u +0.050  (2024-only cell sizes; unbarred)
+
+wrote e117_cells.csv

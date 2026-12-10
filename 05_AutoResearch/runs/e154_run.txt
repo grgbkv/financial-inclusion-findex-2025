@@ -1,0 +1,37 @@
+============================================================================================================
+E154 — education (secondary minus primary) gap in fin32, 2014 -> 2024 persistence NET of each wave's education account gap (partial r)
+============================================================================================================
+B46 worked cell: G = GA + u; if u14, u24 independent the partial ~ 0 although r(G14, G24) is high.
+G4 fin32 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin32 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 71, 'pop_share': 0.686}
+E141 set 61; with education account cells 2014 and 2024: 58; dropped ['Guinea', 'Madagascar', 'Niger']
+E141 set reproduced: 61 vs e141_cells.csv 61; common 61
+Consistency vs e141_cells.csv on 58 common economies: max |dev| 0.00005
+Consistency of account gaps vs e141_cells.csv Gacc: max |dev| 0.00005
+
+B16 path (medians, log-odds): 2014 G +0.814; 2017 G +0.820; 2021 G +0.783; 2024 G +0.939 | GA 2014 +1.086, 2024 +1.066
+PRIMARY set n 58; B25 Kish neff 6.25 of 58
+G6 top-5 by population: India, Indonesia, Brazil, Pakistan, Nigeria
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — partial r(e2014, e2024), e_t = G_t residualised on GA_t
+------------------------------------------------------------------------------------------------------------
+partial r_w +0.549 [+0.252,+0.740]   partial r_u +0.537 [+0.339,+0.672]
+G6/E4: partial r_w without top-5 +0.673, retention 1.23, ok True; partial r_u without top-5 +0.496
+lens passes: w True  u True
+VERDICT (primary): KEEP
+PREDICTION (PERSISTENCE-SURVIVES): partial r_u +0.537 -> HIT
+SCALE LEG (B68): pp-twin partial r_u +0.710 vs +0.20 -> scale-robust
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 raw r(G14, G24) on this set: w +0.608 u +0.519; account r(GA14, GA24): w +0.329 u +0.433
+SEC2 within-wave R^2 of G on GA (u): 2014 0.216, 2024 0.303; (w): 2014 0.007, 2024 0.387
+SEC3 pp-twin partial: w +0.658  u +0.710
+SEC4 LOO partial u range [+0.494, +0.565]; largest weighted LOO +0.059 (Pakistan)
+SEC5 region-demeaned partial u +0.379
+SEC0 B6 Kish neff 6.25
+SEC6 cross-lag r(G14, e2024) u +0.402; r(e2014, G24) u +0.530
+
+wrote e154_cells.csv

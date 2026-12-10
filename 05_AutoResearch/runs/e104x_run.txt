@@ -1,0 +1,43 @@
+
+===== wave 2021 (pan_dev group=='all', 77 economies) =====
+fin24aSD_ND n 77  fin24aVD n 77  median SD_ND+VD 0.8631
+  src  n_SDND  n_VD  n_tot  SDND_range    VD_range  medAD_sum_pp  medAD_cond_pp  maxAD_cond_pp
+  bor      77    77     77 0.001-0.156 0.002-0.128         0.000          3.967         16.014
+  fam      77    77     77 0.067-0.430 0.036-0.340         0.259         20.411         33.279
+other      77    77     77 0.001-0.040 0.000-0.047         0.000          1.604          4.588
+  sav      77    77     77 0.017-0.347 0.002-0.112         0.037          6.332         17.594
+ sell      77    77     77 0.001-0.097 0.000-0.128         0.000          2.068         13.352
+ work      77    77     77 0.026-0.350 0.009-0.223         0.049          8.096         19.483
+sum of six _SD_ND: median 0.4959 [0.212, 0.863]
+sum of six _VD   : median 0.3434 [0.080, 0.605]
+sum of six totals: median 0.8742; vs fin24aSD_ND+fin24aVD median +0.0069
+
+===== wave 2024 (pan_dev group=='all', 77 economies) =====
+fin24aSD_ND n 76  fin24aVD n 76  median SD_ND+VD 0.9137
+  src  n_SDND  n_VD  n_tot  SDND_range    VD_range  medAD_sum_pp  medAD_cond_pp  maxAD_cond_pp
+  bor      76    76     76 0.003-0.162 0.002-0.128         0.000          3.759         13.898
+  fam      76    76     76 0.082-0.570 0.041-0.298         0.167         19.286         34.194
+other      76    76     76 0.000-0.032 0.000-0.030         0.000          0.502          2.172
+  sav      76    76     76 0.023-0.378 0.003-0.121         0.029          6.738         19.202
+ sell      76    76     76 0.005-0.171 0.002-0.192         0.000          5.218         17.401
+ work      76    76     76 0.014-0.333 0.006-0.187         0.022          7.526         16.641
+sum of six _SD_ND: median 0.5416 [0.267, 0.837]
+sum of six _VD   : median 0.3445 [0.112, 0.690]
+sum of six totals: median 0.9224; vs fin24aSD_ND+fin24aVD median +0.0039
+
+===== 2024 other untouched columns =====
+fin24ba     n  76  median 0.160  range 0.040-0.458
+fin24bb     n  76  median 0.270  range 0.163-0.389
+fin24bc     n  76  median 0.168  range 0.115-0.291
+fin24bd     n  76  median 0.298  range 0.051-0.498
+fin24c      n  76  median 0.212  range 0.031-0.775
+fin24d1     n  76  median 0.104  range 0.003-0.589
+fin24d1_s   n  39  median 0.610  range 0.293-0.849
+fin24d2     n  76  median 0.092  range 0.006-0.658
+fin24d2_s   n  36  median 0.655  range 0.354-0.868
+fin24d3     n  76  median 0.025  range 0.000-0.149
+fin24d3_s   n   6  median 0.258  range 0.172-0.390
+fin24ba+bb+bc+bd median 0.9300 range 0.798-0.996
+fin24d1_s / fin24d1: median 3.365 (n 39)
+fin24d2_s / fin24d2: median 3.292 (n 36)
+fin24d3_s / fin24d3: median 2.020 (n 6)

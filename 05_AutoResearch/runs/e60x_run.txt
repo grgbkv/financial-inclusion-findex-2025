@@ -1,0 +1,86 @@
+====================================================================================================
+E60x — EXPLORATORY mapping of the untouched `urbanicity` country frame (2024, developing panel)
+====================================================================================================
+frame rows: 154   economies: 77   sides: rural, urban
+waves available in this frame: [np.int64(2024)]
+declared coverage floor for E60's candidate set: >= 50 economies both sides
+
+----------------------------------------------------------------------------------------------------
+A. HOW MUCH OF THE FRAME IS REPORTABLE ON BOTH SIDES
+----------------------------------------------------------------------------------------------------
+  columns with >=1 economy both sides : 232 of 429 indicator columns
+  columns clearing the 50-economy floor: 74
+
+  by module (columns clearing the floor / columns present):
+    con           18 clear /  54 present   best n =  77   consumer protection / fraud / trust / digital risk
+    fin24         15 clear /  29 present   best n =  76   emergency funds / resilience
+    fin           13 clear /  55 present   best n =  76   fin catch-all
+    fin22          4 clear /  10 present   best n =  76   borrowing sources
+    fin25          3 clear /   8 present   best n =  75   emergency-fund detail
+    fh             3 clear /   4 present   best n =  71   financial health
+    g20            3 clear /   3 present   best n =  76   digital payment headline
+    fin32          3 clear /  11 present   best n =  71   wage payments
+    fin31          2 clear /   4 present   best n =  59   digital payment detail
+    mobileaccount_t_d   1 clear /   1 present   best n =  54   
+    merchant_pay   1 clear /   1 present   best n =  55   
+    internet       1 clear /   1 present   best n =  77   
+    fing2p         1 clear /   5 present   best n =  59   government-to-person payments
+    account_t_d    1 clear /   1 present   best n =  77   
+    borrow_any_t_d   1 clear /   1 present   best n =  76   
+    fin17          1 clear /   9 present   best n =  70   saving modes
+    fiaccount_t_d   1 clear /   1 present   best n =  76   
+    dig_acc        1 clear /   1 present   best n =  74   
+    save_any_t_d   1 clear /   1 present   best n =  76   
+    fin34          0 clear /   3 present   best n =  42   wage payment modes
+    fin43          0 clear /   2 present   best n =  30   agricultural payments
+    fin14          0 clear /   4 present   best n =  25   mobile-money usage detail
+    fin13          0 clear /  14 present   best n =  19   mobile-money usage
+    inactive_t_d   0 clear /   1 present   best n =   5   
+    fin11          0 clear /   8 present   best n =  38   barriers to account ownership (unbanked)
+
+----------------------------------------------------------------------------------------------------
+B. THE CANDIDATE SET — columns clearing the floor, by module then coverage
+----------------------------------------------------------------------------------------------------
+  account_t_d account_t_d(77)
+  borrow_any_t_d borrow_any_t_d(76)
+  con        con1(77), con9a(75), con9b(63), con11(60), con12d(60), con14(60), con16(60), con17a(60), con17b(60), con18(60), con19(60), con30c(59), con27(58), con30a(57), con30b(57), con30d(57), con30e(54), con26d(53)
+  dig_acc    dig_acc(74)
+  fh         fh1_fh2(71), fh2(69), fh1(66)
+  fiaccount_t_d fiaccount_t_d(76)
+  fin        fin45d(76), fin30(71), fin45c(71), fin2_t_d(63), fin3(60), fin28_29(59), fin4_d(58), fin8(54), fin26a(53), fin9a(53), fin5m(52), fin29(50), fin9b(50)
+  fin17      fin17a_17a1_d(70)
+  fin22      fin22b(76), fin22f(66), fin22d(62), fin22a_22a1_22g_d(57)
+  fin24      fin24aP(76), fin24aSD(76), fin24aSD_ND(76), fin24aVD(76), fin24bb(76), fin24bc(76), fin24fam(76), fin24bd(75), fin24fam_SD_ND(72), fin24ba(69), fin24fam_VD(67), fin24work(67), fin24c(66), fin24aND(64), fin24sav(56)
+  fin25      fin25e2b(75), fin25e4d(63), fin25e2(53)
+  fin31      fin31d(59), fin31a_31b(50)
+  fin32      fin32(71), fin32_n33(66), fin32_acc(52)
+  fing2p     fing2p(59)
+  g20        g20_any(76), g20_made(70), g20_received(69)
+  internet   internet(77)
+  merchant_pay merchant_pay(55)
+  mobileaccount_t_d mobileaccount_t_d(54)
+  save_any_t_d save_any_t_d(76)
+
+----------------------------------------------------------------------------------------------------
+C. POOLED RURAL / URBAN MEANS for the ledger's four established margin classes
+     (levels only -- peeked and therefore usable only as a descriptive secondary in E60)
+----------------------------------------------------------------------------------------------------
+  class          column                    rural    urban   gap(pp)   n_both
+  ACCESS         account_t_d               72.61    77.42     +4.81       77
+  USAGE          g20_any                   57.56    63.94     +6.38       76
+  WELFARE        fin24aSD_ND               50.76    57.77     +7.01       76
+  WELFARE-alt    fh1                       18.85    22.64     +3.79       66
+  LIABILITY      fin22d                    22.77    18.12     -4.65       62
+  LIABILITY-alt  borrow_any_t_d            59.35    57.94     -1.41       76
+  DEPTH          fin17a_17a1_d             34.79    41.99     +7.20       70
+  MOBILE         mobileaccount_t_d         25.15    35.64    +10.49       54
+
+----------------------------------------------------------------------------------------------------
+D. WHAT THIS FRAME CAN AND CANNOT SUPPORT
+----------------------------------------------------------------------------------------------------
+  * 2024 ONLY -- no delta design, no wave path, no long difference is possible here.
+    B14 does not bind (it constrains delta primaries); B16/B20 are not applicable.
+  * Every claim is a single-wave cross-section across economies, worded as such.
+  * The unit for an association is the ECONOMY (a rural-urban gap per economy), so the
+    country bootstrap, Kish neff, G6 and B12 all apply exactly as on any country frame.
+  * NOT COMPUTED HERE: any correlation between gaps. That is E60's registered primary.

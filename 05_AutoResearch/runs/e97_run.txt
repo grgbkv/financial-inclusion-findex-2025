@@ -1,0 +1,55 @@
+============================================================================================================
+E97 — range bridge matched on mean AND spread of d g20_any
+============================================================================================================
+B46 worked cell: H +0.25, M1 +0.42, M2 +0.30 -> M2-M1 -0.12 (NEGATIVE: re-centring attenuates) and |M2-H| 0.05 <= 0.10 -> 'matched on centre and spread, dev shows the high-income r'.
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'digital_payment', 'role': 'headline'}
+B20 dev set rebuilt: 71 (expected 71)
+B25 dev Kish neff 7.22 (parent 7.22)
+E91 hi set rebuilt: 40 (expected 40); hi Kish neff 9.19
+
+============================================================================================================
+WINDOW 2014->2017
+============================================================================================================
+-- UNWEIGHTED (primary): hi target mean +4.10 SD 5.50 | dev full mean +11.19 SD 10.09
+   dev d g20 sorted (lowest 15): [-7.4, -7.1, -5.7, -4.1, -4.1, -3.5, -3.2, -2.1, -1.1, 0.0, 0.1, 0.6, 2.5, 2.6, 3.4]
+   M1 (SD-only, E94 construction): centre +9.77 h 0.577 accepted 2000 of 5118; median +0.418; draw mean d g20 +9.38
+   M2 (mean+SD): centre -37.64 h 1.013 accepted 2000 of 2319 -> REACHABLE
+   M2 median +0.555 [+0.404,+0.648] | achieved mean +4.11 SD 5.48 | median neff 4.40
+   share M2 draws r <= H 0.0%
+   H (hi r) +0.254 | dev full r +0.642 | U (plain 40) +0.646 | M1 +0.418 | M2 +0.555
+   M2-M1 +0.137 (predicted NEGATIVE) | |M2-H| 0.301 | Thorndike-corrected H (B47 ref, linear homoscedastic) +0.434
+-- WEIGHTED (secondary, no bar): hi target mean +2.73 SD 5.51 | dev full mean +7.78 SD 7.97
+   dev d g20 sorted (lowest 15): [-7.4, -7.1, -5.7, -4.1, -4.1, -3.5, -3.2, -2.1, -1.1, 0.0, 0.1, 0.6, 2.5, 2.6, 3.4]
+   M1 (SD-only, E94 construction): centre +9.77 h 0.826 accepted 2000 of 14354; median +0.677; draw mean d g20 +7.53
+   M2 (mean+SD): centre -37.64 h 1.542 accepted 101 of 400000 -> UNREACHABLE
+   M2 median +0.457 [+0.426,+0.484] | achieved mean +2.13 SD 5.72 | median neff 13.80
+   share M2 draws r <= H 0.0%
+   H (hi r) +0.348 | dev full r +0.640 | U (plain 40) +0.650 | M1 +0.677 | M2 +0.457
+   M2-M1 -0.221 (predicted NEGATIVE) | |M2-H| 0.108 | Thorndike-corrected H (B47 ref, linear homoscedastic) +0.474
+   PRIMARY (u): reachable True  bridge |M2-H|<=0.10 False  shift negative False
+
+============================================================================================================
+WINDOW 2017->2021
+============================================================================================================
+-- UNWEIGHTED (primary): hi target mean +5.96 SD 5.44 | dev full mean +8.65 SD 9.19
+   dev d g20 sorted (lowest 15): [-19.1, -10.8, -7.3, -5.7, -5.6, -5.6, -4.8, -3.4, -3.2, -2.6, -1.4, -0.9, -0.1, -0.0, 2.6]
+   M1 (SD-only, E94 construction): centre +8.84 h 0.696 accepted 2000 of 5463; median +0.185; draw mean d g20 +9.04
+   M2 (mean+SD): centre +3.71 h 0.602 accepted 2000 of 4396 -> REACHABLE
+   M2 median +0.268 [+0.149,+0.419] | achieved mean +5.94 SD 5.44 | median neff 3.96
+   share M2 draws r <= H 85.2%
+   H (hi r) +0.324 | dev full r +0.326 | U (plain 40) +0.339 | M1 +0.185 | M2 +0.268
+   M2-M1 +0.084 (predicted NEGATIVE) | |M2-H| 0.056 | Thorndike-corrected H (B47 ref, linear homoscedastic) +0.501
+-- WEIGHTED (secondary, no bar): hi target mean +4.36 SD 4.42 | dev full mean +8.34 SD 7.41
+   dev d g20 sorted (lowest 15): [-19.1, -10.8, -7.3, -5.7, -5.6, -5.6, -4.8, -3.4, -3.2, -2.6, -1.4, -0.9, -0.1, -0.0, 2.6]
+   M1 (SD-only, E94 construction): centre +8.84 h 0.595 accepted 2000 of 9221; median +0.269; draw mean d g20 +7.44
+   M2 (mean+SD): centre -46.60 h 1.654 accepted 2000 of 11952 -> REACHABLE
+   M2 median +0.298 [+0.174,+0.482] | achieved mean +4.92 SD 4.36 | median neff 3.97
+   share M2 draws r <= H 8.5%
+   H (hi r) +0.217 | dev full r +0.480 | U (plain 40) +0.505 | M1 +0.269 | M2 +0.298
+   M2-M1 +0.029 (predicted NEGATIVE) | |M2-H| 0.081 | Thorndike-corrected H (B47 ref, linear homoscedastic) +0.349
+   PRIMARY (u): reachable True  bridge |M2-H|<=0.10 True  shift negative False
+
+============================================================================================================
+reachable [True, True]  bridge [False, True]  negative shift [False, False]
+VERDICT: DISCARD

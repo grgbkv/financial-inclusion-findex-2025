@@ -1,0 +1,53 @@
+============================================================================================================
+E105 — per-wave same-wave r(education gap, age gap) in account ownership, developing panel
+============================================================================================================
+B46 worked cell: A 1.8/0.2, B 1.0/0.6, C 0.6/0.9 -> r NEGATIVE -> 'wider education gap, narrower age gap'.
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+G4 2011: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+
+E98 pair set n 65 (registered 65)
+B51 economies named 10, in set 10; fixed set n 55 (registered 55)
+B20: dropped 10 of 65, 4.4% of the pair set's 2024 population; largest Russian Federation
+B25: Kish neff fixed set 6.22 of 55; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: China, India, Indonesia, Brazil, Pakistan
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — per fresh wave, fixed 55
+------------------------------------------------------------------------------------------------------------
+2011: r_w -0.354  r_u -0.475  | both<=-0.30 True  | G6 r_drop -0.520 retention 1.47 ok True
+      B12 LOO largest w -0.196 (China)  u -0.054 (Sri Lanka)  | B13 pp twin w -0.299 u -0.299
+2014: r_w -0.618  r_u -0.497  | both<=-0.30 True  | G6 r_drop -0.390 retention 0.63 ok True
+      B12 LOO largest w +0.062 (Indonesia)  u +0.055 (Mongolia)  | B13 pp twin w -0.209 u -0.230
+2017: r_w -0.863  r_u -0.444  | both<=-0.30 True  | G6 r_drop -0.352 retention 0.41 ok False
+      B12 LOO largest w +0.344 (China)  u -0.088 (Mongolia)  | B13 pp twin w -0.461 u -0.291
+2021: r_w -0.614  r_u -0.215  | both<=-0.30 False  | G6 r_drop -0.103 retention 0.17 ok False
+      B12 LOO largest w +0.259 (India)  u +0.089 (Venezuela, RB)  | B13 pp twin w -0.233 u -0.162
+
+four-wave mean r_w -0.612 [-0.714,-0.326]   mean r_u -0.408 [-0.535,-0.270]
+waves passing 3 of 4; opposite waves 0
+legs {'a >=3 of 4 waves both<=-0.30': True, 'b mean CIs upper<0 both': np.True_, 'c G6/E4 on counted waves': False}
+VERDICT (primary): DISCARD
+PREDICTION (confined to 2011-17): mean r_u 2011-17 -0.472, r_u 2021 -0.215 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 PEEKED 2024 on the 55: r_w -0.421 r_u -0.272  (audit: -0.421 / -0.272)
+SEC2 full 65 (with the ten B51 economies), per wave:
+   2011: 65 r_w -0.352 r_u -0.479   | the ten alone r_u -0.521
+   2014: 65 r_w -0.537 r_u -0.357   | the ten alone r_u -0.292
+   2017: 65 r_w -0.831 r_u -0.070   | the ten alone r_u +0.589
+   2021: 65 r_w -0.535 r_u -0.177   | the ten alone r_u +0.079
+   2024: 65 r_w -0.245 r_u +0.114   | the ten alone r_u +0.749
+SEC3 B50/B52 reliability on the 55 (adjacent-wave cross-economy r_u):
+   education  2011->2014 +0.351  2014->2017 +0.425  2017->2021 +0.687  2021->2024 +0.522  mean +0.497
+   age_cat    2011->2014 +0.740  2014->2017 +0.425  2017->2021 +0.570  2021->2024 +0.586  mean +0.580
+   attenuation ceiling sqrt(rel_edu*rel_age) = 0.537; mean fresh r_u / ceiling = -0.760 (classical-error assumption named, B47)
+SEC4 mean gaps on the 55 (median / pop-weighted mean, log-odds):
+   education  2011 +1.251/+1.246  2014 +1.064/+1.019  2017 +0.858/+1.134  2021 +0.985/+1.080  2024 +1.079/+1.059
+   age_cat    2011 +0.634/+0.396  2014 +0.654/+0.473  2017 +0.546/+0.254  2021 +0.431/+0.346  2024 +0.350/+0.364

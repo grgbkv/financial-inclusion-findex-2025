@@ -1,0 +1,144 @@
+================================================================================================
+E77x -- EXPLORATORY mapping pass: the con31 / con32 country blocks (24 columns, 0 ledger mentions)
+Frame pan_dev, 2024. con30a-h carried as a REFERENCE row only (already ruled by E73).
+================================================================================================
+
+------------------------------------------------------------------------------------------------
+1. COVERAGE, LEVEL AND OBSERVED VALUE SET (B30 clause 1: print the value set, do not assume it)
+------------------------------------------------------------------------------------------------
+column       n_econ  wlevel_pp      min      max   median  _s twin  _s n
+con30a           60      38.29     4.31    92.60    44.46      yes    57
+con30b           60      41.52     8.04    89.05    43.73      yes    57
+con30c           60      46.05     9.23    84.20    56.81      yes    59
+con30d           60      40.40     6.89    81.61    40.03      yes    57
+con30e           60      26.06     5.59    67.49    27.46      yes    54
+con30f           60       6.36     1.18    15.91     5.96      yes    12
+con30g           60      18.71     1.44    56.84    16.20      yes    45
+con30h           60      11.13     1.99    32.09     9.93      yes    30
+
+con31a           60      17.58     2.28    50.97    15.04      yes    40
+con31b           60      12.74     0.96    23.41    10.01      yes    30
+con31c           60       5.52     0.60    21.79     5.24      yes     7
+con31d           60      11.79     1.60    24.88     8.32      yes    26
+con31e           60       2.76     0.26     8.91     2.52       no     0
+con31f           60       7.37     0.55    20.17     6.72      yes    10
+con31g           60       3.20     0.21     9.94     3.38       no     0
+con31h           60       9.07     1.48    18.00     6.91      yes    14
+
+con32a           60      12.48     1.07    44.41    10.56      yes    31
+con32b           60       1.78     0.04     5.14     0.95       no     0
+con32c           60       0.54     0.00     2.90     0.50       no     0
+con32d           60       3.85     0.26     7.15     2.44       no     0
+con32e           60       0.29     0.00     3.11     0.18       no     0
+con32f           60       0.94     0.00     5.82     0.61       no     0
+con32g           60       0.46     0.00     1.63     0.46       no     0
+con32h           60       2.76     0.23     8.58     1.94      yes     0
+
+ALL 24 con31/con32 level columns and all 8 con30 level columns report on the SAME economy count.
+Common set across all 24 con31/con32 columns + 8 con30 columns: 60 economies.
+With anchor g20_any present: 60.  With `internet` present: 60.
+Values are FRACTIONS in [0,1] on every column (max observed 0.9260) -- no 1/2 or 1-5 coding at country level.
+
+------------------------------------------------------------------------------------------------
+2. THE MULTI-SELECT DIAGNOSTIC: per-economy SUM ACROSS LETTERS, by block
+   (E73x identified con30 as a multi-select battery by a per-economy share sum with median 459.26)
+------------------------------------------------------------------------------------------------
+block    n_econ   sum_min   sum_p25   sum_med   sum_p75   sum_max
+con30        60     48.51    158.34    246.82    341.63    459.06
+con31        60     12.16     44.23     64.17     86.36    148.25
+con32        60      3.59     11.45     21.87     34.23     57.68
+
+Per-economy sum of con30 + con31 across all 16 letters, and against `internet` / 1:
+   n=60  min 154.67  median 312.26  max 485.26
+
+------------------------------------------------------------------------------------------------
+3. IMPLIED BASE BY ARITHMETIC (level / share), against every candidate denominator in the file
+   NOTE: this is a DENOMINATOR statement, never a SAMPLE statement (item 29.4, adopted from U40).
+------------------------------------------------------------------------------------------------
+column        n_s |         internet       1-internet      account_t_d    1-account_t_d          g20_any        1-g20_any one (population)
+con30a         57 |            0.822           42.714           16.647           28.268           19.338           22.246           28.115
+con30b         57 |            0.763           42.242           17.001           28.001           19.492           22.272           28.388
+con30c         59 |            1.164           43.990           17.028           29.235           18.710           22.078           28.047
+con30d         57 |            0.664           43.117           18.555           28.549           24.607           21.895           28.303
+con30e         54 |            0.409           42.783           18.822           28.258           23.513           21.465           28.291
+con30f         12 |            0.113           62.095           11.959           54.145           13.098           47.063           18.879
+con30g         45 |            0.221           47.455           18.470           33.704           23.845           26.273           26.273
+con30h         30 |            0.228           59.898           18.746           37.686           26.773           30.074           20.005
+con31a         40 |           35.079            5.341           23.687           15.082           17.551           14.653           44.891
+con31b         30 |           39.631            6.562           23.687           17.673           14.780           17.244           44.346
+con31c          7 |           42.408            4.062           37.383           14.197           41.660           11.212           26.569
+con31d         26 |           31.575            4.258           18.174           15.579           14.761           15.774           40.089
+con31f         10 |           48.004           11.289           33.233           12.472           27.595           12.306           64.001
+con31h         14 |           30.019            3.912           18.174           25.902           16.666           15.478           37.720
+con32a         31 |           30.943            4.454           24.572           15.620           23.220           12.639           38.208
+con32h          0 | (fewer than 5 economies with a positive share -- not evaluated)
+(cells are the MEDIAN absolute deviation in pp between level/share and the candidate; smaller is better)
+
+------------------------------------------------------------------------------------------------
+4. BLOCK-TO-BLOCK ARITHMETIC AT THE LEVEL OF EACH LETTER
+   Do con30x and con31x partition one quantity? Test con30x + con31x against con32x and against
+   the letter-wise total, per economy, in pp.
+------------------------------------------------------------------------------------------------
+letter    med con30  med con31  med con32  med 30+31  |30+31-32| med  |30+31-32| max
+a             44.46      15.04      10.56      65.63           48.29           93.57
+b             43.73      10.01       0.95      50.51           49.95           91.23
+c             56.81       5.24       0.50      61.42           61.18           85.94
+d             40.03       8.32       2.44      53.65           49.12           83.31
+e             27.46       2.52       0.18      29.76           28.98           67.86
+f              5.96       6.72       0.61      13.17           12.07           23.07
+g             16.20       3.38       0.46      20.43           20.05           57.79
+h              9.93       6.91       1.94      19.40           16.64           35.85
+
+Same test against the ONLINE/OFFLINE split of the population: is con30x <= internet and
+con31x <= 1-internet in every economy (the containment shape a filtered battery must have)?
+letter    con30<=inet  con31<=1-inet   con32<=1     n
+a               95.0%          96.7%     100.0%    60
+b               98.3%          96.7%     100.0%    60
+c              100.0%         100.0%     100.0%    60
+d              100.0%         100.0%     100.0%    60
+e              100.0%         100.0%     100.0%    60
+f              100.0%          96.7%     100.0%    60
+g              100.0%         100.0%     100.0%    60
+h              100.0%         100.0%     100.0%    60
+
+------------------------------------------------------------------------------------------------
+5. WAVE AVAILABILITY (B14/B16 engagement check)
+------------------------------------------------------------------------------------------------
+con30a economies reporting in 2011/2014/2017/2021/2024: 0/0/0/0/60
+con31a economies reporting in 2011/2014/2017/2021/2024: 0/0/0/0/60
+con32a economies reporting in 2011/2014/2017/2021/2024: 0/0/0/0/60
+=> 2024-only. No delta is constructible; B14 and B16 are not engaged for this block.
+
+------------------------------------------------------------------------------------------------
+6. WITHIN-BLOCK CORRELATION STRUCTURE (letters against each other, INSIDE one block only).
+   This is a structural map of the instrument. It touches NO anchor and produces NO four-way
+   class, so it does not consume E77's registered answer.
+------------------------------------------------------------------------------------------------
+con30: n=60  within-block pairwise r  min +0.533  median +0.740  max +0.922  mean +0.739
+con31: n=60  within-block pairwise r  min +0.209  median +0.617  max +0.874  mean +0.578
+con32: n=60  within-block pairwise r  min -0.307  median +0.161  max +0.704  mean +0.143
+
+Cross-block, SAME LETTER only (does the offline arm track the online arm item by item?).
+This IS a structural question about whether the two arms are one instrument, and it is recorded
+here so E77 can be registered on it. E77's registered object is the ANCHOR screen, which is not
+computed anywhere in this file.
+letter     r(con30,con31)   r(con30,con32)   r(con31,con32)     n
+a                  -0.719           -0.715            0.990    60
+b                  -0.592           -0.118            0.620    60
+c                  -0.544           -0.468            0.768    60
+d                  -0.665           -0.350            0.785    60
+e                  -0.353           -0.177            0.478    60
+f                  -0.100            0.184            0.801    60
+g                  -0.292           -0.129            0.702    60
+h                  -0.284           -0.219            0.742    60
+
+------------------------------------------------------------------------------------------------
+7. THE `_s` TWINS: which letters have them, and on how many economies
+------------------------------------------------------------------------------------------------
+con30: _s present for ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'] at n [57, 57, 59, 57, 54, 12, 45, 30]; absent for []
+con31: _s present for ['a', 'b', 'c', 'd', 'f', 'h'] at n [40, 30, 7, 26, 10, 14]; absent for ['e', 'g']
+con32: _s present for ['a', 'h'] at n [31, 0]; absent for ['b', 'c', 'd', 'e', 'f', 'g']
+
+E77's registered floor is 30 economies. Every con31/con32 `_s` twin except con31a (40) and
+con31b (30) falls below it, and the `_s` base is the CAPPED base-identification subject in any
+case, so E77 reads LEVELS ONLY, on the population denominator.

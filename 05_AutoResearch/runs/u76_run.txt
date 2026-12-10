@@ -1,0 +1,51 @@
+============================================================================================================
+U76 — partial r(A_e, dE | Z): composition gap vs old-age absorption net of the education gradient, cross-half
+============================================================================================================
+B46 worked cell: A dE +5, Z +20, A_e +1; B dE +40, Z +20, A_e +8; C dE +40, Z +5, A_e +2 -> controlling Z, A_e rises with dE -> partial POSITIVE.
+35-54 or 65+ with account/age/wgt: 70,506; complete case: 68,779 (2.45% dropped; U73 68,779)
+M2 set (both cells >= 100, pop_adult present): 82 (structural registered 82)
+M3 account vs account_t_d: {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 81}
+M3 (B62): educ enters X and Z; no published country rate is the share educ>=2 within an age band, so no M3 is computable on it — cited record: U73 (educ as covariate; no micro educ divergence documented in v20). Limitation.
+
+Kish neff (pop_adult) 6.36 of 82
+median A_e +1.21pp (U73 M2 median +1.21); median dE +17.0pp; median Z +16.4pp; Z NaN (educ cell < 30) in 19 economies
+U76 set (Z defined in full sample): 63 (structural registered 63)
+Kish neff on U76 set 4.85 of 63
+economies dropped per seed for half-Z undefined (educ cell < 15 in a half): [1, 0, 1, 1, 1, 1, 1, 1, 1, 2]
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — cross-half partial r(A_e, dE | Z), mean over 10 seeds
+------------------------------------------------------------------------------------------------------------
+  seed 76: partial r_u +0.427  r_w +0.478
+  seed 77: partial r_u +0.397  r_w +0.526
+  seed 78: partial r_u +0.386  r_w +0.612
+  seed 79: partial r_u +0.350  r_w +0.425
+  seed 80: partial r_u +0.358  r_w +0.431
+  seed 81: partial r_u +0.383  r_w +0.456
+  seed 82: partial r_u +0.400  r_w +0.483
+  seed 83: partial r_u +0.361  r_w +0.401
+  seed 84: partial r_u +0.362  r_w +0.360
+  seed 85: partial r_u +0.403  r_w +0.462
+MEAN partial r_u +0.383 (range +0.350 to +0.427)   MEAN partial r_w +0.463 (range +0.360 to +0.612)
+bootstrap CI (seed 76 split, 2,000 economy draws): r_u [+0.265, +0.569]  r_w [+0.244, +0.750]  (seed-76 point: u +0.427 w +0.478)
+G6/E4 (seed 76): top-5 CHN, IND, BRA, JPN, MEX; partial r_w without +0.521, retention 1.09, ok True; r_u without +0.418
+lens passes: u True  w True
+VERDICT (primary): KEEP
+PREDICTION (product beats dE, sep 0.05): cross-half r_u(A,P) +0.470 - r_u(A,dE) +0.406 = +0.064 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 cross-half partial r(A_e, dE | P) (beyond the bivariate product): u +0.128  w +0.206
+SEC2 gradient-normalised r(A_e/Z, dE) on |Z| >= 5pp (n 50): u +0.525  w +0.577; median A_e/(dE*Z/100) 0.81
+SEC3 naive full-sample partial r(A,dE|Z): u +0.517  w +0.550; naive r(A,dE) u +0.524; r(A,P) u +0.727; r(dE,Z) u +0.152
+SEC4 region-demeaned cross-half partial r_u mean +0.442 (regions 7)
+SEC5 developing   n 38: cross-half partial r_u +0.457
+SEC5 high-income  n 25: cross-half partial r_u +0.280
+SEC6 B53 split-half reliability of A_e +0.483, Spearman-Brown +0.651
+SEC6 B53 split-half reliability of dE +0.881, Spearman-Brown +0.937
+SEC6 B53 split-half reliability of Z (half >=15) +0.714, Spearman-Brown +0.833
+SEC7 B12 largest LOO on naive partial r_u: +0.039 (HKG)
+SEC8 Kish neff 4.85 of 63
+
+wrote u76_economies.csv

@@ -1,0 +1,53 @@
+============================================================================================================
+E125 — age gap (25+ minus 15-24) in digital payments (g20_any), level persistence 2014 -> 2024, developing panel
+============================================================================================================
+B46 worked cell: A G14 +0.6 / G24 +0.5; B -0.1 / 0.0; C +0.3 / +0.4 -> r POSITIVE -> 'economies where adults out-paid the young digitally most in 2014 are broadly the same ones in 2024'.
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'digital_payment', 'role': 'headline'}
+G4 g20_any 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 g20_any 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 g20_any 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 g20_any 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 76, 'pop_share': 0.974}
+
+B20 balanced set (both cells 2014/2017/2021/2024, pop): n 62 (developing panel 77)
+  dropped 15, 13.6% of dev pop; largest ['Pakistan', 'Bangladesh', 'Russian Federation']
+B51: sub-100 2024 age_cat economies in the set: 6 ['Albania', 'Bulgaria', 'Georgia', 'North Macedonia', 'Serbia', 'Ukraine']
+
+B16 / 74.2 — HEADLINE level path first (group all, same set, %):
+  median 2014 28.9 2017 38.7 2021 47.5 2024 51.7 | share up 2017->2021 84%; up 2014->2017 82%; up 2021->2024 61%
+gap path (log-odds median / pop-weighted mean; pp median; share 25+ ahead):
+  2014: +0.556 / +0.109   pp +8.48   ahead 88%
+  2017: +0.455 / +0.069   pp +8.78   ahead 88%
+  2021: +0.340 / +0.126   pp +6.77   ahead 77%
+  2024: +0.241 / +0.084   pp +5.17   ahead 73%
+PRIMARY set n 56; B25 Kish neff 5.60 of 56; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: China, India, Indonesia, Brazil, Nigeria
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(G2014, G2024)
+------------------------------------------------------------------------------------------------------------
+r_w +0.546 [+0.134,+0.776]   r_u +0.340 [+0.034,+0.599]
+G6/E4: r_w without top-5 +0.390, retention 0.71, ok True; r_u without top-5 +0.286
+lens passes: w True  u True
+VERDICT (primary): KEEP
+PREDICTION (decay, min separation 0.05): adjacent r_u +0.535, +0.569, +0.543 mean +0.549 vs 10-year +0.340 -> diff +0.210 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 cross-wave matrix (upper w / lower u):
+  2014:    .    +0.886  +0.670  +0.546 
+  2017: +0.535     .    +0.632  +0.459 
+  2021: +0.316  +0.569     .    +0.620 
+  2024: +0.340  +0.501  +0.543     .   
+SEC2 B13 pp twin r(P14, P24): w +0.476  u +0.345
+SEC3 step check (log-odds gap medians of moves): 14->17 -0.045, 17->21 -0.119, 21->24 +0.019; step -0.106
+SEC4 B12 largest LOO: w -0.100 (China); u +0.110 (Mongolia); LOO u range [+0.298, +0.450]
+SEC5 region-demeaned r_u +0.117
+SEC6 B51 with the 6 sub-100 economies (n 62): w +0.545  u +0.349
+SEC8 item 80.1 three-axis comparison: E123 r(G14,G24) on its own set: u +0.159  w +0.425  (n 55)
+SEC8 item 80.1 three-axis comparison: E124 r(G14,G24) on its own set: u +0.223  w +0.231  (n 60)
+SEC9 item 80.3 analogue: 2014 row u +0.535, +0.316, +0.340; r_u(2017,2024) +0.501
+SEC7 Kish neff 5.60 of 56
+
+wrote e125_cells.csv

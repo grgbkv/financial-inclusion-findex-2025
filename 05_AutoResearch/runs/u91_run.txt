@@ -1,0 +1,55 @@
+============================================================================================================
+U91 — the out-of-labour-force ACCOUNT (account) gap vs labour-force participants within developing economies, out reweighted to in sex/education/age-band mix (DFL)
+============================================================================================================
+B46 worked cell (made-up): in 60, out 40, out at in-mix 50 -> D +20, A +10, R +10 (share 0.5) -> 'half of the labour-force gap lines up with composition; R/D < 0.60 -> DISCARD'.
+B30 anydigpayment value set [0.0, 1.0]  null 41136
+B30 account value set [0, 1]  null 0
+B30 educ value set [1.0, 2.0, 3.0]  null 588
+B30 female value set [1, 2]  null 0
+B30 inc_q value set [1.0, 2.0, 3.0, 4.0, 5.0]  null 1020
+B30 emp_in value set [1.0, 2.0]  null 4020
+B30 internet_use value set [0, 1]  null 0
+axis map 'in laborforce' = emp_in==1: median |dev| 0.000pp (278 cells)
+axis map 'in laborforce' = emp_in==2: median |dev| 14.603pp (278 cells)
+AXIS chosen on M3 only: in laborforce = emp_in==1
+twin candidate account_t_d: C1 laborforce cells median |dev| 0.000pp (278 cells)
+COUNTRY TWIN chosen: account_t_d (median |dev| 0.000pp) -> IDENTIFIED
+M3 coding y_c1: 278 cells, median |dev| 0.000pp
+M3 coding y_c2: 278 cells, median |dev| 0.000pp
+PRIMARY coding chosen on M3 only: y_c1
+income-group map missing for economies: []
+M3 (B62) laborforce cells vs country laborforce-frame account_t_d 2024: 278 cells / 139 economies; median |dev| 0.000pp, p90 0.000, max 0.000 -> OK
+   HI: median |dev| 0.000pp (n 139)
+   LO: median |dev| 0.000pp (n 139)
+all with account/emp_in/wgt 140,070; complete case on PRE+DOWN 138,489 (1.13% dropped)
+economies entering (both cells >= 30): 138 of 138
+M3 headline: {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 137}
+developing economies 91 (high-income 47); M2 90 of 91; below M2: ['Lao PDR']
+Kish neff (B6): economy-cluster 87.1 of 91; respondent-level 60,797 of 92,522
+
+raw D +18.57pp (unweighted-econ mean +18.76); log-odds D +0.987; in / out pooled rate 68.0 / 49.4%
+PRIMARY  R_pre +13.90pp [+12.38,+15.44]   A_pre +4.68pp [+3.58,+5.92]   residual share R/D 0.748
+  (c) log-odds residual +0.753 [+0.668,+0.837] (of log-odds D +0.987)
+  (d) B28 breadth R_pre,e > 0: 88 of 90 = 0.978
+  (e) unweighted R_pre +14.18pp
+  B61 per-economy medians: D +17.97  A_pre +3.51  R_pre +14.07 (economies with D >= 3pp: 89 of 91)
+  legs {'a D>=3 & R/D>=.60': True, 'b R CI lower>0': np.True_, 'c logit residual CI lower>0': np.True_, 'd breadth>=.60': True, 'e unweighted R>0': True}
+VERDICT (primary): KEEP
+P1 D +18.57pp vs +3pp (registered: labour-force participants ahead by >= 3pp) -> HIT
+P2 educ alone +2.18pp vs ageb alone +1.05pp (min separation 0.5pp; registered educ ahead) -> HIT
+
+SECONDARIES (no bars)
+  SEC1 FULL A +6.07pp -> residual +12.50pp (share absorbed 0.327)
+  SEC2 alone: female +1.63  educ +2.18  ageb +1.05  inc_q +1.40  internet_use +1.49
+  SEC3 M2 economies with D < 0 (out-of-labour-force ahead): 0 of 90: 
+  SEC4 high-income n 47: D +7.63  A_pre +2.71  A_full +3.62
+  SEC8 U90 comparison on 90 common economies: account D +18.24 vs anydigpayment D +21.30 (medians); PRE share absorbed account 0.252 vs U90 0.230; r(D_acc, D_dig) u +0.823
+  SEC5 share of LO weight at cap 0.0048; uncapped A_pre +4.71
+  SEC6 LOO largest move of A_pre -0.20pp (Montenegro); without top-5 (India, Indonesia, Brazil, Pakistan, Nigeria): D +18.88 A_pre +4.65 share 0.246
+       pop_adult-weighted: D +14.20  A_pre +3.98  R_pre +10.22
+  SEC7 B53 split-half D: r +0.667, Spearman-Brown +0.800 (n 90)
+  SEC7 B53 split-half A_pre: r +0.585, Spearman-Brown +0.738 (n 90)
+  SEC7 B53 split-half R_pre: r +0.523, Spearman-Brown +0.687
+  SEC9 mirror not engaged (D +18.57 > -3pp)
+
+wrote u91_economies.csv

@@ -1,0 +1,65 @@
+============================================================================================================
+E106 — ECA-10 vs REST-55: the age gap (25+ vs 15-24) in account ownership, five waves, developing panel
+============================================================================================================
+B46 worked cell: ECA 60/30 -> G_age 1.25; REST 50/40 -> 0.41; Delta +0.84 > 0 -> 'ECA older out-hold young by more'.
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+G4 2011: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+
+E98 pair set n 65 (registered 65)
+ECA-10 n 10, REST n 55; ECA share of pair-set 2024 pop 4.4%
+Kish neff ECA 2.28 of 10 (largest Russian Federation, 63.2%); REST 6.22 of 55; parent pan_dev 2024 7.52
+regions in the ten: {'Europe & Central Asia (excluding high income)': 10}
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — Delta_t = mean G_age(ECA) - mean G_age(REST), log-odds
+------------------------------------------------------------------------------------------------------------
+2011: Delta_u -0.140  Delta_w +0.229  | pp twin u +0.68pp  | both>0 False
+2014: Delta_u +0.202  Delta_w +0.133  | pp twin u +4.78pp  | both>0 True
+2017: Delta_u +0.397  Delta_w +0.394  | pp twin u +10.47pp  | both>0 True
+2021: Delta_u -0.211  Delta_w -0.731  | pp twin u -3.05pp  | both>0 False
+2024: Delta_u +0.184  Delta_w -0.718  | pp twin u +3.77pp  | both>0 False
+
+five-wave mean Delta_u +0.086 [-0.271,+0.464]   Delta_w -0.139 [-0.485,+0.763]   pp twin +3.33pp
+E4 analog: LOO unweighted min -0.024 (drop Serbia); weighted without Russia +0.032
+waves both>0 2; both<0 1
+legs {'a >=4 of 5 waves both>0': False, 'b CI lower>0 both': np.False_, 'c pp twin >= +5pp': np.False_, 'd E4 LOO/Russia': np.False_}
+VERDICT (primary): DISCARD
+PREDICTION Delta_edu per wave 2011 +0.156 2014 +0.497 2017 +0.346 2021 +0.190 2024 +0.282; mean +0.294 -> MISS
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 B16 path, unweighted group means:
+   G_age   ECA  2011 +0.558  2014 +0.872  2017 +0.943  2021 +0.257  2024 +0.667
+   G_age   REST 2011 +0.698  2014 +0.670  2017 +0.547  2021 +0.467  2024 +0.483
+   G_edu   ECA  2011 +1.367  2014 +1.494  2017 +1.274  2021 +1.178  2024 +1.366
+   G_edu   REST 2011 +1.211  2014 +0.996  2017 +0.928  2021 +0.987  2024 +1.084
+   pp_age  ECA  2011 +11.853  2014 +17.499  2017 +21.644  2021 +5.657  2024 +13.180
+   pp_age  REST 2011 +11.172  2014 +12.718  2017 +11.177  2021 +8.710  2024 +9.409
+   pp_edu  ECA  2011 +25.274  2014 +27.467  2017 +27.870  2021 +21.541  2024 +24.741
+   pp_edu  REST 2011 +20.744  2014 +19.313  2017 +19.034  2021 +19.420  2024 +20.738
+SEC2 interaction slope (OLS G_age ~ G_edu * ECA, unweighted); 2017/2021/2024 SEEN via E105:
+   2011: slope REST -0.431  ECA -0.829  interaction -0.398
+   2014: slope REST -0.479  ECA -0.281  interaction +0.198
+   2017: slope REST -0.501  ECA +0.716  interaction +1.217
+   2021: slope REST -0.261  ECA +0.143  interaction +0.404
+   2024: slope REST -0.348  ECA +1.262  interaction +1.610
+SEC3 B50 adjacent-wave r_u of G_age within the ten: +0.390  +0.538  +0.652  +0.889  mean +0.617
+SEC4 B51 M2-floor sensitivity (2024 excluded): four-wave mean Delta_u +0.062, Delta_w +0.006
+SEC6 each ECA economy, five-wave mean G_age / G_edu:
+   Albania              G_age +0.379   G_edu +1.243
+   Armenia              G_age +0.391   G_edu +0.732
+   Bulgaria             G_age +0.632   G_edu +1.808
+   Georgia              G_age +1.271   G_edu +1.041
+   Kazakhstan           G_age +1.088   G_edu +1.435
+   Moldova              G_age +0.140   G_edu +1.505
+   North Macedonia      G_age +1.176   G_edu +1.647
+   Russian Federation   G_age +0.129   G_edu +1.145
+   Serbia               G_age +1.655   G_edu +1.327
+   Ukraine              G_age -0.265   G_edu +1.472
+SEC7 other developing ECA economies in REST (0): 

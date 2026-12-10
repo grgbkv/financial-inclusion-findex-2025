@@ -1,0 +1,79 @@
+============================================================================================
+E74 — excess joint share of (access gap narrows AND usage gap widens), 2014->2024
+pan_grp, developing panel economies; log-odds gaps; PRIMARY = mean phi over 5 axes, bar >= +0.10
+============================================================================================
+
+-- B20 BALANCED SET (an economy enters an axis only if BOTH subgroups report BOTH
+   margins in ALL FOUR waves 2014/2017/2021/2024) --
+  gender      n= 62  dropped  15 of 77 =  13.6% of dev-panel adult pop; largest dropper: Pakistan
+  income      n= 60  dropped  17 of 77 =  13.8% of dev-panel adult pop; largest dropper: Pakistan
+  education   n= 62  dropped  15 of 77 =  13.6% of dev-panel adult pop; largest dropper: Pakistan
+  age_cat     n= 62  dropped  15 of 77 =  13.6% of dev-panel adult pop; largest dropper: Pakistan
+  laborforce  n= 60  dropped  17 of 77 =  39.5% of dev-panel adult pop; largest dropper: China
+
+-- B16 PATH: population-weighted mean log-odds gap by wave (access | usage) --
+  axis            2014     2017     2021     2024   |     2014     2017     2021     2024   monotone?
+  gender        0.444   0.391   0.283   0.170   |   0.451   0.405   0.423   0.284   acc=yes use=NO
+  income        0.729   0.782   0.532   0.829   |   0.938   0.946   0.788   1.037   acc=NO use=NO
+  education     1.043   1.163   1.121   1.061   |   1.263   1.224   1.274   1.319   acc=NO use=NO
+  age_cat       0.482   0.236   0.340   0.376   |   0.108   0.077   0.118   0.083   acc=NO use=NO
+  laborforce    0.908   0.717   0.725   0.816   |   0.923   0.753   0.792   0.857   acc=NO use=NO
+
+-- PRIMARY: phi per axis, log-odds scale (unweighted = registered primary lens) --
+  axis           n   neff  P(narrow  P(widen  P(both)    phi_u    phi_w   boot95 phi_u
+                            access)   usage)
+  gender        62   5.74     0.500    0.468    0.048   -0.185   -0.124   [-0.223, -0.137]
+  income        60   5.72     0.633    0.483    0.133   -0.173   -0.230   [-0.211, -0.122]
+  education     62   5.74     0.484    0.565    0.081   -0.193   -0.181   [-0.226, -0.148]
+  age_cat       62   5.74     0.581    0.355    0.048   -0.158    0.077   [-0.200, -0.102]
+  laborforce    60   5.80     0.517    0.433    0.017   -0.207   -0.225   [-0.234, -0.166]
+
+  MEAN phi over 5 axes:  unweighted -0.1831   weighted -0.1365
+  bootstrap 95% CI on mean phi_u (2,000 economy draws): [-0.1982, -0.1598]
+  BAR: >= +0.10 with registered POSITIVE sign, both lenses, CI excluding zero.
+  DERIVED SUMMARY (declared lossy, B31): 0 of 5 axes at phi_u >= +0.10 (of which 0 on the resource axes income/education)
+
+  B25: parent frame pan_dev 2024 Kish neff = 7.52 on n = 77; axis cells run 5.72-5.80 on n = 60-62.
+       B10: no significance language attaches to nominal n.
+
+-- SECONDARY 2 (B26-declared re-reading; may DEMOTE E31's direction, may not promote) --
+  axis         E31 wtd dL_use  share widening   >=60%?  E31 wtd dL_acc  share narrowing
+  gender               -0.167           46.8%       no          -0.266            50.0%
+  income               +0.100           48.3%       no          -0.173            63.3%
+  education            +0.056           56.5%       no          -0.197            48.4%
+  age_cat              -0.025           35.5%       no          -0.074            58.1%
+  laborforce           -0.067           43.3%       no          -0.151            51.7%
+  REGISTERED PREDICTION (share widening < 60% on BOTH income and education): HIT
+
+-- SECONDARY 3: the B13 percentage-point twin (log-odds governs where they disagree) --
+  axis          phi_u (logodds)   phi_u (pp)  sign agree?
+  gender                -0.1855      -0.1769          yes
+  income                -0.1728      -0.1467          yes
+  education             -0.1925      -0.1873          yes
+  age_cat               -0.1576      -0.1790          yes
+  laborforce            -0.2072      -0.1783          yes
+  mean phi_u on pp = -0.1736 against log-odds -0.1831; mean signs agree
+
+-- G6 (drop-top-5 population) and B12 (named largest leave-one-out) on the WEIGHTED twin --
+  gender      phi_w -0.1240 -> droptop5 -0.1676 (sign stable); largest LOO +0.0203 (Brazil)
+  income      phi_w -0.2300 -> droptop5 -0.1873 (sign stable); largest LOO +0.0657 (India)
+  education   phi_w -0.1807 -> droptop5 -0.1336 (sign stable); largest LOO -0.0279 (China)
+  age_cat     phi_w +0.0771 -> droptop5 -0.1193 (sign FLIPS); largest LOO -0.1267 (China)
+  laborforce  phi_w -0.2250 -> droptop5 -0.2317 (sign stable); largest LOO +0.0178 (Indonesia)
+
+-- G4 coverage on the estimation sample --
+  gender      n= 62  pop share of developing panel =  86.4%  PASS
+  income      n= 60  pop share of developing panel =  86.2%  PASS
+  education   n= 62  pop share of developing panel =  86.4%  PASS
+  age_cat     n= 62  pop share of developing panel =  86.4%  PASS
+  laborforce  n= 60  pop share of developing panel =  60.5%  PASS
+
+============================================================================================
+REGISTERED VERDICT RULE: mean phi >= +0.10 POSITIVE on BOTH lenses, bootstrap CI on the
+mean excluding zero, and log-odds/pp twins agreeing in sign.
+  mean phi_u -0.1831 (bar +0.10)  -> FAIL
+  mean phi_w -0.1365 (bar +0.10)  -> FAIL
+  CI [-0.1982, -0.1598] excludes zero -> FAIL
+  twin sign agreement -> pass
+  VERDICT: DISCARD as registered
+============================================================================================

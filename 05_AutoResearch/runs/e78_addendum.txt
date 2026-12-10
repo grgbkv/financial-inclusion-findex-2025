@@ -1,0 +1,59 @@
+====================================================================================================
+E78 ADDENDUM -- POST-HOC DIAGNOSTIC. Earns nothing. Registered verdict already fixed.
+====================================================================================================
+
+Q1 -- ANCHOR or LENS?  invariance share under three readings of 'class'
+----------------------------------------------------------------------------------------------------
+   BOTH-LENSES (registered)     9 of 53 = 0.170
+   r_w alone                    9 of 53 = 0.170
+   r_u alone                   21 of 53 = 0.396
+
+   share of item x anchor cells landing in `mixed-lens`, by anchor:
+      g20_any        0.245  (13 of 53)
+      account_t_d    0.604  (32 of 53)
+      save_any_t_d   0.491  (26 of 53)
+
+Q2 -- ORIENTATION change across anchors (sign of r_w, |r| >= 0.30 on either lens)
+----------------------------------------------------------------------------------------------------
+   items whose r_w SIGN differs across anchors among cells reaching |r| >= 0.30: 16 of 53 = 0.302
+      con2b      g20_any=-0.337  account_t_d=+0.391  save_any_t_d=-0.427
+      con2c      g20_any=-0.449  account_t_d=+0.089  save_any_t_d=-0.301
+      con2d      g20_any=-0.456  account_t_d=+0.253  save_any_t_d=-0.494
+      con2e      g20_any=-0.513  account_t_d=+0.010  save_any_t_d=-0.481
+      con2f      g20_any=-0.335  account_t_d=+0.364  save_any_t_d=-0.419
+      con2g      g20_any=-0.446  account_t_d=+0.244  save_any_t_d=-0.498
+      con3b      g20_any=-0.172  account_t_d=+0.580  save_any_t_d=-0.386
+      con3d      g20_any=-0.437  account_t_d=+0.261  save_any_t_d=-0.508
+      con4       g20_any=-0.436  account_t_d=+0.213  save_any_t_d=-0.413
+      con5a      g20_any=-0.296  account_t_d=+0.447  save_any_t_d=-0.448
+      con7       g20_any=-0.310  account_t_d=+0.346  save_any_t_d=-0.360
+      con13      g20_any=-0.172  account_t_d=-0.374  save_any_t_d=+0.414
+      con14      g20_any=+0.552  account_t_d=-0.054  save_any_t_d=+0.478
+      con16      g20_any=+0.508  account_t_d=-0.092  save_any_t_d=+0.458
+      con21      g20_any=+0.541  account_t_d=-0.070  save_any_t_d=+0.497
+      con26w     g20_any=+0.030  account_t_d=-0.350  save_any_t_d=+0.326
+
+Q3 -- how INDEPENDENT are the 20 counter-moving cells?
+----------------------------------------------------------------------------------------------------
+   20 cells on 15 distinct items, by question family:
+      con2     7 items: con2a, con2b, con2c, con2d, con2e, con2f, con2g
+      con3     4 items: con3a, con3c, con3d, con3g
+      con4     1 items: con4
+      con5     1 items: con5a
+      con8     1 items: con8
+      con13    1 items: con13
+   E78x section 3 measured the within-family pairwise r of these families on the
+   SAME 2024 frame:  con2  r 0.514 / 0.742 / 0.912 (min/med/max, 21 pairs)
+                     con3  r -0.081 / 0.239 / 0.595 (21 pairs)
+   => the con2 letters are close to ONE instrument; the con3 letters are not.
+
+Q4 -- E4 and BH bookkeeping on the 20 keep-condition cells (read off e78_run.txt)
+----------------------------------------------------------------------------------------------------
+   cells with E4 retention < 0.50 (big-country artifact, discard the general claim):
+      con2f x save_any_t_d  retention 0.13   (r_droptop -0.054 against r_full -0.419)
+      con2d x save_any_t_d  retention 0.45   (r_droptop -0.221 against r_full -0.494)
+   cells failing BH at q = 0.10 over the 159-cell family:
+      con13 x account_t_d   p_boot 0.0230 against crit 0.01195
+      con2f x save_any_t_d  p_boot 0.0460 against crit 0.01258
+   => 20 cells - 3 distinct failing cells = 17 cells clearing BOTH E4 and BH,
+      on 13 distinct items and all three anchors.

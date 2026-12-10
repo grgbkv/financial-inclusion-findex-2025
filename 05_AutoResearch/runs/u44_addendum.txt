@@ -1,0 +1,71 @@
+====================================================================================================
+U44 ADDENDUM -- post-hoc; earns nothing; no bar is re-read and no status is written.
+====================================================================================================
+
+----------------------------------------------------------------------------------------------------
+(a) THE REGISTERED `DEPTH` BAR MEASURED THE BRANCHING FACTOR.  Here is the depth.
+----------------------------------------------------------------------------------------------------
+The registration wrote `n_routers <= 5` under the heading DEPTH and glossed it as 'at most 3
+levels below the root'.  Those are two different quantities: a tree can be three levels deep
+and have thirteen distinct router predicates.  n_routers is the BRANCHING FACTOR summed over
+levels.  The verdict stands exactly as registered -- the bar that was written is the bar that
+was applied -- and the depth is computed here so the two numbers are on the record separately.
+
+   level     columns   members
+   0               2   con1, con24
+   1              20   con11, con12, con14, con17, con18, con20, con21, con23, con25, con26, con27, con2a, con2b, con2c, con2d, con2e, con2f, con2g, con4, con9
+   2              18   con10, con16, con19, con22, con28, con29, con31a, con31b, con31c, con31d, con31e, con31f, con31g, con31h, con5, con6, con7, con8
+
+   MAXIMUM DEPTH BELOW THE ROOT: 2
+   distinct router PREDICATES 15 vs distinct router COLUMNS 9
+   The registered prose prediction ('at most 3 levels below the root') is therefore separable
+   from the bar that was applied, and is reported here without a status.
+
+----------------------------------------------------------------------------------------------------
+(b) `con1` BRANCHES -- the first ANSWER-DEPENDENT FORK this ledger has identified.
+----------------------------------------------------------------------------------------------------
+   con1 != 1            -> con2a, con2b, con2c, con2d, con2e, con2f, con2g
+   con1 == 1            -> con11, con12, con14, con17, con18, con20, con21, con23, con9
+   con1 == 2            -> con4
+   con4 != 1            -> con8
+   con4 != 2            -> con5, con6, con7
+   con9 != 1            -> con31a, con31d, con31g
+   con9 == 2            -> con10, con31b, con31c, con31e, con31f, con31h
+
+   `{con1 == 1}` and `{con1 != 1}` route DIFFERENT, DISJOINT blocks of questions:
+      answer 1 arm : con11, con12, con14, con17, con18, con20, con21, con23, con9
+      answer 2 arm : con2a, con2b, con2c, con2d, con2e, con2f, con2g, con4
+   Every previously identified router in this ledger -- `{con1 == 1}` (U43), `{con9 == 2}`
+   (U42/U43), `{con14 == 1}` (U43) -- was read as a GATE: one answer admits, the rest are
+   skipped past.  This is a FORK: both answers are asked something, and they are asked
+   different things.  U43 saw only the `== 1` arm because its target family lived there.
+   B22: this is a statement about the questionnaire inside each economy.  It maps skip logic
+   and says nothing about what any answer MEANS.
+
+----------------------------------------------------------------------------------------------------
+(c) REPRODUCTION OF U42 ON A DIFFERENT CODE PATH
+----------------------------------------------------------------------------------------------------
+   U42 reported J(A30, internet_use == 1) = 0.9365 with leak_out 0.0635, leak_in 0.0000.
+   U44's independent ranking returns, over the eight `con30` letters:
+      median J   0.9360   range [0.9342, 0.9370]
+      leak_out   0.0630   leak_in 0.0000
+   Same instrument family, different implementation, same numbers to three decimals.
+
+   AND A NEW ONE THE RANKING FOUND: `internet_use` routes `con26` and `con27` MORE EXACTLY
+   than it routes `con30` --
+      con26    internet_use != 0      J 0.9952  leak_out 0.0000  leak_in 0.0048
+      con27    internet_use != 0      J 0.9976  leak_out 0.0000  leak_in 0.0024
+   so the 0.063 leak_out on `con30` is a property of the `con30` BLOCK, not of the
+   `internet_use` predicate.  U42 attributed it to neither; it is now attributable.
+
+----------------------------------------------------------------------------------------------------
+THE TWO FRESH COLUMNS THAT MISS BY leak_in, NOT BY J -- `con3` and `con32`
+----------------------------------------------------------------------------------------------------
+   con3     top `con1 == 2`  J 0.7987  leak_out 0.0000  leak_in 0.2013
+   con32    top `con9 == 2`  J 0.7898  leak_out 0.0036  leak_in 0.1935
+   leak_in high with leak_out ~0 means the candidate is a STRICT SUPERSET of the asked set:
+   everyone asked is inside it, and ~20% of the candidate is not asked.  Each is asked of a
+   PROPER SUBSET of its parent arm, so its own router is a predicate the pool does not contain
+   -- a conjunction, or a mask on a column the 12-value cap skipped.  Under the 2026-09-19
+   documentation obligation this is stated as a property OF THE SEARCHED SPACE: 1,367 single
+   value masks from 191 columns, no conjunctions.

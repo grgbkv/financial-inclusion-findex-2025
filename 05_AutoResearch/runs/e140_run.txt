@@ -1,0 +1,47 @@
+================================================================================================================
+E140 — within- vs between-region split of the 2014 -> 2024 level-persistence family (AUDIT, exploratory)
+================================================================================================================
+E110 laborforce fin24aP         n  74 reg 6  r_u +0.156 (reg +0.136 MISMATCH)  within +0.112 [-0.131,+0.297]  between +0.640  -> not persistent
+E111 education  fin24aP         n  69 reg 6  r_u +0.386 (reg +0.391 MISMATCH)  within +0.292 [+0.059,+0.504]  between +0.851  -> MIXED
+E112 age_cat    fin24aP         n  70 reg 6  r_u +0.317 (reg +0.316 ok)  within +0.244 [-0.067,+0.542]  between +0.542  -> MIXED
+E120 laborforce borrow_any_t_d  n  74 reg 6  r_u +0.298 (reg +0.298 ok)  within +0.229 [-0.049,+0.462]  between +0.725  -> not persistent
+E123 education  g20_any         n  55 reg 6  r_u +0.159 (reg +0.159 ok)  within -0.045 [-0.301,+0.202]  between +0.653  -> not persistent
+E124 laborforce g20_any         n  60 reg 6  r_u +0.223 (reg +0.223 ok)  within +0.024 [-0.288,+0.320]  between +0.686  -> not persistent
+E125 age_cat    g20_any         n  56 reg 6  r_u +0.340 (reg +0.340 ok)  within +0.117 [-0.184,+0.401]  between +0.748  -> GEOGRAPHY
+E127 education  borrow_any_t_d  n  69 reg 6  r_u +0.446 (reg +0.446 ok)  within +0.349 [+0.104,+0.562]  between +0.862  -> TRAIT
+E128 age_cat    borrow_any_t_d  n  70 reg 6  r_u +0.272 (reg +0.272 ok)  within +0.265 [-0.019,+0.495]  between +0.283  -> not persistent
+E129 education  fin22b          n  62 reg 6  r_u +0.291 (reg +0.291 ok)  within +0.244 [+0.001,+0.492]  between +0.615  -> not persistent
+E132 gender     borrow_any_t_d  n  76 reg 6  r_u +0.567 (reg +0.567 ok)  within +0.556 [+0.312,+0.715]  between +0.786  -> TRAIT
+E133 gender     fin24aP         n  76 reg 6  r_u +0.109 (reg +0.109 ok)  within +0.066 [-0.192,+0.322]  between +0.608  -> not persistent
+E134 gender     g20_any         n  62 reg 6  r_u +0.565 (reg +0.565 ok)  within +0.363 [+0.088,+0.582]  between +0.965  -> TRAIT
+E135 gender     fin22b          n  69 reg 6  r_u +0.358 (reg +0.358 ok)  within +0.437 [+0.164,+0.606]  between +0.099  -> TRAIT
+E137 gender     fin32           n  67 reg 6  r_u +0.703 (reg +0.703 ok)  within +0.570 [+0.294,+0.717]  between +0.986  -> TRAIT
+E138 laborforce fin32           n  66 reg 6  r_u +0.428 (reg +0.428 ok)  within +0.062 [-0.191,+0.333]  between +0.968  -> GEOGRAPHY
+E139 age_cat    fin32           n  62 reg 6  r_u +0.378 (reg +0.378 ok)  within +0.350 [+0.137,+0.564]  between +0.382  -> TRAIT
+
+TALLY (registered classification, rows with r_u >= +0.30):
+cls
+not persistent    7
+TRAIT             6
+MIXED             2
+GEOGRAPHY         2
+
+by axis (cls counts):
+cls         GEOGRAPHY  MIXED  TRAIT  not persistent
+axis                                               
+age_cat             1      1      1               1
+education           0      1      1               2
+gender              0      0      4               1
+laborforce          1      0      0               3
+
+median within-region r by axis (all rows):
+axis
+age_cat       0.254
+education     0.268
+gender        0.437
+laborforce    0.087
+
+persistent rows 10: median r_u +0.407, median within +0.349, median between +0.819
+reproduction: 15 of 17 rows within 0.005 of the registered r_u; mismatches ['E110', 'E111']
+
+wrote e140_cells.csv

@@ -1,0 +1,101 @@
+====================================================================================================
+E77 -- CONNECTIVITY LIFT in the two-arm con30/con31 instrument, plus the declared-lossy screen
+pan_dev, group=='all', 2024. B20 fixed common set. B14/B16 not engaged (2024-only block).
+====================================================================================================
+
+B20 FIXED COMMON SET: 60 economies with all 24 block columns, `internet`, `g20_any` and `pop_adult` present.
+G4: n = 60 >= 30. Kish neff on 2024 adult population = 7.00.
+`internet` on this set: min 11.06pp, median 68.52pp, max 94.20pp.
+
+----------------------------------------------------------------------------------------------------
+FALSIFICATION LEG 2 (registered): do the two arms plausibly carry ONE instrument?
+Per-respondent selection count = sum over letters of the arm's levels, divided by the arm's base.
+----------------------------------------------------------------------------------------------------
+online arm  selections/respondent: min 2.43  median 4.19  mean 4.16  max 5.25
+offline arm selections/respondent: min 0.64  median 1.63  mean 2.02  max 5.48
+ratio online/offline: min 0.73  MEDIAN 2.52  max 7.05  (registered bar: |ratio| must not exceed 2.0)
+=> FALSIFICATION LEG 2: FAIL -- the CONTENT reading is BARRED; the primary may be reported only as a joint-distribution description
+
+----------------------------------------------------------------------------------------------------
+PRIMARY: connectivity lift  lift(e,L) = con30L/(con30L+con31L) - internet(e), in pp.
+REGISTERED SIGN POSITIVE. Bar: weighted AND unweighted mean lift >= +5.0pp, in >= 6 of 8 letters.
+----------------------------------------------------------------------------------------------------
+L      n  drop  neff   mean_w   mean_u   median      min      max  >0 share      boot_w [2.5,97.5]    p_w  G6 ret  PASS
+a     60     0  7.00   +10.46    +8.38    +7.84   -11.47   +27.61     91.7% [  +6.12, +13.02]  0.000    0.69   yes
+b     60     0  7.00   +18.36   +17.35   +17.60    -9.73   +49.91     83.3% [ +13.50, +22.97]  0.000    0.98   yes
+c     60     0  7.00   +30.92   +25.98   +23.50    +2.08   +56.39    100.0% [ +22.07, +35.63]  0.000    0.87   yes
+d     60     0  7.00   +18.46   +17.22   +15.78    -1.28   +50.37     98.3% [ +13.46, +21.33]  0.000    0.92   yes
+e     60     0  7.00   +30.66   +28.25   +26.19    +2.82   +65.83    100.0% [ +23.77, +34.74]  0.000    0.95   yes
+f     60     0  7.00    -9.78    -8.26    -1.57   -52.57   +41.69     40.0% [ -16.27,  +1.23]  0.089    0.71    NO
+g     60     0  7.00   +25.32   +17.69   +16.29    -8.40   +49.74     86.7% [ +16.35, +30.48]  0.000    0.70   yes
+h     60     0  7.00    -2.34    -1.84    -3.50   -56.46   +53.46     46.7% [  -9.62,  +1.91]  0.329    2.27    NO
+
+B33 magnitude companions are the median / min / max / '>0 share' columns above; the primary is a
+MEAN (a magnitude aggregator), and the per-cell pass share is printed beside it.
+
+B12 -- largest leave-one-out economy per letter (named, never 'five economies'):
+   a: India (-1.18pp on the weighted mean)
+   b: Brazil (+1.37pp on the weighted mean)
+   c: India (-3.40pp on the weighted mean)
+   d: India (-1.44pp on the weighted mean)
+   e: India (-2.06pp on the weighted mean)
+   f: India (+4.28pp on the weighted mean)
+   g: India (-5.18pp on the weighted mean)
+   h: India (-2.17pp on the weighted mean)
+
+PRIMARY DEPTH (B23): 6 of 8 letters pass both lenses at +5.0pp; 6 of 8 are positive on both lenses at any magnitude.
+
+B7 -- Benjamini-Hochberg at q = 0.10 over the 8-letter family (bootstrap p on the weighted mean):
+   p-values ['0.0000', '0.0000', '0.0000', '0.0000', '0.0000', '0.0000', '0.0890', '0.3290']; BH rejects 6 of 8 at critical p 0.0750
+
+----------------------------------------------------------------------------------------------------
+FALSIFICATION LEG 1 (registered): the lift must be an ITEM property, not a BLOCK constant.
+   spread (max - min) of the eight weighted mean lifts = 40.71pp against a bar of 5.0pp
+=> FALSIFICATION LEG 1: PASS -- the lift varies by item
+
+----------------------------------------------------------------------------------------------------
+SECONDARY (declared LOSSY in advance): the four-way orientation screen vs g20_any.
+REGISTERED PREDICTION: all 16 con31/con32 columns read counter-moving (r <= -0.30) on BOTH lenses.
+con30a-h is a DECLARED REFERENCE ROW, already ruled by E73; under B26 no promotion may be written.
+----------------------------------------------------------------------------------------------------
+column          r_w      r_u                    class  pred hit
+con31a       -0.166   -0.026              independent        NO
+con31b       -0.148   -0.200              independent        NO
+con31c       -0.129   -0.247              independent        NO
+con31d       -0.431   -0.297 mixed-lens(counter-moving/independent)        NO
+con31e       -0.207   -0.352 mixed-lens(independent/counter-moving)        NO
+con31f       +0.102   -0.137              independent        NO
+con31g       -0.162   -0.090              independent        NO
+con31h       -0.368   -0.192 mixed-lens(counter-moving/independent)        NO
+
+con32a       -0.110   +0.009              independent        NO
+con32b       -0.054   -0.118              independent        NO
+con32c       -0.108   -0.177              independent        NO
+con32d       -0.300   -0.223 mixed-lens(counter-moving/independent)        NO
+con32e       -0.324   -0.177 mixed-lens(counter-moving/independent)        NO
+con32f       +0.356   +0.054 mixed-lens(aligned/independent)        NO
+con32g       -0.233   -0.044              independent        NO
+con32h       -0.249   +0.006              independent        NO
+
+REGISTERED PREDICTION: 0 of 16 counter-moving on both lenses.
+
+DECLARED REFERENCE ROW (con30, already ruled by E73 -- no promotion may be written):
+   con30a     r_w  +0.426  r_u  +0.177  mixed-lens(aligned/independent)
+   con30b     r_w  +0.481  r_u  +0.324  aligned
+   con30c     r_w  +0.424  r_u  +0.262  mixed-lens(aligned/independent)
+   con30d     r_w  +0.510  r_u  +0.334  aligned
+   con30e     r_w  +0.521  r_u  +0.365  aligned
+   con30f     r_w  +0.502  r_u  +0.543  aligned
+   con30g     r_w  +0.594  r_u  +0.534  aligned
+   con30h     r_w  +0.602  r_u  +0.377  aligned
+
+====================================================================================================
+VERDICT ARITHMETIC
+====================================================================================================
+  primary: 6 of 8 letters pass both lenses at +5.0pp (need 6)
+  falsification leg 1 (item property):   PASS  (spread 40.71pp)
+  falsification leg 2 (one instrument):  FAIL  (ratio 2.52)
+  bootstrap excludes zero in every passing letter: yes
+  G6 / E4 retention >= 0.5 in every passing letter: yes
+
+  => DISCARD as registered  [and the CONTENT reading is barred by leg 2 regardless]

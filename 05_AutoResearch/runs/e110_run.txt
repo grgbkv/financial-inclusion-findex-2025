@@ -1,0 +1,49 @@
+============================================================================================================
+E110 — persistence of the laborforce (in - out) log-odds gap in emergency funds (fin24aP), developing panel
+============================================================================================================
+B46 worked cell: A 0.9/0.8, B 0.2/0.1, C 0.5/0.6 -> r POSITIVE -> 'lagged most in 2014, lag most in 2024'.
+
+G3: {'gate': 'G3_variant', 'ok': False, 'concept': 'resilience', 'role': 'UNREGISTERED'} (declared reading: 'possible to come up with emergency funds')
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+G4 fin24aP 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+SEC9 structural check (group=='all', developing panel): median fin24aP + fin24aN per wave: {2014: 1.0, 2017: 1.0, 2021: 1.0, 2024: 1.0}
+
+B20 balanced set (both cells all four waves, account gap 2014/2024, headline, pop): n 71 (developing panel 77)
+  dropped 6, 29.4% of dev pop; largest ['China', 'Russian Federation', 'Madagascar']
+B51: sub-100 2024 laborforce economies in the set: 0 [] (2024-only limit: the listing covers 2024 cells)
+PRIMARY set n 71; B25 Kish neff 7.62 of 71; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: India, Indonesia, Brazil, Pakistan, Nigeria
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(G2014, G2024) on fin24aP
+------------------------------------------------------------------------------------------------------------
+r_w +0.142 [-0.216,+0.421]   r_u +0.136 [-0.064,+0.313]
+G6/E4: r_w without top-5 +0.021, retention 0.14, ok False; r_u without top-5 +0.130
+lens passes: w False  u False
+VERDICT (primary): DISCARD
+PREDICTION: r_u fund +0.136 vs r_u account +0.164 (account w +0.148) -> MISS
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 cross-wave matrix r_w / r_u:
+     2014: 2017 +0.357/+0.441  2021 +0.279/+0.327  2024 +0.142/+0.136
+     2017: 2014 +0.357/+0.441  2021 +0.281/+0.292  2024 +0.213/+0.147
+     2021: 2014 +0.279/+0.327  2017 +0.281/+0.292  2024 +0.171/+0.180
+     2024: 2014 +0.142/+0.136  2017 +0.213/+0.147  2021 +0.171/+0.180
+SEC2 B50/B52 adjacent-wave r: 2014->2017 w +0.357 u +0.441  2017->2021 w +0.281 u +0.292  2021->2024 w +0.171 u +0.180
+SEC3 B16 path (median / pop-weighted mean / share G>0 [within-country position, B22]):
+     2014: +0.652 / +0.515 / 1.000   (pp median +15.45)
+     2017: +0.719 / +0.643 / 1.000   (pp median +16.33)
+     2021: +0.859 / +0.788 / 0.986   (pp median +8.81)
+     2024: +0.945 / +0.913 / 0.915   (pp median +6.70)
+SEC4 B13 pp twin r(Gpp2014, Gpp2024): w +0.478  u +0.212
+SEC5 partial | account gap 2014, 2024: w +0.013  u +0.028;  | logit headline fin24aP 2014, 2024: w +0.145  u +0.127
+SEC6 B12 largest LOO: w -0.111 (Viet Nam); u -0.048 (Mongolia)
+SEC7 region-demeaned r_u +0.087
+SEC8 Kish neff 7.62 of 71 (parent pan_dev 2024 7.52)
+
+wrote e110_cells.csv

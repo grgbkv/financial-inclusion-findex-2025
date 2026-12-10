@@ -1,0 +1,59 @@
+============================================================================================================
+E114 — 2014 education fund gap (fin24aP) vs 2024 education any-saving gap (save_any_t_d) | 2017 saving gap
+============================================================================================================
+B46 worked cell: A GF14 1.2, GS17 0.8 -> GS24 1.4; B 0.3, 0.8 -> 0.6; C 0.7, 0.5 -> 0.6 -> partial POSITIVE -> 'where the less-educated lagged most on funds in 2014, they sat further behind on saving in 2024 than their 2017 saving gap ordered'.
+
+G3: {'gate': 'G3_variant', 'ok': False, 'concept': 'resilience', 'role': 'UNREGISTERED'} (declared reading: 'possible to come up with emergency funds')
+G3: {'gate': 'G3_variant', 'ok': False, 'concept': 'saved_formally', 'role': 'UNREGISTERED'} (DECLARED: any saving, a concept outside the registry; not the formal-saving headline)
+G4 fin24aP 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 save_any_t_d 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 save_any_t_d 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 save_any_t_d 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 save_any_t_d 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 76, 'pop_share': 0.974}
+
+B20 balanced set (fund 2014, saving 2014/2017/2024 both cells, pop): n 76 (developing panel 77)
+  dropped 1, 2.6% of dev pop; largest ['Russian Federation']
+B51: sub-100 2024 education economies in the set: 7 ['Armenia', 'Cambodia', 'Congo, Dem. Rep.', 'Georgia', 'Kazakhstan', 'Moldova', 'Ukraine']
+PRIMARY set n 69; B25 Kish neff 6.79 of 69; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: China, India, Indonesia, Brazil, Pakistan
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — split-baseline partial r(GF2014, GS2024 | GS2017)  [B49]
+------------------------------------------------------------------------------------------------------------
+partial r_w +0.255 [-0.211,+0.687]   partial r_u +0.325 [+0.103,+0.513]
+G6/E4: r_w without top-5 +0.456, retention 1.79, ok True; r_u without top-5 +0.338
+lens passes: w False  u True
+VERDICT (primary): KEEP-UNWEIGHTED
+NAIVE twin (B49 diagnostic, unbarred) partial r(GF2014, GS2024 | GS2014): w -0.146  u +0.178;  D = split - naive: w +0.401  u +0.148
+B52 saving gap adjacent-wave r (same set) 2014->2017: w +0.300 u +0.449;  2017->2021 (n 69) u +0.395
+B51 sensitivity (sub-100 kept, unbarred, n 76): w +0.245  u +0.276
+PREDICTION: primary partial r_u +0.325 vs reverse split partial r_u(GS2014, GF2024 | GF2017) +0.245 (w +0.503; n 69) -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 raw r(GF14, GS24) w +0.185 u +0.396 | contemporaneous r(GF14, GS14) w +0.616 u +0.684 | r(GF24, GS24) (n 69) w +0.685 u +0.532 | saving persistence r(GS14, GS24) w +0.466 u +0.406; r(GS17, GS24) w -0.094 u +0.401
+SEC2 B16 path (n / median / pop-weighted mean of the log-odds gap; pp median):
+     GS saving 2014: n 69  +0.596 / +0.609   (pp median +12.45)
+     GS saving 2017: n 69  +0.777 / +0.853   (pp median +17.39)
+     GS saving 2021: n 69  +0.778 / +0.840   (pp median +18.22)
+     GS saving 2024: n 69  +0.993 / +0.933   (pp median +23.31)
+     GF fund 2014: n 69  +0.844 / +0.947   (pp median +18.84)
+     GF fund 2017: n 69  +0.881 / +0.993   (pp median +19.11)
+     GF fund 2021: n 69  +1.091 / +1.304   (pp median +10.90)
+     GF fund 2024: n 69  +1.083 / +1.073   (pp median +7.33)
+SEC3 B13 pp twin partial: w +0.514  u +0.375
+SEC4 partial | GS2017 and education account gap 2014 (n 66): w +0.327  u +0.301
+SEC4b partial | GS2017 and GS2014: w -0.055  u +0.199
+SEC5 adjacent window 2014->2017 naive partial r(GF2014, GS2017 | GS2014) n 69: w +0.349  u -0.052  (printed only; B14)
+SEC5 adjacent window 2017->2021 naive partial r(GF2017, GS2021 | GS2017) n 69: w -0.268  u -0.040  (printed only; B14)
+SEC5 adjacent window 2021->2024 naive partial r(GF2021, GS2024 | GS2021) n 69: w -0.221  u +0.168  (printed only; B14)
+SEC6 B12 largest LOO: w -0.206 (Nigeria); u -0.049 (Nigeria)
+SEC7 region-demeaned partial r_u +0.244
+SEC8 Kish neff 6.79 of 69 (parent pan_dev 2024 7.52)
+SEC9 B50 fund gap adjacent-wave r 2014->2017 (n 69): u +0.428
+
+wrote e114_cells.csv

@@ -1,0 +1,168 @@
+====================================================================================================
+E76 -- was E64's all-waves rejection of the counter-moving family a DENOMINATOR artifact?
+agenda item 27.4. Subject parent E64, position 3 of 3 (CAPS the E64 chain).
+====================================================================================================
+
+G3: anchor `g20_any` -> {'gate': 'G3_variant', 'ok': True, 'concept': 'digital_payment', 'role': 'headline'}
+    every family member is a narrow variant of no registered concept (declared).
+
+====================================================================================================
+NAMED AND EXCLUDED, with the reason COMPUTED rather than assumed (B30 clause 2, B29)
+====================================================================================================
+  fin31d           base NOT IDENTIFIED -- the only candidate in the repo is the anchor g20_any itself (2026-08-26 ruling); the published fin31d_s is a DIFFERENT item (HARNESS_V2_NOTES item 10), not this concept conditionalised
+  fin43c           no base identified -- containment against the only candidate fin43a is computed below and fails
+
+  fin43c containment against its only candidate base fin43a, share of economies with item <= base:
+    2014: n= 77  within = 0.013
+    2017: n= 77  within = 0.078
+    2021: n= 77  within = 0.143
+    2024: n= 71  within = 0.127
+  -> fin43a is NOT fin43c's base. Recorded so the hunt is not repeated (item 29.8 precedent).
+
+  CONTAINMENT of every INCLUDED pair, verified before any correlation was computed:
+    fin34c           <= fin32             2014:1.000 2017:1.000 2021:1.000 2024:1.000
+    fin22d           <= borrow_any_t_d    2014:1.000 2017:1.000 2021:1.000 2024:1.000
+    fin32_n33_34c    <= fin32_n33         2014:1.000 2017:1.000 2021:1.000 2024:1.000
+    fing2p_cash      <= fing2p            2017:1.000 2021:1.000 2024:1.000
+    fin34a           <= fin32             2014:1.000 2017:1.000 2021:1.000 2024:1.000   (control)
+    fin34b           <= fin32             2014:1.000 2017:1.000 2021:1.000 2024:1.000   (control)
+    fin22a           <= borrow_any_t_d    2014:1.000 2017:1.000 2021:1.000 2024:1.000   (control)
+    fin32_n33_34a    <= fin32_n33         2014:1.000 2017:1.000 2021:1.000 2024:1.000   (control)
+    fing2p_acc       <= fing2p            2017:1.000 2021:1.000 2024:1.000   (control)
+
+====================================================================================================
+B20 -- fixed common set per pair (present in ALL of that pair's waves, base >= 0.02)
+====================================================================================================
+  fin34c           fixed set n= 71; 0 dropped from the 2024 set (0.0% of its 2024 population; largest: none)
+                   per-wave drop reasons -- 2014: null 0, base<0.02 0 | 2017: null 0, base<0.02 0 | 2021: null 0, base<0.02 0 | 2024: null 6, base<0.02 0
+  fin22d           fixed set n= 76; 0 dropped from the 2024 set (0.0% of its 2024 population; largest: none)
+                   per-wave drop reasons -- 2014: null 0, base<0.02 0 | 2017: null 0, base<0.02 0 | 2021: null 0, base<0.02 0 | 2024: null 1, base<0.02 0
+  fin32_n33_34c    fixed set n= 71; 0 dropped from the 2024 set (0.0% of its 2024 population; largest: none)
+                   per-wave drop reasons -- 2014: null 0, base<0.02 0 | 2017: null 0, base<0.02 0 | 2021: null 0, base<0.02 1 | 2024: null 6, base<0.02 0
+  fing2p_cash      fixed set n= 71; 0 dropped from the 2024 set (0.0% of its 2024 population; largest: none)
+                   per-wave drop reasons -- 2017: null 0, base<0.02 0 | 2021: null 0, base<0.02 0 | 2024: null 6, base<0.02 0
+
+====================================================================================================
+B16 -- level paths on the fixed set (pop-weighted pp): item, base, conditional rate, anchor
+====================================================================================================
+  fin34c           item  14.6 ->  13.1 ->  10.5 ->  15.2
+                   base  23.1 ->  25.0 ->  24.7 ->  33.0
+                   c=i/b  66.9 ->  54.3 ->  45.1 ->  46.7   [NON-MONOTONE]
+  fin22d           item  14.3 ->  10.8 ->  17.4 ->  19.9
+                   base  48.1 ->  44.5 ->  49.4 ->  59.6
+                   c=i/b  29.1 ->  24.2 ->  36.0 ->  32.6   [NON-MONOTONE]
+  fin32_n33_34c    item  13.0 ->  12.2 ->   9.9 ->  14.5
+                   base  18.6 ->  21.0 ->  21.1 ->  28.8
+                   c=i/b  72.3 ->  59.5 ->  49.7 ->  50.6   [NON-MONOTONE]
+  fing2p_cash      item   4.0 ->   4.3 ->   3.2
+                   base  17.1 ->  22.4 ->  23.3
+                   c=i/b  24.2 ->  20.7 ->  15.5   [MONOTONE]
+  g20_any          anchor  26.8 ->  34.5 ->  42.8 ->  50.1  (on fin34c's fixed set)
+
+====================================================================================================
+PRIMARY -- the CONDITIONAL reading r(item/base, g20_any). REGISTERED SIGN NEGATIVE,
+bar <= -0.30 on BOTH lenses, in EVERY wave (all-cells rule, B14's admissible form).
+The NINE FRESH cells (3 items x 2014/2017/2021) decide the verdict; 2024 was declared a
+KNOWN PASS before the run and decides nothing (B26 + the peek rule).
+====================================================================================================
+
+item             wave    n  neff     r_w     r_u           boot_w 95%    p_b      G6    E4                LOO (named)  status
+fin34c           2014   71   7.1  -0.872  -0.797 [ -0.925, -0.785]  0.000  -0.857  0.98              Brazil +0.025  FRESH  PASS
+fin34c           2017   71   7.1  -0.785  -0.767 [ -0.896, -0.610]  0.000  -0.792  1.01           Indonesia -0.045  FRESH  PASS
+fin34c           2021   71   7.1  -0.736  -0.809 [ -0.896, -0.542]  0.000  -0.778  1.06               India -0.079  FRESH  PASS
+fin34c           2024   71   7.2  -0.773  -0.735 [ -0.874, -0.632]  0.000  -0.786  1.02              Brazil +0.055  peeked PASS
+                 peeked 2024 reading declared BEFORE the run: r_w -0.605 / r_u -0.696   [E47 keep; base declared 2026-08-26]
+fin22d           2014   76   6.7  -0.655  -0.476 [ -0.823, -0.230]  0.002  -0.296  0.45               China +0.137  FRESH  PASS
+fin22d           2017   76   6.9  -0.597  -0.415 [ -0.823, +0.002]  0.051  -0.375  0.63               China +0.313  FRESH  PASS
+fin22d           2021   76   7.0  -0.721  -0.595 [ -0.876, -0.215]  0.001  -0.492  0.68               China +0.242  FRESH  PASS
+fin22d           2024   76   7.2  -0.582  -0.534 [ -0.765, -0.260]  0.001  -0.474  0.82               China +0.151  peeked PASS
+                 peeked 2024 reading declared BEFORE the run: r_w -0.582 / r_u -0.534   [E57 keep; base declared in E57]
+fin32_n33_34c    2014   71   7.1  -0.902  -0.824 [ -0.946, -0.813]  0.000  -0.873  0.97              Brazil +0.031  FRESH  PASS
+fin32_n33_34c    2017   71   7.1  -0.745  -0.751 [ -0.868, -0.569]  0.000  -0.740  0.99           Indonesia -0.041  FRESH  PASS
+fin32_n33_34c    2021   71   7.1  -0.721  -0.798 [ -0.892, -0.515]  0.000  -0.768  1.07               India -0.084  FRESH  PASS
+fin32_n33_34c    2024   71   7.2  -0.776  -0.735 [ -0.873, -0.636]  0.000  -0.785  1.01              Brazil +0.055  peeked PASS
+                 peeked 2024 reading declared BEFORE the run: r_w -0.776 / r_u -0.735   [E61 keep; base declared in advance in E61]
+fing2p_cash      2017   71   7.1  -0.446  -0.536 [ -0.765, -0.171]  0.004  -0.631  1.41               India -0.103  sec FRESH  PASS
+fing2p_cash      2021   71   7.1  -0.321  -0.520 [ -0.765, -0.067]  0.017  -0.507  1.58               India -0.243  sec FRESH  PASS
+fing2p_cash      2024   71   7.2  -0.408  -0.481 [ -0.694, -0.194]  0.001  -0.512  1.25               India -0.110  sec peeked PASS
+                 peeked 2024 reading declared BEFORE the run: r_w -0.408 / r_u -0.481   [E62 discard (independent on the level)]
+
+====================================================================================================
+THE CONTRAST -- E64's published ALL-ADULT LEVEL reading, recomputed here on the SAME
+conditional fixed set so the two denominators are compared like for like.
+====================================================================================================
+
+item             wave   r_w LEVEL  r_u LEVEL  r_w COND  r_u COND     d_w     d_u  base~anchor r_w
+fin34c           2014      -0.319     -0.171    -0.872    -0.797  -0.553  -0.626  +0.650
+fin34c           2017      -0.188     -0.301    -0.785    -0.767  -0.598  -0.466  +0.625
+fin34c           2021      -0.303     -0.373    -0.736    -0.809  -0.433  -0.436  +0.790
+fin34c           2024      -0.552     -0.486    -0.773    -0.735  -0.221  -0.249  +0.411
+fin22d           2014      -0.543     -0.284    -0.655    -0.476  -0.112  -0.192  +0.068
+fin22d           2017      -0.421     -0.259    -0.597    -0.415  -0.176  -0.155  +0.268
+fin22d           2021      -0.518     -0.386    -0.721    -0.595  -0.204  -0.209  +0.650
+fin22d           2024      -0.557     -0.400    -0.582    -0.534  -0.025  -0.135  -0.261
+fin32_n33_34c    2014      -0.298     -0.076    -0.902    -0.824  -0.604  -0.748  +0.579
+fin32_n33_34c    2017      -0.171     -0.272    -0.745    -0.751  -0.574  -0.480  +0.576
+fin32_n33_34c    2021      -0.304     -0.335    -0.721    -0.798  -0.417  -0.463  +0.734
+fin32_n33_34c    2024      -0.518     -0.463    -0.776    -0.735  -0.258  -0.272  +0.258
+fing2p_cash      2017      -0.051     -0.006    -0.446    -0.536  -0.396  -0.530  +0.680
+fing2p_cash      2021      +0.009     -0.109    -0.321    -0.520  -0.330  -0.411  +0.718
+fing2p_cash      2024      -0.200     -0.154    -0.408    -0.481  -0.209  -0.326  +0.429
+
+  Over the 12 PRIMARY cells: the conditional reading is MORE negative than the level in 12 of 12 weighted and 12 of 12 unweighted; mean shift -0.348 / -0.369.
+  Level cells clearing the -0.30 bar on both lenses: 6 of 12 (E64's own count was 5 of 12 on its own fixed set). Conditional cells clearing it: 12 of 12.
+
+====================================================================================================
+REGISTERED ALIGNED CONTROLS (sign POSITIVE) -- the falsification leg. If these also move
+toward the counter-moving band on the conditional denominator, the division is
+MANUFACTURING the sign and the primary is void.
+====================================================================================================
+
+control          wave   r_w LEVEL  r_w COND  r_u COND  class (cond, weighted)
+fin34a           2014      +0.895    +0.873    +0.731  restatement
+fin34a           2017      +0.848    +0.813    +0.758  restatement
+fin34a           2021      +0.859    +0.813    +0.779  restatement
+fin34a           2024      +0.751    +0.715    +0.596  aligned
+fin34b           2014      +0.444    +0.364    +0.308  aligned
+fin34b           2017      +0.619    +0.433    +0.329  aligned
+fin34b           2021      +0.774    +0.594    +0.344  aligned
+fin34b           2024      +0.832    +0.769    +0.582  aligned
+fin22a           2014      +0.818    +0.726    +0.563  aligned
+fin22a           2017      +0.794    +0.768    +0.567  aligned
+fin22a           2021      +0.912    +0.889    +0.605  restatement
+fin22a           2024      +0.843    +0.844    +0.557  restatement
+fin32_n33_34a    2014      +0.861    +0.883    +0.755  restatement
+fin32_n33_34a    2017      +0.823    +0.798    +0.753  aligned
+fin32_n33_34a    2021      +0.829    +0.803    +0.778  restatement
+fin32_n33_34a    2024      +0.702    +0.705    +0.578  aligned
+fing2p_acc       2017      +0.796    +0.536    +0.585  aligned
+fing2p_acc       2021      +0.782    +0.678    +0.689  aligned
+fing2p_acc       2024      +0.584    +0.557    +0.607  aligned
+
+  Controls entering the counter-moving band on BOTH lenses: 0 of 19. Falsification leg clean.
+
+B7 -- Benjamini-Hochberg at q=0.10 over the 15-cell family: rejects 15 of 15, critical p 0.1000.
+
+====================================================================================================
+B21 -- ascent depth wherever the two lenses straddle the bar
+====================================================================================================
+  No PRIMARY cell has the lenses straddling the -0.30 bar.
+
+====================================================================================================
+REGISTERED KEEP CONDITIONS
+====================================================================================================
+  1. all NINE fresh cells at r <= -0.30 on BOTH lenses ........... PASS  (9/9)
+  2. aligned controls stay out of the counter-moving band ........ PASS  (19/19)
+  3. economy bootstrap excludes zero in every fresh cell ......... FAIL  (8/9)
+  4. G6 sign retained AND E4 retention >= 0.5 in every fresh cell  FAIL
+
+  B23 tested-cell depth: 9 fresh PRIMARY cells of 9 registered; 3 peeked 2024 cells reported and deciding nothing; 3 SECONDARY cells reported separately.
+  DERIVED SUMMARY (declared LOSSY, B31): 9 of 9 fresh cells pass; per item -- fin34c 3/3, fin22d 3/3, fin32_n33_34c 3/3
+
+  VERDICT: DISCARD as registered.
+
+  B22: cross-economy variation in four SEPARATE years. Not a delta design, not a
+  trajectory; no trend language is admissible.
+  Item 29.4 (from U40): every denominator here is a PUBLISHED-AGGREGATE denominator.
+  `fin32` is known NOT to be `fin34c`'s asked set (U40 leak_in 0.5934). Nothing in this
+  file is a statement about who was asked.

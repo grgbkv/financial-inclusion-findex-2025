@@ -1,0 +1,55 @@
+============================================================================================================
+E157 — LABOUR-FORCE gap (in minus out) in fing2p, level persistence 2017 -> 2024, developing panel
+============================================================================================================
+B46 worked cell (made-up): A G17 +0.5 / G24 +0.4; B -0.3 / -0.2; C 0.0 / +0.1 -> r POSITIVE -> 'economies where the in-labour-force cell most out-received the rest in government payments in 2017 are broadly the same in 2024'.
+
+G3: DECLARED outside the registry (fing2p; as E112/E125)
+G4 fing2p 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fing2p 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fing2p 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 71, 'pop_share': 0.686}
+
+B20 balanced set (both cells 2017/2021/2024, pop): n 49 (developing panel 77)
+  dropped 28, 47.4% of dev pop; largest ['China', 'Pakistan', 'Nigeria']
+B51: sub-100 2024 laborforce economies in the set: 0 []
+
+B16 / 74.2 — HEADLINE level path first (group all, same set, %; 2014 not fielded):
+  median 2017 23.9 2021 25.2 2024 26.4 | share up 2017->2021 63%; up 2021->2024 53%
+  in LF cell median 2017 23.8 2021 27.0 2024 25.6
+  out LF cell median 2017 22.0 2021 24.4 2024 24.5
+gap path (log-odds median / pop-weighted mean; pp median; share in-LF ahead):
+  2017: +0.105 / +0.101   pp +1.88   ahead 69%
+  2021: +0.199 / +0.088   pp +3.51   ahead 61%
+  2024: +0.013 / -0.035   pp +0.26   ahead 51%
+PRIMARY set n 49; B25 Kish neff 4.47 of 49; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: India, Indonesia, Brazil, Mexico, Philippines
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(G2017, G2024)
+------------------------------------------------------------------------------------------------------------
+r_w +0.287 [+0.078,+0.516]   r_u +0.616 [+0.373,+0.767]
+G6/E4: r_w without top-5 +0.302, retention 1.05, ok True; r_u without top-5 +0.627
+lens passes: w False  u True
+VERDICT (primary): KEEP-UNWEIGHTED
+PREDICTION (LESS persistent than the laborforce account gap on this set, r_u +0.699, n 49, min separation 0.05): r_u +0.616 -> diff -0.083 -> HIT
+  (secondary decay check) adjacent r_u +0.532, +0.689 mean +0.610 vs 7-year +0.616 -> diff -0.006
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 cross-wave matrix (upper w / lower u):
+  2017:    .    +0.445  +0.287 
+  2021: +0.532     .    +0.607 
+  2024: +0.616  +0.689     .   
+SEC2 B13 pp twin r(P17, P24): w +0.364  u +0.719
+SEC3 move medians (log-odds gap): 17->21 +0.032, 21->24 -0.147
+SEC4 B12 largest LOO: w +0.072 (Egypt, Arab Rep.); u -0.082 (Bulgaria); LOO u range [+0.534, +0.644]
+SEC5 region-demeaned r_u +0.540
+SEC6 B51 with the 0 sub-100 economies (n 49): w +0.287  u +0.616
+SEC7 Kish neff 4.47 of 49
+SEC8 restatement r(G_item, G_account) per wave (u / w), n 49 with account cells: 2017 -0.192 / -0.031; 2021 -0.127 / -0.044; 2024 -0.386 / -0.005
+     missing account cells: []
+     account-gap persistence on this set r(GA17, GA24): u +0.699 w +0.744
+SEC9 restatement r(G_item, G_g20_received) per wave (u / w), n 47: 2017 -0.154 / -0.025; 2021 -0.007 / +0.186; 2024 -0.383 / -0.044
+     g20_received-gap persistence on this set r(GB17, GB24): u +0.742 w +0.669
+
+wrote e157_cells.csv

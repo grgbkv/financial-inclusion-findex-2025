@@ -1,0 +1,71 @@
+========================================================================================================
+E81 ADDENDUM -- post-hoc, unregistered, earns nothing.  Why the margin is small.
+========================================================================================================
+
+   triples 546   agree_full 0.6557   agree_w 0.7582   margin 0.1026
+
+--------------------------------------------------------------------------------------------------------
+THE TWO STATISTICS ARE NOT NESTED.  The 2x2 of (agree_full, agree_w):
+--------------------------------------------------------------------------------------------------------
+                            agree_w FALSE    agree_w TRUE
+   agree_full False                   119              69
+   agree_full True                     13             345
+
+   GAINED by dropping the lens requirement :   69  (12.6% of triples)
+   LOST   by dropping the lens requirement :   13  (2.4% of triples)
+   net = margin x N                        :   56
+
+   The registration assumed the second number was zero.  It is not, and the reason is
+   structural: `mixed-lens` is an ABSORBING class.
+
+--------------------------------------------------------------------------------------------------------
+HOW MUCH OF agree_full's AGREEMENT IS `mixed-lens` MEETING `mixed-lens`?
+--------------------------------------------------------------------------------------------------------
+   agreeing triples under agree_full              : 358
+   of which BOTH sides are `mixed-lens`           : 126  (35.2% of the agreements, 23.1% of all triples)
+   of those, DISAGREEING on the r_w class alone   : 13  (10.3%)
+
+   So agree_full counts as AGREEMENT a pair of cells that share nothing but the fact that
+   their two lenses part company.  That is the whole of the `loss` column above.
+
+   the ten largest such cells, by |delta r_w| between the subgroups:
+   item                 axis         anchor          r_w sub0  r_w sub1        k_w sub0        k_w sub1
+   fin24aSD             income       g20_any           +0.518    -0.392         aligned  counter-moving
+   fin11e               urbanicity   account_t_d       +0.363    -0.175         aligned     independent
+   fin45a               gender       account_t_d       -0.305    +0.138  counter-moving     independent
+   fin45a               income       g20_any           +0.649    +0.268         aligned     independent
+   fin25e4d             income       account_t_d       +0.827    +0.453     restatement         aligned
+   fin34c               urbanicity   account_t_d       +0.350    +0.022         aligned     independent
+   fin37                income       account_t_d       +0.039    +0.366     independent         aligned
+   g20_made             income       account_t_d       +0.223    +0.464     independent         aligned
+   fin24sav             urbanicity   account_t_d       +0.229    +0.391     independent         aligned
+   fin29                gender       account_t_d       +0.223    +0.375     independent         aligned
+
+--------------------------------------------------------------------------------------------------------
+THE CEILING THE REGISTRATION DID NOT SEE
+--------------------------------------------------------------------------------------------------------
+   The maximum attainable margin is bounded by the share of triples with a one-sided
+   `mixed-lens` MINUS the share of both-mixed triples that split on r_w:
+      one-sided `mixed-lens` triples            : 161 (29.5%)
+      both-sided `mixed-lens`, splitting on r_w : 13 (2.4%)
+      difference (a loose upper bound on margin): 27.1%
+      observed margin                           : 10.3%
+
+--------------------------------------------------------------------------------------------------------
+DESCRIPTIVE READING OF E80's OWN BAR, OUT OF SAMPLE.  Earns nothing; no status moves (B26).
+--------------------------------------------------------------------------------------------------------
+   E80 registered agree_sub >= 0.60 on {education, age_cat, laborforce} and read 0.5685,
+   with a bootstrap [0.4759, 0.6370] INCLUDING the bar.  The identical statistic on the
+   complementary three axes {gender, income, urbanicity} reads 0.6557.
+   E80's verdict is not disturbed: it was a DISCARD on its own frame and stays one, this
+   experiment registered different bars, and B26 was declared in advance.  What the two
+   readings together say is that the subpopulation main effect is NOT uniform across the
+   six demographic axes -- which neither experiment registered and neither may claim.
+
+   per-axis agree_full, all six axes now measured (E80's three are quoted from e80_triples.csv):
+      age_cat        0.5889   (E80)
+      education      0.5611   (E80)
+      laborforce     0.5556   (E80)
+      gender         0.6484   (E81)
+      income         0.6319   (E81)
+      urbanicity     0.6868   (E81)

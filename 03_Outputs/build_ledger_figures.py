@@ -23,7 +23,7 @@ import matplotlib.pyplot as plt                                       # noqa: E4
 LEDGER = os.path.join(HERE, "..", "05_AutoResearch", "findings.tsv")
 ROWS = list(csv.DictReader(open(LEDGER), delimiter="\t"))
 
-KEPT = {"keep", "keep-general", "keep-window", "keep-general-unweighted",
+KEPT = {"keep", "keep-general", "keep-window", "keep-general-unweighted", "keep-partial",
         "keep-weighted", "keep-unweighted", "keep-exploratory"}
 DISCARDED = {"discard", "discard-weighted"}
 
@@ -110,8 +110,10 @@ def fig_designs(p):
     ax.spines["bottom"].set_visible(False)
     ax.set_title("Which designs survive their own threshold", color=p["ink"], loc="left", pad=12)
     ax.legend(loc="lower right")
-    fs.caption(fig, p, "Every level-to-change design in the ledger has failed: 0 keeps in 7 attempts. "
-                       "Cross-sectional micro designs are the most productive family.")
+    best = max((d for d in tot if tot[d] >= 10), key=lambda d: keep[d] / tot[d])
+    fs.caption(fig, p, "Level-to-change designs: %d keep%s in %d attempts. Most productive family with 10+ runs: "
+                       "%s (%d of %d)." % (keep["level-to-change"], "" if keep["level-to-change"] == 1 else "s",
+                                           tot["level-to-change"], best, keep[best], tot[best]))
     return fig
 
 
@@ -124,25 +126,31 @@ def fig_neff(p):
         n, ne = first_float(r["n"]), first_float(r["neff"])
         if n and ne and n >= 20:
             pts.append((r["id"], n, ne))
-    pts = sorted(pts, key=lambda t: t[1])
+    pooled = [t for t in pts if t[1] > 200]             # pooled economy x wave cells, not economy-level n
+    pts = sorted([t for t in pts if t[1] <= 200], key=lambda t: t[1])
+    dot = 52 if len(pts) <= 30 else 14
     y = range(len(pts))
     fig, ax = plt.subplots(figsize=(7.0, 4.2))
     for i, (_, n, ne) in enumerate(pts):
-        ax.plot([ne, n], [i, i], color=p["grid"], lw=2, zorder=2, solid_capstyle="round")
-    ax.scatter([t[1] for t in pts], list(y), s=52, color=p["benchmark"], zorder=4,
+        ax.plot([ne, n], [i, i], color=p["grid"], lw=2 if dot > 20 else 0.8, zorder=2, solid_capstyle="round")
+    ax.scatter([t[1] for t in pts], list(y), s=dot, color=p["benchmark"], zorder=4,
                label="nominal n (economies)")
-    ax.scatter([t[2] for t in pts], list(y), s=52, color=p["series"][0], zorder=5,
+    ax.scatter([t[2] for t in pts], list(y), s=dot, color=p["series"][0], zorder=5,
                label="Kish effective n")
-    ax.set_yticks(list(y), [t[0] for t in pts], fontsize=8.5)
+    ax.set_yticks([])                                   # one row per experiment; too many to label
+    ax.set_ylabel("ledger entries, sorted by nominal n", color=p["ink_soft"])
     ax.set_xlim(0, max(t[1] for t in pts) * 1.12)
     ax.set_xlabel("sample size")
-    ax.set_title("A population-weighted correlation over 77 economies\nhas the precision of about 7",
-                 color=p["ink"], loc="left", pad=34)
+    med_n = sorted(t[1] for t in pts)[len(pts) // 2]
+    med_ne = sorted(t[2] for t in pts)[len(pts) // 2]
+    ax.set_title("A population-weighted correlation over ~%d economies\nhas the precision of about %d"
+                 % (round(med_n), round(med_ne)), color=p["ink"], loc="left", pad=34)
     ax.legend(loc="lower left", bbox_to_anchor=(0, 1.0), ncol=2, handletextpad=0.4)
     ax.grid(axis="x")
     fs.caption(fig, p, "Kish effective sample size, neff = (sum w)^2 / sum(w^2), on the population "
-                       "weights each correlation actually uses. Rows are the ledger entries that "
-                       "record both figures.")
+                       "weights each correlation actually uses. %d ledger entries record both figures "
+                       "(medians in the title)%s." % (len(pts), "; %d pooled-cell entries with n > 200 "
+                                                     "omitted" % len(pooled) if pooled else ""))
     return fig
 
 

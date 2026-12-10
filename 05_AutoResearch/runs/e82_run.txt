@@ -1,0 +1,153 @@
+============================================================================================================
+E82 -- PARTIALLING OUT THE `con1` FORK'S ROUTING RATE.  Agenda item 36.2.
+pan_dev, group=='all', 2024.  Anchors ['g20_any', 'account_t_d', 'save_any_t_d']; primary anchor g20_any.
+Conditioning variable: the country file's `con1` (= the fork's arm-A share p_A = 1 - p_B).
+A partial correlation is invariant to an affine transform of the conditioning variable, so
+conditioning on `con1` and on `p_B` are the SAME operation.  Stated because the registration
+names p_B and the code names con1.
+============================================================================================================
+
+------------------------------------------------------------------------------------------------------------
+FAMILY -- mechanically defined by U45x's COMMITTED arm map (`u45x_assign.csv`), not here.
+------------------------------------------------------------------------------------------------------------
+   country `con` level columns in E78's family : 54
+   ARM B (routed by {con1 != 1})               : 20  -> con2a, con2b, con2c, con2d, con2e, con2f, con2g, con3a, con3b, con3c, con3d, con3e, con3f, con3g, con4, con5a, con5b, con6, con7, con8
+   ARM A (routed by {con1 == 1})               : 20  -> con9a, con9b, con10, con11, con12d, con12w, con12m, con12lm, con14, con16, con17a, con17b, con17c, con17d, con18, con19, con20, con21, con22, con23
+   EXCLUDED (internet arm / ROOT)               : 14  -> con1, con13, con15, con26d, con26w, con26m, con26lm, con27, con28d, con28w, con28m, con28lm, con28n, con29
+   The internet-arm and ROOT columns are excluded because their router is `internet_use`,
+   not the fork, so `con1` is not their denominator.  The rule selects the SAME members in
+   every anchor cell (B34): arm labels do not depend on the anchor.
+
+------------------------------------------------------------------------------------------------------------
+CELLS -- raw and partial correlations, both lenses, on the per-item fixed common set
+------------------------------------------------------------------------------------------------------------
+   scored cells 120 of 120; unscored at the 30-economy G4 floor: 0
+
+   DECLARED-PEEKED CALIBRATION against `e78_screen.csv` (earns nothing, B26): max |raw_w - E78 r_w|
+      = 0.000960 over 120 shared cells.  The two differ only
+      where E78's set and this cell's set differ, because this experiment ALSO requires `con1`
+      non-null (the B20 denominator clause).
+
+------------------------------------------------------------------------------------------------------------
+B10 / B25 -- Kish effective n of the 2024 adult-population weights on the frame
+------------------------------------------------------------------------------------------------------------
+   pan_dev 2024 with g20_any and con1 present: nominal n 76  Kish neff 7.17
+   (B25: the frame this was split from -- pan_dev 2024 group=='all' -- has nominal n 77.)
+   No significance language is attached to the nominal n anywhere below (B10).
+
+============================================================================================================
+PRIMARY -- arm B at g20_any.  Mechanical family: ALL 20 arm-B items, NOT
+   selected on E78's classes (B27 -- nothing here is conditioned on the outcome).
+============================================================================================================
+
+   item          n    raw_w    par_w    raw_u    par_u  r(i,con1)_w       class raw   class partial
+   con8         60   -0.610   -0.293   -0.499   -0.163       -0.952  counter-moving     independent
+   con3g        60   -0.563   -0.219   -0.369   -0.179       -0.812  counter-moving     independent
+   con2a        60   -0.550    0.026   -0.429    0.221       -0.984  counter-moving     independent
+   con2e        60   -0.513   -0.048   -0.387   -0.076       -0.877  counter-moving     independent
+   con3a        60   -0.502    0.109   -0.356    0.299       -0.945  counter-moving     independent
+   con3e        60   -0.469   -0.232   -0.127    0.075       -0.548      mixed-lens     independent
+   con2d        60   -0.456    0.168   -0.608   -0.422       -0.911  counter-moving      mixed-lens
+   con2c        60   -0.449    0.216   -0.489   -0.195       -0.921  counter-moving     independent
+   con2g        60   -0.446    0.174   -0.477   -0.160       -0.902  counter-moving     independent
+   con3d        60   -0.437   -0.021   -0.536   -0.424       -0.756  counter-moving      mixed-lens
+   con4         60   -0.436    0.284   -0.378    0.113       -0.929  counter-moving     independent
+   con5b        60   -0.396    0.094   -0.223    0.344       -0.788      mixed-lens      mixed-lens
+   con2b        60   -0.337    0.365   -0.522   -0.262       -0.866  counter-moving      mixed-lens
+   con2f        60   -0.335    0.246   -0.467   -0.248       -0.808  counter-moving     independent
+   con6         60   -0.333    0.049   -0.127    0.265       -0.645      mixed-lens     independent
+   con3c        60   -0.321   -0.098   -0.329   -0.025       -0.442  counter-moving     independent
+   con7         60   -0.310    0.258   -0.292   -0.009       -0.785      mixed-lens     independent
+   con5a        60   -0.296    0.166   -0.324   -0.239       -0.700      mixed-lens     independent
+   con3b        60   -0.172    0.406   -0.308   -0.099       -0.719      mixed-lens      mixed-lens
+   con3f        60   -0.149   -0.188   -0.147   -0.096        0.011     independent     independent
+
+   anchor~con1 correlation on this frame: r_w +0.5631  r_u +0.4850
+   (U45 Claim B reported p_B~g20_any at -0.7473 / -0.4794; con1 = 1 - p_B so the sign flips.)
+
+   B33 -- the aggregator is the MEDIAN; the magnitude-sensitive MEAN is printed beside it.
+   statistic                              weighted   unweighted   bar
+   shrink  (median r_par - r_raw)          +0.5293      +0.2882   registered SIGN: POSITIVE
+   shrink  (MEAN companion)                +0.4771      +0.3055
+   retention (median r_par/r_raw)          -0.2164       0.3357   BAR <= 0.50
+   retention (MEAN companion)              -0.1987       0.2494
+   median r_raw                            -0.4368      -0.3735
+   median r_par                            +0.1016      -0.0974
+   mean r_raw                              -0.4040      -0.3696
+   mean r_par                              +0.0731      -0.0641
+   items scored 20, of which 17 clear |r_raw| >= 0.30 (weighted lens) and enter `retention`
+
+   class_loss = 1.0000  (13 of 13 arm-B cells that E78's screen calls `counter-moving` on BOTH lenses lose
+      the class after the partial)   BAR >= 0.50
+   B23 depth: 13 of 20 (of which 0 multi-window -- single-wave design by construction)
+
+   where the partial class lands, for the cells that lose `counter-moving`:
+      con8        counter-moving -> independent     r_w  -0.610 ->  -0.293   r_u  -0.499 ->  -0.163  LOST
+      con3g       counter-moving -> independent     r_w  -0.563 ->  -0.219   r_u  -0.369 ->  -0.179  LOST
+      con3c       counter-moving -> independent     r_w  -0.321 ->  -0.098   r_u  -0.329 ->  -0.025  LOST
+      con2e       counter-moving -> independent     r_w  -0.513 ->  -0.048   r_u  -0.387 ->  -0.076  LOST
+      con3d       counter-moving -> mixed-lens      r_w  -0.437 ->  -0.021   r_u  -0.536 ->  -0.424  LOST
+      con2a       counter-moving -> independent     r_w  -0.550 ->  +0.026   r_u  -0.429 ->  +0.221  LOST
+      con3a       counter-moving -> independent     r_w  -0.502 ->  +0.109   r_u  -0.356 ->  +0.299  LOST
+      con2d       counter-moving -> mixed-lens      r_w  -0.456 ->  +0.168   r_u  -0.608 ->  -0.422  LOST
+      con2g       counter-moving -> independent     r_w  -0.446 ->  +0.174   r_u  -0.477 ->  -0.160  LOST
+      con2c       counter-moving -> independent     r_w  -0.449 ->  +0.216   r_u  -0.489 ->  -0.195  LOST
+      con2f       counter-moving -> independent     r_w  -0.335 ->  +0.246   r_u  -0.467 ->  -0.248  LOST
+      con4        counter-moving -> independent     r_w  -0.436 ->  +0.284   r_u  -0.378 ->  +0.113  LOST
+      con2b       counter-moving -> mixed-lens      r_w  -0.337 ->  +0.365   r_u  -0.522 ->  -0.262  LOST
+
+============================================================================================================
+SECONDARY (B39: the term tested is the ARM MAIN EFFECT) -- retention_A - retention_B
+============================================================================================================
+   arm       n_items  n_sel  retention_w  retention_u  median r_raw_w  median r_par_w
+   A              20     13       0.3706       0.3762         +0.4384         +0.1493
+   B              20     17      -0.2164       0.3357         -0.4368         +0.1016
+   retention_A - retention_B: weighted +0.5870   unweighted +0.0405   registered SIGN POSITIVE, BAR >= +0.20
+
+   how strongly each arm's items load on the routing rate (the mechanism the contrast rests on):
+   arm         mean r(item,con1)_w     median       min       max
+   A                        0.4516     0.4605   -0.5458    0.9670
+   B                       -0.7640    -0.8097   -0.9842    0.0113
+
+============================================================================================================
+COMPANION (B38) -- the three primary statistics at all THREE anchors.  A denominator effect
+   that appears at one anchor and not the others is ANCHOR-SPECIFIC and must be worded so.
+============================================================================================================
+   anchor           arm    shrink_w   shrink_u   reten_w   reten_u  class_loss  n_cm   r(anchor,con1)_w
+   g20_any          B       +0.5293    +0.2882   -0.2164    0.3357      1.0000    13             0.5631
+   g20_any          A       -0.2467    -0.1585    0.3706    0.3762         n/a     0             0.7473
+   account_t_d      B       +0.0599    +0.3245    1.4143    0.1543      1.0000     1            -0.0142
+   account_t_d      A       -0.0001    -0.1595    0.8055    0.3632         n/a     0             0.2688
+   save_any_t_d     B       +0.2409    +0.0361    0.4126    0.9913      0.4000     5             0.4035
+   save_any_t_d     A       -0.1421    -0.0217    0.7235    0.9966         n/a     0             0.6703
+
+============================================================================================================
+B6 -- 2000-draw COUNTRY bootstrap (resample economies with replacement, percentile interval)
+============================================================================================================
+   shrink (arm B)               obs  +0.5293   95% [ +0.2683,  +0.6726]   draws 2000   share of draws <= 0: 0.0000
+   retention (arm B)            obs  -0.2164   95% [ -0.3666,  +0.6820]   draws 1997   share of draws ABOVE the 0.50 bar: 0.0566
+   retention_A - retention_B    obs  +0.5870   95% [ -0.2377,  +0.8694]   draws 1996   share of draws BELOW the +0.20 bar: 0.2570
+
+============================================================================================================
+G6 (drop the 5 largest-population economies) and B12 (the NAMED largest leave-one-out)
+   on the HEADLINE cell: arm B's `retention` at g20_any
+============================================================================================================
+   the five largest-population economies on this frame: China, India, Indonesia, Brazil, Pakistan
+   retention_B full -0.2164   drop-top-5 +0.3969   E4 retention ratio 1.83
+   B12 -- largest single leave-one-out: India moves retention_B by +0.4526
+   next four: Pakistan -0.1407, Egypt, Arab Rep. -0.0978, Uganda +0.0954, Brazil +0.0843
+
+============================================================================================================
+VERDICT against the registered rule
+============================================================================================================
+   shrink     +0.5293  registered POSITIVE      -> MET
+   retention  -0.2164   bar <= 0.50          -> MET
+   class_loss 1.0000   bar >= 0.50          -> MET
+   SECONDARY  +0.5870   bar >= +0.20         -> MET
+
+   >>> the DENOMINATOR reading KEEPS as registered.
+
+   B9/B11 lens check on the primary bars:
+      shrink    w +0.5293  u +0.2882   agree on sign: True
+      retention w -0.2164  u 0.3357   agree against the 0.50 bar: True
+      arm diff  w +0.5870  u +0.0405   agree against the +0.20 bar: False

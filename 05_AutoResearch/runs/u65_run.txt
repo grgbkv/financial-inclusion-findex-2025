@@ -1,0 +1,37 @@
+============================================================================================================
+U65 — U64's residual income account gap (R_pre) vs the income internet-use gap, cross-half, developing, 2024
+============================================================================================================
+B46 worked cell: A 1.5 logits / R_pre +14pp, B 0.3 / +5, C 0.8 / +9 -> r POSITIVE -> 'the unmatched income account gap is widest where the poorest 40% lag most online'.
+B30 account value set [0, 1]  null 0
+B30 inc_q value set [1.0, 2.0, 3.0, 4.0, 5.0]  null 1020
+B30 internet_use value set [0, 1]  null 0
+B30 internet_use scheme binary01; affirmative code 1
+U64 complete case reproduced: 138,489 respondents
+U64 M2 developing set 91; with 2024 pop_adult n 91
+Kish neff 9.16 of 91; parent pan_dev 2024 7.52 of 77 (B25)
+SEC8 B51 sub-100 2024 income cells in set: 0 []
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — ten-seed mean cross-half r_split(X income internet gap, Y R_pre)  [B54]
+------------------------------------------------------------------------------------------------------------
+per-seed r_split w/u: 650:-0.058/+0.214  651:-0.077/+0.201  652:-0.084/+0.172  653:-0.086/+0.210  654:-0.047/+0.228  655:-0.050/+0.224  656:-0.022/+0.191  657:-0.039/+0.246  658:-0.045/+0.181  659:-0.007/+0.258
+ten-seed MEAN r_split_w -0.052 [range -0.086,-0.007]   r_split_u +0.213 [range +0.172,+0.258]
+FIRST SEED (650) r_split_w -0.058 [-0.325,+0.317]   r_split_u +0.214 [+0.056,+0.354]  (bootstrap on the first registered seed; it does not resample the split)
+  pairings: w +0.094 / -0.211;  u +0.178 / +0.249
+G6/E4 top-5 (India, Indonesia, Brazil, Pakistan, Nigeria): r_split_w +0.202, retention -3.46, ok False; r_split_u +0.234
+lens passes: w False  u False
+VERDICT (primary): DISCARD
+PREDICTION: mean r_split_u +0.213 vs U62/U63 urbanicity ten-split R_pre u mean +0.338 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 NAIVE full-sample (micro X, U64 R_pre): r_w -0.056  r_u +0.303;  country-file income internet X (n 91): r_w -0.062  r_u +0.302 (unread, B54)
+SEC2 naive partial | logit national internet 2024: w -0.024  u +0.262
+SEC3 cross-half partial | raw gap D (seed 650): w -0.180  u -0.136;  cross-half r(X, D) u +0.289
+SEC4 B53 split-half (seed 650): X r +0.572 SB +0.728;  R_pre r +0.532 SB +0.694
+SEC5 region-demeaned naive r_u +0.248
+SEC6 B12 largest LOO (naive): w +0.284 (India); u -0.040 (Kosovo)
+SEC7 Kish neff 9.16 of 91; median income internet gap +0.904 logits, share > 0 0.989
+
+wrote u65_economies.csv

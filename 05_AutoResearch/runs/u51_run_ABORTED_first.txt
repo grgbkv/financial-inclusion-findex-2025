@@ -1,0 +1,26 @@
+============================================================================================================
+U51 — five-stream rank test: institutional < private education gaps? (subject parent none)
+============================================================================================================
+B46 worked cell: P +6, T +8, A +15, U +26, W +35 -> D = 15 - 8 = +7 > 0 -> ordering holds; A +7, T +9 -> D = -2 -> breaks.
+
+B30 receive_pensions value set: {1.0: 6236, 2.0: 1501, 3.0: 1005, 4.0: 82956, 5.0: 203, nan: 52189}
+   account rate within code 1: 1.0000
+   educ 1: rate  82.99%  n   2151  Kish neff   1473.4  economies  89  M2 ok
+   educ 3: rate  89.50%  n   1191  Kish neff    790.7  economies  81  M2 ok
+   gap +6.51pp
+
+B30 receive_transfers value set: {1.0: 7184, 2.0: 1764, 3.0: 1942, 4.0: 80677, 5.0: 334, nan: 52189}
+   account rate within code 1: 1.0000
+   educ 1: rate  76.26%  n   3206  Kish neff   2157.4  economies  90  M2 ok
+   educ 3: rate  83.67%  n   1126  Kish neff    710.3  economies  81  M2 ok
+   gap +7.41pp
+
+B30 receive_agriculture value set: {1.0: 3724, 2.0: 9289, 3.0: 872, 4.0: 77841, 5.0: 175, nan: 52189}
+   account rate within code 1: 1.0000
+   educ 1: rate  35.18%  n   3211  Kish neff   2170.4  economies  90  M2 ok
+   educ 3: rate  49.34%  n    874  Kish neff    569.6  economies  87  M2 ok
+   gap +14.16pp
+
+B30 pay_utilities value set: {1.0: 19404, 2.0: 24320, 3.0: 2324, 4.0: 45609, 5.0: 244, nan: 52189}
+   account rate within code 1: 0.9670
+ABORT: code 1 of pay_utilities does not imply account == 1

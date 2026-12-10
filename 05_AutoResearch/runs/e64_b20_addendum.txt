@@ -1,0 +1,30 @@
+==============================================================================================================
+E64 ADDENDUM — B20: the per-wave screen on WHOEVER REPORTS vs on ONE FIXED SET
+==============================================================================================================
+fixed set = 71 economies present in all four waves
+
+  fin34c   (vs g20_any)
+     2014  unbalanced n=77 +0.034/-0.122      balanced n=71 -0.319/-0.171
+     2017  unbalanced n=77 -0.430/-0.323      balanced n=71 -0.188/-0.301
+     2021  unbalanced n=77 -0.688/-0.367      balanced n=71 -0.303/-0.373
+     2024  unbalanced n=71 -0.552/-0.486      balanced n=71 -0.552/-0.486
+     waves clearing both lenses at the bar (point estimates only): unbalanced 3 of 4, balanced 2 of 4
+
+  fin22d   (vs g20_any)
+     2014  unbalanced n=77 -0.568/-0.302      balanced n=71 -0.322/-0.244
+     2017  unbalanced n=77 -0.435/-0.271      balanced n=71 -0.281/-0.327
+     2021  unbalanced n=77 -0.531/-0.398      balanced n=71 -0.265/-0.405
+     2024  unbalanced n=76 -0.557/-0.400      balanced n=71 -0.407/-0.436
+     waves clearing both lenses at the bar (point estimates only): unbalanced 3 of 4, balanced 1 of 4
+
+  fin32_n33_34c   (vs g20_any)
+     2014  unbalanced n=77 +0.114/-0.010      balanced n=71 -0.298/-0.076
+     2017  unbalanced n=77 -0.415/-0.287      balanced n=71 -0.171/-0.272
+     2021  unbalanced n=77 -0.726/-0.358      balanced n=71 -0.304/-0.335
+     2024  unbalanced n=71 -0.518/-0.463      balanced n=71 -0.518/-0.463
+     waves clearing both lenses at the bar (point estimates only): unbalanced 2 of 4, balanced 2 of 4
+
+The six economies that report these items through 2021 and not in 2024 are the same release block
+B20/E53 identified: China, Iran, Ukraine, Algeria, Mauritius (+ the per-item variation). They do not
+change E64's verdict -- no item clears all four waves on either set -- but they roughly DOUBLE the
+weighted correlation in the earlier waves, and v6 section 8.1's quoted series is the unbalanced one.

@@ -1,0 +1,121 @@
+====================================================================================================
+U43 -- what ROUTES the 84.40pp family?  (micro; registered router hunt; pays B17)
+micro 2024: 144,090 respondents, 140 economies, single-wave.
+country columns carrying the 84.40pp signature (item 29.8): ['con11', 'con12d', 'con14', 'con16', 'con17a', 'con17b', 'con18']
+FAMILY F, their micro twins under the file's own naming (B32): ['con11', 'con12', 'con14', 'con16', 'con17', 'con18']
+====================================================================================================
+
+----------------------------------------------------------------------------------------------------
+B30 -- observed core value set, detected scheme and DERIVED affirmative code, every member of F
+----------------------------------------------------------------------------------------------------
+column         scheme  affirmative core values                n_valid    rate
+con11        binary12            1 [1, 2]                       63994   0.444
+con12          multi4            1 [1, 2, 3, 4]                 64145   0.445
+con14        binary12            1 [1, 2]                       64478   0.447
+con16        binary12            1 [1, 2]                       51092   0.355
+con17          multi4            1 [1, 2, 3, 4]                 63436   0.440
+con18        binary12            1 [1, 2]                       64297   0.446
+The affirmative code is DERIVED (value 1 where present), not assumed (B30 direction addendum).
+
+----------------------------------------------------------------------------------------------------
+QUALIFYING RULE (B32 addendum: a union gate needs a gate on EACH ARM)
+   |A_F| >= 100 (M2)  AND  every member of F has >= 30 valid responses
+   Drop reasons COMPUTED PER CELL (B30 clause 2), never inferred from the gates in force.
+----------------------------------------------------------------------------------------------------
+economies in file: 140   qualifying: 75
+   dropped, reason `|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18`: 65
+   PER-ARM drop counts (B32 addendum -- NOT interchangeable):
+      |A_F| < 100 in 65 economies
+      con11 arm < 30 in 65 economies
+      con12 arm < 30 in 65 economies
+      con14 arm < 30 in 65 economies
+      con16 arm < 30 in 65 economies
+      con17 arm < 30 in 65 economies
+      con18 arm < 30 in 65 economies
+   qualifying economies carry |A_F| 439-2145, per-economy rate 0.503-0.983 (median 0.8611)
+   B33 COMPANION -- `at least one member` vs `all six members`: identical in 0 of 75 economies; median all/any ratio 0.8021
+
+----------------------------------------------------------------------------------------------------
+CLAIM B (SECONDARY) -- is the 84.40pp family ONE asked set?  15 pairwise Jaccards among the
+   six members' VALID-RESPONSE masks.  Bar: median per-economy pairwise J >= 0.95.
+   REGISTERED PREDICTION: FAIL (informed; source declared: e78x_micro_cols.csv).
+----------------------------------------------------------------------------------------------------
+   pair                       median J
+   con12 ~ con14            0.9950
+   con14 ~ con18            0.9941
+   con12 ~ con18            0.9938
+   con11 ~ con14            0.9900
+   con11 ~ con18            0.9886
+   con11 ~ con12            0.9882
+   con14 ~ con17            0.9854
+   con12 ~ con17            0.9834
+   con17 ~ con18            0.9834
+   con11 ~ con17            0.9747
+   con14 ~ con16            0.8350
+   con16 ~ con18            0.8326
+   con12 ~ con16            0.8281
+   con11 ~ con16            0.8259
+   con16 ~ con17            0.8224
+   CLAIM B: all 15 pairs pooled             median   0.9800  mean   0.9179  min   0.4066  max   1.0000  pass  0.645 (726/1125)
+   median OF THE 15 PAIR MEDIANS (B33 second aggregator): 0.9834
+   -> CLAIM B PASS at 0.9800 vs bar >= 0.95   [registered prediction FAIL -> MISSED]
+   per-economy median valid rate by member: con11 0.8566, con12 0.8580, con14 0.8570, con16 0.6970, con17 0.8530, con18 0.8580
+
+----------------------------------------------------------------------------------------------------
+CANDIDATE POOL (CLAIM A) -- registered: every VALUE MASK {col == v} and {col != v}, over every
+   observed core value of every micro column EXCEPT the six members of F, plus ALL respondents.
+   DECLARED IMPLEMENTATION CAP, not in the registration: columns with > 12 distinct core
+   values are skipped (a router is a categorical filter, not a continuous measure).
+----------------------------------------------------------------------------------------------------
+   columns skipped by the cap: 2 -> pop_adult(140), age(83)
+   1335 candidate masks built from 185 columns.
+
+----------------------------------------------------------------------------------------------------
+CLAIM A (PRIMARY) -- rank every candidate by median per-economy Jaccard against A_F.
+   leak_out = |A_F \ B| / |A_F|   (asked, but not in the candidate)
+   leak_in  = |B \ A_F| / |B|     (in the candidate, but not asked)
+   Bar: median J >= 0.95 AND median leak_out <= 0.05 AND median leak_in <= 0.05.
+----------------------------------------------------------------------------------------------------
+   1335 candidates scored on >= 30 qualifying economies. TOP TEN:
+   rank candidate                     median J  leak_out   leak_in  J weighted  econ
+      1 con1 == 1                       1.0000    0.0000    0.0000      1.0000    75
+      2 con1 != 2                       1.0000    0.0000    0.0000      1.0000    75
+      3 con23 == 2                      0.8721    0.1279    0.0000      0.8879    75
+      4 con23 != 1                      0.8721    0.1279    0.0000      0.8879    75
+      5 receive_pensions != 5           0.8611    0.0011    0.1389      0.8405    75
+      6 receive_agriculture != 5        0.8611    0.0010    0.1389      0.8437    75
+      7 fin42 != 4                      0.8611    0.0000    0.1389      0.8437    75
+      8 fin42 != 3                      0.8611    0.0000    0.1389      0.8424    75
+      9 fin38 != 4                      0.8611    0.0000    0.1389      0.8424    75
+     10 fin38 != 3                      0.8611    0.0011    0.1389      0.8405    75
+
+   TOP CANDIDATE: `con1 == 1`
+   A: median per-economy Jaccard            median   1.0000  mean   0.9999  min   0.9984  max   1.0000  pass  1.000 (75/75)
+   A: weighted twin (M1)                    median   1.0000  mean   0.9999  min   0.9976  max   1.0000  pass  1.000 (75/75)
+   A: leak_out                              median   0.0000  mean   0.0000  min   0.0000  max   0.0000  pass  1.000 (75/75)
+   A: leak_in                               median   0.0000  mean   0.0001  min   0.0000  max   0.0016  pass  1.000 (75/75)
+   -> J 1.0000 vs >= 0.95 PASS | leak_out 0.0000 vs <= 0.05 PASS | leak_in 0.0000 vs <= 0.05 PASS
+   -> CLAIM A PASS   [registered prediction PASS -> HIT]
+   -> registered SIDE-PREDICTION: the router is an EARLY `con` question (con1-con10). Top candidate sits on `con1` -> HIT
+
+----------------------------------------------------------------------------------------------------
+REGISTERED DESCRIPTIVE ROW, EARNS NO STATUS -- the CO-ROUTED SIBLINGS.
+   Columns outside F whose VALID-RESPONSE mask matches A_F at median J >= 0.95.
+   These are NOT routers: they are questions sharing the same base. The distinction is
+   registered so the value-mask pool cannot be read as having missed them.
+----------------------------------------------------------------------------------------------------
+   4 co-routed siblings found:
+      con21        median J(valid) 0.9987   per-economy median valid rate 0.8601
+      con9         median J(valid) 0.9986   per-economy median valid rate 0.8570
+      con23        median J(valid) 0.9983   per-economy median valid rate 0.8580
+      con20        median J(valid) 0.9978   per-economy median valid rate 0.8570
+
+====================================================================================================
+VERDICT (registered rule: keep iff CLAIM A clears all three of its bars)
+====================================================================================================
+   CLAIM A  `con1 == 1`  J 1.0000 / leak_out 0.0000 / leak_in 0.0000  on 75 economies   PASS
+   CLAIM B  family-is-one-set  median pairwise J 0.9800 vs >= 0.95   PASS  (cannot carry a keep alone)
+   => KEEP
+   B22: every statistic above is a WITHIN-COUNTRY routing statement -- a property of the
+        questionnaire inside each economy -- and none of it is a cross-economy association.
+   B35: this IS the respondent-level set test that an arithmetic denominator claim requires.

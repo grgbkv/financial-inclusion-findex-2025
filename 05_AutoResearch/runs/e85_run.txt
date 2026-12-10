@@ -1,0 +1,158 @@
+====================================================================================================================
+E85 -- IS A FOUR-WAY ORIENTATION CLASS A PROPERTY OF THE ITEM, OR OF THE WAVE?  (repaired design)
+B41's fourth dimension and the only one never run.  pan_dev, group=='all'.
+PRIMARY waves [2014, 2017, 2021] (all fresh).  2024 printed as a PEEKED REFERENCE that earns nothing.
+Anchors ['g20_any', 'account_t_d'] (B38, two declared; both present in all four waves).
+B14/B16 NOT engaged -- cross-sectional classes only, no delta, no long difference.
+B20 DENOMINATOR clause IS engaged: ONE fixed common economy set per cell, held identical across
+the three primary waves AND 2024, so the reference row is comparable to the rows it sits beside.
+====================================================================================================================
+
+--------------------------------------------------------------------------------------------------------------------
+FAMILY -- B34, fixed to the INTERSECTION
+--------------------------------------------------------------------------------------------------------------------
+   clause 1 (module, B2 thin cell): `fin` + `fin24` level columns          : 101
+      `fin` 22 of 93 columns used = 23.7%, the thinnest module in the country file
+      (file-wide 205 of 429 = 47.8%); `fin24` 16 of 35 = 45.7%.
+   committed artifacts scanned (identifier columns only)                   : 57
+   of those, EXCLUDERS (carry an anchor/r_w column AND a primary-wave column):
+      e75_pairs.csv                      names 52 identifiers
+      e76_cells.csv                      names 4 identifiers
+      e76_level_vs_cond.csv              names 4 identifiers
+   distinct identifiers the excluders name                                 : 54
+   clause 3 (freshness, CELL grain): excluded                              : 15
+      fin24d1, fin24d2, fin27a, fin28, fin28_29, fin29, fin37_38_39_acc, fin5m, fin6m, fin6w, fin9a, fin9b, fing2p_acc, fing2p_cash, fing2p_fin
+   surviving clauses 1 + 3                                                 : 86
+
+   clause 2 (wave): the fixed common set must retain >= 30 economies in all four waves.
+   SURVIVING ALL THREE CLAUSES: 30 item x anchor cells (15 distinct items)
+   dropped by clause 2        : 142 cells
+      fixed common set below the 30-economy floor: 142
+      nan correlation in some wave                  : 0
+
+--------------------------------------------------------------------------------------------------------------------
+THE GRID -- r_w per wave on the ONE fixed common set.  2024 is a PEEKED REFERENCE (SECONDARY 3).
+--------------------------------------------------------------------------------------------------------------------
+item                 anchor          n  neff   r_w 2014   r_w 2017   r_w 2021  range_w  range_u |    [2024]  classes 14/17/21 | [24]
+fing2p_card          account_t_d    71  7.11     +0.250     -0.155     +0.365    0.520    0.312 |    -0.141  mixe/inde/alig | [inde]
+fin37_39d            account_t_d    71  7.11     +0.309     -0.086     +0.421    0.507    0.190 |    -0.124  alig/inde/alig | [inde]
+fin24aN              account_t_d    77  7.25     -0.512     -0.144     -0.332    0.367    0.095 |    -0.382  mixe/inde/mixe | [mixe]
+fin24aP              account_t_d    77  7.25     +0.512     +0.144     +0.332    0.367    0.095 |    +0.104  mixe/inde/mixe | [inde]
+fin30                account_t_d    71  7.11     +0.293     +0.043     -0.050    0.343    0.097 |    +0.002  mixe/mixe/mixe | [mixe]
+fin37_39c            account_t_d    71  7.11     +0.098     -0.225     -0.166    0.322    0.078 |    -0.283  inde/inde/inde | [inde]
+fing2p_mob           g20_any        71  7.11     +0.350     +0.525     +0.653    0.303    0.241 |    +0.743  mixe/alig/alig | [alig]
+fin42                account_t_d    71  7.11     -0.256     -0.190     -0.475    0.286    0.066 |    -0.240  mixe/inde/coun | [inde]
+fin37_39b            g20_any        71  7.11     +0.347     +0.526     +0.605    0.258    0.299 |    +0.716  mixe/alig/alig | [alig]
+fin37                account_t_d    71  7.11     +0.526     +0.270     +0.476    0.257    0.051 |    +0.594  alig/mixe/alig | [alig]
+fin10                account_t_d    77  7.25     +0.612     +0.415     +0.671    0.256    0.114 |    +0.484  alig/alig/alig | [alig]
+fin37_39a            account_t_d    71  7.11     +0.729     +0.499     +0.525    0.230    0.149 |    +0.776  alig/alig/alig | [alig]
+fing2p_mob           account_t_d    71  7.11     +0.122     +0.106     +0.329    0.224    0.304 |    +0.314  inde/mixe/alig | [alig]
+fin37_39b            account_t_d    71  7.11     +0.110     +0.132     +0.316    0.206    0.364 |    +0.364  inde/mixe/alig | [alig]
+fin37_39_acc         account_t_d    71  7.11     +0.610     +0.422     +0.495    0.188    0.116 |    +0.753  alig/alig/alig | [alig]
+fin24aP              g20_any        76  6.88     +0.370     +0.311     +0.480    0.169    0.102 |    +0.232  mixe/mixe/mixe | [inde]
+fin24aN              g20_any        76  6.88     -0.370     -0.311     -0.480    0.169    0.102 |    -0.232  mixe/mixe/mixe | [inde]
+fin42                g20_any        71  7.11     -0.292     -0.128     -0.184    0.164    0.068 |    -0.001  inde/inde/inde | [inde]
+fin2_t_d             account_t_d    77  7.25     +0.886     +0.730     +0.756    0.156    0.065 |    +0.682  rest/mixe/mixe | [alig]
+fing2p_card          g20_any        71  7.11     +0.556     +0.425     +0.427    0.131    0.361 |    +0.090  alig/mixe/alig | [inde]
+fin10                g20_any        76  6.88     +0.758     +0.794     +0.889    0.131    0.075 |    +0.847  alig/alig/mixe | [mixe]
+fin37_39c            g20_any        71  7.11     -0.059     +0.060     +0.045    0.120    0.058 |    -0.131  inde/inde/inde | [inde]
+fin42_acc            account_t_d    71  7.11     +0.291     +0.313     +0.196    0.117    0.103 |    +0.297  mixe/alig/inde | [mixe]
+fin42_acc            g20_any        71  7.11     +0.327     +0.426     +0.339    0.100    0.117 |    +0.435  alig/alig/alig | [alig]
+fin37                g20_any        71  7.11     +0.565     +0.633     +0.655    0.090    0.007 |    +0.317  alig/alig/alig | [alig]
+fin37_39d            g20_any        71  7.11     +0.576     +0.517     +0.499    0.077    0.272 |    +0.071  alig/mixe/alig | [inde]
+fin37_39_acc         g20_any        71  7.11     +0.792     +0.775     +0.718    0.074    0.122 |    +0.436  alig/alig/alig | [alig]
+fin2_t_d             g20_any        76  6.88     +0.941     +0.899     +0.918    0.042    0.102 |    +0.883  rest/rest/rest | [mixe]
+fin30                g20_any        71  7.11     +0.398     +0.361     +0.367    0.037    0.074 |    +0.254  alig/alig/alig | [mixe]
+fin37_39a            g20_any        71  7.11     +0.752     +0.730     +0.716    0.036    0.128 |    +0.403  alig/alig/alig | [alig]
+
+====================================================================================================================
+PRIMARY (B39: the term tested is the WAVE main effect, aggregating over items and anchors)
+   median range_wave over [2014, 2017, 2021] <= 0.30 on BOTH lenses
+   AND cell-level pass share >= 0.50 on BOTH lenses.   B33: median is the aggregator.
+====================================================================================================================
+   weighted    median 0.1785   mean 0.2082   max 0.5204   cells <= bar 23/30 = 0.7667
+   unweighted  median 0.1025   mean 0.1442   max 0.3643   cells <= bar 26/30 = 0.8667
+
+   PRIMARY: median 0.1785 / 0.1025 vs 0.30 -> PASS;  pass share 0.7667 / 0.8667 vs 0.50 -> PASS
+   B6 (cell dimension): 2000-draw bootstrap on the weighted median [0.1308, 0.2563], share of draws <= bar 1.0000
+   B6 (country dimension) on the WIDEST cell fing2p_card x account_t_d: range_w 0.5204, 95% CI [0.0686, 0.8231]
+
+--------------------------------------------------------------------------------------------------------------------
+DERIVED SUMMARY, DECLARED LOSSY UNDER B31 -- class agreement across the three fresh waves
+REPORTED UNDER B41: the all-`mixed-lens` share and the rate excluding `mixed-lens`
+--------------------------------------------------------------------------------------------------------------------
+   agree_wave (class identical in all three fresh waves)     : 15 of 30 = 0.5000
+   B41 (i)  of those agreements, ALL THREE waves `mixed-lens`: 3 of 15 = 0.2000   (0.1000 of all cells)
+   B41 (ii) agree_wave with `mixed-lens` cells EXCLUDED      : 12 of 13 = 0.9231
+   `mixed-lens` is an ABSORBING class: waves that all fail lens agreement count as agreeing
+   though they share nothing but instability.  In E81 it was 126 of 358 agreements.
+
+   the class paths themselves, most common first (B16's spirit applied to classes):
+        8  aligned -> aligned -> aligned
+        3  mixed-lens -> mixed-lens -> mixed-lens
+        3  independent -> independent -> independent
+        3  aligned -> mixed-lens -> aligned
+        2  mixed-lens -> independent -> mixed-lens
+        2  mixed-lens -> aligned -> aligned
+        2  independent -> mixed-lens -> aligned
+        1  aligned -> independent -> aligned
+        1  restatement -> restatement -> restatement
+        1  restatement -> mixed-lens -> mixed-lens
+        1  mixed-lens -> independent -> counter-moving
+        1  mixed-lens -> aligned -> independent
+
+--------------------------------------------------------------------------------------------------------------------
+SECONDARY 1 -- WAVE versus ANCHOR.  REPORTED AND EARNING NOTHING (declared at registration).
+--------------------------------------------------------------------------------------------------------------------
+   median range_anchor (2 anchors, per item per wave, n=45) : 0.1817
+   median range_wave   (3 waves,  per item per anchor, n=30) : 0.1785
+   registered comparison  median range_wave < median range_anchor -> HOLDS   (earns nothing)
+   The comparison is ARITHMETICALLY BIASED TOWARD THE ANCHOR DIMENSION -- a max-min over three
+   draws exceeds one over two in expectation -- so it is biased AGAINST the registered
+   direction, which is the conservative side for a leg that earns nothing anyway.
+
+--------------------------------------------------------------------------------------------------------------------
+SECONDARY 2 -- PATH BEFORE SPAN.  Cells above the bar print their wave levels in order.
+--------------------------------------------------------------------------------------------------------------------
+   fing2p_card          x account_t_d   range 0.520   +0.250 -> -0.155 -> +0.365   NON-MONOTONE
+   fin37_39d            x account_t_d   range 0.507   +0.309 -> -0.086 -> +0.421   NON-MONOTONE
+   fin24aN              x account_t_d   range 0.367   -0.512 -> -0.144 -> -0.332   NON-MONOTONE
+   fin24aP              x account_t_d   range 0.367   +0.512 -> +0.144 -> +0.332   NON-MONOTONE
+   fin30                x account_t_d   range 0.343   +0.293 -> +0.043 -> -0.050   monotone
+   fin37_39c            x account_t_d   range 0.322   +0.098 -> -0.225 -> -0.166   NON-MONOTONE
+   fing2p_mob           x g20_any       range 0.303   +0.350 -> +0.525 -> +0.653   monotone
+
+   non-monotone paths among ALL 30 cells: 21 (0.7000)
+   non-monotone among the 7 cells ABOVE the bar: 5 (0.7143)
+
+--------------------------------------------------------------------------------------------------------------------
+SECONDARY 3 -- THE 2024 REFERENCE ROW.  PEEKED (e79_grid.csv); earns nothing, enters no statistic.
+--------------------------------------------------------------------------------------------------------------------
+   cells whose class CHANGES between 2021 and 2024: 12 of 30 = 0.4000
+   |r_w(2024) - r_w(2021)|: median 0.1802, mean 0.1943, max 0.5453
+   For comparison, the same statistic inside the primary window (|r_w(2021) - r_w(2017)|):
+      median 0.0903, mean 0.1296, max 0.5204
+
+--------------------------------------------------------------------------------------------------------------------
+GATES
+--------------------------------------------------------------------------------------------------------------------
+   G3: both anchors are registered headline variants (g20_any, account_t_d).
+   G4: every cell holds >= 30 economies in all four waves on ONE fixed set. nominal n 71-77 (median 71);
+       Kish neff 6.88-7.25 (median 7.11).  B10: no significance
+       language attaches to the nominal n.  pan_dev is not a child frame, so B25 owes no parent.
+   G6 / B12 on the three widest cells, economies NAMED:
+      fing2p_card          x account_t_d   droptop5 2014:+0.293 2017:+0.138 2021:+0.466   largest 2021 LOO Thailand -0.0759
+      fin37_39d            x account_t_d   droptop5 2014:+0.322 2017:+0.305 2021:+0.586   largest 2021 LOO India +0.1014
+      fin24aN              x account_t_d   droptop5 2014:-0.048 2017:-0.072 2021:-0.042   largest 2021 LOO Pakistan +0.1906
+
+====================================================================================================================
+VERDICT (rule fixed at registration)
+====================================================================================================================
+   PRIMARY median range_wave <= 0.30 both lenses : 0.1785 / 0.1025   PASS
+   PRIMARY cell-level pass share >= 0.50          : 0.7667 / 0.8667   PASS
+
+   -> KEEP as registered.
+   The derived class-agreement summary and its B41 companions decide nothing on their own (B31).
+   SECONDARY 1 and SECONDARY 3 earn nothing, as declared at registration.
+
+Committed artifact: e85_grid.csv

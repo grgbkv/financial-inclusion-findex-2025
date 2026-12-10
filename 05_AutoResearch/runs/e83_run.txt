@@ -1,0 +1,173 @@
+============================================================================================================
+E83 -- THE ROUTING-RATE PARTIAL APPLIED TO THE FOUR ESTABLISHED COUNTER-MOVING MARGINS.
+Rule B42, adopted 2026-09-23.  pan_dev, group=='all', 2024 cross-section.
+Anchors ['g20_any', 'account_t_d', 'save_any_t_d']; primary anchor g20_any (the anchor all four classes were measured on).
+B26 DECLARED IN ADVANCE: demotion only.  A favourable reading is reported and earns nothing.
+B14/B16/B20-path NOT engaged (no delta, no long difference, no wave path).
+B20 DENOMINATOR clause IS engaged: every cell uses a fixed common set (item+anchor+base non-null).
+============================================================================================================
+
+------------------------------------------------------------------------------------------------------------
+FAMILY (B32 -- named by the mapping the LEDGER uses, and checked that it selects the subject)
+------------------------------------------------------------------------------------------------------------
+item             base               kind    declared by                             
+fin34c           fin32              col     2026-08-26 / E76                        
+fin22d           borrow_any_t_d     col     E57 / E76                               
+fin32_n33_34c    fin32_n33          col     E61 / E76                               
+fin31d           fin31d_s           arith   E70x/E72x method (new to this family)   
+
+All FOUR of PAPER_DRAFT_v12 section 8's counter-moving margins are in the primary family by
+construction -- the B32 check.  `fin31d` carries an ARITHMETIC base and is a DENOMINATOR claim
+throughout (B35); it is never worded 'asked of'.  The other three use NAMED published columns.
+
+CONTROL ARM (mechanical rule: same block prefix, carries a declared or arithmetic base):
+   fin34a, fin34b, fin32_n33_34a, fin32_n33_34b, fin31a, fin31b, fin22a, fin22g
+The rule selects the same members in every anchor cell (B34): membership does not depend on anchor.
+
+------------------------------------------------------------------------------------------------------------
+CELLS -- raw and partial, both lenses, on the per-cell fixed common set (B20)
+------------------------------------------------------------------------------------------------------------
+arm      item             anchor            n   neff   raw_w   raw_u   par_w   par_u   shr_w   shr_u  r(i,c)w  r(a,c)w  class raw       class partial  
+PRIMARY  fin34c           g20_any          71   7.22  -0.552  -0.486  -0.786  -0.616  +0.234  +0.130   +0.312   +0.411  counter-moving  counter-moving 
+PRIMARY  fin34c           account_t_d      71   7.22  +0.024  -0.416  -0.201  -0.543  +0.226  +0.127   +0.312   +0.578  mixed-lens      mixed-lens     
+PRIMARY  fin34c           save_any_t_d     71   7.22  -0.435  -0.290  -0.488  -0.291  +0.053  +0.001   +0.312   +0.085  mixed-lens      mixed-lens     
+PRIMARY  fin22d           g20_any          76   7.17  -0.557  -0.400  -0.530  -0.564  -0.026  +0.164   +0.661   -0.261  counter-moving  counter-moving 
+PRIMARY  fin22d           account_t_d      76   7.17  -0.160  -0.500  -0.075  -0.558  -0.084  +0.058   +0.661   -0.157  mixed-lens      mixed-lens     
+PRIMARY  fin22d           save_any_t_d     76   7.17  -0.449  +0.144  -0.418  -0.138  -0.030  +0.282   +0.661   -0.215  mixed-lens      mixed-lens     
+PRIMARY  fin32_n33_34c    g20_any          71   7.22  -0.518  -0.463  -0.774  -0.653  +0.257  +0.189   +0.502   +0.258  counter-moving  counter-moving 
+PRIMARY  fin32_n33_34c    account_t_d      71   7.22  +0.083  -0.383  -0.317  -0.589  +0.400  +0.206   +0.502   +0.601  mixed-lens      counter-moving 
+PRIMARY  fin32_n33_34c    save_any_t_d     71   7.22  -0.434  -0.288  -0.491  -0.309  +0.056  +0.021   +0.502   -0.020  mixed-lens      counter-moving 
+PRIMARY  fin31d           g20_any          59   6.45  -0.343  -0.273  -0.758  -0.734  +0.414  +0.461   +0.689   +0.270  mixed-lens      counter-moving 
+PRIMARY  fin31d           account_t_d      59   6.45  -0.287  -0.144  -0.354  -0.628  +0.067  +0.484   +0.689   -0.045  independent     counter-moving 
+PRIMARY  fin31d           save_any_t_d     59   6.45  -0.056  -0.319  -0.196  -0.318  +0.140  -0.001   +0.689   +0.124  mixed-lens      mixed-lens     
+CONTROL  fin34a           g20_any          71   7.22  +0.751  +0.665  +0.689  +0.366  +0.062  +0.299   +0.551   +0.411  aligned         aligned        
+CONTROL  fin34a           account_t_d      71   7.22  +0.413  +0.693  +0.139  +0.390  +0.274  +0.303   +0.551   +0.578  aligned         mixed-lens     
+CONTROL  fin34a           save_any_t_d     71   7.22  +0.368  +0.052  +0.386  +0.028  -0.018  +0.024   +0.551   +0.085  mixed-lens      mixed-lens     
+CONTROL  fin34b           g20_any          71   7.22  +0.832  +0.723  +0.796  +0.596  +0.036  +0.128   +0.438   +0.411  mixed-lens      aligned        
+CONTROL  fin34b           account_t_d      71   7.22  +0.453  +0.621  +0.272  +0.435  +0.181  +0.186   +0.438   +0.578  aligned         mixed-lens     
+CONTROL  fin34b           save_any_t_d     71   7.22  +0.528  +0.444  +0.548  +0.498  -0.020  -0.054   +0.438   +0.085  aligned         aligned        
+CONTROL  fin32_n33_34a    g20_any          71   7.22  +0.702  +0.632  +0.685  +0.418  +0.017  +0.214   +0.504   +0.258  aligned         aligned        
+CONTROL  fin32_n33_34a    account_t_d      71   7.22  +0.477  +0.674  +0.251  +0.439  +0.225  +0.235   +0.504   +0.601  aligned         mixed-lens     
+CONTROL  fin32_n33_34a    save_any_t_d     71   7.22  +0.333  +0.099  +0.396  +0.039  -0.064  +0.061   +0.504   -0.020  mixed-lens      mixed-lens     
+CONTROL  fin32_n33_34b    g20_any          71   7.22  +0.791  +0.721  +0.778  +0.612  +0.013  +0.109   +0.417   +0.258  aligned         aligned        
+CONTROL  fin32_n33_34b    account_t_d      71   7.22  +0.484  +0.626  +0.321  +0.460  +0.163  +0.166   +0.417   +0.601  aligned         aligned        
+CONTROL  fin32_n33_34b    save_any_t_d     71   7.22  +0.503  +0.503  +0.562  +0.539  -0.059  -0.036   +0.417   -0.020  aligned         aligned        
+CONTROL  fin31a           g20_any          36  11.33  +0.751  +0.636  +0.746  +0.639  +0.005  -0.002   +0.218   +0.133  aligned         aligned        
+CONTROL  fin31a           account_t_d      36  11.33  +0.747  +0.628  +0.739  +0.632  +0.008  -0.004   +0.218   +0.158  aligned         aligned        
+CONTROL  fin31a           save_any_t_d     36  11.33  +0.155  +0.108  +0.071  +0.098  +0.084  +0.011   +0.218   +0.422  independent     independent    
+CONTROL  fin31b           g20_any          44  14.82  +0.859  +0.732  +0.866  +0.728  -0.007  +0.005   +0.102   -0.021  mixed-lens      mixed-lens     
+CONTROL  fin31b           account_t_d      44  14.82  +0.823  +0.658  +0.822  +0.643  +0.001  +0.015   +0.102   +0.085  mixed-lens      mixed-lens     
+CONTROL  fin31b           save_any_t_d     44  14.82  +0.259  +0.175  +0.251  +0.237  +0.009  -0.061   +0.102   +0.113  independent     independent    
+CONTROL  fin22a           g20_any          76   7.17  +0.843  +0.579  +0.830  +0.580  +0.013  -0.001   -0.323   -0.261  mixed-lens      mixed-lens     
+CONTROL  fin22a           account_t_d      76   7.17  +0.589  +0.617  +0.576  +0.611  +0.013  +0.006   -0.323   -0.157  aligned         aligned        
+CONTROL  fin22a           save_any_t_d     76   7.17  +0.597  -0.019  +0.571  +0.016  +0.026  -0.035   -0.323   -0.215  mixed-lens      mixed-lens     
+CONTROL  fin22g           g20_any          76   7.17  +0.828  +0.488  +0.814  +0.496  +0.014  -0.007   -0.333   -0.261  mixed-lens      mixed-lens     
+CONTROL  fin22g           account_t_d      76   7.17  +0.473  +0.502  +0.452  +0.482  +0.021  +0.020   -0.333   -0.157  aligned         aligned        
+CONTROL  fin22g           save_any_t_d     76   7.17  +0.629  -0.005  +0.605  +0.073  +0.024  -0.077   -0.333   -0.215  mixed-lens      mixed-lens     
+
+DROPPED CELLS: none.  Every family member x anchor cell cleared the floor.
+
+------------------------------------------------------------------------------------------------------------
+DEGENERACY GUARD (registered in advance): |r(anchor, base)| >= 0.95
+------------------------------------------------------------------------------------------------------------
+   NO cell is degenerate.  Largest |r(anchor, base)| over all cells: 0.6015 weighted, 0.6247 unweighted.
+
+============================================================================================================
+PRIMARY (B31 continuous; B15 registered sign NEGATIVE; B33 aggregator = MEDIAN)
+   median shrink over the primary cells at g20_any   BAR <= +0.00  on BOTH lenses
+============================================================================================================
+   weighted   median +0.2452   mean +0.2196   min -0.0263   max +0.4144   cells <= bar 1/4
+   unweighted median +0.1767   mean +0.2361   min +0.1301   max +0.4611   cells <= bar 0/4
+
+   PRIMARY: median shrink +0.2452 weighted / +0.1767 unweighted against a bar of +0.00 -> FAIL (both lenses required, B9/B11)
+   A POSITIVE shrink is E82's direction (the class belongs to the denominator).
+   A NEGATIVE shrink is STRENGTHENING and is the registered prediction.
+
+   ALL THREE ANCHORS (B38 -- a class that does not hold across anchors is anchor-specific):
+      g20_any          median shrink +0.2452 / +0.1767   (4 cells)
+      account_t_d      median shrink +0.1463 / +0.1664   (4 cells)
+      save_any_t_d     median shrink +0.0546 / +0.0110   (4 cells)
+
+------------------------------------------------------------------------------------------------------------
+DERIVED SUMMARY, DECLARED LOSSY UNDER B31: class_loss   BAR <= 0.25  (E82 arm B: 1.0000)
+------------------------------------------------------------------------------------------------------------
+   primary cells classed counter-moving on BOTH lenses in the RAW reading : 3
+   of those, NO LONGER counter-moving after the partial                   : 0
+   class_loss = 0.0000   -> PASS
+      NONE lost.  Every raw counter-moving primary cell keeps the class after the partial.
+
+   Where the raw class was NOT counter-moving on both lenses, for the record:
+      fin34c           x account_t_d    raw mixed-lens      -> partial mixed-lens
+      fin34c           x save_any_t_d   raw mixed-lens      -> partial mixed-lens
+      fin22d           x account_t_d    raw mixed-lens      -> partial mixed-lens
+      fin22d           x save_any_t_d   raw mixed-lens      -> partial mixed-lens
+      fin32_n33_34c    x account_t_d    raw mixed-lens      -> partial counter-moving
+      fin32_n33_34c    x save_any_t_d   raw mixed-lens      -> partial counter-moving
+      fin31d           x g20_any        raw mixed-lens      -> partial counter-moving
+      fin31d           x account_t_d    raw independent     -> partial counter-moving
+      fin31d           x save_any_t_d   raw mixed-lens      -> partial mixed-lens
+
+------------------------------------------------------------------------------------------------------------
+SECONDARY 1 -- THE MECHANISM LEG (B15: registered POSITIVE in 4 of 4, both lenses)
+   r(item, base): E82's arm-B `con` items load on their routing rate at mean r_w -0.764,
+   because an arm-B column is bounded above by the MINORITY arm's share.  A wage-mode or
+   borrowing-source column is bounded above by its base and should load POSITIVELY.
+------------------------------------------------------------------------------------------------------------
+   fin34c           base fin32              r(item,base) = +0.3124 weighted / +0.0121 unweighted   POSITIVE
+   fin22d           base borrow_any_t_d     r(item,base) = +0.6613 weighted / +0.7379 unweighted   POSITIVE
+   fin32_n33_34c    base fin32_n33          r(item,base) = +0.5017 weighted / +0.1639 unweighted   POSITIVE
+   fin31d           base fin31d_s           r(item,base) = +0.6885 weighted / +0.7141 unweighted   POSITIVE
+   SECONDARY 1: 4 of 4 positive on both lenses -> PASS (registered need: 4 of 4)
+   mean r(item, base) over the primary arm: +0.5410   against E82's arm-B mean of -0.764
+
+------------------------------------------------------------------------------------------------------------
+SECONDARY 2 -- FALSIFICATION / CONTROL LEG: 0 of 8 control items may ENTER `counter-moving`
+------------------------------------------------------------------------------------------------------------
+item               raw_w   raw_u   par_w   par_u  class raw       class partial  
+fin34a            +0.751  +0.665  +0.689  +0.366  aligned         aligned        
+fin34b            +0.832  +0.723  +0.796  +0.596  mixed-lens      aligned        
+fin32_n33_34a     +0.702  +0.632  +0.685  +0.418  aligned         aligned        
+fin32_n33_34b     +0.791  +0.721  +0.778  +0.612  aligned         aligned        
+fin31a            +0.751  +0.636  +0.746  +0.639  aligned         aligned        
+fin31b            +0.859  +0.732  +0.866  +0.728  mixed-lens      mixed-lens     
+fin22a            +0.843  +0.579  +0.830  +0.580  mixed-lens      mixed-lens     
+fin22g            +0.828  +0.488  +0.814  +0.496  mixed-lens      mixed-lens     
+   control items entering counter-moving after the partial: 0 of 8 -> PASS
+
+------------------------------------------------------------------------------------------------------------
+B6 INFERENCE -- country bootstrap, 2000 draws, percentile interval; and G6 / B12
+------------------------------------------------------------------------------------------------------------
+item             anchor           par_w  95% CI on the PARTIAL       shrink  95% CI on the SHRINK            G6  E4 ret  largest LOO (B12)
+fin34c           g20_any         -0.786  [-0.880, -0.650]              +0.234  [+0.067, +0.397]              -0.553    1.00  Brazil +0.0533
+fin34c           account_t_d     -0.201  [-0.842, +0.182]              +0.226  [+0.046, +0.398]              -0.549   22.88  India -0.5541
+fin34c           save_any_t_d    -0.488  [-0.683, -0.136]              +0.053  [-0.053, +0.165]              -0.367    0.84  India +0.1228
+fin22d           g20_any         -0.530  [-0.717, -0.273]              -0.026  [-0.180, +0.274]              -0.358    0.64  China +0.0748
+fin22d           account_t_d     -0.075  [-0.680, +0.327]              -0.084  [-0.262, +0.190]              -0.467    2.92  India -0.4610
+fin22d           save_any_t_d    -0.418  [-0.689, +0.080]              -0.030  [-0.231, +0.310]              +0.106    0.24  India +0.2196
+fin32_n33_34c    g20_any         -0.774  [-0.880, -0.630]              +0.257  [+0.072, +0.458]              -0.511    0.99  Brazil +0.0574
+fin32_n33_34c    account_t_d     -0.317  [-0.835, +0.054]              +0.400  [+0.082, +0.732]              -0.504    6.07  India -0.4076
+fin32_n33_34c    save_any_t_d    -0.491  [-0.700, -0.157]              +0.056  [-0.118, +0.203]              -0.357    0.82  India +0.1094
+fin31d           g20_any         -0.758  [-0.886, -0.526]              +0.414  [+0.233, +0.603]              -0.271    0.79  Brazil +0.0627
+fin31d           account_t_d     -0.354  [-0.836, -0.022]              +0.067  [-0.225, +0.661]              -0.188    0.66  India -0.3847
+fin31d           save_any_t_d    -0.196  [-0.587, +0.078]              +0.140  [-0.196, +0.532]              -0.070    1.25  Indonesia -0.0925
+
+   PRIMARY median shrink, 2000-draw country bootstrap:
+      weighted   +0.2452  95% CI [+0.1247, +0.3499]   share of draws <= bar 0.0000
+      unweighted +0.1767  95% CI [+0.1058, +0.2844]   share of draws <= bar 0.0000
+   Kish neff on the primary frame: 7.02 against a nominal n of 69.2.  B10: no significance language
+   is attached to the nominal n.  The frame is pan_dev itself, not a child frame, so B25 owes no
+   parent figure.
+
+============================================================================================================
+VERDICT (rule fixed at registration)
+============================================================================================================
+   PRIMARY     median shrink <= +0.00 both lenses   : +0.2452 / +0.1767   FAIL
+   DERIVED     class_loss <= 0.25                  : 0.0000   PASS
+   SECONDARY 1 r(item,base) positive 4 of 4        : 4 of 4   PASS
+   SECONDARY 2 0 of 8 controls enter counter-moving: 0 of 8   PASS
+
+   -> DISCARD as registered.
+   -> class_loss <= 0.50: NO demotion is written.  Under B26, declared in advance, a favourable
+      reading earns a REPORT and no promotion; no status of any existing finding moves.
+
+Committed artifact: e83_cells.csv

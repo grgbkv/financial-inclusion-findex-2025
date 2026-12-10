@@ -1,0 +1,42 @@
+============================================================================================================
+U64 — poorest-40% account deficit within developing economies, poor reweighted to rich age/educ/sex (DFL), 2024
+============================================================================================================
+B46 worked cell: rich 70, poor 50, poor at rich age/educ/sex 60 -> D +20, A +10, R +10, share 0.50.
+B30 account value set [0, 1]  null 0
+B30 urbanicity value set [1.0, 2.0]  null 2526
+B30 female value set [1, 2]  null 0
+B30 educ value set [1.0, 2.0, 3.0]  null 588
+B30 inc_q value set [1.0, 2.0, 3.0, 4.0, 5.0]  null 1020
+B30 emp_in value set [1.0, 2.0]  null 4020
+B30 internet_use value set [0, 1]  null 0
+income-group map missing for economies: []
+all with account/inc_q/wgt 143,070; complete case on PRE+DOWN 138,489 (3.20% dropped)
+economies entering (both cells >= 30): 138 of 138
+M3: {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 137}
+developing economies 91 (high-income 47); M2 91 of 91; dropped below M2: []
+Kish neff: economy-cluster 87.1 of 91; respondent-level 60,797 of 92,522
+
+U61 comparator share 0.4
+raw D +14.51pp (unweighted-econ mean +15.14); log-odds D +0.727
+PRIMARY  A_pre +4.60pp [+3.87,+5.33]   R_pre +9.90pp [+8.48,+11.34]   share A/D 0.317
+  (c) log-odds absorbed +0.224 [+0.189,+0.257] (of log-odds D +0.727, share 0.309)
+  (d) B28 breadth 86 of 91 = 0.945
+  (e) unweighted A_pre +4.63pp
+  legs {'a D>=3 & share>=.50': False, 'b A CI lower>0': np.True_, 'c logit absorbed CI lower>0': np.True_, 'd breadth>=.60': True, 'e unweighted A>0': True}
+VERDICT (primary): DISCARD
+PREDICTION share 0.317 vs U61 urbanicity share 0.4 -> HIT
+  (context) increment beyond PRE: emp_in +0.69pp  internet_use +1.87pp
+
+SECONDARIES (no bars)
+  SEC1 FULL A +7.00pp -> residual +7.51pp (share absorbed 0.482)
+  SEC2 alone: ageb +0.37  educ +4.11  female +0.42  emp_in +1.37  internet_use +3.37
+  SEC3 M2 economies with D < 0 (poorest 40% ahead): 4 of 91: Niger -4.4, Kosovo -4.2, Uzbekistan -3.2, Chad -0.3
+  SEC4 high-income n 47: D +5.96  A_pre +2.01  A_full +2.80
+  SEC5 share of rural weight at cap 0.0001; uncapped A_pre +4.61
+  SEC6 LOO largest move of A_pre -0.14pp (Viet Nam); without top-5 (India, Indonesia, Brazil, Pakistan, Nigeria): D +14.62 A_pre +4.64 share 0.317
+       pop_adult-weighted: D +12.66  A_pre +3.87  R_pre +8.79
+  SEC7 B53 split-half D: r +0.653, Spearman-Brown +0.790 (n 91)
+  SEC7 B53 split-half A_pre: r +0.534, Spearman-Brown +0.696 (n 91)
+  SEC7 B53 split-half R_pre: r +0.561, Spearman-Brown +0.719
+
+wrote u64_economies.csv

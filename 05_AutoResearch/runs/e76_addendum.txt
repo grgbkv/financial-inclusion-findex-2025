@@ -1,0 +1,38 @@
+================================================================================================
+E76 ADDENDUM -- UNREGISTERED DIAGNOSTIC. No bar, no verdict, no promotion (B31).
+================================================================================================
+
+1. E75's MECHANISM, visible inside E76's own 15 cells (the cross-link, post-hoc).
+   E75 registered rho_mech = corr( r(base,anchor), r(level)-r(share) ) and found it POSITIVE
+   in 12 of 12 grid cells. E76's cells are a different family on a different denominator.
+   corr( r(base,anchor)_w , r_level_w - r_cond_w ) over 15 cells = +0.727
+   Spearman equivalent                                          = +0.557
+   The extreme cells, both directions:
+     fin22d           2024  base~anchor -0.261  level -0.557 -> cond -0.582  shift -0.025
+     fin32_n33_34c    2014  base~anchor +0.579  level -0.298 -> cond -0.902  shift -0.604
+   Read as the hypothesis for a later registration, NOT as a result of this one.
+
+2. THE DECLARED 2024 'KNOWN PASS' FOR fin34c DOES NOT MATCH THE RECOMPUTATION, and the
+   reason is the COLUMN, not the data. Disclosed in full.
+   Declared in the pre-registration from agenda item 27.4: r_w -0.605 / r_u -0.696.
+   Recomputed here on the ledger-declared base fin32: r_w -0.773 / r_u -0.735.
+   Item 27.4's figure is E72's reading of the PUBLISHED `fin34c_s` column on 30 economies
+   at Kish neff 3.8 (e72_pairs.csv row 2); E76 constructs fin34c/fin32 on 71 economies at
+   neff 7.2. HARNESS_V2_NOTES item 10 rules the `_s` twins DIFFERENT ITEMS, and this is that
+   ruling measured: same class, same sign, magnitude apart by 0.168 / 0.039, on economy sets
+   differing by a factor of 2.4 and effective information by a factor of 1.9.
+   The 30 economies carrying `fin34c_s` in 2024 hold 70.8% of the 71-economy set's adult population.
+   NOTHING in E76's verdict rests on the declared figure: it was declared so that no part of
+   the verdict could rest on a 2024 cell, and no part of it does.
+
+3. THE SINGLE ITEM THAT FAILS, AND HOW IT FAILS (B12 / E4 judgment rule).
+   fin22d 2014: r_w -0.655  G6 drop-top-5 -0.296  E4 retention 0.45  boot [-0.823, -0.230]  p_boot 0.002
+   fin22d 2017: r_w -0.597  G6 drop-top-5 -0.375  E4 retention 0.63  boot [-0.823, +0.002]  p_boot 0.051
+   fin22d 2021: r_w -0.721  G6 drop-top-5 -0.492  E4 retention 0.68  boot [-0.876, -0.215]  p_boot 0.001
+   fin22d 2024: r_w -0.582  G6 drop-top-5 -0.474  E4 retention 0.82  boot [-0.765, -0.260]  p_boot 0.001
+   fin22d 2014 retains its SIGN under G6 and loses 55% of its magnitude (0.45 < 0.50), which
+   is the E4 judgment rule's definition of a big-country artifact; the largest single
+   leave-one-out is CHINA at +0.137, and China is the largest LOO in all four fin22d cells.
+   fin22d 2017's bootstrap interval reaches +0.002 -- it fails condition 3 by 0.002.
+   The other two items fail nothing: E4 retention 0.97-1.07 across all six of their fresh
+   cells and every bootstrap interval at p_boot 0.000.

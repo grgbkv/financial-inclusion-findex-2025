@@ -1,0 +1,76 @@
+code,economy,reg,X,H,popc,D,R_PRE,LR_PRE
+ARG,Argentina,Latin America & Caribbean (excluding high income),56.7395,81.7442,35433130.0,-4.8839,-4.1209,-0.2734
+ARM,Armenia,Europe & Central Asia (excluding high income),17.3603,71.3735,2406318.0,7.5109,8.5065,0.4176
+BGD,Bangladesh,South Asia (excluding high income),20.7684,43.284,122837439.0,20.1182,19.7679,0.8156
+BLZ,Belize,Latin America & Caribbean (excluding high income),13.6663,67.9682,300138.0,6.2592,4.2959,0.2021
+BEN,Benin,Sub-Saharan Africa (excluding high income),44.8729,51.8432,8207504.0,5.9604,3.8006,0.1527
+BOL,Bolivia,Latin America & Caribbean (excluding high income),19.9779,56.8491,8553476.0,6.7673,2.5602,0.106
+BWA,Botswana,Sub-Saharan Africa (excluding high income),51.6178,61.4385,1679590.0,4.2696,3.7784,0.1604
+BRA,Brazil,Latin America & Caribbean (excluding high income),58.1666,86.3812,169047814.0,8.7424,9.9413,0.8556
+BFA,Burkina Faso,Sub-Saharan Africa (excluding high income),44.1574,51.4275,13262560.0,15.7963,12.6566,0.5115
+KHM,Cambodia,East Asia & Pacific (excluding high income),16.8897,39.0314,12177453.0,4.7817,5.7954,0.2447
+CMR,Cameroon,Sub-Saharan Africa (excluding high income),55.0655,60.8738,16524096.0,16.5832,13.2333,0.5708
+TCD,Chad,Sub-Saharan Africa (excluding high income),13.3359,20.8984,10289880.0,1.5283,0.3207,0.019
+COL,Colombia,Latin America & Caribbean (excluding high income),39.1466,57.0595,41544122.0,12.6365,12.8475,0.5281
+COM,Comoros,Sub-Saharan Africa (excluding high income),14.0938,45.4594,532331.0,7.1615,8.0688,0.3273
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa (excluding high income),35.1182,39.214,57033055.0,11.1383,5.6884,0.2342
+COG,"Congo, Rep.",Sub-Saharan Africa (excluding high income),51.5921,55.576,3655093.0,9.7851,9.0125,0.3668
+CIV,Cote d'Ivoire,Sub-Saharan Africa (excluding high income),53.3818,57.5676,18301587.0,7.5221,4.8006,0.1983
+DOM,Dominican Republic,Latin America & Caribbean (excluding high income),18.0158,64.778,8281568.0,7.3645,9.4626,0.4139
+ECU,Ecuador,Latin America & Caribbean (excluding high income),10.0849,64.5052,13484219.0,2.3312,-0.5692,-0.0254
+EGY,"Egypt, Arab Rep.",Middle East & North Africa (excluding high income),15.6072,43.1134,77385958.0,5.7368,8.2956,0.3419
+SLV,El Salvador,Latin America & Caribbean (excluding high income),5.8436,43.4037,4718943.0,20.2062,19.7264,0.8088
+SWZ,Eswatini,Sub-Saharan Africa (excluding high income),50.4069,65.116,816208.0,-0.9181,0.2915,0.0127
+ETH,Ethiopia,Sub-Saharan Africa (excluding high income),9.4549,48.8303,78031387.0,14.9106,11.6474,0.4681
+GAB,Gabon,Sub-Saharan Africa (excluding high income),61.6416,68.1813,1573811.0,9.5681,7.5566,0.357
+GMB,"Gambia, The",Sub-Saharan Africa (excluding high income),19.0885,38.1609,1598990.0,7.3882,5.5103,0.2311
+GHA,Ghana,Sub-Saharan Africa (excluding high income),78.2814,81.243,21563813.0,6.0954,2.4482,0.1748
+GTM,Guatemala,Latin America & Caribbean (excluding high income),3.3001,38.2819,12299923.0,12.5133,11.055,0.4667
+GIN,Guinea,Sub-Saharan Africa (excluding high income),25.8219,36.048,8464230.0,9.6219,5.3821,0.2283
+HND,Honduras,Latin America & Caribbean (excluding high income),10.8893,42.443,7345357.0,18.5559,14.6601,0.5958
+IND,India,South Asia (excluding high income),23.1008,89.0248,1077731602.0,-0.443,-1.1879,-0.1255
+IDN,Indonesia,East Asia & Pacific (excluding high income),22.0129,56.3278,211076339.0,-3.478,-1.3432,-0.0543
+IRN,"Iran, Islamic Rep.",Middle East & North Africa (excluding high income),13.104,91.061,69914781.0,8.5374,9.0969,1.1808
+IRQ,Iraq,Middle East & North Africa (excluding high income),11.865,30.1611,28355455.0,22.5825,19.0938,0.9086
+JOR,Jordan,Middle East & North Africa (excluding high income),20.5639,46.4573,7867178.0,19.2072,24.3359,1.0134
+KAZ,Kazakhstan,Europe & Central Asia (excluding high income),48.8575,87.0486,14324777.0,2.57,2.7343,0.2442
+KEN,Kenya,Sub-Saharan Africa (excluding high income),87.4994,90.1199,34616135.0,7.3659,5.4368,0.6955
+KGZ,Kyrgyz Republic,Europe & Central Asia (excluding high income),31.0351,72.2642,4780143.0,2.143,2.8008,0.1389
+LAO,Lao PDR,East Asia & Pacific (excluding high income),11.8384,37.6502,5322750.0,-11.9305,-11.0766,-0.4766
+LBN,Lebanon,Middle East & North Africa (excluding high income),2.7159,23.0439,4231057.0,15.6855,15.3756,0.8856
+LBR,Liberia,Sub-Saharan Africa (excluding high income),47.5293,52.2139,3295997.0,11.9135,10.3484,0.4169
+MDG,Madagascar,Sub-Saharan Africa (excluding high income),19.355,24.4501,18851036.0,8.8388,7.3987,0.3919
+MWI,Malawi,Sub-Saharan Africa (excluding high income),47.3992,50.3697,12384937.0,8.417,7.2335,0.29
+MYS,Malaysia,East Asia & Pacific (excluding high income),44.5049,88.6918,27297352.0,0.96,0.4787,0.0487
+MLI,Mali,Sub-Saharan Africa (excluding high income),48.3876,54.7455,12725942.0,18.776,16.1286,0.6612
+MUS,Mauritius,Sub-Saharan Africa (excluding high income),10.1271,89.5984,1070318.0,4.5026,3.4338,0.3896
+MEX,Mexico,Latin America & Caribbean (excluding high income),10.4374,53.0321,97411242.0,11.403,10.0235,0.4051
+MNG,Mongolia,East Asia & Pacific (excluding high income),64.0304,98.2787,2344987.0,-1.4744,-1.1677,-0.6411
+MAR,Morocco,Middle East & North Africa (excluding high income),5.8757,44.3863,27893979.0,20.115,17.7027,0.7204
+MOZ,Mozambique,Sub-Saharan Africa (excluding high income),45.721,54.3853,18581790.0,17.7584,13.7008,0.5612
+NAM,Namibia,Sub-Saharan Africa (excluding high income),48.4474,72.9188,1858089.0,-4.1295,-3.8714,-0.1959
+NPL,Nepal,South Asia (excluding high income),10.5834,59.9911,21168213.0,0.4493,0.7262,0.0302
+NIC,Nicaragua,Latin America & Caribbean (excluding high income),8.0878,23.4706,4830854.0,4.5941,3.8576,0.213
+NER,Niger,Sub-Saharan Africa (excluding high income),5.7004,14.8269,13873697.0,5.3675,5.5409,0.4428
+NGA,Nigeria,Sub-Saharan Africa (excluding high income),32.7908,63.2614,133329232.0,22.1114,15.4232,0.7025
+PAK,Pakistan,South Asia (excluding high income),18.3579,27.296,155833628.0,30.2948,29.353,1.5996
+PRY,Paraguay,Latin America & Caribbean (excluding high income),35.9484,60.9168,4874331.0,1.235,5.7154,0.2367
+PER,Peru,Latin America & Caribbean (excluding high income),42.4973,59.3099,25601447.0,6.1692,5.0008,0.2083
+PHL,Philippines,East Asia & Pacific (excluding high income),28.8,50.1824,82023644.0,-14.0592,-11.3641,-0.4568
+RUS,Russian Federation,Europe & Central Asia (excluding high income),5.8176,79.3421,118635010.0,4.1864,1.4739,0.0947
+SEN,Senegal,Sub-Saharan Africa (excluding high income),66.9126,76.4609,11094279.0,6.3173,5.6237,0.3198
+SLE,Sierra Leone,Sub-Saharan Africa (excluding high income),32.1957,38.6205,5200533.0,5.5443,2.2943,0.0954
+ZAF,South Africa,Sub-Saharan Africa (excluding high income),31.6232,81.126,46723498.0,-0.1528,-0.1519,-0.0097
+LKA,Sri Lanka,South Asia (excluding high income),2.9962,81.6921,17109247.0,3.1814,4.6498,0.3041
+TJK,Tajikistan,Europe & Central Asia (excluding high income),14.4302,54.5194,6596875.0,15.5716,14.5229,0.5918
+TZA,Tanzania,Sub-Saharan Africa (excluding high income),52.854,59.8275,38155970.0,10.4016,9.3598,0.3936
+THA,Thailand,East Asia & Pacific (excluding high income),41.6774,91.825,60882768.0,-1.4352,-1.3244,-0.1787
+TGO,Togo,Sub-Saharan Africa (excluding high income),47.9918,57.433,5593530.0,24.2325,18.5386,0.787
+TUN,Tunisia,Middle East & North Africa (excluding high income),2.6456,37.8445,9219268.0,22.9591,22.3357,0.9656
+TUR,Turkiye,Europe & Central Asia (excluding high income),23.3225,81.5545,66691005.0,19.9405,17.5173,1.3396
+UGA,Uganda,Sub-Saharan Africa (excluding high income),67.7383,72.8274,27277834.0,13.8931,12.1428,0.6424
+VEN,"Venezuela, RB",Latin America & Caribbean (excluding high income),33.7397,87.3185,20899114.0,-0.7191,-0.8804,-0.0798
+VNM,Viet Nam,East Asia & Pacific (excluding high income),38.7233,70.5508,76663207.0,1.5052,1.2622,0.0609
+PSE,West Bank and Gaza,Middle East & North Africa (excluding high income),6.1632,39.621,3183655.0,23.2663,26.4734,1.164
+ZMB,Zambia,Sub-Saharan Africa (excluding high income),69.3108,72.7024,12029200.0,5.2894,4.0703,0.2089
+ZWE,Zimbabwe,Sub-Saharan Africa (excluding high income),43.3317,49.5216,9588258.0,5.6438,3.8159,0.1527

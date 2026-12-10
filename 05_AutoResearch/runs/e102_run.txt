@@ -1,0 +1,66 @@
+============================================================================================================
+E102 — did within-country FORMAL-SAVING gaps narrow 2011->2024 on education / age / labour force?
+============================================================================================================
+B46 worked cell: 2011 adv 20%/dis 5% -> G +1.558; 2024 40%/20% -> G +0.981; dG -0.577 < 0 -> 'narrowed' (pp gap widened 15 -> 20pp).
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'saved_formally', 'role': 'headline'}
+G4 2011: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 76, 'pop_share': 0.974}
+B25 parent pan_dev 2024 neff 7.52
+
+============================================================================================================
+AXIS education: balanced n 24  Kish neff 3.95
+  B20 vs account set (65): 41 dropped, pop share 0.248, largest Pakistan; 0 added
+  B16 path median G: 2011 +0.928  2014 +1.109  2017 +1.024  2021 +1.053  2024 +1.277
+  B16 path wmean  G: 2011 +0.961  2014 +0.751  2017 +0.982  2021 +1.014  2024 +1.111
+  B16 path median adv/dis pp: 2011 24.4/9.8  2014 31.6/11.6  2017 23.7/11.1  2021 31.4/15.7  2024 43.7/16.7
+  PRIMARY s_u 0.333 [0.167,0.542]  s_w 0.441 [0.033,0.864]
+  G6 top-5 (China, India, Indonesia, Brazil, Nigeria): s_w_drop 0.251  -> False
+  legs {'a s_u>=.60': False, 'b s_w>=.60': False, 'c lower>.50': np.False_, 'd G6/E4': False} -> AXIS fail
+  SEC1 mean dG u +0.251 [-0.006,+0.496]  w +0.151 [-0.107,+0.530]
+  SEC3 B13 pp twin: share narrowing u 0.125 w 0.381; median pp gap 2011 +13.1 -> 2024 +25.0; per-economy sign agreement log-odds vs pp 0.792
+  SEC4 reliability: adjacent-wave r_u +0.455 +0.298 +0.365 +0.246 (mean +0.341); r_u(G2011,G2024) +0.104
+  SEC5 B51: 0 of 24 with a sub-100 2024 micro cell (); without them s_u 0.333 s_w 0.441 (2024-only listing)
+  SEC6 PEEKED access gap (account_t_d) on the same set (n 24): s_u 0.583 s_w 0.888; r_u(dG_save, dG_acc) +0.267 (shared respondents; unbarred)
+  SEC7 2014->2024 on the 2014-balanced set (n 31): s_u 0.419 s_w 0.115
+  SEC8 B12 LOO largest move of s_w -0.319 (China)
+
+============================================================================================================
+AXIS age_cat: balanced n 24  Kish neff 3.95
+  B20 vs account set (66): 42 dropped, pop share 0.249, largest Pakistan; 0 added
+  B16 path median G: 2011 +0.453  2014 +0.461  2017 +0.163  2021 -0.023  2024 -0.276
+  B16 path wmean  G: 2011 +0.495  2014 +0.470  2017 +0.249  2021 +0.005  2024 -0.116
+  B16 path median adv/dis pp: 2011 19.9/13.0  2014 27.4/20.5  2017 21.8/19.1  2021 25.0/28.4  2024 33.1/38.5
+  PRIMARY s_u 0.917 [0.792,1.000]  s_w 0.955 [0.777,1.000]
+  G6 top-5 (China, India, Indonesia, Brazil, Nigeria): s_w_drop 0.974  -> True
+  legs {'a s_u>=.60': True, 'b s_w>=.60': True, 'c lower>.50': np.True_, 'd G6/E4': True} -> AXIS PASS
+  SEC1 mean dG u -0.651 [-0.825,-0.463]  w -0.610 [-0.950,-0.425]
+  SEC3 B13 pp twin: share narrowing u 0.875 w 0.951; median pp gap 2011 +5.4 -> 2024 -6.6; per-economy sign agreement log-odds vs pp 0.958
+  SEC4 reliability: adjacent-wave r_u +0.550 +0.281 +0.255 +0.435 (mean +0.380); r_u(G2011,G2024) +0.458
+  SEC5 B51: 0 of 24 with a sub-100 2024 micro cell (); without them s_u 0.917 s_w 0.955 (2024-only listing)
+  SEC6 PEEKED access gap (account_t_d) on the same set (n 24): s_u 0.625 s_w 0.233; r_u(dG_save, dG_acc) +0.548 (shared respondents; unbarred)
+  SEC7 2014->2024 on the 2014-balanced set (n 31): s_u 0.871 s_w 0.924
+  SEC8 B12 LOO largest move of s_w +0.041 (Nigeria)
+
+============================================================================================================
+AXIS laborforce: balanced n 21  Kish neff 3.19
+  B20 vs account set (61): 40 dropped, pop share 0.348, largest Pakistan; 0 added
+  B16 path median G: 2011 +1.025  2014 +0.767  2017 +0.722  2021 +0.805  2024 +0.909
+  B16 path wmean  G: 2011 +0.908  2014 +0.843  2017 +0.613  2021 +0.593  2024 +0.728
+  B16 path median adv/dis pp: 2011 25.8/9.4  2014 31.3/17.0  2017 23.8/13.4  2021 31.0/19.0  2024 39.8/21.2
+  PRIMARY s_u 0.571 [0.381,0.762]  s_w 0.764 [0.233,0.952]
+  G6 top-5 (India, Indonesia, Brazil, Nigeria, Philippines): s_w_drop 0.492  -> False
+  legs {'a s_u>=.60': False, 'b s_w>=.60': True, 'c lower>.50': np.False_, 'd G6/E4': False} -> AXIS fail
+  SEC1 mean dG u -0.247 [-0.559,+0.032]  w -0.179 [-0.360,+0.272]
+  SEC3 B13 pp twin: share narrowing u 0.238 w 0.042; median pp gap 2011 +13.2 -> 2024 +16.9; per-economy sign agreement log-odds vs pp 0.667
+  SEC4 reliability: adjacent-wave r_u +0.178 +0.244 +0.170 +0.328 (mean +0.230); r_u(G2011,G2024) +0.201
+  SEC5 B51: 0 of 21 with a sub-100 2024 micro cell (); without them s_u 0.571 s_w 0.764 (2024-only listing)
+  SEC6 PEEKED access gap (account_t_d) on the same set (n 21): s_u 0.667 s_w 0.784; r_u(dG_save, dG_acc) +0.788 (shared respondents; unbarred)
+  SEC7 2014->2024 on the 2014-balanced set (n 30): s_u 0.433 s_w 0.688
+  SEC8 B12 LOO largest move of s_w -0.272 (India)
+
+============================================================================================================
+AXES PASSING 1 of 3 (need 2); OPPOSITE 0 -> VERDICT: DISCARD

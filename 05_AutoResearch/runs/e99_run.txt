@@ -1,0 +1,49 @@
+============================================================================================================
+E99 — do sub-M2 published 2024 subgroup cells depress the education axis's cross-wave agreement?
+============================================================================================================
+B46 worked cell: S2 +0.24 full -> +0.36 without the six sub-floor economies; Delta +0.12 >= +0.10; null 95th pct +0.06 -> passes -> 'the tiny cells pull the 13-year agreement down by about a tenth'.
+
+STEP A — 2024 micro cells < 100 (M2) by axis (economies with a non-zero cell; zero-size = axis not fielded):
+  gender        0 sub-floor economies (min n -); 0 with an empty cell: 
+  income        0 sub-floor economies (min n -); 1 with an empty cell: 
+  education    42 sub-floor economies (min n 7); 0 with an empty cell: Armenia (84), Australia (25), Austria (29), Belgium (25), BHR (61), Canada (13), Congo, Dem. Rep. (99), Cyprus (54), Czechia (58), Germany (19), Denmark (12), Spain (77), Estonia (66), Finland (69), France (89), United Kingdom (44), Georgia (63), Greece (30), Hungary (60), Ireland (13), Israel (47), Japan (89), Kazakhstan (79), Cambodia (81), KWT (69), Lithuania (14), Latvia (74), Moldova (59), Ma
+  age_cat      44 sub-floor economies (min n 33); 0 with an empty cell: Albania (98), Australia (85), Austria (58), Belgium (74), Bulgaria (50), BLZ (90), Canada (61), CHE (44), Chile (82), Cyprus (70), Czechia (75), Germany (33), Spain (43), Estonia (57), Finland (51), France (51), United Kingdom (52), Georgia (99), Greece (46), Hong Kong SAR, China (91), Croatia (95), Hungary (47), Ireland (58), ISL (73), Italy (84), Japan (65), Korea, Rep. (51), Lithuania (59), Lat
+  laborforce    1 sub-floor economies (min n 33); 1 with an empty cell: LAO (33)
+  urbanicity    5 sub-floor economies (min n 15); 3 with an empty cell: BLZ (90), Hong Kong SAR, China (15), ISL (77), KWT (58), LAO (50)
+
+============================================================================================================
+AXIS education: n 65; not in micro 0 []; K (2024 cell < 100) k = 6: Armenia (84), Georgia (63), Kazakhstan (79), Moldova (59), Russian Federation (49), Ukraine (7)
+============================================================================================================
+Kish neff: full 6.77  reduced 6.27  parent pan_dev 2024 7.52 (B25)
+B16 path, median G full : 2011 +1.251 2014 +1.106 2017 +0.954 2021 +1.017 2024 +1.082
+B16 path, median G red. : 2011 +1.251 2014 +1.085 2017 +0.943 2021 +1.001 2024 +1.106
+  PRIMARY S1_u: full +0.441 -> reduced +0.529 [+0.299,+0.702]  Delta +0.088  null 95th pct +0.086  P(null >= Delta) 0.046
+  PRIMARY S2_u: full +0.236 -> reduced +0.340 [+0.094,+0.547]  Delta +0.104  null 95th pct +0.067  P(null >= Delta) 0.004
+  sec     S1_w: full +0.438 -> reduced +0.473 [-0.253,+0.856]  Delta +0.036  null 95th pct +0.169  P(null >= Delta) 0.178
+  sec     S2_w: full +0.179 -> reduced +0.221 [-0.219,+0.629]  Delta +0.042  null 95th pct +0.179  P(null >= Delta) 0.164
+  sec     L_u: full +0.490 -> reduced +0.509 [+0.331,+0.655]  Delta +0.020  null 95th pct +0.065  P(null >= Delta) 0.121
+  sec     L_w: full +0.605 -> reduced +0.621 [+0.412,+0.749]  Delta +0.016  null 95th pct +0.041  P(null >= Delta) 0.199
+  SEC5 (PEEKED, E96 LOO) Ukraine-only drop: S2_u +0.048  S1_u +0.094
+  SEC3 E98 education x age_cat split-wave S_u: full (n 65) -0.161 -> without K (n 59) -0.154
+  SEC3 E98 education x laborforce split-wave S_u: full (n 60) -0.022 -> without K (n 55) -0.009
+
+============================================================================================================
+AXIS age_cat: n 66; not in micro 0 []; K (2024 cell < 100) k = 6: Albania (98), Bulgaria (50), Georgia (99), North Macedonia (68), Serbia (95), Ukraine (65)
+============================================================================================================
+Kish neff: full 6.80  reduced 6.64  parent pan_dev 2024 7.52 (B25)
+B16 path, median G full : 2011 +0.634 2014 +0.659 2017 +0.540 2021 +0.406 2024 +0.415
+B16 path, median G red. : 2011 +0.647 2014 +0.659 2017 +0.523 2021 +0.406 2024 +0.380
+  sec     S1_u: full +0.652 -> reduced +0.610 [+0.426,+0.766]  Delta -0.042  null 95th pct +0.038  P(null >= Delta) 0.948
+  sec     S2_u: full +0.284 -> reduced +0.212 [-0.015,+0.428]  Delta -0.072  null 95th pct +0.060  P(null >= Delta) 0.936
+  sec     S1_w: full +0.706 -> reduced +0.692 [+0.332,+0.854]  Delta -0.015  null 95th pct +0.047  P(null >= Delta) 0.749
+  sec     S2_w: full +0.245 -> reduced +0.212 [-0.217,+0.540]  Delta -0.033  null 95th pct +0.096  P(null >= Delta) 0.816
+  sec     L_u: full +0.565 -> reduced +0.575 [+0.463,+0.667]  Delta +0.010  null 95th pct +0.025  P(null >= Delta) 0.242
+  sec     L_w: full +0.616 -> reduced +0.621 [+0.433,+0.746]  Delta +0.005  null 95th pct +0.033  P(null >= Delta) 0.378
+
+============================================================================================================
+AXIS laborforce: n 61; not in micro 0 []; K (2024 cell < 100) k = 0: 
+============================================================================================================
+  k = 0 -> secondary skipped
+
+============================================================================================================
+VERDICT: S1 passes False, S2 passes True -> DISCARD

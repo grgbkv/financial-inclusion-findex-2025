@@ -1,0 +1,87 @@
+========================================================================================
+E72x ADDENDUM — implied base (level/share), FULL identification table
+========================================================================================
+pairs with >= 10 developing-panel economies in 2024: 99 of 147
+
+IDENTIFIED within 1.0pp of a named column: 30 of 99
+
+--- by matched base ---
+  1-fiaccount_t_d      7 pairs   modules: fin11
+  fiaccount_t_d        8 pairs   modules: fin5, fin6, fin9
+  fin32                4 pairs   modules: fin32, fin34
+  internet            11 pairs   modules: con26, con27, con29, con30
+
+--- the `con` module specifically (the block the ledger has called opaque) ---
+level           n  implied base pp       best match  med|dev|pp
+con26w         20            65.41         internet       0.000  <= IDENTIFIED
+con29          16            80.45         internet       0.000  <= IDENTIFIED
+con27          58            69.41         internet       0.000  <= IDENTIFIED
+con26d         53            70.71         internet       0.000  <= IDENTIFIED
+con30f         12            81.12         internet       0.113  <= IDENTIFIED
+con30g         45            73.73         internet       0.221  <= IDENTIFIED
+con30h         30            79.99         internet       0.228  <= IDENTIFIED
+con30e         54            71.71         internet       0.409  <= IDENTIFIED
+con30d         57            71.70         internet       0.664  <= IDENTIFIED
+con30b         57            71.61         internet       0.763  <= IDENTIFIED
+con30a         57            71.89         internet       0.822  <= IDENTIFIED
+con30c         59            71.95         internet       1.164
+con31h         14            62.28       1-internet       3.912
+con31d         26            59.91       1-internet       4.258
+con32a         31            61.79       1-internet       4.454
+con28d         10            42.18         internet       5.243
+con31a         40            55.11       1-internet       5.341
+con31b         30            55.65       1-internet       6.562
+con3a          20            23.17            fin32       8.797
+con2a          29            21.59            fin32       8.836
+con28w         33            46.47         internet       8.900
+con19          60            47.14         internet       9.901
+con20          45            85.30         internet      10.583
+con4           18            25.07            fin32      10.806
+con31f         10            36.00            fin32      10.810
+con28m         38            51.18 1-borrow_any_t_d      11.103
+con2d          11            33.53          g20_any      14.932
+con16          60            84.40          1-fin32      15.872
+con12d         60            84.40          1-fin32      15.872
+con17a         60            84.40          1-fin32      15.872
+con17b         60            84.40          1-fin32      15.872
+con18          60            84.40          1-fin32      15.872
+con14          60            84.40          1-fin32      15.872
+con11          60            84.40          1-fin32      15.872
+con21          45            85.30          1-fin32      16.122
+con23          29            87.22          1-fin32      16.730
+
+con pairs identified: 11 of 36; matched base(s): internet
+
+--- every identified pair, all modules ---
+  fin11_2a           n= 29  base~ 47.89pp  = 1-fiaccount_t_d  (med|dev| 0.558pp)
+  fin11a             n= 18  base~ 55.16pp  = 1-fiaccount_t_d  (med|dev| 0.494pp)
+  fin11b             n= 23  base~ 56.97pp  = 1-fiaccount_t_d  (med|dev| 0.414pp)
+  fin11c             n= 17  base~ 57.45pp  = 1-fiaccount_t_d  (med|dev| 0.729pp)
+  fin11d             n= 27  base~ 53.93pp  = 1-fiaccount_t_d  (med|dev| 0.287pp)
+  fin11e             n= 38  base~ 45.74pp  = 1-fiaccount_t_d  (med|dev| 0.457pp)
+  fin11f             n= 18  base~ 57.82pp  = 1-fiaccount_t_d  (med|dev| 0.659pp)
+  fin5lm             n= 19  base~ 63.95pp  = fiaccount_t_d    (med|dev| 0.000pp)
+  fin5m              n= 52  base~ 56.92pp  = fiaccount_t_d    (med|dev| 0.000pp)
+  fin5w              n= 14  base~ 80.17pp  = fiaccount_t_d    (med|dev| 0.000pp)
+  fin6lm             n= 24  base~ 58.63pp  = fiaccount_t_d    (med|dev| 0.000pp)
+  fin6m              n= 48  base~ 59.69pp  = fiaccount_t_d    (med|dev| 0.000pp)
+  fin6w              n= 30  base~ 75.18pp  = fiaccount_t_d    (med|dev| 0.000pp)
+  fin9a              n= 53  base~ 56.30pp  = fiaccount_t_d    (med|dev| 0.000pp)
+  fin9b              n= 50  base~ 58.59pp  = fiaccount_t_d    (med|dev| 0.000pp)
+  fin32_acc          n= 52  base~ 31.82pp  = fin32            (med|dev| 0.000pp)
+  fin34a             n= 42  base~ 32.30pp  = fin32            (med|dev| 0.000pp)
+  fin34b             n= 19  base~ 32.01pp  = fin32            (med|dev| 0.000pp)
+  fin34c             n= 30  base~ 29.44pp  = fin32            (med|dev| 0.000pp)
+  con26d             n= 53  base~ 70.71pp  = internet         (med|dev| 0.000pp)
+  con26w             n= 20  base~ 65.41pp  = internet         (med|dev| 0.000pp)
+  con27              n= 58  base~ 69.41pp  = internet         (med|dev| 0.000pp)
+  con29              n= 16  base~ 80.45pp  = internet         (med|dev| 0.000pp)
+  con30a             n= 57  base~ 71.89pp  = internet         (med|dev| 0.822pp)
+  con30b             n= 57  base~ 71.61pp  = internet         (med|dev| 0.763pp)
+  con30d             n= 57  base~ 71.70pp  = internet         (med|dev| 0.664pp)
+  con30e             n= 54  base~ 71.71pp  = internet         (med|dev| 0.409pp)
+  con30f             n= 12  base~ 81.12pp  = internet         (med|dev| 0.113pp)
+  con30g             n= 45  base~ 73.73pp  = internet         (med|dev| 0.221pp)
+  con30h             n= 30  base~ 79.99pp  = internet         (med|dev| 0.228pp)
+
+full table written to e72x_bases.csv

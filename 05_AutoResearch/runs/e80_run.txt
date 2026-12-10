@@ -1,0 +1,148 @@
+============================================================================================================
+E80 -- is a four-way orientation CLASS a property of the SUBPOPULATION?  (B38's untested factor)
+pan_grp, developing panel, 2024; axes education / age_cat / laborforce -- the three THINNEST
+country frames in the repo (7 / 5 / 5 ledger mentions).  No orientation screen has left group=='all'.
+============================================================================================================
+
+THE SIX SUBGROUP CELLS
+   education    prim edu or less         | secondary edu or more    economies 77
+   age_cat      age 25+                  | ages 15-24               economies 77
+   laborforce   in laborforce            | out of laborforce        economies 76
+
+------------------------------------------------------------------------------------------------------------
+FAMILY (B32: named by the rule; B34: FIXED TO THE INTERSECTION of all six subgroup cells)
+------------------------------------------------------------------------------------------------------------
+   country-file columns, less 8 structural and the 2 anchors        : 427
+      numeric                                                       : 427
+      `con*` EXCLUDED as PEEKED (E78/E79 screened them, B26)         : 133
+      pool (non-con)                                                : 294
+      FAMILY: present with both anchors in ALL SIX cells, >= 30 economies
+              in the intersection, non-degenerate                    : 90
+      per-item intersection size: median 54 [30, 75] economies
+
+B2 -- module composition of the tested family and its ledger thinness
+   module                in family   zero ledger mentions
+   fin                          29                     13
+   fin24                        20                      8
+   fin17                         6                      0
+   fin22                         6                      0
+   fh                            4                      0
+   fin31                         4                      0
+   fin32                         4                      0
+   fin25                         4                      0
+   fin34                         2                      0
+   g20                           2                      0
+   fiaccount_t_d                 1                      0
+   mobileaccount_t_d             1                      0
+   borrow_any_t_d                1                      0
+   dig_acc                       1                      0
+   fin11                         1                      0
+   fin43                         1                      0
+   merchant_pay                  1                      0
+   save_any_t_d                  1                      0
+   internet                      1                      0
+   TOTAL 90 items, 21 (23.3%) with ZERO mentions anywhere in RESEARCH_LOG.md
+
+   GRID: 1080 cells = 90 items x 6 subgroup cells x 2 anchors
+
+------------------------------------------------------------------------------------------------------------
+B6 / B25 -- Kish effective n, every cell against its nominal n, and the PARENT frame beside it
+------------------------------------------------------------------------------------------------------------
+   PARENT frame pan_dev group=='all' 2024 : neff 7.17 on nominal n 76
+   this experiment's per-item sets        : neff median 6.57 [3.11, 19.12] on nominal n median 54
+   The weight is the ECONOMY's 2024 adult population, identical in both subgroups of an axis
+   (verified: pop_adult does not vary by group2), so splitting the population does NOT change
+   the concentration of the weights -- only which respondents the rate is computed over.
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY -- agree_sub: share of (item, axis, anchor) TRIPLES whose class is IDENTICAL in both
+           subgroups.  AGGREGATOR: a SHARE (B33).  BAR >= 0.60.
+------------------------------------------------------------------------------------------------------------
+   triples tested: 540 = 90 items x 3 axes x 2 anchors
+   agree_sub = 0.5685  (307 of 540)   BAR >= 0.60
+
+   B33 -- the same share cut by axis and by anchor, so a pass over a structured minority shows:
+   cut                                   agree   cells
+   axis  education                      0.5611     180
+   axis  age_cat                        0.5889     180
+   axis  laborforce                     0.5556     180
+   anchor g20_any                       0.6000     270
+   anchor account_t_d                   0.5370     270
+
+   -> PRIMARY BAR FAIL  [registered prediction PASS -> MISSED]
+   -> registered DIRECTIONAL prediction agree_sub > E78's anchor agreement 0.170: observed 0.5685 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARY -- flip_sub: share of triples changing the SIGN of r_w AT MAGNITUDE
+             (|r_w| >= 0.30 on both sides, opposite signs).  BAR < 0.10.
+------------------------------------------------------------------------------------------------------------
+   flip_sub = 0.0056  (3 of 540)
+   E78's anchor-side comparator: 16 of 53 items (0.302) flipped sign across anchors.
+   -> SECONDARY BAR PASS  [registered prediction PASS -> HIT]
+   the flipping triples:
+      fin11e               education    g20_any        +0.312 / -0.540
+      fin34c               age_cat      account_t_d    +0.483 / -0.479
+      fin34c               education    account_t_d    +0.413 / -0.565
+
+------------------------------------------------------------------------------------------------------------
+B39 -- WHICH TERM OF THE GRID THE PRIMARY TESTS, with the variance decomposition of r_w
+       over the balanced items x 6 subgroup-cells x 2 anchors grid.
+------------------------------------------------------------------------------------------------------------
+   term                                    share of Var(r_w)
+   between ITEMS                                      66.4%
+   between ANCHORS                                     4.3%
+   between the 6 SUBGROUP CELLS                        0.5%
+   SUBGROUP within axis                                0.3%
+   between AXES                                        0.2%
+   residual / interactions                            28.8%
+
+   THE REGISTERED PRIMARY TESTS THE SUBGROUP-WITHIN-AXIS TERM.  B39's obligation is to say so
+   BEFORE reading the number; the registration did, and the number is printed here beside it.
+
+------------------------------------------------------------------------------------------------------------
+B6 -- COUNTRY BOOTSTRAP on agree_sub, 2000 draws: economies resampled with replacement and
+      the WHOLE grid recomputed inside each draw (the items are NOT resampled).
+------------------------------------------------------------------------------------------------------------
+   agree_sub point 0.5685   95% percentile interval [0.4759, 0.6370]  (2000 usable draws)
+   share of draws at or above the 0.60 bar: 0.1880
+   -> interval INCLUDES the bar
+
+------------------------------------------------------------------------------------------------------------
+DESCRIPTIVE (earns nothing) -- WHEN the two subgroups disagree, HOW do they disagree?
+------------------------------------------------------------------------------------------------------------
+   233 disagreeing triples.  The ten most common class pairs:
+      independent / mixed-lens                            86  (36.9% of disagreements)
+      aligned / mixed-lens                                83  (35.6% of disagreements)
+      aligned / independent                               28  (12.0% of disagreements)
+      counter-moving / independent                        13  ( 5.6% of disagreements)
+      counter-moving / mixed-lens                         12  ( 5.2% of disagreements)
+      mixed-lens / restatement                             7  ( 3.0% of disagreements)
+      aligned / restatement                                3  ( 1.3% of disagreements)
+      aligned / counter-moving                             1  ( 0.4% of disagreements)
+
+   |r_w(sub1) - r_w(sub0)| over ALL triples:
+      |delta r_w| between subgroups             mean   0.1581  median   0.1212  min   0.0004  max   0.9781
+   mean |delta r_w| among AGREEING triples    0.1167
+   mean |delta r_w| among DISAGREEING triples 0.2126
+
+   B33 companion -- how many of the disagreements are a `mixed-lens` on ONE side only
+   (i.e. the two lenses parting company in one subgroup), rather than two DIFFERENT
+   substantive classes:
+      mixed-lens on exactly one side : 188 (80.7%)
+      two different SUBSTANTIVE classes: 45 (19.3%)
+
+============================================================================================================
+VERDICT (registered rule: keep iff the PRIMARY bar clears AND the bootstrap excludes the bar)
+============================================================================================================
+   PRIMARY   agree_sub 0.5685 vs >= 0.60      FAIL
+   BOOTSTRAP [0.4759, 0.6370] vs the bar            INCLUDES
+   SECONDARY flip_sub  0.0056 vs <  0.10      PASS
+   => DISCARD
+
+   REGISTERED FAILURE BRANCH, stated in advance and now fired:
+   an orientation class is a property of the item, the ANCHOR and the SUBPOPULATION jointly,
+   and every class statement in the ledger inherits a THIRD qualifier it does not carry.
+   B22: every statistic above is CROSS-ECONOMY VARIATION MEASURED INSIDE A SUBPOPULATION.
+        It is not a within-country statement and is not worded as one.
+   B14/B16/B20-path: not engaged.  B20's denominator clause is discharged by the fixed
+        six-cell intersection -- the same economies populate every cell of the grid.

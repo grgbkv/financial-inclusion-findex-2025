@@ -1,0 +1,192 @@
+======================================================================================================================
+E87x -- EXPLORATORY structural mapping pass, COUNTRY-file `fin` catch-all module
+peek rule (2026-07-11): exploratory, earns nothing, logged BEFORE the cycle's registration.
+NO item x anchor correlation is computed in this file.  Structure only.
+======================================================================================================================
+
+----------------------------------------------------------------------------------------------------------------------
+CLAUSE 0 -- the untouched-column detector, PINNED to the B1 gate revision (item 40.3)
+----------------------------------------------------------------------------------------------------------------------
+   pinned revision                          : 60bc461
+   ledger corpus at pin (characters)        : 1,864,969
+   ledger corpus live (characters)          : 1,864,969
+   `fin` catch-all columns              : 93
+   used at pin / untouched at pin           : 34 / 59  (36.6% used)
+   untouched LIVE (detector run now)        : 59
+   SET DIFFERENCE against the B1 gate list  : 0 missing, 0 extra
+
+----------------------------------------------------------------------------------------------------------------------
+THE 59 UNTOUCHED COLUMNS -- value set, wave coverage on pan_dev, and the `_s` split
+----------------------------------------------------------------------------------------------------------------------
+column                 kind            min     max  nonnull  2011  2014  2017  2021  2024  share?
+fin21_s                cond-share   0.5848  0.9364       12     0     0     0     0    12  yes
+fin27a                 pop-base     0.0000  0.7486      153     0     0     0    77    76  yes
+fin27a_s               cond-share   0.3737  0.9514       53     0     0     0    21    32  yes
+fin27b                 pop-base     0.0000  0.2690      153     0     0     0    77    76  yes
+fin27b_s               cond-share   0.2264  0.8903       26     0     0     0    13    13  yes
+fin28_29_s             cond-share   0.3109  0.9396      107     0     0     0    48    59  yes
+fin28_s                cond-share   0.4326  0.8878       79     0     0     0    36    43  yes
+fin29_s                cond-share   0.2840  0.9485       90     0     0     0    40    50  yes
+fin36Aa                pop-base     0.0000  0.0427        5     1     1     1     1     1  yes
+fin36Ab                pop-base     0.0000  0.0051        5     1     1     1     1     1  yes
+fin36b                 pop-base     0.0143  0.5287       71     0     0     0     0    71  yes
+fin37_38_39_acc        pop-base     0.0052  0.8609      225     0     0    77    77    71  yes
+fin37_38_39_acc_s      cond-share   0.3399  0.9876       93     0     0    29    34    30  yes
+fin37_38_39a           pop-base     0.0027  0.8418      225     0     0    77    77    71  yes
+fin37_38_39a_s         cond-share   0.3323  0.9657       77     0     0    22    29    26  yes
+fin37_38_39b           pop-base     0.0000  0.4500      225     0     0    77    77    71  yes
+fin37_38_39b_s         cond-share   0.2466  0.5586        6     0     0     0     3     3  yes
+fin37_38_39c_s         cond-share   0.2749  0.7747       19     0     0     9     7     3  yes
+fin37_38_39d_s         EMPTY                              0     0     0     0     0     0
+fin37_39_acc           pop-base     0.0009  0.8464      302     0    77    77    77    71  yes
+fin37_39_acc_s         cond-share   0.3880  0.9874       67     0    13    11    25    18  yes
+fin37_39a              pop-base     0.0003  0.8291      302     0    77    77    77    71  yes
+fin37_39a_s            cond-share   0.3721  0.9672       49     0     5    10    20    14  yes
+fin37_39b              pop-base     0.0000  0.4469      302     0    77    77    77    71  yes
+fin37_39b_s            cond-share   0.2583  0.5705        4     0     0     0     3     1  yes
+fin37_39c_s            cond-share   0.2428  0.9423       14     0     7     2     4     1  yes
+fin37_39d_s            cond-share   0.3763  0.7124        3     0     3     0     0     0  yes
+fin38_39_acc           pop-base     0.0014  0.2308      225     0     0    77    77    71  yes
+fin38_39_acc_s         cond-share   0.4567  0.9939       43     0     0    15    14    14  yes
+fin38_39a              pop-base     0.0009  0.2163      225     0     0    77    77    71  yes
+fin38_39a_s            cond-share   0.3934  0.9854       41     0     0    13    14    14  yes
+fin38_39b              pop-base     0.0000  0.0911      225     0     0    77    77    71  yes
+fin38_39c_s            cond-share   0.3612  0.6383       10     0     0     5     3     2  yes
+fin40a                 pop-base     0.0021  0.1907       71     0     0     0     0    71  yes
+fin40b                 pop-base     0.0058  0.2320       71     0     0     0     0    71  yes
+fin42_acc              pop-base     0.0000  0.2000      302     0    77    77    77    71  yes
+fin42_acc_s            cond-share   0.2407  0.9555       14     0     2     4     3     5  yes
+fin45a                 pop-base     0.0103  0.2217       76     0     0     0     0    76  yes
+fin45b                 pop-base     0.0121  0.2270       76     0     0     0     0    76  yes
+fin45c                 pop-base     0.0531  0.4885       76     0     0     0     0    76  yes
+fin45d                 pop-base     0.1213  0.6487       76     0     0     0     0    76  yes
+fin45e                 pop-base     0.0270  0.3806       76     0     0     0     0    76  yes
+fin4_d                 pop-base     0.0183  0.7320       76     0     0     0     0    76  yes
+fin5lm                 pop-base     0.0166  0.3217       71     0     0     0     0    71  yes
+fin5lm_s               cond-share   0.1202  0.5199       19     0     0     0     0    19  yes
+fin5m_s                cond-share   0.2751  0.8288       52     0     0     0     0    52  yes
+fin5n                  pop-base     0.0026  0.2134       71     0     0     0     0    71  yes
+fin5n_s                cond-share   0.2408  0.2695        3     0     0     0     0     3  yes
+fin5w                  pop-base     0.0015  0.2589       71     0     0     0     0    71  yes
+fin5w_s                cond-share   0.1204  0.2997       14     0     0     0     0    14  yes
+fin6lm                 pop-base     0.0139  0.3299       71     0     0     0     0    71  yes
+fin6lm_s               cond-share   0.1263  0.5735       24     0     0     0     0    24  yes
+fin6m_s                cond-share   0.1961  0.7486       48     0     0     0     0    48  yes
+fin6n                  pop-base     0.0048  0.1897       71     0     0     0     0    71  yes
+fin6n_s                cond-share   0.2140  0.2299        2     0     0     0     0     2  yes
+fin6w                  pop-base     0.0022  0.7144       71     0     0     0     0    71  yes
+fin6w_s                cond-share   0.1131  0.7273       30     0     0     0     0    30  yes
+fin9a_s                cond-share   0.2460  0.8855       53     0     0     0     0    53  yes
+fin9b_s                cond-share   0.2868  0.8815       50     0     0     0     0    50  yes
+
+   population-base columns :  29
+   `_s` conditional-share  :  29
+   empty on pan_dev        :   1
+   share-valued in [0, 1]  :  58 of 59
+
+----------------------------------------------------------------------------------------------------------------------
+THE RULE-DEFINED FAMILY the cycle will register on (floor 40 pan_dev economies, 2024)
+----------------------------------------------------------------------------------------------------------------------
+   untouched at pin, share-valued, >= 40 economies in 2024 : 34
+   fin27a, fin27b, fin28_29_s, fin28_s, fin29_s, fin36b, fin37_38_39_acc, fin37_38_39a, fin37_38_39b, fin37_39_acc, fin37_39a, fin37_39b, fin38_39_acc, fin38_39a, fin38_39b, fin40a, fin40b, fin42_acc, fin45a, fin45b, fin45c, fin45d, fin45e, fin4_d, fin5lm, fin5m_s, fin5n, fin5w, fin6lm, fin6m_s, fin6n, fin6w, fin9a_s, fin9b_s
+
+   wave depth of the eligible family (economies >= 30 on pan_dev):
+      fin27a                 depth 2   0/0/0/77/76
+      fin27b                 depth 2   0/0/0/77/76
+      fin28_29_s             depth 2   0/0/0/48/59
+      fin28_s                depth 2   0/0/0/36/43
+      fin29_s                depth 2   0/0/0/40/50
+      fin36b                 depth 1   0/0/0/0/71
+      fin37_38_39_acc        depth 3   0/0/77/77/71
+      fin37_38_39a           depth 3   0/0/77/77/71
+      fin37_38_39b           depth 3   0/0/77/77/71
+      fin37_39_acc           depth 4   0/77/77/77/71
+      fin37_39a              depth 4   0/77/77/77/71
+      fin37_39b              depth 4   0/77/77/77/71
+      fin38_39_acc           depth 3   0/0/77/77/71
+      fin38_39a              depth 3   0/0/77/77/71
+      fin38_39b              depth 3   0/0/77/77/71
+      fin40a                 depth 1   0/0/0/0/71
+      fin40b                 depth 1   0/0/0/0/71
+      fin42_acc              depth 4   0/77/77/77/71
+      fin45a                 depth 1   0/0/0/0/76
+      fin45b                 depth 1   0/0/0/0/76
+      fin45c                 depth 1   0/0/0/0/76
+      fin45d                 depth 1   0/0/0/0/76
+      fin45e                 depth 1   0/0/0/0/76
+      fin4_d                 depth 1   0/0/0/0/76
+      fin5lm                 depth 1   0/0/0/0/71
+      fin5m_s                depth 1   0/0/0/0/52
+      fin5n                  depth 1   0/0/0/0/71
+      fin5w                  depth 1   0/0/0/0/71
+      fin6lm                 depth 1   0/0/0/0/71
+      fin6m_s                depth 1   0/0/0/0/48
+      fin6n                  depth 1   0/0/0/0/71
+      fin6w                  depth 1   0/0/0/0/71
+      fin9a_s                depth 1   0/0/0/0/53
+      fin9b_s                depth 1   0/0/0/0/50
+   multi-wave members (depth >= 2): 15 -- fin27a, fin27b, fin28_29_s, fin28_s, fin29_s, fin37_38_39_acc, fin37_38_39a, fin37_38_39b, fin37_39_acc, fin37_39a, fin37_39b, fin38_39_acc, fin38_39a, fin38_39b, fin42_acc
+
+----------------------------------------------------------------------------------------------------------------------
+BLOCK ARITHMETIC -- the mode-share families, and whether their members sum to their `_acc` sib
+----------------------------------------------------------------------------------------------------------------------
+   (structure only: this asks whether a set of columns partitions a base, not how any of them
+    correlates with anything.)
+   fin37_38_39    n= 71  members 5  row-sum median 0.2194  p05 0.0584  p95 0.6908   [does NOT sum to 1]
+      fin37_38_39_acc , fin37_38_39a , fin37_38_39b , fin37_38_39c , fin37_38_39d
+   fin37_39       n= 71  members 5  row-sum median 0.1311  p05 0.0420  p95 0.4041   [does NOT sum to 1]
+      fin37_39_acc , fin37_39a , fin37_39b , fin37_39c , fin37_39d
+   fin38_39       n= 71  members 5  row-sum median 0.0676  p05 0.0164  p95 0.4015   [does NOT sum to 1]
+      fin38_39_acc , fin38_39a , fin38_39b , fin38_39c , fin38_39d
+   fin45          n= 76  members 5  row-sum median 0.9430  p05 0.8025  p95 0.9894   [does NOT sum to 1]
+      fin45a , fin45b , fin45c , fin45d , fin45e
+   fin5           n= 71  members 4  row-sum median 0.3773  p05 0.1050  p95 0.8391   [does NOT sum to 1]
+      fin5lm , fin5m , fin5n , fin5w
+   fin6           n= 71  members 4  row-sum median 0.3761  p05 0.1062  p95 0.8375   [does NOT sum to 1]
+      fin6lm , fin6m , fin6n , fin6w
+   fin40          n= 71  members 2  row-sum median 0.0780  p05 0.0219  p95 0.2792   [does NOT sum to 1]
+      fin40a , fin40b
+
+----------------------------------------------------------------------------------------------------------------------
+REPORTING SETS (B20's denominator clause) -- 2024, against the headline set
+----------------------------------------------------------------------------------------------------------------------
+   headline `account_t_d` 2024 pan_dev set : 77 economies
+      fin27a                 n= 76  not in item's set:  1  (Russian Federation)
+      fin27b                 n= 76  not in item's set:  1  (Russian Federation)
+      fin28_29_s             n= 59  not in item's set: 18  (Albania, Algeria, Bosnia and Herzegovina, China, El Salvador, Guatemala ...)
+      fin28_s                n= 43  not in item's set: 34  (Albania, Algeria, Azerbaijan, Bangladesh, Bosnia and Herzegovina, Bulgaria ...)
+      fin29_s                n= 50  not in item's set: 27  (Albania, Algeria, Azerbaijan, Bosnia and Herzegovina, Bulgaria, China ...)
+      fin36b                 n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin37_38_39_acc        n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin37_38_39a           n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin37_38_39b           n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin37_39_acc           n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin37_39a              n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin37_39b              n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin38_39_acc           n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin38_39a              n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin38_39b              n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin40a                 n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin40b                 n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin42_acc              n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin45a                 n= 76  not in item's set:  1  (Russian Federation)
+      fin45b                 n= 76  not in item's set:  1  (Russian Federation)
+      fin45c                 n= 76  not in item's set:  1  (Russian Federation)
+      fin45d                 n= 76  not in item's set:  1  (Russian Federation)
+      fin45e                 n= 76  not in item's set:  1  (Russian Federation)
+      fin4_d                 n= 76  not in item's set:  1  (Russian Federation)
+      fin5lm                 n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin5m_s                n= 52  not in item's set: 25  (Algeria, Bangladesh, Benin, Burkina Faso, Cameroon, Chad ...)
+      fin5n                  n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin5w                  n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin6lm                 n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin6m_s                n= 48  not in item's set: 29  (Algeria, Bangladesh, Benin, Burkina Faso, Cameroon, Chad ...)
+      fin6n                  n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin6w                  n= 71  not in item's set:  6  (Algeria, China, Iran, Islamic Rep., Mauritius, Russian Federation, Ukraine)
+      fin9a_s                n= 53  not in item's set: 24  (Algeria, Benin, Burkina Faso, Cambodia, Cameroon, Chad ...)
+      fin9b_s                n= 50  not in item's set: 27  (Algeria, Bangladesh, Benin, Burkina Faso, Cameroon, Chad ...)
+
+committed artifacts: e87x_family.csv (the rule-defined family), e87x_map.csv (all 59 columns)
+======================================================================================================================
+EXPLORATORY.  Earns nothing.  The cycle's registration follows this file in RESEARCH_LOG.md.
+======================================================================================================================

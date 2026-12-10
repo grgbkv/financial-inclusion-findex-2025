@@ -1,0 +1,140 @@
+========================================================================================================
+U45x -- EXPLORATORY map of the `con1` FORK.  Earns nothing; binds nothing (peek rule).
+micro 2024, 144,090 respondents, 140 economies, 52 `con` columns
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+LEG 1 -- B30 clause 1 and the B30 addendum: the OBSERVED value set, and the DIRECTION
+--------------------------------------------------------------------------------------------------------
+   con1 observed value set                : [np.int64(1), np.int64(2), np.int64(3), np.int64(4)]
+   dtype                                  : int64
+   non-null respondents                   : 144,090 of 144,090 (100.0%)
+   per-economy non-null rate              : median 1.0000 [1.0000, 1.0000]  economies with ANY: 140
+
+   value counts (unweighted, pooled):
+      1          129,126  ( 89.6%)
+      2           14,862  ( 10.3%)
+      3               41  (  0.0%)
+      4               61  (  0.0%)
+
+   B30 addendum -- WHICH VALUE IS AFFIRMATIVE, derived and not assumed.  U44's ranking
+   returned `con1 == 1` as the router of the nine-column block and `con1 != 1` / `con1 == 2`
+   as the router of the DISJOINT con2a-con2g block.  The two arms are therefore defined
+   BY THE OBSERVED ROUTING, not by a coding convention:
+      ARM A  = {con1 == 1}      ARM B  = {con1 != 1 and con1 is not null}
+      pooled unweighted: arm A 129,126  arm B 14,964  null 0
+      pooled weighted share of the ASKED set: arm A 0.8788  arm B 0.1212
+
+   per-economy arm B share (weighted, of the asked set) -- the ROUTING RATE:
+      economies fielding con1                : 140
+      p_B: median 0.0832  mean 0.1195  [0.0000, 0.5417]
+      economies with BOTH arms >= 100 unweighted respondents (the U45 gate): 51
+         failing on arm A only: 0   arm B only: 89   both: 0
+      the five smallest and five largest arm-B shares:
+         Libya                        p_B 0.0000   nA  1000  nB     0
+         Norway                       p_B 0.0024   nA  1005  nB     2
+         Denmark                      p_B 0.0065   nA  1000  nB     5
+         Finland                      p_B 0.0078   nA   995  nB     5
+         Estonia                      p_B 0.0079   nA   998  nB     8
+         Ethiopia                     p_B 0.4200   nA   703  nB   298
+         Congo, Dem. Rep.             p_B 0.4564   nA   675  nB   325
+         Niger                        p_B 0.4629   nA   603  nB   397
+         Chad                         p_B 0.4659   nA   649  nB   351
+         Madagascar                   p_B 0.5417   nA   503  nB   497
+
+--------------------------------------------------------------------------------------------------------
+LEG 2 -- ARM ASSIGNMENT of all 52 micro `con` columns, by TRANSITIVE CLOSURE over U44's
+         committed router map, cross-checked against a direct micro purity rule
+--------------------------------------------------------------------------------------------------------
+   col        u44 top router       closure       purity_A direct     n_asked
+   con1       ALL respondents      ROOT            0.8788 mixed      144,090
+   con2a      con1 != 1            B               0.0000 B           12,235
+   con2b      con1 != 1            B               0.0000 B           12,235
+   con2c      con1 != 1            B               0.0000 B           12,235
+   con2d      con1 != 1            B               0.0000 B           12,235
+   con2e      con1 != 1            B               0.0000 B           12,235
+   con2f      con1 != 1            B               0.0000 B           12,235
+   con2g      con1 != 1            B               0.0000 B           12,235
+   con3       con1 == 2            B               0.0000 B           11,376
+   con4       con1 == 2            B               0.0000 B           12,235
+   con5       con4 != 2            B               0.0000 B            5,275
+   con6       con4 != 2            B               0.0000 B            5,275
+   con7       con4 != 2            B               0.0000 B            5,275
+   con8       con4 != 1            B               0.0000 B            6,960
+   con9       con1 == 1            A               1.0000 A           86,358
+   con10      con9 == 2            A               1.0000 A           19,430
+   con11      con1 == 1            A               1.0000 A           64,663
+   con12      con1 == 1            A               1.0000 A           64,663
+   con13      -                    unresolved      1.0000 A            1,727
+   con14      con1 == 1            A               1.0000 A           64,663
+   con15      -                    unresolved      1.0000 A            3,067
+   con16      con14 != 2           A               1.0000 A           51,145
+   con17      con1 == 1            A               1.0000 A           64,663
+   con18      con1 == 1            A               1.0000 A           64,663
+   con19      con18 == 1           A               1.0000 A           39,010
+   con20      con1 == 1            A               1.0000 A           64,663
+   con21      con1 == 1            A               1.0000 A           64,663
+   con22      con21 != 2           A               1.0000 A           14,359
+   con23      con1 == 1            A               1.0000 A           64,663
+   con24      ALL respondents      ROOT            0.8788 mixed      144,090
+   con25      con24 != 1           ROOT            0.6842 mixed       42,248
+   con26      internet_use != 0    internet        0.9467 mixed       47,986
+   con27      internet_use != 0    internet        0.9467 mixed       47,986
+   con28      con27 != 2           internet        0.9647 A           36,722
+   con29      con27 == 2           internet        0.8931 mixed       11,264
+   con30a     internet_use == 1    internet        0.9507 A           51,839
+   con30b     internet_use == 1    internet        0.9507 A           51,839
+   con30c     internet_use == 1    internet        0.9507 A           51,839
+   con30d     internet_use == 1    internet        0.9507 A           51,839
+   con30e     internet_use == 1    internet        0.9507 A           51,839
+   con30f     internet_use != 0    internet        0.9507 A           51,839
+   con30g     internet_use == 1    internet        0.9507 A           51,839
+   con30h     internet_use == 1    internet        0.9507 A           51,839
+   con31a     con9 != 1            A               1.0000 A           19,717
+   con31b     con9 == 2            A               1.0000 A           19,717
+   con31c     con9 == 2            A               1.0000 A           19,717
+   con31d     con9 != 1            A               1.0000 A           19,717
+   con31e     con9 == 2            A               1.0000 A           19,717
+   con31f     con9 == 2            A               1.0000 A           19,717
+   con31g     con9 != 1            A               1.0000 A           19,717
+   con31h     con9 == 2            A               1.0000 A           19,717
+   con32      con9 == 2            A               1.0000 A           18,633
+
+   closure assignment counts: A=22  B=13  internet=12  ROOT=3  unresolved=2
+   DISAGREEMENTS between closure and the direct purity rule: 0
+
+--------------------------------------------------------------------------------------------------------
+LEG 3 -- AGENDA ITEM 35.1 executed as a CHECK: the join of arm labels against E78's
+         COMMITTED classes in `e78_screen.csv`.  DECLARED PEEKED; earns nothing; nothing
+         in U45's registered bars touches it.
+--------------------------------------------------------------------------------------------------------
+   E78 screen rows joined to an arm: 159 (53 country items x 3 anchors)
+
+   arm           items  cells   mean r_w   mean r_u   counter-moving cells
+   A                20     60     0.1605     0.1703                0 ( 0.0%)
+   B                20     60    -0.2198    -0.2954               19 (31.7%)
+   ROOT              1      3     0.5615     0.3540                0 ( 0.0%)
+   internet         11     33     0.1478     0.1030                0 ( 0.0%)
+   unresolved        1      3    -0.0439    -0.1399                1 (33.3%)
+
+   class distribution by arm:
+   klass       aligned  counter-moving  independent  mixed-lens
+   arm                                                         
+   A                13               0           21          26
+   B                 0              19            9          32
+   ROOT              1               0            0           2
+   internet          4               0           19          10
+   unresolved        0               1            1           1
+
+   PER-ANCHOR mean r_w by arm:
+      account_t_d      A -0.0521  B +0.0973  ROOT +0.2669  internet -0.0140  unresolved -0.3741
+      g20_any          A +0.2714  B -0.4040  ROOT +0.7473  internet +0.2064  unresolved -0.1716
+      save_any_t_d     A +0.2624  B -0.3527  ROOT +0.6703  internet +0.2511  unresolved +0.4140
+
+--------------------------------------------------------------------------------------------------------
+WHAT THIS PASS DOES NOT DO
+--------------------------------------------------------------------------------------------------------
+   It computes no comparison between the arms' POPULATIONS (U45 Claim A) and no
+   correlation between the routing rate and any anchor (U45 Claim B).  Both are
+   registered in RESEARCH_LOG.md before this file was written and neither is readable
+   from anything printed above.

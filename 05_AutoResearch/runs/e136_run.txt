@@ -1,0 +1,33 @@
+============================================================================================================
+E136 — gender gap in g20_any, 2014 -> 2024 persistence NET of each wave's gender account gap (partial r)
+============================================================================================================
+B46 worked cell: G = GA + u; if u14, u24 independent the partial ~ 0 although r(G14, G24) is high.
+G4 g20_any 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 g20_any 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 76, 'pop_share': 0.974}
+E134 set 62; with gender account cells 2014 and 2024: 62; dropped []
+Consistency vs e134_cells.csv on 62 common economies: max |dev| 0.00005
+
+B16 path (medians, log-odds): 2014 G +0.369; 2017 G +0.340; 2021 G +0.442; 2024 G +0.367 | GA 2014 +0.330, 2024 +0.303
+PRIMARY set n 62; B25 Kish neff 5.74 of 62
+G6 top-5 by population: China, India, Indonesia, Brazil, Nigeria
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — partial r(e2014, e2024), e_t = G_t residualised on GA_t
+------------------------------------------------------------------------------------------------------------
+partial r_w +0.619 [-0.076,+0.731]   partial r_u +0.327 [+0.037,+0.536]
+G6/E4: partial r_w without top-5 +0.335, retention 0.54, ok True; partial r_u without top-5 +0.293
+lens passes: w False  u True
+VERDICT (primary): KEEP-UNWEIGHTED
+PREDICTION (restatement-dominated): partial r_u +0.327 -> UNINFORMATIVE
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 raw r(G14, G24) on this set: w +0.694 u +0.565; account r(GA14, GA24): w +0.384 u +0.656
+SEC2 within-wave R^2 of G on GA (u): 2014 0.794, 2024 0.851; (w): 2014 0.848, 2024 0.562
+SEC3 pp-twin partial: w -0.028  u +0.233
+SEC4 LOO partial u range [+0.221, +0.363]; largest weighted LOO -0.218 (China)
+SEC5 region-demeaned partial u +0.271
+SEC6 cross-lag r(G14, e2024) u +0.136; r(e2014, G24) u +0.068
+
+wrote e136_cells.csv

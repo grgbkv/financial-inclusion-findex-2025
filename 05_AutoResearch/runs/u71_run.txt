@@ -1,0 +1,42 @@
+============================================================================================================
+U71 — labour-force gap in FORMAL borrowing, online vs offline adults, per economy, developing 2024 micro
+============================================================================================================
+B46 worked cell: offline in-LF 8% / out 6% (gap 2); online 22% / 13% (gap 9) -> D_e +7 -> 'among internet users the labour-force gap in formal borrowing is wider than among non-users'.
+B30 fin22a value set [1.0, 2.0, 3.0, 4.0]  null 41136
+B30 emp_in value set [1.0, 2.0]  null 4020
+B30 internet_use value set [0, 1]  null 0
+B30 borrowed value set [0.0, 1.0]  null 41136
+
+M3 — micro share fin22a == 1 (base fin22a in {1,2,3,4}) vs country fin22a (group all, 2024):
+   n 92, median |dev| 2.820pp, max 30.167pp -> M3 ok False
+respondents 92,697; economies 91
+economies with all four cells >= 100 (M2): 35; >= 30: 76
+
+POOLED cells (SEEN in U70; earns nothing):
+  in-LF 0 internet 0:   3.77%  (n 14,997)
+  in-LF 0 internet 1:   6.07%  (n 22,951)
+  in-LF 1 internet 0:   6.72%  (n 16,381)
+  in-LF 1 internet 1:  14.57%  (n 38,368)
+  pooled D (online - offline) +5.56
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — per-economy D_e on the M2 economies
+------------------------------------------------------------------------------------------------------------
+  median D_e +3.88 [+1.38, +6.59]   mean +3.98   breadth D_e > 0 in 28 of 35 (80%)   IQR +0.85 to +7.51
+  composition twin: re-weighted pooled D +2.59 [+0.68, +4.52] (n 82,481, 91 economies; unadjusted on the same complete case +5.55)
+  conditions: median>=5 False; CI lower>0 True; breadth>=60% True; twin>=2.5 & CI>0 True; M3 False
+VERDICT (primary): DISCARD
+PREDICTION: median D_e +3.88 - pooled +5.56 = -1.68 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 sub-M2 (all cells >= 30, n 76): median +4.28; D_e > 0 in 75%
+SEC2 pop-weighted mean D_e on M2 (n 35): +3.61; Kish neff 3.72
+SEC3 ratio scale: median log-odds D_e +0.163; > 0 in 60%
+SEC4 pooled D within poorest 40%: +4.60
+SEC4 pooled D within richest 60%: +5.83
+SEC5 same per-economy contrast on `borrowed` (U70 sign convention offline - online), M2 here: median -0.89
+SEC6 per-economy cell rates on M2 (median %): LF0/net0 3.1, LF0/net1 5.4, LF1/net0 6.7, LF1/net1 11.2
+
+wrote u71_economies.csv

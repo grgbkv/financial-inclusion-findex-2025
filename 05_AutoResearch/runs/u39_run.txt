@@ -1,0 +1,120 @@
+========================================================================================================================
+U39 — REGISTERED micro audit: does the `con` module's conditioning base survive at the level of the individual respondent?
+========================================================================================================================
+micro file: 144090 respondents, 199 columns, 140 economies, wave [np.int64(2024)]
+Single-wave 2024 cross-section throughout. No trend language. No subgroup claim, so B28/B29 are NOT APPLICABLE. No micro/country comparison, so M3 is NOT APPLICABLE.
+
+========================================================================================================================
+B30 clause 1 — OBSERVED VALUE SETS, printed BEFORE any column is used
+========================================================================================================================
+column         scheme       substantive values                 non-response present     non-null
+con30a         binary12     [1.0, 2.0]                         [8.0, 9.0]                  51839
+con30b         binary12     [1.0, 2.0]                         [8.0, 9.0]                  51839
+con30c         binary12     [1.0, 2.0]                         [8.0, 9.0]                  51839
+con30d         binary12     [1.0, 2.0]                         [8.0, 9.0]                  51839
+con30e         binary12     [1.0, 2.0]                         [8.0, 9.0]                  51839
+con30f         binary12     [1.0, 2.0]                         [8.0, 9.0]                  51839
+con30g         binary12     [1.0, 2.0]                         [8.0, 9.0]                  51839
+con30h         binary12     [1.0, 2.0]                         [8.0, 9.0]                  51839
+con11          binary12     [1.0, 2.0]                         [8.0, 9.0]                  64663
+con12          categorical  [1.0, 2.0, 3.0, 4.0]               [7.0, 8.0, 9.0]             64663
+con14          binary12     [1.0, 2.0]                         [8.0, 9.0]                  64663
+con16          binary12     [1.0, 2.0]                         [8.0, 9.0]                  51145
+con17          categorical  [1.0, 2.0, 3.0, 4.0]               [8.0, 9.0]                  64663
+con18          binary12     [1.0, 2.0]                         [8.0, 9.0]                  64663
+internet_use   binary01     [0, 1]                             -                          144090
+
+B30 clause 3 — micro.py's BINARY_OUTCOMES declaration checked against observed values (evidence, not authority):
+   account                binary01    
+   account_fin            binary01    
+   account_mob            binary01    
+   saved                  binary01    
+   borrowed               binary01    
+   anydigpayment          binary01    
+   receive_wages          categorical   <== DECLARED 0/1, OBSERVED categorical [1.0, 2.0, 3.0, 4.0, 5.0]
+   receive_transfers      categorical   <== DECLARED 0/1, OBSERVED categorical [1.0, 2.0, 3.0, 4.0, 5.0]
+   merchantpay_dig        binary01    
+   pay_utilities          categorical   <== DECLARED 0/1, OBSERVED categorical [1.0, 2.0, 3.0, 4.0, 5.0]
+
+internet_use scheme detected as binary01; affirmative value = 1; respondents coded affirmative = 108561 (75.3% of the file, UNWEIGHTED — not a population statistic)
+
+========================================================================================================================
+CLAIM A — is the `con30*` asked set the `internet_use==1` set? (bar: median per-economy Jaccard >= 0.95 on >= 6 of 8 items)
+========================================================================================================================
+item        n_econ     med J   med J_w     p10 J     min J   verdict vs bar
+con30a         140    0.7738    0.7646    0.0000    0.0000   FAIL
+con30b         140    0.7728    0.7591    0.0000    0.0000   FAIL
+con30c         140    0.7757    0.7593    0.0000    0.0000   FAIL
+con30d         140    0.7740    0.7593    0.0000    0.0000   FAIL
+con30e         140    0.7749    0.7560    0.0000    0.0000   FAIL
+con30f         140    0.7749    0.7585    0.0000    0.0000   FAIL
+con30g         140    0.7735    0.7594    0.0000    0.0000   FAIL
+con30h         140    0.7749    0.7564    0.0000    0.0000   FAIL
+
+B30 clause 2 — per-cell COMPUTED drop reasons for Claim A (never inferred from the list of gates in force):
+   no economy-item cell dropped: every cell cleared |A u B| >= 100
+
+CLAIM A RESULT: 0 of 8 items clear median J >= 0.95 (bar: >= 6) -> FAIL
+   weakest item con30b; its five worst economies: Albania 0.000, Poland 0.000, Oman 0.000, Norway 0.000, North Macedonia 0.000
+
+========================================================================================================================
+CLAIM B — identify the base of the six columns whose country twins share ONE implied base at exactly 84.40pp and match NO named column
+========================================================================================================================
+candidates: every micro column with a detected two-value scheme, its COMPLEMENT, and the degenerate candidate `all respondents`
+candidate pool: 115 (57 two-valued columns, their complements, plus ALL)
+
+  con11    asked in 75 economies with |A u B| >= 100; top five candidates:
+     1-con23                    med J 0.8655  (med J_w 0.8786, p10 0.7655, min 0.6950, 75 economies)
+     1-con20                    med J 0.8398  (med J_w 0.8112, p10 0.6378, min 0.4470, 75 economies)
+     con14                      med J 0.8259  (med J_w 0.7895, p10 0.6063, min 0.4100, 75 economies)
+     1-con21                    med J 0.7965  (med J_w 0.8004, p10 0.6285, min 0.2460, 75 economies)
+     con16                      med J 0.7503  (med J_w 0.6918, p10 0.4870, min 0.2685, 75 economies)
+
+  con12    asked in 75 economies with |A u B| >= 100; top five candidates:
+     1-con23                    med J 0.8702  (med J_w 0.8806, p10 0.7614, min 0.5831, 75 economies)
+     1-con20                    med J 0.8335  (med J_w 0.8117, p10 0.6409, min 0.4527, 75 economies)
+     con14                      med J 0.8281  (med J_w 0.7820, p10 0.6050, min 0.4066, 75 economies)
+     1-con21                    med J 0.8002  (med J_w 0.8017, p10 0.6242, min 0.2472, 75 economies)
+     con11                      med J 0.7857  (med J_w 0.7509, p10 0.6304, min 0.5579, 75 economies)
+
+  con14    asked in 75 economies with |A u B| >= 100; top five candidates:
+     1-con23                    med J 0.8702  (med J_w 0.8857, p10 0.7666, min 0.6922, 75 economies)
+     1-con20                    med J 0.8431  (med J_w 0.8196, p10 0.6465, min 0.4528, 75 economies)
+     1-con21                    med J 0.8066  (med J_w 0.8098, p10 0.6313, min 0.2478, 75 economies)
+     con11                      med J 0.7901  (med J_w 0.7594, p10 0.6355, min 0.5581, 75 economies)
+     con16                      med J 0.7506  (med J_w 0.6916, p10 0.4879, min 0.2668, 75 economies)
+
+  con16    asked in 75 economies with |A u B| >= 100; top five candidates:
+     con14                      med J 1.0000  (med J_w 1.0000, p10 0.9970, min 0.9904, 75 economies)
+     1-con23                    med J 0.7001  (med J_w 0.6821, p10 0.5153, min 0.3825, 75 economies)
+     con30c                     med J 0.6881  (med J_w 0.6702, p10 0.4268, min 0.1837, 75 economies)
+     con9                       med J 0.6802  (med J_w 0.6327, p10 0.0000, min 0.0000, 95 economies)
+     con11                      med J 0.6789  (med J_w 0.6461, p10 0.4805, min 0.3079, 75 economies)
+
+  con17    asked in 75 economies with |A u B| >= 100; top five candidates:
+     1-con23                    med J 0.8671  (med J_w 0.8707, p10 0.7612, min 0.6823, 75 economies)
+     con14                      med J 0.8224  (med J_w 0.7772, p10 0.6080, min 0.4118, 75 economies)
+     1-con20                    med J 0.8142  (med J_w 0.8119, p10 0.6364, min 0.4474, 75 economies)
+     1-con21                    med J 0.7919  (med J_w 0.7924, p10 0.6129, min 0.2475, 75 economies)
+     con11                      med J 0.7865  (med J_w 0.7571, p10 0.6255, min 0.5548, 75 economies)
+
+  con18    asked in 75 economies with |A u B| >= 100; top five candidates:
+     1-con23                    med J 0.8721  (med J_w 0.8852, p10 0.7671, min 0.6953, 75 economies)
+     1-con20                    med J 0.8412  (med J_w 0.8179, p10 0.6481, min 0.4503, 75 economies)
+     con14                      med J 0.8333  (med J_w 0.7872, p10 0.6059, min 0.4097, 75 economies)
+     1-con21                    med J 0.8066  (med J_w 0.8059, p10 0.6293, min 0.2454, 75 economies)
+     con11                      med J 0.7888  (med J_w 0.7616, p10 0.6301, min 0.5568, 75 economies)
+
+  per-column winners: con11->1-con23, con12->1-con23, con14->1-con23, con16->con14, con17->1-con23, con18->1-con23
+  most frequent winner: 1-con23 on 5 of 6 columns; of those, 0 also clear med J >= 0.95
+  CLAIM B RESULT (bar: one candidate wins on >= 5 of 6 AND clears med J >= 0.95 over >= 10 economies) -> FAIL
+  FAILURE BRANCH as registered: the base is NOT identifiable from this file's columns. Best match named above; the six columns STAY OFF-LIMITS.
+
+========================================================================================================================
+U39 — REGISTERED VERDICT
+========================================================================================================================
+  CLAIM A (con30* asked of internet users)  predicted PASS -> FAIL — MISS
+  CLAIM B (identify the 84.40pp base)       predicted PASS -> FAIL — MISS
+  ==> DISCARD overall, split reported (U38's precedent for a two-claim audit).
+
+  tables written: u39_claim_a.csv, u39_claim_b.csv, u39_drops.csv

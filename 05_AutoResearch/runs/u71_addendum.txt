@@ -1,0 +1,11 @@
+base fin22a in 1..4                vs fin22a               n  98 median |dev|  2.932 max 30.167
+base fin22a in 1..4                vs fin22a_1             n  77 median |dev|  5.299 max 28.565
+base fin22a in 1..4                vs fin22a_22a1_22g_d    n  98 median |dev|  4.523 max 31.077
+base all respondents (null -> 0)   vs fin22a               n  98 median |dev|  2.932 max 30.167
+base all respondents (null -> 0)   vs fin22a_1             n  77 median |dev|  5.299 max 28.565
+base all respondents (null -> 0)   vs fin22a_22a1_22g_d    n  98 median |dev|  4.523 max 31.077
+micro columns starting fin22: ['fin22a', 'fin22a_1', 'fin22b', 'fin22c', 'fin22d', 'fin22e', 'fin22f', 'fin22g', 'fin22h']
+
+fin22a_1 value set [1.0, 2.0, 3.0, 4.0] null 114523
+micro (fin22a==1 OR fin22a_1==1) vs fin22a               n  98 median |dev|  3.527 max 29.693
+micro (fin22a==1 OR fin22a_1==1) vs fin22a_22a1_22g_d    n  98 median |dev|  2.775 max 29.903

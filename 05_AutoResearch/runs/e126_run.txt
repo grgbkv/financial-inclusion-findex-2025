@@ -1,0 +1,55 @@
+============================================================================================================
+E126 — laborforce g20_any cell construction by wave (exploratory audit; agenda 82.2)
+============================================================================================================
+B46 worked cell: A all 40 / in 50 / out 20 -> s 0.67; account_t_d all 60 / in 70 / out 40 -> s 0.67 -> |diff| 0 -> consistent; g20 out 45 -> all 40 outside [45,50] -> bracket fail.
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'digital_payment', 'role': 'headline'}
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+
+E124 balanced set reproduced from e124_cells.csv: n 60
+
+B16/B60 — median level paths on E124's set (%; all / in LF / out LF):
+  g20_any      2014: 29.4 / 41.1 / 18.7  2017: 39.1 / 49.1 / 29.1  2021: 48.4 / 59.3 / 34.4  2024: 53.5 / 64.1 / 38.6
+  account_t_d  2014: 41.0 / 51.7 / 28.6  2017: 48.8 / 62.9 / 38.3  2021: 57.8 / 67.9 / 44.7  2024: 64.6 / 76.9 / 50.7
+
+------------------------------------------------------------------------------------------------------------
+CONSTRUCTION STATISTICS (all reporting economies per item x wave)
+------------------------------------------------------------------------------------------------------------
+  g20_any      2014: n  63  bracket fail  0 (0.0%)  implied LF share median 0.520 IQR 0.153 (n 60)
+  g20_any      2017: n  76  bracket fail  0 (0.0%)  implied LF share median 0.564 IQR 0.187 (n 73)
+  g20_any      2021: n  75  bracket fail  0 (0.0%)  implied LF share median 0.578 IQR 0.185 (n 70)
+  g20_any      2024: n  75  bracket fail  0 (0.0%)  implied LF share median 0.586 IQR 0.224 (n 72)
+  account_t_d  2014: n  74  bracket fail  0 (0.0%)  implied LF share median 0.517 IQR 0.165 (n 69)
+  account_t_d  2017: n  76  bracket fail  0 (0.0%)  implied LF share median 0.563 IQR 0.180 (n 72)
+  account_t_d  2021: n  76  bracket fail  0 (0.0%)  implied LF share median 0.579 IQR 0.169 (n 69)
+  account_t_d  2024: n  76  bracket fail  0 (0.0%)  implied LF share median 0.592 IQR 0.231 (n 72)
+
+(ii) median |s_g20 - s_acct| (pp) per wave, economies with both defined:
+  2014: median 0.00pp  p75 0.00  share > 10pp 0.0%  (n 58)
+  2017: median 0.00pp  p75 0.00  share > 10pp 0.0%  (n 71)
+  2021: median 0.00pp  p75 0.00  share > 10pp 0.0%  (n 68)
+  2024: median 0.00pp  p75 0.00  share > 10pp 0.0%  (n 69)
+
+(iii) within-wave r_u(G_g20, G_acct) (log-odds lf gaps), all economies with both:
+  2014: r_u +0.877  (n 63)
+  2017: r_u +0.968  (n 76)
+  2021: r_u +0.892  (n 75)
+  2024: r_u +0.931  (n 75)
+
+------------------------------------------------------------------------------------------------------------
+CLASSIFICATION
+------------------------------------------------------------------------------------------------------------
+  2014: (a) s-diff 0.00 vs max other 0.00 -> False;  (b) bracket fail 0.0% vs max other 0.0% -> False
+  2017: (a) s-diff 0.00 vs max other 0.00 -> False;  (b) bracket fail 0.0% vs max other 0.0% -> False
+  2021: (a) s-diff 0.00 vs max other 0.00 -> False;  (b) bracket fail 0.0% vs max other 0.0% -> False
+  2024: (a) s-diff 0.00 vs max other 0.00 -> False;  (b) bracket fail 0.0% vs max other 0.0% -> False
+CLASSIFICATION: CONSISTENT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARY — E124's r_u(G2014, G2024) dropping economies with a 2014 construction flag
+------------------------------------------------------------------------------------------------------------
+  flagged in 2014: 0 of 60 ()
+  r_u(G14, G24): all +0.223 (E124 +0.22); unflagged n 60 +0.223
+  r_u(G17, G24) on the same unflagged set +0.685 (all +0.685)
+
+Limitation: subgroup cell respondent n is not in the country file; 2014 cell noise cannot be measured directly.
+wrote e126_cells.csv

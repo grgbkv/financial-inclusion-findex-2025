@@ -1,0 +1,118 @@
+====================================================================================================
+E104 — fin24 source orientation within difficulty strata (pan_dev, 2021 & 2024 cross-sections)
+====================================================================================================
+B20 balanced set: 76 of 77 economies; dropped 1 (2.6% of dev pop): Russian Federation
+Kish neff 7.17 of n 76
+
+POOLED P_s classes (reference, earns nothing):
+     anchor  wave   src   P_rw   P_ru        P_class
+account_t_d  2021   bor -0.058  0.298    independent
+account_t_d  2021   fam -0.595 -0.272     mixed-lens
+account_t_d  2021 other -0.175  0.049    independent
+account_t_d  2021   sav  0.473  0.315        aligned
+account_t_d  2021  sell -0.464 -0.335 counter-moving
+account_t_d  2021  work  0.510  0.119     mixed-lens
+account_t_d  2024   bor  0.209  0.232    independent
+account_t_d  2024   fam -0.536 -0.129     mixed-lens
+account_t_d  2024 other  0.200  0.121    independent
+account_t_d  2024   sav  0.460  0.365        aligned
+account_t_d  2024  sell -0.463 -0.315 counter-moving
+account_t_d  2024  work  0.368  0.006     mixed-lens
+    g20_any  2021   bor -0.048  0.298    independent
+    g20_any  2021   fam -0.676 -0.310 counter-moving
+    g20_any  2021 other -0.030  0.087    independent
+    g20_any  2021   sav  0.699  0.303        aligned
+    g20_any  2021  sell -0.367 -0.232     mixed-lens
+    g20_any  2021  work  0.321  0.092     mixed-lens
+    g20_any  2024   bor -0.353  0.175     mixed-lens
+    g20_any  2024   fam -0.670 -0.207     mixed-lens
+    g20_any  2024 other  0.461  0.153     mixed-lens
+    g20_any  2024   sav  0.809  0.339     mixed-lens
+    g20_any  2024  sell -0.531 -0.223     mixed-lens
+    g20_any  2024  work  0.382  0.076     mixed-lens
+
+STRATUM CELLS:
+     anchor  wave   src stratum        P_class     rw     ru          class  repro  opposite    g6    ret  ci_lo  ci_hi          loo
+account_t_d  2021   bor      SD    independent -0.048  0.288    independent  False     False False  7.489  0.106  0.491             
+account_t_d  2021   bor      VD    independent  0.154  0.354     mixed-lens  False     False  True  3.041  0.175  0.531             
+account_t_d  2021   fam      SD     mixed-lens -0.609 -0.342 counter-moving  False     False  True  0.372 -0.546 -0.110             
+account_t_d  2021   fam      VD     mixed-lens -0.263 -0.068    independent  False     False  True  0.373 -0.292  0.179             
+account_t_d  2021 other      SD    independent -0.220  0.032    independent  False     False False  0.212 -0.183  0.257             
+account_t_d  2021 other      VD    independent  0.321  0.153     mixed-lens  False     False  True  0.610 -0.071  0.361             
+account_t_d  2021   sav      SD        aligned  0.466  0.302        aligned   True     False  True  0.541  0.099  0.469 China -0.403
+account_t_d  2021   sav      VD        aligned  0.123 -0.030    independent  False     False  True  0.485 -0.238  0.205             
+account_t_d  2021  sell      SD counter-moving -0.447 -0.332 counter-moving   True     False  True  0.712 -0.514 -0.115 China +0.146
+account_t_d  2021  sell      VD counter-moving -0.293 -0.290    independent  False     False  True  0.618 -0.470 -0.090             
+account_t_d  2021  work      SD     mixed-lens  0.524  0.127     mixed-lens  False     False False  0.077 -0.129  0.364             
+account_t_d  2021  work      VD     mixed-lens  0.189  0.032    independent  False     False False  0.674 -0.238  0.281             
+account_t_d  2024   bor      SD    independent -0.064  0.157    independent  False     False False  2.129 -0.018  0.363             
+account_t_d  2024   bor      VD    independent  0.612  0.374        aligned  False     False  True  0.441  0.213  0.552             
+account_t_d  2024   fam      SD     mixed-lens -0.527 -0.143     mixed-lens  False     False  True  0.271 -0.359  0.080             
+account_t_d  2024   fam      VD     mixed-lens -0.431  0.003     mixed-lens  False     False False  0.117 -0.213  0.246             
+account_t_d  2024 other      SD    independent  0.083  0.053    independent  False     False  True  1.803 -0.229  0.310             
+account_t_d  2024 other      VD    independent  0.388  0.170     mixed-lens  False     False  True  0.353 -0.068  0.384             
+account_t_d  2024   sav      SD        aligned  0.587  0.360        aligned   True     False  True  0.667  0.134  0.550 India +0.152
+account_t_d  2024   sav      VD        aligned  0.318  0.117     mixed-lens  False     False  True  0.823 -0.114  0.331             
+account_t_d  2024  sell      SD counter-moving -0.462 -0.316 counter-moving   True     False  True  0.406 -0.506 -0.075 China +0.156
+account_t_d  2024  sell      VD counter-moving -0.287 -0.254    independent  False     False  True  0.241 -0.437 -0.035             
+account_t_d  2024  work      SD     mixed-lens  0.400  0.021     mixed-lens  False     False False  0.195 -0.228  0.236             
+account_t_d  2024  work      VD     mixed-lens  0.108 -0.138    independent  False     False False  3.185 -0.395  0.089             
+    g20_any  2021   bor      SD    independent  0.038  0.296    independent  False     False  True 10.105  0.112  0.511             
+    g20_any  2021   bor      VD    independent  0.239  0.351     mixed-lens  False     False  True  2.020  0.170  0.536             
+    g20_any  2021   fam      SD counter-moving -0.734 -0.377 counter-moving   True     False  True  0.339 -0.575 -0.127 China +0.454
+    g20_any  2021   fam      VD counter-moving -0.066 -0.103    independent  False     False  True  2.160 -0.319  0.140             
+    g20_any  2021 other      SD    independent -0.333  0.062     mixed-lens  False     False False  0.230 -0.142  0.275             
+    g20_any  2021 other      VD    independent  0.666  0.200     mixed-lens  False     False  True  0.303 -0.048  0.408             
+    g20_any  2021   sav      SD        aligned  0.630  0.286     mixed-lens  False     False  True  0.346  0.076  0.460             
+    g20_any  2021   sav      VD        aligned  0.162 -0.042    independent  False     False  True  0.125 -0.247  0.186             
+    g20_any  2021  sell      SD     mixed-lens -0.238 -0.228    independent  False     False  True  0.929 -0.411 -0.000             
+    g20_any  2021  sell      VD     mixed-lens -0.152 -0.190    independent  False     False  True  0.721 -0.372  0.010             
+    g20_any  2021  work      SD     mixed-lens  0.416  0.108     mixed-lens  False     False False  0.139 -0.163  0.333             
+    g20_any  2021  work      VD     mixed-lens -0.222 -0.002    independent  False     False  True  0.510 -0.252  0.218             
+    g20_any  2024   bor      SD     mixed-lens -0.274  0.134    independent  False     False False  0.384 -0.036  0.331             
+    g20_any  2024   bor      VD     mixed-lens  0.108  0.315     mixed-lens  False     False  True  2.229  0.142  0.499             
+    g20_any  2024   fam      SD     mixed-lens -0.681 -0.226     mixed-lens  False     False  True  0.293 -0.432 -0.005             
+    g20_any  2024   fam      VD     mixed-lens -0.283 -0.058    independent  False     False  True  0.014 -0.265  0.183             
+    g20_any  2024 other      SD     mixed-lens  0.355  0.095     mixed-lens  False     False  True  0.473 -0.202  0.349             
+    g20_any  2024 other      VD     mixed-lens  0.726  0.198     mixed-lens  False     False  True  0.209 -0.053  0.414             
+    g20_any  2024   sav      SD     mixed-lens  0.797  0.301        aligned  False     False  True  0.417  0.050  0.507             
+    g20_any  2024   sav      VD     mixed-lens  0.510  0.135     mixed-lens  False     False  True  0.484 -0.095  0.343             
+    g20_any  2024  sell      SD     mixed-lens -0.509 -0.221     mixed-lens  False     False  True  0.180 -0.429  0.035             
+    g20_any  2024  sell      VD     mixed-lens -0.122 -0.163    independent  False     False False  0.047 -0.362  0.065             
+    g20_any  2024  work      SD     mixed-lens  0.442  0.111     mixed-lens  False     False False  0.043 -0.143  0.329             
+    g20_any  2024  work      VD     mixed-lens -0.139 -0.107    independent  False     False  True  2.322 -0.355  0.110             
+
+PRIMARY
+  account_t_d: eligible (s,t) 4; stratum cells 8; reproduce 4 = 0.500; OPPOSITE 0
+  g20_any: eligible (s,t) 2; stratum cells 4; reproduce 1 = 0.250; OPPOSITE 0
+  reproducing cells 5; pass G6+E4+CI 3 = 0.600
+  legs {'a eligible>=3 account_t_d': True, 'b share>=.75 account_t_d': False, 'a eligible>=3 g20_any': False, 'b share>=.75 g20_any': False, 'c gates>=.75': False}
+  VERDICT: DISCARD (MIXED)
+
+PREDICTION (VD reproduces less than SD): SD 0.833 vs VD 0.000 -> HIT
+
+SECONDARIES (no bars)
+  SEC1 r(pi = SD/(SD+VD), account_t_d) 2021: r_w +0.435 r_u +0.393
+  SEC1 r(pi = SD/(SD+VD), g20_any) 2021: r_w +0.812 r_u +0.390
+  SEC1 r(pi = SD/(SD+VD), account_t_d) 2024: r_w +0.221 r_u +0.317
+  SEC1 r(pi = SD/(SD+VD), g20_any) 2024: r_w +0.743 r_u +0.311
+  SEC2 adjacent-wave r_u bor   : P +0.826  SD +0.818  VD +0.751
+  SEC2 adjacent-wave r_u fam   : P +0.819  SD +0.774  VD +0.771
+  SEC2 adjacent-wave r_u other : P +0.326  SD +0.282  VD +0.268
+  SEC2 adjacent-wave r_u sav   : P +0.745  SD +0.698  VD +0.542
+  SEC2 adjacent-wave r_u sell  : P +0.838  SD +0.833  VD +0.748
+  SEC2 adjacent-wave r_u work  : P +0.722  SD +0.665  VD +0.658
+  levels 2021 bor    median P 0.089  c_SD 0.071  c_VD 0.092
+  levels 2021 fam    median P 0.432  c_SD 0.389  c_VD 0.514
+  levels 2021 other  median P 0.033  c_SD 0.031  c_VD 0.038
+  levels 2021 sav    median P 0.145  c_SD 0.188  c_VD 0.068
+  levels 2021 sell   median P 0.048  c_SD 0.040  c_VD 0.064
+  levels 2021 work   median P 0.189  c_SD 0.209  c_VD 0.144
+  levels 2024 bor    median P 0.082  c_SD 0.071  c_VD 0.100
+  levels 2024 fam    median P 0.422  c_SD 0.366  c_VD 0.487
+  levels 2024 other  median P 0.011  c_SD 0.009  c_VD 0.011
+  levels 2024 sav    median P 0.159  c_SD 0.202  c_VD 0.080
+  levels 2024 sell   median P 0.108  c_SD 0.086  c_VD 0.134
+  levels 2024 work   median P 0.175  c_SD 0.193  c_VD 0.126
+  SEC6 lens-split stratum cells: 20 of 48
+  SEC7 BH q=.10 over 48 stratum cells: 16 rejected (threshold p_boot <= 0.0240) — record only

@@ -1,0 +1,51 @@
+============================================================================================================
+E111 — persistence of the education (sec+ - prim-) log-odds gap in emergency funds (fin24aP), developing panel
+============================================================================================================
+B46 worked cell: A 1.2/1.0, B 0.3/0.4, C 0.7/0.6 -> r POSITIVE -> 'lagged most in 2014, lag most in 2024'.
+
+G3: {'gate': 'G3_variant', 'ok': False, 'concept': 'resilience', 'role': 'UNREGISTERED'} (declared reading: 'possible to come up with emergency funds')
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+G4 fin24aP 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+SEC9 structural check (group=='all', developing panel): median fin24aP + fin24aN per wave: {2014: 1.0, 2017: 1.0, 2021: 1.0, 2024: 1.0}
+
+B20 balanced set (both cells all four waves, account gap 2014/2024, headline, pop): n 73 (developing panel 77)
+  dropped 4, 3.5% of dev pop; largest ['Russian Federation', 'Madagascar', 'Niger']
+B51: sub-100 2024 education economies in the set: 7 ['Armenia', 'Cambodia', 'Congo, Dem. Rep.', 'Georgia', 'Kazakhstan', 'Moldova', 'Ukraine'] (2024-only limit: the listing covers 2024 cells)
+PRIMARY set n 66; B25 Kish neff 6.66 of 66; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: China, India, Indonesia, Brazil, Pakistan
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(G2014, G2024) on fin24aP
+------------------------------------------------------------------------------------------------------------
+r_w +0.310 [-0.210,+0.704]   r_u +0.391 [+0.169,+0.564]
+G6/E4: r_w without top-5 +0.500, retention 1.61, ok True; r_u without top-5 +0.398
+lens passes: w False  u True
+VERDICT (primary): KEEP-UNWEIGHTED
+B51 sensitivity (sub-100 kept, unbarred, n 73): w +0.302  u +0.353
+PREDICTION: r_u fund +0.391 vs r_u account +0.428 (account w +0.344) -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 cross-wave matrix r_w / r_u:
+     2014: 2017 +0.449/+0.444  2021 +0.524/+0.358  2024 +0.310/+0.391
+     2017: 2014 +0.449/+0.444  2021 +0.592/+0.335  2024 -0.002/+0.345
+     2021: 2014 +0.524/+0.358  2017 +0.592/+0.335  2024 +0.065/+0.444
+     2024: 2014 +0.310/+0.391  2017 -0.002/+0.345  2021 +0.065/+0.444
+SEC2 B50/B52 adjacent-wave r: 2014->2017 w +0.449 u +0.444  2017->2021 w +0.592 u +0.335  2021->2024 w +0.065 u +0.444
+SEC3 B16 path (median / pop-weighted mean / share G>0 [within-country position, B22]):
+     2014: +0.841 / +0.949 / 1.000   (pp median +18.82)
+     2017: +0.871 / +0.993 / 0.985   (pp median +19.10)
+     2021: +1.063 / +1.302 / 1.000   (pp median +10.71)
+     2024: +1.106 / +1.074 / 0.970   (pp median +8.15)
+SEC4 B13 pp twin r(Gpp2014, Gpp2024): w +0.303  u +0.453
+SEC5 partial | account gap 2014, 2024: w +0.363  u +0.366;  | logit headline fin24aP 2014, 2024: w +0.353  u +0.392
+SEC6 B12 largest LOO: w -0.241 (Nigeria); u -0.047 (Nigeria)
+SEC7 region-demeaned r_u +0.301
+SEC8 Kish neff 6.66 of 66 (parent pan_dev 2024 7.52)
+
+wrote e111_cells.csv
+SEC10 E110 comparison on 65 common economies: r_u fund 2014->2024 education +0.401 vs laborforce +0.119

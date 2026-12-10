@@ -1,0 +1,46 @@
+============================================================================================================
+E109 — 2011 gender account gap vs 2024 gender formal-saving gap (log-odds), developing panel
+============================================================================================================
+B46 worked cell: A 0.8/0.6, B 0.1/0.0, C 0.4/0.3 -> r POSITIVE -> 'widest account gap 2011, widest saving gap 2024'.
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'saved_formally', 'role': 'headline'}
+G4 account_t_d 2011: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 account_t_d 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin17a_17a1_d 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 76, 'pop_share': 0.974}
+
+set with X, Y, headline, pop: n 60
+B51: sub-100 2024 gender economies in the set: 0 [] (2024-only limit: the listing covers 2024 cells)
+PRIMARY set n 60; B25 Kish neff 6.34 of 60; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: China, India, Indonesia, Brazil, Pakistan
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(Gacc2011, Gsav2024)
+------------------------------------------------------------------------------------------------------------
+r_w +0.758 [+0.420,+0.913]   r_u +0.606 [+0.344,+0.779]
+G6/E4: r_w without top-5 +0.652, retention 0.86, ok True; r_u without top-5 +0.507
+lens passes: w True  u True
+VERDICT (primary): KEEP
+PREDICTION: partial r_u | Gacc2024 +0.230, retention 0.38 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 same-wave r(Gacc2024, Gsav2024): w +0.768  u +0.722
+     r(Gacc2011, Gacc2024) on this set: w +0.635  u +0.676
+SEC2 partial | Gacc2024: w +0.546  u +0.230
+SEC3 partial | logit headline 2011, 2024: w +0.786  u +0.615
+SEC4 B50 adjacent-wave r 2021->2024 on 50 with 2021 cells: Gacc w +0.565 u +0.440;  Gsav w +0.578 u +0.222
+SEC5 B16 path (median / pop-weighted mean):
+     2011: Gacc +0.340/+0.532 (n60)   Gsav n29 < 30
+     2014: Gacc +0.335/+0.489 (n60)   Gsav +0.234/+0.311 (n37)
+     2017: Gacc +0.379/+0.478 (n60)   Gsav +0.340/+0.362 (n41)
+     2021: Gacc +0.449/+0.319 (n60)   Gsav +0.408/+0.209 (n50)
+     2024: Gacc +0.359/+0.251 (n60)   Gsav +0.392/+0.386 (n60)
+SEC6 B13 pp twin r(Gpp_acc2011, Gpp_sav2024): w +0.492  u +0.349; median pp saving gap 2024 +7.46
+SEC7 B12 largest LOO: w -0.157 (Pakistan)  u -0.103 (Pakistan)
+SEC8 region-demeaned r_u +0.502; regions {'Sub-Saharan Africa (excluding high income)': 19, 'Latin America & Caribbean (excluding high income)': 13, 'Europe & Central Asia (excluding high income)': 12, 'East Asia & Pacific (excluding high income)': 7, 'South Asia (excluding high income)': 5, 'Middle East & North Africa (excluding high income)': 4}
+SEC9 Kish neff 6.34 (above)
+SEC10 reverse-order r(Gsav2014, Gacc2024) on 37: w +0.265 u +0.652; forward r(Gacc2014, Gsav2024) same set: w +0.554 u +0.554
+
+wrote e109_cells.csv

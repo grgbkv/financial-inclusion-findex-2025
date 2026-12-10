@@ -1,0 +1,841 @@
+code,economy,axis,n1,n2,min_n,sub
+ALB,Albania,gender,647,353,353,False
+ALB,Albania,income,370,630,370,False
+ALB,Albania,education,468,530,468,False
+ALB,Albania,age_cat,98,902,98,True
+ALB,Albania,laborforce,343,657,343,False
+ALB,Albania,urbanicity,641,359,359,False
+ARG,Argentina,gender,602,398,398,False
+ARG,Argentina,income,337,663,337,False
+ARG,Argentina,education,200,799,200,False
+ARG,Argentina,age_cat,141,859,141,False
+ARG,Argentina,laborforce,624,376,376,False
+ARG,Argentina,urbanicity,310,690,310,False
+ARM,Armenia,gender,718,282,282,False
+ARM,Armenia,income,376,624,376,False
+ARM,Armenia,education,84,915,84,True
+ARM,Armenia,age_cat,112,888,112,False
+ARM,Armenia,laborforce,416,584,416,False
+ARM,Armenia,urbanicity,570,430,430,False
+AUS,Australia,gender,470,530,470,False
+AUS,Australia,income,381,619,381,False
+AUS,Australia,education,25,973,25,True
+AUS,Australia,age_cat,85,915,85,True
+AUS,Australia,laborforce,577,423,423,False
+AUS,Australia,urbanicity,437,487,437,False
+AUT,Austria,gender,492,508,492,False
+AUT,Austria,income,333,667,333,False
+AUT,Austria,education,29,971,29,True
+AUT,Austria,age_cat,58,942,58,True
+AUT,Austria,laborforce,451,549,451,False
+AUT,Austria,urbanicity,576,408,408,False
+AZE,Azerbaijan,gender,517,483,483,False
+AZE,Azerbaijan,income,351,649,351,False
+AZE,Azerbaijan,education,111,888,111,False
+AZE,Azerbaijan,age_cat,150,850,150,False
+AZE,Azerbaijan,laborforce,564,436,436,False
+AZE,Azerbaijan,urbanicity,600,400,400,False
+BEL,Belgium,gender,513,489,489,False
+BEL,Belgium,income,334,668,334,False
+BEL,Belgium,education,25,967,25,True
+BEL,Belgium,age_cat,74,928,74,True
+BEL,Belgium,laborforce,540,462,462,False
+BEL,Belgium,urbanicity,629,302,302,False
+BEN,Benin,gender,539,461,461,False
+BEN,Benin,income,331,669,331,False
+BEN,Benin,education,567,433,433,False
+BEN,Benin,age_cat,332,668,332,False
+BEN,Benin,laborforce,738,262,262,False
+BEN,Benin,urbanicity,640,360,360,False
+BFA,Burkina Faso,gender,491,509,491,False
+BFA,Burkina Faso,income,348,652,348,False
+BFA,Burkina Faso,education,672,328,328,False
+BFA,Burkina Faso,age_cat,306,694,306,False
+BFA,Burkina Faso,laborforce,708,292,292,False
+BFA,Burkina Faso,urbanicity,760,240,240,False
+BGD,Bangladesh,gender,573,427,427,False
+BGD,Bangladesh,income,400,600,400,False
+BGD,Bangladesh,education,471,528,471,False
+BGD,Bangladesh,age_cat,237,763,237,False
+BGD,Bangladesh,laborforce,353,647,353,False
+BGD,Bangladesh,urbanicity,560,440,440,False
+BGR,Bulgaria,gender,607,393,393,False
+BGR,Bulgaria,income,355,645,355,False
+BGR,Bulgaria,education,185,813,185,False
+BGR,Bulgaria,age_cat,50,950,50,True
+BGR,Bulgaria,laborforce,472,528,472,False
+BGR,Bulgaria,urbanicity,664,336,336,False
+BHR,BHR,gender,356,659,356,False
+BHR,BHR,income,370,645,370,False
+BHR,BHR,education,61,954,61,True
+BHR,BHR,age_cat,147,868,147,False
+BHR,BHR,laborforce,691,324,324,False
+BHR,BHR,urbanicity,0,1015,0,True
+BIH,Bosnia and Herzegovina,gender,527,473,473,False
+BIH,Bosnia and Herzegovina,income,329,671,329,False
+BIH,Bosnia and Herzegovina,education,226,769,226,False
+BIH,Bosnia and Herzegovina,age_cat,122,878,122,False
+BIH,Bosnia and Herzegovina,laborforce,513,487,487,False
+BIH,Bosnia and Herzegovina,urbanicity,830,170,170,False
+BLZ,BLZ,gender,339,170,170,False
+BLZ,BLZ,income,188,321,188,False
+BLZ,BLZ,education,241,266,241,False
+BLZ,BLZ,age_cat,90,419,90,True
+BLZ,BLZ,laborforce,300,209,209,False
+BLZ,BLZ,urbanicity,419,90,90,True
+BOL,Bolivia,gender,557,443,443,False
+BOL,Bolivia,income,337,663,337,False
+BOL,Bolivia,education,208,788,208,False
+BOL,Bolivia,age_cat,234,766,234,False
+BOL,Bolivia,laborforce,770,230,230,False
+BOL,Bolivia,urbanicity,480,520,480,False
+BRA,Brazil,gender,597,403,403,False
+BRA,Brazil,income,368,632,368,False
+BRA,Brazil,education,391,585,391,False
+BRA,Brazil,age_cat,132,868,132,False
+BRA,Brazil,laborforce,554,446,446,False
+BRA,Brazil,urbanicity,440,560,440,False
+BWA,Botswana,gender,577,423,423,False
+BWA,Botswana,income,299,701,299,False
+BWA,Botswana,education,191,805,191,False
+BWA,Botswana,age_cat,208,792,208,False
+BWA,Botswana,laborforce,482,518,482,False
+BWA,Botswana,urbanicity,728,272,272,False
+CAN,Canada,gender,454,570,454,False
+CAN,Canada,income,335,689,335,False
+CAN,Canada,education,13,999,13,True
+CAN,Canada,age_cat,61,963,61,True
+CAN,Canada,laborforce,561,463,463,False
+CAN,Canada,urbanicity,466,504,466,False
+CHE,CHE,gender,532,468,468,False
+CHE,CHE,income,347,653,347,False
+CHE,CHE,education,105,893,105,False
+CHE,CHE,age_cat,44,956,44,True
+CHE,CHE,laborforce,412,588,412,False
+CHE,CHE,urbanicity,702,293,293,False
+CHL,Chile,gender,643,357,357,False
+CHL,Chile,income,358,642,358,False
+CHL,Chile,education,263,734,263,False
+CHL,Chile,age_cat,82,918,82,True
+CHL,Chile,laborforce,574,426,426,False
+CHL,Chile,urbanicity,310,690,310,False
+CHN,China,gender,1850,2170,1850,False
+CHN,China,income,1566,2454,1566,False
+CHN,China,education,1437,2574,1437,False
+CHN,China,age_cat,509,3511,509,False
+CHN,China,laborforce,0,0,0,True
+CHN,China,urbanicity,1305,2337,1305,False
+CIV,CIV,gender,448,552,448,False
+CIV,CIV,income,333,667,333,False
+CIV,CIV,education,567,431,431,False
+CIV,CIV,age_cat,248,752,248,False
+CIV,CIV,laborforce,755,245,245,False
+CIV,CIV,urbanicity,660,340,340,False
+CMR,Cameroon,gender,543,457,457,False
+CMR,Cameroon,income,331,669,331,False
+CMR,Cameroon,education,359,635,359,False
+CMR,Cameroon,age_cat,367,633,367,False
+CMR,Cameroon,laborforce,693,307,307,False
+CMR,Cameroon,urbanicity,500,500,500,False
+COD,"Congo, Dem. Rep.",gender,440,560,440,False
+COD,"Congo, Dem. Rep.",income,255,745,255,False
+COD,"Congo, Dem. Rep.",education,99,901,99,True
+COD,"Congo, Dem. Rep.",age_cat,373,627,373,False
+COD,"Congo, Dem. Rep.",laborforce,792,208,208,False
+COD,"Congo, Dem. Rep.",urbanicity,400,600,400,False
+COG,"Congo, Rep.",gender,506,494,494,False
+COG,"Congo, Rep.",income,301,699,301,False
+COG,"Congo, Rep.",education,269,728,269,False
+COG,"Congo, Rep.",age_cat,298,702,298,False
+COG,"Congo, Rep.",laborforce,562,438,438,False
+COG,"Congo, Rep.",urbanicity,440,560,440,False
+COL,Colombia,gender,631,369,369,False
+COL,Colombia,income,377,623,377,False
+COL,Colombia,education,284,715,284,False
+COL,Colombia,age_cat,185,815,185,False
+COL,Colombia,laborforce,618,382,382,False
+COL,Colombia,urbanicity,400,600,400,False
+COM,COM,gender,591,409,409,False
+COM,COM,income,356,644,356,False
+COM,COM,education,429,517,429,False
+COM,COM,age_cat,302,698,302,False
+COM,COM,laborforce,560,440,440,False
+COM,COM,urbanicity,830,170,170,False
+CRI,Costa Rica,gender,562,441,441,False
+CRI,Costa Rica,income,364,639,364,False
+CRI,Costa Rica,education,318,680,318,False
+CRI,Costa Rica,age_cat,144,859,144,False
+CRI,Costa Rica,laborforce,566,437,437,False
+CRI,Costa Rica,urbanicity,481,522,481,False
+CYP,Cyprus,gender,471,539,471,False
+CYP,Cyprus,income,359,651,359,False
+CYP,Cyprus,education,54,956,54,True
+CYP,Cyprus,age_cat,70,940,70,True
+CYP,Cyprus,laborforce,716,294,294,False
+CYP,Cyprus,urbanicity,379,586,379,False
+CZE,Czechia,gender,527,476,476,False
+CZE,Czechia,income,354,649,354,False
+CZE,Czechia,education,58,945,58,True
+CZE,Czechia,age_cat,75,928,75,True
+CZE,Czechia,laborforce,664,339,339,False
+CZE,Czechia,urbanicity,586,328,328,False
+DEU,Germany,gender,439,561,439,False
+DEU,Germany,income,321,679,321,False
+DEU,Germany,education,19,979,19,True
+DEU,Germany,age_cat,33,967,33,True
+DEU,Germany,laborforce,436,564,436,False
+DEU,Germany,urbanicity,598,388,388,False
+DNK,Denmark,gender,436,569,436,False
+DNK,Denmark,income,337,668,337,False
+DNK,Denmark,education,12,988,12,True
+DNK,Denmark,age_cat,124,881,124,False
+DNK,Denmark,laborforce,696,309,309,False
+DNK,Denmark,urbanicity,631,365,365,False
+DOM,Dominican Republic,gender,625,375,375,False
+DOM,Dominican Republic,income,392,608,392,False
+DOM,Dominican Republic,education,335,642,335,False
+DOM,Dominican Republic,age_cat,188,812,188,False
+DOM,Dominican Republic,laborforce,590,410,410,False
+DOM,Dominican Republic,urbanicity,390,610,390,False
+DZA,Algeria,gender,423,584,423,False
+DZA,Algeria,income,384,623,384,False
+DZA,Algeria,education,216,788,216,False
+DZA,Algeria,age_cat,147,860,147,False
+DZA,Algeria,laborforce,623,384,384,False
+DZA,Algeria,urbanicity,297,707,297,False
+ECU,Ecuador,gender,553,447,447,False
+ECU,Ecuador,income,344,656,344,False
+ECU,Ecuador,education,205,789,205,False
+ECU,Ecuador,age_cat,241,759,241,False
+ECU,Ecuador,laborforce,727,273,273,False
+ECU,Ecuador,urbanicity,460,540,460,False
+EGY,"Egypt, Arab Rep.",gender,509,492,492,False
+EGY,"Egypt, Arab Rep.",income,360,641,360,False
+EGY,"Egypt, Arab Rep.",education,365,636,365,False
+EGY,"Egypt, Arab Rep.",age_cat,230,771,230,False
+EGY,"Egypt, Arab Rep.",laborforce,452,549,452,False
+EGY,"Egypt, Arab Rep.",urbanicity,351,650,351,False
+ESP,Spain,gender,461,539,461,False
+ESP,Spain,income,379,621,379,False
+ESP,Spain,education,77,922,77,True
+ESP,Spain,age_cat,43,957,43,True
+ESP,Spain,laborforce,527,473,473,False
+ESP,Spain,urbanicity,412,576,412,False
+EST,Estonia,gender,561,445,445,False
+EST,Estonia,income,346,660,346,False
+EST,Estonia,education,66,938,66,True
+EST,Estonia,age_cat,57,949,57,True
+EST,Estonia,laborforce,757,249,249,False
+EST,Estonia,urbanicity,548,440,440,False
+ETH,ETH,gender,552,449,449,False
+ETH,ETH,income,345,656,345,False
+ETH,ETH,education,623,378,378,False
+ETH,ETH,age_cat,327,674,327,False
+ETH,ETH,laborforce,530,471,471,False
+ETH,ETH,urbanicity,821,180,180,False
+FIN,Finland,gender,516,484,484,False
+FIN,Finland,income,291,709,291,False
+FIN,Finland,education,69,928,69,True
+FIN,Finland,age_cat,51,949,51,True
+FIN,Finland,laborforce,571,429,429,False
+FIN,Finland,urbanicity,531,430,430,False
+FRA,France,gender,449,551,449,False
+FRA,France,income,369,631,369,False
+FRA,France,education,89,909,89,True
+FRA,France,age_cat,51,949,51,True
+FRA,France,laborforce,442,558,442,False
+FRA,France,urbanicity,719,268,268,False
+GAB,Gabon,gender,497,503,497,False
+GAB,Gabon,income,308,692,308,False
+GAB,Gabon,education,326,669,326,False
+GAB,Gabon,age_cat,251,749,251,False
+GAB,Gabon,laborforce,593,407,407,False
+GAB,Gabon,urbanicity,490,510,490,False
+GBR,United Kingdom,gender,451,549,451,False
+GBR,United Kingdom,income,358,642,358,False
+GBR,United Kingdom,education,44,950,44,True
+GBR,United Kingdom,age_cat,52,948,52,True
+GBR,United Kingdom,laborforce,428,572,428,False
+GBR,United Kingdom,urbanicity,335,600,335,False
+GEO,Georgia,gender,680,320,320,False
+GEO,Georgia,income,338,662,338,False
+GEO,Georgia,education,63,935,63,True
+GEO,Georgia,age_cat,99,901,99,True
+GEO,Georgia,laborforce,448,552,448,False
+GEO,Georgia,urbanicity,640,360,360,False
+GHA,Ghana,gender,487,513,487,False
+GHA,Ghana,income,334,666,334,False
+GHA,Ghana,education,264,734,264,False
+GHA,Ghana,age_cat,285,715,285,False
+GHA,Ghana,laborforce,746,254,254,False
+GHA,Ghana,urbanicity,540,460,460,False
+GIN,Guinea,gender,492,508,492,False
+GIN,Guinea,income,339,661,339,False
+GIN,Guinea,education,591,409,409,False
+GIN,Guinea,age_cat,356,644,356,False
+GIN,Guinea,laborforce,704,296,296,False
+GIN,Guinea,urbanicity,660,340,340,False
+GMB,GMB,gender,501,507,501,False
+GMB,GMB,income,339,669,339,False
+GMB,GMB,education,412,593,412,False
+GMB,GMB,age_cat,366,642,366,False
+GMB,GMB,laborforce,461,547,461,False
+GMB,GMB,urbanicity,512,496,496,False
+GRC,Greece,gender,502,502,502,False
+GRC,Greece,income,276,728,276,False
+GRC,Greece,education,30,968,30,True
+GRC,Greece,age_cat,46,958,46,True
+GRC,Greece,laborforce,650,354,354,False
+GRC,Greece,urbanicity,414,482,414,False
+GTM,Guatemala,gender,677,323,323,False
+GTM,Guatemala,income,358,642,358,False
+GTM,Guatemala,education,519,467,467,False
+GTM,Guatemala,age_cat,235,765,235,False
+GTM,Guatemala,laborforce,588,412,412,False
+GTM,Guatemala,urbanicity,630,370,370,False
+HKG,"Hong Kong SAR, China",gender,557,449,449,False
+HKG,"Hong Kong SAR, China",income,344,662,344,False
+HKG,"Hong Kong SAR, China",education,123,883,123,False
+HKG,"Hong Kong SAR, China",age_cat,91,915,91,True
+HKG,"Hong Kong SAR, China",laborforce,626,380,380,False
+HKG,"Hong Kong SAR, China",urbanicity,15,991,15,True
+HND,Honduras,gender,719,285,285,False
+HND,Honduras,income,340,664,340,False
+HND,Honduras,education,587,409,409,False
+HND,Honduras,age_cat,158,846,158,False
+HND,Honduras,laborforce,549,455,455,False
+HND,Honduras,urbanicity,601,403,403,False
+HRV,Croatia,gender,534,466,466,False
+HRV,Croatia,income,368,632,368,False
+HRV,Croatia,education,104,891,104,False
+HRV,Croatia,age_cat,95,905,95,True
+HRV,Croatia,laborforce,608,392,392,False
+HRV,Croatia,urbanicity,760,240,240,False
+HUN,Hungary,gender,516,490,490,False
+HUN,Hungary,income,306,700,306,False
+HUN,Hungary,education,60,946,60,True
+HUN,Hungary,age_cat,47,959,47,True
+HUN,Hungary,laborforce,607,399,399,False
+HUN,Hungary,urbanicity,536,427,427,False
+IDN,Indonesia,gender,557,511,511,False
+IDN,Indonesia,income,409,659,409,False
+IDN,Indonesia,education,380,687,380,False
+IDN,Indonesia,age_cat,191,877,191,False
+IDN,Indonesia,laborforce,661,407,407,False
+IDN,Indonesia,urbanicity,613,455,455,False
+IND,India,gender,1526,1474,1474,False
+IND,India,income,1077,1923,1077,False
+IND,India,education,1680,1320,1320,False
+IND,India,age_cat,722,2278,722,False
+IND,India,laborforce,1793,1207,1207,False
+IND,India,urbanicity,2040,960,960,False
+IRL,Ireland,gender,442,558,442,False
+IRL,Ireland,income,362,638,362,False
+IRL,Ireland,education,13,987,13,True
+IRL,Ireland,age_cat,58,942,58,True
+IRL,Ireland,laborforce,518,482,482,False
+IRL,Ireland,urbanicity,706,265,265,False
+IRN,"Iran, Islamic Rep.",gender,526,482,482,False
+IRN,"Iran, Islamic Rep.",income,336,672,336,False
+IRN,"Iran, Islamic Rep.",education,203,805,203,False
+IRN,"Iran, Islamic Rep.",age_cat,137,871,137,False
+IRN,"Iran, Islamic Rep.",laborforce,463,545,463,False
+IRN,"Iran, Islamic Rep.",urbanicity,500,508,500,False
+IRQ,Iraq,gender,443,557,443,False
+IRQ,Iraq,income,319,681,319,False
+IRQ,Iraq,education,360,633,360,False
+IRQ,Iraq,age_cat,207,793,207,False
+IRQ,Iraq,laborforce,457,543,457,False
+IRQ,Iraq,urbanicity,359,641,359,False
+ISL,ISL,gender,259,241,241,False
+ISL,ISL,income,185,315,185,False
+ISL,ISL,education,186,311,186,False
+ISL,ISL,age_cat,73,427,73,True
+ISL,ISL,laborforce,385,115,115,False
+ISL,ISL,urbanicity,382,77,77,True
+ISR,Israel,gender,512,489,489,False
+ISR,Israel,income,341,660,341,False
+ISR,Israel,education,47,954,47,True
+ISR,Israel,age_cat,156,845,156,False
+ISR,Israel,laborforce,634,367,367,False
+ISR,Israel,urbanicity,391,610,391,False
+ITA,Italy,gender,512,489,489,False
+ITA,Italy,income,337,664,337,False
+ITA,Italy,education,192,809,192,False
+ITA,Italy,age_cat,84,917,84,True
+ITA,Italy,laborforce,600,401,401,False
+ITA,Italy,urbanicity,491,456,456,False
+JOR,Jordan,gender,615,391,391,False
+JOR,Jordan,income,342,664,342,False
+JOR,Jordan,education,219,780,219,False
+JOR,Jordan,age_cat,244,762,244,False
+JOR,Jordan,laborforce,242,764,242,False
+JOR,Jordan,urbanicity,321,685,321,False
+JPN,Japan,gender,372,636,372,False
+JPN,Japan,income,380,628,380,False
+JPN,Japan,education,89,906,89,True
+JPN,Japan,age_cat,65,943,65,True
+JPN,Japan,laborforce,667,341,341,False
+JPN,Japan,urbanicity,248,562,248,False
+KAZ,Kazakhstan,gender,589,411,411,False
+KAZ,Kazakhstan,income,369,631,369,False
+KAZ,Kazakhstan,education,79,916,79,True
+KAZ,Kazakhstan,age_cat,144,856,144,False
+KAZ,Kazakhstan,laborforce,654,346,346,False
+KAZ,Kazakhstan,urbanicity,528,472,472,False
+KEN,Kenya,gender,544,456,456,False
+KEN,Kenya,income,327,673,327,False
+KEN,Kenya,education,266,733,266,False
+KEN,Kenya,age_cat,383,617,383,False
+KEN,Kenya,laborforce,729,271,271,False
+KEN,Kenya,urbanicity,768,232,232,False
+KGZ,Kyrgyz Republic,gender,574,426,426,False
+KGZ,Kyrgyz Republic,income,369,631,369,False
+KGZ,Kyrgyz Republic,education,120,880,120,False
+KGZ,Kyrgyz Republic,age_cat,170,830,170,False
+KGZ,Kyrgyz Republic,laborforce,555,445,445,False
+KGZ,Kyrgyz Republic,urbanicity,760,240,240,False
+KHM,Cambodia,gender,614,386,386,False
+KHM,Cambodia,income,429,571,429,False
+KHM,Cambodia,education,919,81,81,True
+KHM,Cambodia,age_cat,170,830,170,False
+KHM,Cambodia,laborforce,727,273,273,False
+KHM,Cambodia,urbanicity,840,160,160,False
+KOR,"Korea, Rep.",gender,447,556,447,False
+KOR,"Korea, Rep.",income,411,592,411,False
+KOR,"Korea, Rep.",education,171,831,171,False
+KOR,"Korea, Rep.",age_cat,51,952,51,True
+KOR,"Korea, Rep.",laborforce,625,378,378,False
+KOR,"Korea, Rep.",urbanicity,210,766,210,False
+KWT,KWT,gender,223,780,223,False
+KWT,KWT,income,381,622,381,False
+KWT,KWT,education,69,932,69,True
+KWT,KWT,age_cat,130,873,130,False
+KWT,KWT,laborforce,723,280,280,False
+KWT,KWT,urbanicity,58,877,58,True
+LAO,LAO,gender,499,501,499,False
+LAO,LAO,income,339,661,339,False
+LAO,LAO,education,550,449,449,False
+LAO,LAO,age_cat,158,842,158,False
+LAO,LAO,laborforce,967,33,33,True
+LAO,LAO,urbanicity,950,50,50,True
+LBN,Lebanon,gender,517,493,493,False
+LBN,Lebanon,income,372,638,372,False
+LBN,Lebanon,education,260,750,260,False
+LBN,Lebanon,age_cat,230,780,230,False
+LBN,Lebanon,laborforce,461,549,461,False
+LBN,Lebanon,urbanicity,680,330,330,False
+LBR,LBR,gender,552,449,449,False
+LBR,LBR,income,355,646,355,False
+LBR,LBR,education,578,422,422,False
+LBR,LBR,age_cat,333,668,333,False
+LBR,LBR,laborforce,767,234,234,False
+LBR,LBR,urbanicity,651,350,350,False
+LBY,LBY,gender,459,541,459,False
+LBY,LBY,income,380,620,380,False
+LBY,LBY,education,132,864,132,False
+LBY,LBY,age_cat,310,690,310,False
+LBY,LBY,laborforce,531,469,469,False
+LBY,LBY,urbanicity,453,547,453,False
+LKA,Sri Lanka,gender,597,403,403,False
+LKA,Sri Lanka,income,389,611,389,False
+LKA,Sri Lanka,education,334,666,334,False
+LKA,Sri Lanka,age_cat,142,858,142,False
+LKA,Sri Lanka,laborforce,427,573,427,False
+LKA,Sri Lanka,urbanicity,630,370,370,False
+LSO,LSO,gender,658,362,362,False
+LSO,LSO,income,0,0,0,True
+LSO,LSO,education,382,620,382,False
+LSO,LSO,age_cat,231,789,231,False
+LSO,LSO,laborforce,390,630,390,False
+LSO,LSO,urbanicity,873,147,147,False
+LTU,Lithuania,gender,595,417,417,False
+LTU,Lithuania,income,337,675,337,False
+LTU,Lithuania,education,14,991,14,True
+LTU,Lithuania,age_cat,59,953,59,True
+LTU,Lithuania,laborforce,728,284,284,False
+LTU,Lithuania,urbanicity,328,668,328,False
+LVA,Latvia,gender,571,430,430,False
+LVA,Latvia,income,328,673,328,False
+LVA,Latvia,education,74,918,74,True
+LVA,Latvia,age_cat,76,925,76,True
+LVA,Latvia,laborforce,791,210,210,False
+LVA,Latvia,urbanicity,517,443,443,False
+MAR,MAR,gender,560,454,454,False
+MAR,MAR,income,375,639,375,False
+MAR,MAR,education,634,376,376,False
+MAR,MAR,age_cat,185,829,185,False
+MAR,MAR,laborforce,371,643,371,False
+MAR,MAR,urbanicity,455,559,455,False
+MDA,Moldova,gender,504,496,496,False
+MDA,Moldova,income,351,649,351,False
+MDA,Moldova,education,59,936,59,True
+MDA,Moldova,age_cat,178,822,178,False
+MDA,Moldova,laborforce,522,478,478,False
+MDA,Moldova,urbanicity,770,230,230,False
+MDG,Madagascar,gender,556,444,444,False
+MDG,Madagascar,income,357,643,357,False
+MDG,Madagascar,education,702,292,292,False
+MDG,Madagascar,age_cat,260,740,260,False
+MDG,Madagascar,laborforce,846,154,154,False
+MDG,Madagascar,urbanicity,850,150,150,False
+MEX,Mexico,gender,603,447,447,False
+MEX,Mexico,income,366,684,366,False
+MEX,Mexico,education,306,739,306,False
+MEX,Mexico,age_cat,166,884,166,False
+MEX,Mexico,laborforce,649,401,401,False
+MEX,Mexico,urbanicity,441,609,441,False
+MKD,North Macedonia,gender,545,455,455,False
+MKD,North Macedonia,income,342,658,342,False
+MKD,North Macedonia,education,244,756,244,False
+MKD,North Macedonia,age_cat,68,932,68,True
+MKD,North Macedonia,laborforce,432,568,432,False
+MKD,North Macedonia,urbanicity,569,431,431,False
+MLI,Mali,gender,434,568,434,False
+MLI,Mali,income,300,702,300,False
+MLI,Mali,education,636,363,363,False
+MLI,Mali,age_cat,256,746,256,False
+MLI,Mali,laborforce,776,226,226,False
+MLI,Mali,urbanicity,708,294,294,False
+MLT,Malta,gender,537,469,469,False
+MLT,Malta,income,376,630,376,False
+MLT,Malta,education,74,929,74,True
+MLT,Malta,age_cat,69,937,69,True
+MLT,Malta,laborforce,593,413,413,False
+MLT,Malta,urbanicity,593,412,412,False
+MNE,MNE,gender,530,470,470,False
+MNE,MNE,income,310,690,310,False
+MNE,MNE,education,116,882,116,False
+MNE,MNE,age_cat,100,900,100,False
+MNE,MNE,laborforce,527,473,473,False
+MNE,MNE,urbanicity,680,320,320,False
+MNG,Mongolia,gender,595,405,405,False
+MNG,Mongolia,income,363,637,363,False
+MNG,Mongolia,education,260,739,260,False
+MNG,Mongolia,age_cat,195,805,195,False
+MNG,Mongolia,laborforce,639,361,361,False
+MNG,Mongolia,urbanicity,570,430,430,False
+MOZ,MOZ,gender,533,475,475,False
+MOZ,MOZ,income,317,691,317,False
+MOZ,MOZ,education,446,554,446,False
+MOZ,MOZ,age_cat,356,652,356,False
+MOZ,MOZ,laborforce,527,481,481,False
+MOZ,MOZ,urbanicity,744,264,264,False
+MRT,Mauritania,gender,513,487,487,False
+MRT,Mauritania,income,341,659,341,False
+MRT,Mauritania,education,454,546,454,False
+MRT,Mauritania,age_cat,329,671,329,False
+MRT,Mauritania,laborforce,558,442,442,False
+MRT,Mauritania,urbanicity,650,350,350,False
+MUS,Mauritius,gender,453,547,453,False
+MUS,Mauritius,income,278,722,278,False
+MUS,Mauritius,education,242,754,242,False
+MUS,Mauritius,age_cat,151,849,151,False
+MUS,Mauritius,laborforce,633,367,367,False
+MUS,Mauritius,urbanicity,600,400,400,False
+MWI,Malawi,gender,554,446,446,False
+MWI,Malawi,income,354,646,354,False
+MWI,Malawi,education,617,382,382,False
+MWI,Malawi,age_cat,340,660,340,False
+MWI,Malawi,laborforce,574,426,426,False
+MWI,Malawi,urbanicity,888,112,112,False
+MYS,Malaysia,gender,543,457,457,False
+MYS,Malaysia,income,353,647,353,False
+MYS,Malaysia,education,184,814,184,False
+MYS,Malaysia,age_cat,149,851,149,False
+MYS,Malaysia,laborforce,576,424,424,False
+MYS,Malaysia,urbanicity,490,510,490,False
+NAM,NAM,gender,514,486,486,False
+NAM,NAM,income,305,695,305,False
+NAM,NAM,education,207,782,207,False
+NAM,NAM,age_cat,230,770,230,False
+NAM,NAM,laborforce,541,459,459,False
+NAM,NAM,urbanicity,790,210,210,False
+NER,Niger,gender,537,463,463,False
+NER,Niger,income,357,643,357,False
+NER,Niger,education,790,208,208,False
+NER,Niger,age_cat,333,667,333,False
+NER,Niger,laborforce,766,234,234,False
+NER,Niger,urbanicity,790,210,210,False
+NGA,Nigeria,gender,447,553,447,False
+NGA,Nigeria,income,315,685,315,False
+NGA,Nigeria,education,164,834,164,False
+NGA,Nigeria,age_cat,307,693,307,False
+NGA,Nigeria,laborforce,795,205,205,False
+NGA,Nigeria,urbanicity,470,530,470,False
+NIC,Nicaragua,gender,648,482,482,False
+NIC,Nicaragua,income,316,814,316,False
+NIC,Nicaragua,education,288,833,288,False
+NIC,Nicaragua,age_cat,214,916,214,False
+NIC,Nicaragua,laborforce,869,261,261,False
+NIC,Nicaragua,urbanicity,558,554,554,False
+NLD,Netherlands,gender,469,535,469,False
+NLD,Netherlands,income,344,660,344,False
+NLD,Netherlands,education,24,968,24,True
+NLD,Netherlands,age_cat,85,919,85,True
+NLD,Netherlands,laborforce,611,393,393,False
+NLD,Netherlands,urbanicity,435,472,435,False
+NOR,NOR,gender,473,534,473,False
+NOR,NOR,income,331,676,331,False
+NOR,NOR,education,46,946,46,True
+NOR,NOR,age_cat,65,942,65,True
+NOR,NOR,laborforce,719,288,288,False
+NOR,NOR,urbanicity,521,383,383,False
+NPL,Nepal,gender,535,465,465,False
+NPL,Nepal,income,331,669,331,False
+NPL,Nepal,education,634,366,366,False
+NPL,Nepal,age_cat,215,785,215,False
+NPL,Nepal,laborforce,508,492,492,False
+NPL,Nepal,urbanicity,830,170,170,False
+NZL,New Zealand,gender,496,504,496,False
+NZL,New Zealand,income,341,659,341,False
+NZL,New Zealand,education,64,928,64,True
+NZL,New Zealand,age_cat,99,901,99,True
+NZL,New Zealand,laborforce,661,339,339,False
+NZL,New Zealand,urbanicity,471,440,440,False
+OMN,OMN,gender,287,713,287,False
+OMN,OMN,income,352,648,352,False
+OMN,OMN,education,136,834,136,False
+OMN,OMN,age_cat,129,871,129,False
+OMN,OMN,laborforce,641,359,359,False
+OMN,OMN,urbanicity,553,414,414,False
+PAK,Pakistan,gender,500,500,500,False
+PAK,Pakistan,income,298,702,298,False
+PAK,Pakistan,education,553,446,446,False
+PAK,Pakistan,age_cat,240,760,240,False
+PAK,Pakistan,laborforce,477,523,477,False
+PAK,Pakistan,urbanicity,460,540,460,False
+PAN,Panama,gender,607,403,403,False
+PAN,Panama,income,380,630,380,False
+PAN,Panama,education,195,812,195,False
+PAN,Panama,age_cat,177,833,177,False
+PAN,Panama,laborforce,562,448,448,False
+PAN,Panama,urbanicity,564,446,446,False
+PER,Peru,gender,594,406,406,False
+PER,Peru,income,370,630,370,False
+PER,Peru,education,170,829,170,False
+PER,Peru,age_cat,203,797,203,False
+PER,Peru,laborforce,698,302,302,False
+PER,Peru,urbanicity,460,540,460,False
+PHL,Philippines,gender,566,434,434,False
+PHL,Philippines,income,336,664,336,False
+PHL,Philippines,education,380,620,380,False
+PHL,Philippines,age_cat,196,804,196,False
+PHL,Philippines,laborforce,569,431,431,False
+PHL,Philippines,urbanicity,620,380,380,False
+POL,Poland,gender,580,423,423,False
+POL,Poland,income,360,643,360,False
+POL,Poland,education,86,916,86,True
+POL,Poland,age_cat,87,916,87,True
+POL,Poland,laborforce,597,406,406,False
+POL,Poland,urbanicity,713,290,290,False
+PRT,Portugal,gender,502,499,499,False
+PRT,Portugal,income,311,690,311,False
+PRT,Portugal,education,170,828,170,False
+PRT,Portugal,age_cat,68,933,68,True
+PRT,Portugal,laborforce,663,338,338,False
+PRT,Portugal,urbanicity,524,434,434,False
+PRY,PRY,gender,625,375,375,False
+PRY,PRY,income,355,645,355,False
+PRY,PRY,education,384,612,384,False
+PRY,PRY,age_cat,163,837,163,False
+PRY,PRY,laborforce,668,332,332,False
+PRY,PRY,urbanicity,620,380,380,False
+PSE,West Bank and Gaza,gender,564,436,436,False
+PSE,West Bank and Gaza,income,370,630,370,False
+PSE,West Bank and Gaza,education,185,814,185,False
+PSE,West Bank and Gaza,age_cat,274,726,274,False
+PSE,West Bank and Gaza,laborforce,296,704,296,False
+PSE,West Bank and Gaza,urbanicity,541,459,459,False
+ROU,Romania,gender,543,457,457,False
+ROU,Romania,income,358,642,358,False
+ROU,Romania,education,223,777,223,False
+ROU,Romania,age_cat,63,937,63,True
+ROU,Romania,laborforce,429,571,429,False
+ROU,Romania,urbanicity,700,300,300,False
+RUS,Russian Federation,gender,427,573,427,False
+RUS,Russian Federation,income,301,699,301,False
+RUS,Russian Federation,education,49,948,49,True
+RUS,Russian Federation,age_cat,147,853,147,False
+RUS,Russian Federation,laborforce,759,241,241,False
+RUS,Russian Federation,urbanicity,302,533,302,False
+SAU,Saudi Arabia,gender,441,577,441,False
+SAU,Saudi Arabia,income,376,642,376,False
+SAU,Saudi Arabia,education,30,988,30,True
+SAU,Saudi Arabia,age_cat,240,778,240,False
+SAU,Saudi Arabia,laborforce,664,354,354,False
+SAU,Saudi Arabia,urbanicity,120,898,120,False
+SEN,Senegal,gender,521,479,479,False
+SEN,Senegal,income,315,685,315,False
+SEN,Senegal,education,463,536,463,False
+SEN,Senegal,age_cat,275,725,275,False
+SEN,Senegal,laborforce,769,231,231,False
+SEN,Senegal,urbanicity,490,510,490,False
+SGP,Singapore,gender,375,625,375,False
+SGP,Singapore,income,347,653,347,False
+SGP,Singapore,education,24,971,24,True
+SGP,Singapore,age_cat,137,863,137,False
+SGP,Singapore,laborforce,795,205,205,False
+SGP,Singapore,urbanicity,0,1000,0,True
+SLE,Sierra Leone,gender,523,478,478,False
+SLE,Sierra Leone,income,372,629,372,False
+SLE,Sierra Leone,education,485,516,485,False
+SLE,Sierra Leone,age_cat,369,632,369,False
+SLE,Sierra Leone,laborforce,616,385,385,False
+SLE,Sierra Leone,urbanicity,580,421,421,False
+SLV,El Salvador,gender,673,327,327,False
+SLV,El Salvador,income,346,654,346,False
+SLV,El Salvador,education,594,403,403,False
+SLV,El Salvador,age_cat,147,853,147,False
+SLV,El Salvador,laborforce,525,475,475,False
+SLV,El Salvador,urbanicity,580,420,420,False
+SRB,Serbia,gender,569,431,431,False
+SRB,Serbia,income,342,658,342,False
+SRB,Serbia,education,151,848,151,False
+SRB,Serbia,age_cat,95,905,95,True
+SRB,Serbia,laborforce,524,476,476,False
+SRB,Serbia,urbanicity,610,390,390,False
+SVK,Slovak Republic,gender,530,471,471,False
+SVK,Slovak Republic,income,394,607,394,False
+SVK,Slovak Republic,education,64,937,64,True
+SVK,Slovak Republic,age_cat,63,938,63,True
+SVK,Slovak Republic,laborforce,554,447,447,False
+SVK,Slovak Republic,urbanicity,821,180,180,False
+SVN,Slovenia,gender,572,429,429,False
+SVN,Slovenia,income,325,676,325,False
+SVN,Slovenia,education,54,941,54,True
+SVN,Slovenia,age_cat,58,943,58,True
+SVN,Slovenia,laborforce,608,393,393,False
+SVN,Slovenia,urbanicity,718,221,221,False
+SWE,Sweden,gender,441,563,441,False
+SWE,Sweden,income,357,647,357,False
+SWE,Sweden,education,7,996,7,True
+SWE,Sweden,age_cat,70,934,70,True
+SWE,Sweden,laborforce,673,331,331,False
+SWE,Sweden,urbanicity,517,391,391,False
+SWZ,SWZ,gender,664,387,387,False
+SWZ,SWZ,income,350,701,350,False
+SWZ,SWZ,education,286,755,286,False
+SWZ,SWZ,age_cat,271,780,271,False
+SWZ,SWZ,laborforce,578,473,473,False
+SWZ,SWZ,urbanicity,1051,0,0,True
+TCD,Chad,gender,448,552,448,False
+TCD,Chad,income,313,687,313,False
+TCD,Chad,education,612,385,385,False
+TCD,Chad,age_cat,349,651,349,False
+TCD,Chad,laborforce,692,308,308,False
+TCD,Chad,urbanicity,830,170,170,False
+TGO,Togo,gender,430,570,430,False
+TGO,Togo,income,323,677,323,False
+TGO,Togo,education,334,664,334,False
+TGO,Togo,age_cat,339,661,339,False
+TGO,Togo,laborforce,736,264,264,False
+TGO,Togo,urbanicity,640,360,360,False
+THA,Thailand,gender,585,415,415,False
+THA,Thailand,income,407,593,407,False
+THA,Thailand,education,658,337,337,False
+THA,Thailand,age_cat,116,884,116,False
+THA,Thailand,laborforce,735,265,265,False
+THA,Thailand,urbanicity,670,330,330,False
+TJK,Tajikistan,gender,570,430,430,False
+TJK,Tajikistan,income,332,668,332,False
+TJK,Tajikistan,education,229,769,229,False
+TJK,Tajikistan,age_cat,181,819,181,False
+TJK,Tajikistan,laborforce,498,502,498,False
+TJK,Tajikistan,urbanicity,700,300,300,False
+TTO,TTO,gender,239,263,239,False
+TTO,TTO,income,157,345,157,False
+TTO,TTO,education,123,364,123,False
+TTO,TTO,age_cat,47,455,47,True
+TTO,TTO,laborforce,312,190,190,False
+TTO,TTO,urbanicity,250,252,250,False
+TUN,TUN,gender,511,489,489,False
+TUN,TUN,income,335,665,335,False
+TUN,TUN,education,334,666,334,False
+TUN,TUN,age_cat,215,785,215,False
+TUN,TUN,laborforce,487,513,487,False
+TUN,TUN,urbanicity,530,470,470,False
+TUR,Turkiye,gender,497,503,497,False
+TUR,Turkiye,income,357,643,357,False
+TUR,Turkiye,education,175,825,175,False
+TUR,Turkiye,age_cat,173,827,173,False
+TUR,Turkiye,laborforce,506,494,494,False
+TUR,Turkiye,urbanicity,295,705,295,False
+TWN,"Taiwan, China",gender,451,549,451,False
+TWN,"Taiwan, China",income,340,660,340,False
+TWN,"Taiwan, China",education,95,903,95,True
+TWN,"Taiwan, China",age_cat,98,902,98,True
+TWN,"Taiwan, China",laborforce,744,256,256,False
+TWN,"Taiwan, China",urbanicity,150,850,150,False
+TZA,Tanzania,gender,545,455,455,False
+TZA,Tanzania,income,349,651,349,False
+TZA,Tanzania,education,641,359,359,False
+TZA,Tanzania,age_cat,312,688,312,False
+TZA,Tanzania,laborforce,781,219,219,False
+TZA,Tanzania,urbanicity,792,208,208,False
+UGA,Uganda,gender,514,486,486,False
+UGA,Uganda,income,310,690,310,False
+UGA,Uganda,education,355,643,355,False
+UGA,Uganda,age_cat,370,630,370,False
+UGA,Uganda,laborforce,803,197,197,False
+UGA,Uganda,urbanicity,832,168,168,False
+UKR,Ukraine,gender,596,404,404,False
+UKR,Ukraine,income,321,679,321,False
+UKR,Ukraine,education,7,991,7,True
+UKR,Ukraine,age_cat,65,935,65,True
+UKR,Ukraine,laborforce,668,332,332,False
+UKR,Ukraine,urbanicity,418,488,418,False
+URY,Uruguay,gender,567,433,433,False
+URY,Uruguay,income,318,682,318,False
+URY,Uruguay,education,447,553,447,False
+URY,Uruguay,age_cat,106,894,106,False
+URY,Uruguay,laborforce,562,438,438,False
+URY,Uruguay,urbanicity,430,570,430,False
+USA,United States,gender,463,537,463,False
+USA,United States,income,301,699,301,False
+USA,United States,education,7,993,7,True
+USA,United States,age_cat,129,871,129,False
+USA,United States,laborforce,648,352,352,False
+USA,United States,urbanicity,482,505,482,False
+UZB,Uzbekistan,gender,653,347,347,False
+UZB,Uzbekistan,income,374,626,374,False
+UZB,Uzbekistan,education,118,881,118,False
+UZB,Uzbekistan,age_cat,153,847,153,False
+UZB,Uzbekistan,laborforce,442,558,442,False
+UZB,Uzbekistan,urbanicity,664,336,336,False
+VEN,"Venezuela, RB",gender,449,551,449,False
+VEN,"Venezuela, RB",income,351,649,351,False
+VEN,"Venezuela, RB",education,188,811,188,False
+VEN,"Venezuela, RB",age_cat,132,868,132,False
+VEN,"Venezuela, RB",laborforce,810,190,190,False
+VEN,"Venezuela, RB",urbanicity,282,538,282,False
+VNM,Viet Nam,gender,571,429,429,False
+VNM,Viet Nam,income,392,608,392,False
+VNM,Viet Nam,education,218,780,218,False
+VNM,Viet Nam,age_cat,215,785,215,False
+VNM,Viet Nam,laborforce,784,216,216,False
+VNM,Viet Nam,urbanicity,680,320,320,False
+XKX,Kosovo,gender,537,463,463,False
+XKX,Kosovo,income,319,681,319,False
+XKX,Kosovo,education,384,616,384,False
+XKX,Kosovo,age_cat,155,845,155,False
+XKX,Kosovo,laborforce,402,598,402,False
+XKX,Kosovo,urbanicity,744,256,256,False
+ZAF,South Africa,gender,569,431,431,False
+ZAF,South Africa,income,343,657,343,False
+ZAF,South Africa,education,152,809,152,False
+ZAF,South Africa,age_cat,221,779,221,False
+ZAF,South Africa,laborforce,408,592,408,False
+ZAF,South Africa,urbanicity,510,490,490,False
+ZMB,Zambia,gender,518,482,482,False
+ZMB,Zambia,income,264,736,264,False
+ZMB,Zambia,education,265,735,265,False
+ZMB,Zambia,age_cat,331,669,331,False
+ZMB,Zambia,laborforce,604,396,396,False
+ZMB,Zambia,urbanicity,536,464,464,False
+ZWE,Zimbabwe,gender,524,477,477,False
+ZWE,Zimbabwe,income,329,672,329,False
+ZWE,Zimbabwe,education,250,750,250,False
+ZWE,Zimbabwe,age_cat,292,709,292,False
+ZWE,Zimbabwe,laborforce,462,539,462,False
+ZWE,Zimbabwe,urbanicity,751,250,250,False

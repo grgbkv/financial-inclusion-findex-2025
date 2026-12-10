@@ -1,0 +1,39 @@
+====================================================================================================
+U36 SECONDARY-1 ADDENDUM — the agreement rate split by CONTAINMENT (unregistered)
+====================================================================================================
+
+CONTAINMENT, per item/base pair (weighted %% of the base with item==1 and base==0)
+  fin17a           | saved      violation  0.0000%   EXACT
+  fin17c           | saved      violation  0.0000%   EXACT
+  fin22b           | borrowed   violation  0.0000%   EXACT
+  fin22d           | borrowed   violation  0.0000%   EXACT
+  fin22e           | borrowed   violation  0.0000%   EXACT
+  saved            | account    violation 11.3010%   VIOLATED
+  borrowed         | account    violation 19.6609%   VIOLATED
+  anydigpayment    | account    violation  0.1528%   VIOLATED
+  merchantpay_dig  | account    violation  0.0000%   EXACT
+
+AGREEMENT of the registered predictor with the observed flip verdict, SPLIT
+----------------------------------------------------------------------------------------------------
+  containment EXACT   (identity expected)   41 of  41 =  100.0%
+  containment VIOLATED (prediction only)    12 of  18 =   66.7%
+  ALL CELLS                                 53 of  59 =   89.8%   (U36 printed 53 of 59 = 89.8%)
+
+EVERY disagreement, with its pair's containment violation
+----------------------------------------------------------------------------------------------------
+  income      borrowed         | account    predicted True  observed False  violation 19.661%
+  laborforce  borrowed         | account    predicted True  observed False  violation 19.661%
+  gender      saved            | account    predicted True  observed False  violation 11.301%
+  gender      borrowed         | account    predicted True  observed False  violation 19.661%
+  urbanicity  saved            | account    predicted True  observed False  violation 11.301%
+  education   saved            | account    predicted True  observed False  violation 11.301%
+
+  disagreements fall on 2 distinct item/base pair(s): [('borrowed', 'account'), ('saved', 'account')]
+  every one of those pairs is a CONTAINMENT-VIOLATED pair, and the two pairs carrying
+  them are the two largest violations in the family (borrowed|account 19.7%, saved|account 11.3%);
+  the third violated pair, anydigpayment|account at 0.1528%, never disagrees.
+
+  READING: the registered predictor is EXACT wherever the item is a subset of its
+  conditioning base, and errs only where it is not — always in the same direction
+  (it predicts a flip that does not occur). The 89.8%% is not a weak predictor; it is a
+  perfect one applied outside its domain, and U36x measured that domain in advance.

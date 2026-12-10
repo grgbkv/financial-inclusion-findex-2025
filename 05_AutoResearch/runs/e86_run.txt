@@ -1,0 +1,216 @@
+======================================================================================================================
+E86 -- IS `mixed-lens` A LENS ARTIFACT WITH A LABEL?  The four-way screen's STABILITY CRITERION
+Agenda item 39.5.  pan_dev, group=='all'.  Screening wave 2014; outcome waves 2017 and 2021.
+Anchors ['g20_any', 'account_t_d', 'save_any_t_d'] (B38, three declared, all present in all three waves).
+B14/B16 NOT engaged -- cross-sectional classes only, no delta, no long difference, no wave path
+in the claim.  B20's DENOMINATOR clause IS engaged: ONE fixed economy set per cell, held
+identical across the three waves.
+======================================================================================================================
+
+----------------------------------------------------------------------------------------------------------------------
+FAMILY -- three clauses, all mechanical, stated in the registration
+----------------------------------------------------------------------------------------------------------------------
+   clause 1: share-valued and reporting in all three waves on >= 30 economies : 61
+   committed artifacts scanned (identifier columns only)              : 58
+   EXCLUDERS (carry an anchor/r_w column AND a wave column on a primary wave):
+      e75_pairs.csv                  names 52 identifiers
+      e76_cells.csv                  names 4 identifiers
+      e76_level_vs_cond.csv          names 4 identifiers
+      e85_grid.csv                   names 15 identifiers
+   clause 2 (cell-grain freshness, E85's repaired clause 3): excluded  : 27
+      fin10, fin22d, fin24aN, fin24aP, fin2_t_d, fin30, fin31a, fin31a_31b, fin31b, fin31d, fin32_acc, fin32_n33_34c, fin32_n33_acc, fin34a, fin34c, fin37, fin37_39_acc, fin37_39a, fin37_39b, fin37_39c, fin37_39d, fin42, fin42_acc, fin43c, fing2p_card, fing2p_fin, fing2p_mob
+   surviving clauses 1 + 2                                            : 34
+   (e85_grid.csv names 15 items; all are excluded above, so every cell below is
+    FRESH and the primary is an OUT-OF-SAMPLE test of E85's 12 of 13.)
+
+   clause 3 (B20): one fixed economy set per cell, >= 30 economies in all three waves;
+      an item is never its own anchor; every drop reason is COMPUTED (B30 clause 2).
+   CELLS SURVIVING ALL THREE CLAUSES: 93 item x anchor cells (32 distinct items)
+   dropped: 9 cells
+      item is its own anchor                     : 3
+      fixed common set below the 30-economy floor : 6
+      nan correlation in some wave               : 0
+
+----------------------------------------------------------------------------------------------------------------------
+THE GRID -- r_w per wave on the ONE fixed common set, and the class path
+----------------------------------------------------------------------------------------------------------------------
+item                 anchor            n  neff   r_w 2014   r_w 2017   r_w 2021  range_w   part  held  classes 14/17/21
+fin32_n33            g20_any          77  7.25     +0.719     +0.713     -0.321    1.040  CLEAN    no  align -> align -> mixed
+fin32_n33            account_t_d      77  7.25     +0.699     +0.390     -0.254    0.953  CLEAN    no  align -> align -> mixed
+fin32_n33_34d        g20_any          77  7.25     +0.662     +0.277     -0.217    0.879  CLEAN    no  align -> indep -> indep
+fin32_n33_34d        account_t_d      77  7.25     +0.549     +0.122     -0.120    0.669  CLEAN    no  align -> indep -> indep
+borrow_any_t_d       account_t_d      77  7.25     -0.140     +0.104     +0.489    0.629  CLEAN    no  indep -> indep -> mixed
+borrow_any_t_d       g20_any          77  7.25     +0.022     +0.244     +0.642    0.620  CLEAN    no  indep -> indep -> mixed
+fin32_n33_34a        account_t_d      77  7.25     +0.696     +0.541     +0.137    0.559  CLEAN    no  align -> align -> mixed
+fin32_33_34d         g20_any          77  7.25     +0.448     +0.273     -0.105    0.553  CLEAN    no  align -> indep -> indep
+fin32_33_34b         g20_any          77  7.25     +0.168     +0.634     +0.117    0.518  CLEAN    no  indep -> align -> mixed
+fin34d               save_any_t_d     77  7.25     +0.206     -0.155     +0.359    0.514  CLEAN    no  indep -> indep -> mixed
+fin22g               save_any_t_d     77  7.25     +0.121     +0.120     +0.614    0.494  CLEAN    no  indep -> indep -> mixed
+fin31d_s             save_any_t_d     58  6.94     -0.093     +0.380     +0.000    0.474  CLEAN    no  indep -> mixed -> indep
+fin32_33_acc         g20_any          77  7.25     +0.548     +0.486     +0.085    0.462  CLEAN    no  align -> align -> mixed
+fin22a_22a1_22g_d    save_any_t_d     77  7.25     +0.211     +0.316     +0.656    0.445  CLEAN    no  indep -> mixed -> mixed
+fin32_33_34c         save_any_t_d     77  7.25     -0.014     +0.272     -0.152    0.424  CLEAN   yes  indep -> indep -> indep
+fin32_33             save_any_t_d     77  7.25     +0.050     +0.244     -0.176    0.420  CLEAN   yes  indep -> indep -> indep
+fin22a               save_any_t_d     77  7.25     +0.211     +0.316     +0.627    0.415  CLEAN    no  indep -> mixed -> mixed
+fin22b               account_t_d      77  7.25     -0.246     +0.142     -0.211    0.388  CLEAN   yes  indep -> indep -> indep
+fin31d_s             g20_any          58  6.94     -0.638     -0.351     -0.734    0.383  CLEAN   yes  count -> count -> count
+fin31d_s             account_t_d      58  6.94     -0.412     -0.335     -0.712    0.377  CLEAN   yes  count -> count -> count
+fin32_acc_s          g20_any          31  2.85     +0.550     +0.783     +0.918    0.369  CLEAN    no  align -> align -> mixed
+fin32_33_34a         g20_any          77  7.25     +0.423     +0.465     +0.100    0.365  CLEAN    no  align -> align -> mixed
+fin34d               account_t_d      77  7.25     +0.451     +0.088     +0.381    0.362  CLEAN    no  align -> indep -> mixed
+fin32_n33_34b        account_t_d      77  7.25     +0.125     +0.441     +0.082    0.359  CLEAN    no  indep -> align -> mixed
+fin32_33             g20_any          77  7.25     +0.365     +0.326     +0.007    0.359  CLEAN    no  align -> align -> mixed
+fin34b               account_t_d      77  7.25     +0.115     +0.435     +0.082    0.354  CLEAN    no  indep -> align -> mixed
+fin32                account_t_d      77  7.25     +0.608     +0.271     +0.617    0.346  CLEAN    no  align -> mixed -> align
+fin22a_22a1_22g_d    account_t_d      77  7.25     +0.650     +0.380     +0.723    0.344  CLEAN   yes  align -> align -> align
+fin22a               account_t_d      77  7.25     +0.650     +0.380     +0.716    0.337  CLEAN   yes  align -> align -> align
+fin32_33_acc         save_any_t_d     77  7.25     +0.057     +0.183     -0.139    0.322  CLEAN   yes  indep -> indep -> indep
+fin34d               g20_any          77  7.25     +0.614     +0.302     +0.489    0.312  CLEAN    no  align -> mixed -> mixed
+fin32_33_34a         save_any_t_d     77  7.25     +0.123     +0.182     -0.130    0.312  CLEAN   yes  indep -> indep -> indep
+fin32_33_34d         account_t_d      77  7.25     +0.206     -0.018     -0.085    0.291  CLEAN   yes  indep -> indep -> indep
+fin32_33_34b         account_t_d      77  7.25     +0.041     +0.321     +0.067    0.280  CLEAN    no  indep -> mixed -> indep
+mobileaccount_t_d    account_t_d      54  6.70     +0.044     -0.057     +0.203    0.261  CLEAN    no  indep -> indep -> mixed
+fin22g               account_t_d      77  7.25     +0.627     +0.408     +0.655    0.247  CLEAN   yes  align -> align -> align
+fiaccount_t_d        g20_any          77  7.25     +0.816     +0.569     +0.704    0.246  CLEAN    no  resta -> mixed -> mixed
+fin17a_17a1_d        g20_any          77  7.25     +0.603     +0.708     +0.846    0.243  CLEAN    no  align -> align -> mixed
+fin17a               g20_any          77  7.25     +0.603     +0.708     +0.844    0.240  CLEAN    no  align -> align -> mixed
+account_t_d          g20_any          77  7.25     +0.838     +0.603     +0.762    0.235  CLEAN    no  resta -> mixed -> mixed
+g20_any              account_t_d      77  7.25     +0.838     +0.603     +0.762    0.235  CLEAN    no  resta -> mixed -> mixed
+fin32                g20_any          77  7.25     +0.737     +0.686     +0.903    0.217  CLEAN    no  align -> align -> mixed
+fin32_33_34d         save_any_t_d     77  7.25     -0.009     -0.047     -0.212    0.202  CLEAN   yes  indep -> indep -> indep
+fin32_33             account_t_d      77  7.25     +0.027     -0.154     -0.065    0.180  CLEAN    no  indep -> mixed -> mixed
+fin22b               g20_any          77  7.25     -0.198     -0.067     -0.228    0.161  CLEAN   yes  indep -> indep -> indep
+fin43a               account_t_d      77  7.25     +0.370     +0.513     +0.403    0.144  CLEAN   yes  align -> align -> align
+fin32_33_34c         account_t_d      77  7.25     -0.421     -0.515     -0.384    0.131  CLEAN    no  count -> count -> mixed
+fin17a_17a1_d        account_t_d      77  7.25     +0.787     +0.734     +0.667    0.119  CLEAN   yes  align -> align -> align
+fin22g               g20_any          77  7.25     +0.765     +0.783     +0.876    0.111  CLEAN    no  align -> align -> mixed
+fin32_33_34c         g20_any          77  7.25     -0.285     -0.371     -0.271    0.100  CLEAN    no  indep -> count -> indep
+fin17a               account_t_d      77  7.25     +0.787     +0.734     +0.694    0.093  CLEAN   yes  align -> align -> align
+fin43a               save_any_t_d     77  7.25     +0.343     +0.314     +0.390    0.076  CLEAN    no  align -> mixed -> align
+g20_received         g20_any          77  7.25     +0.978     +0.912     +0.954    0.066  CLEAN   yes  resta -> resta -> resta
+fiaccount_t_d        account_t_d      77  7.25     +0.992     +0.980     +0.969    0.024  CLEAN   yes  resta -> resta -> resta
+g20_made             g20_any          77  7.25     +0.986     +0.987     +0.991    0.004  CLEAN   yes  resta -> resta -> resta
+fin32_acc_s          save_any_t_d     31  2.85     -0.605     +0.030     +0.703    1.308  DIRTY    no  mixed -> indep -> align
+fin32_acc_s          account_t_d      31  2.85     -0.177     +0.655     +0.900    1.077  DIRTY    no  mixed -> align -> mixed
+fin32_n33            save_any_t_d     77  7.25     +0.449     +0.402     -0.378    0.827  DIRTY   yes  mixed -> mixed -> mixed
+fin32_n33_34a        g20_any          77  7.25     +0.805     +0.909     +0.159    0.750  DIRTY   yes  mixed -> mixed -> mixed
+fin32_n33_34b        g20_any          77  7.25     +0.254     +0.767     +0.109    0.658  DIRTY    no  mixed -> align -> mixed
+fin34b               g20_any          77  7.25     +0.253     +0.769     +0.116    0.653  DIRTY    no  mixed -> align -> mixed
+fin32_33_34b         save_any_t_d     77  7.25     +0.278     +0.517     -0.055    0.572  DIRTY    no  mixed -> align -> indep
+fin32_n33_34d        save_any_t_d     77  7.25     +0.304     -0.181     -0.252    0.555  DIRTY    no  mixed -> indep -> indep
+fiaccount_t_d        save_any_t_d     77  7.25     +0.419     -0.077     +0.331    0.496  DIRTY    no  mixed -> indep -> mixed
+account_t_d          save_any_t_d     77  7.25     +0.443     -0.051     +0.399    0.494  DIRTY    no  mixed -> indep -> align
+save_any_t_d         account_t_d      77  7.25     +0.443     -0.051     +0.399    0.494  DIRTY    no  mixed -> indep -> align
+fin34b               save_any_t_d     77  7.25     +0.263     +0.497     +0.014    0.483  DIRTY    no  mixed -> align -> mixed
+mobileaccount_t_d    g20_any          54  6.70     +0.236     +0.513     +0.685    0.450  DIRTY    no  mixed -> align -> align
+fin32_n33_34b        save_any_t_d     77  7.25     +0.234     +0.477     +0.038    0.439  DIRTY    no  mixed -> align -> mixed
+borrow_any_t_d       save_any_t_d     77  7.25     +0.155     +0.455     +0.559    0.404  DIRTY    no  mixed -> align -> align
+fin17a_17a1_d        save_any_t_d     77  7.25     +0.832     +0.485     +0.885    0.400  DIRTY    no  mixed -> align -> resta
+g20_made             save_any_t_d     77  7.25     +0.378     +0.376     +0.768    0.392  DIRTY    no  mixed -> mixed -> align
+g20_any              save_any_t_d     77  7.25     +0.406     +0.359     +0.748    0.389  DIRTY    no  mixed -> mixed -> align
+save_any_t_d         g20_any          77  7.25     +0.406     +0.359     +0.748    0.389  DIRTY    no  mixed -> mixed -> align
+g20_received         save_any_t_d     77  7.25     +0.444     +0.323     +0.711    0.388  DIRTY    no  mixed -> mixed -> align
+inactive_t_d         account_t_d      77  7.25     +0.076     +0.463     +0.129    0.387  DIRTY    no  mixed -> align -> indep
+fin32_n33_34a        save_any_t_d     77  7.25     +0.326     +0.263     -0.024    0.351  DIRTY    no  mixed -> indep -> indep
+fin17a               save_any_t_d     77  7.25     +0.832     +0.485     +0.825    0.348  DIRTY    no  mixed -> align -> mixed
+fin17c               save_any_t_d     77  7.25     +0.091     +0.426     +0.111    0.335  DIRTY    no  mixed -> align -> mixed
+mobileaccount_t_d    save_any_t_d     54  6.70     +0.282     +0.319     +0.609    0.328  DIRTY    no  mixed -> align -> align
+g20_received         account_t_d      77  7.25     +0.778     +0.470     +0.693    0.308  DIRTY   yes  mixed -> mixed -> mixed
+fin22b               save_any_t_d     77  7.25     +0.245     +0.243     -0.051    0.296  DIRTY    no  mixed -> indep -> indep
+fin32                save_any_t_d     77  7.25     +0.401     +0.405     +0.686    0.285  DIRTY   yes  mixed -> mixed -> mixed
+inactive_t_d         save_any_t_d     77  7.25     -0.362     -0.467     -0.639    0.277  DIRTY   yes  mixed -> mixed -> mixed
+g20_made             account_t_d      77  7.25     +0.793     +0.568     +0.707    0.225  DIRTY   yes  mixed -> mixed -> mixed
+fin32_33_acc         account_t_d      77  7.25     +0.220     +0.007     +0.006    0.214  DIRTY   yes  mixed -> mixed -> mixed
+inactive_t_d         g20_any          77  7.25     -0.345     -0.425     -0.542    0.197  DIRTY   yes  mixed -> mixed -> mixed
+fin17c               account_t_d      77  7.25     -0.537     -0.524     -0.408    0.129  DIRTY   yes  mixed -> mixed -> mixed
+fin32_33_34a         account_t_d      77  7.25     +0.133     +0.004     +0.028    0.129  DIRTY   yes  mixed -> mixed -> mixed
+fin22a_22a1_22g_d    g20_any          77  7.25     +0.820     +0.799     +0.923    0.124  DIRTY    no  mixed -> align -> mixed
+fin22a               g20_any          77  7.25     +0.820     +0.799     +0.909    0.109  DIRTY    no  mixed -> align -> mixed
+fin17c               g20_any          77  7.25     -0.334     -0.421     -0.363    0.087  DIRTY   yes  mixed -> mixed -> mixed
+fin43a               g20_any          77  7.25     +0.237     +0.246     +0.288    0.051  DIRTY   yes  mixed -> mixed -> mixed
+
+======================================================================================================================
+REGISTERED PRIMARY  (B23: every share prints its tested-cell depth; B33: the aggregator is a
+SHARE over item x anchor cells, and SECONDARY 1 is its magnitude-sensitive companion)
+======================================================================================================================
+   CLEAN cells (klass(2014) != mixed-lens)           : 55 of 93
+   DIRTY cells (klass(2014) == mixed-lens)           : 38 of 93
+   L1  hold_CLEAN  = 19 of 55 = 0.3455   bar >= 0.70  -> FAIL
+       hold_DIRTY  = 12 of 38 = 0.3158   (a DIRTY cell HOLDS by staying `mixed-lens` -- B41's absorbing class)
+   L2  margin      = +0.0297                     bar >= +0.20, SIGN POSITIVE -> FAIL
+
+   B6 (cell dimension), 2000-draw bootstrap over cells:
+      hold_CLEAN 95% [0.2182, 0.4727]  share of draws >= 0.70: 0.0000
+      margin     95% [-0.1747, +0.2258]  share of draws >= +0.20: 0.0435
+   B6 (country dimension) on the NAMED widest CLEAN cell fin32_n33 x g20_any:
+      range_w 1.0401, 95% CI [0.0767, 1.5070]
+
+----------------------------------------------------------------------------------------------------------------------
+SECONDARY 1 (no bar, earns nothing) -- B33's MAGNITUDE COMPANION: is DIRTY instability
+correlation instability, or band proximity?
+----------------------------------------------------------------------------------------------------------------------
+   median range_w   CLEAN 0.3438 (n=55)   DIRTY 0.3888 (n=38)
+   mean   range_w   CLEAN 0.3502   DIRTY 0.4158
+   The four-way bands sit at |r| = 0.30 and 0.80.  A `mixed-lens` cell is one whose two lenses
+   fall on opposite sides of a band edge, which can happen with a SMALL range.  If the DIRTY
+   median is not larger, the class instability is BAND PROXIMITY and not a wandering
+   correlation -- item 39.5's actual mechanism.
+   |r_w - r_u| at the screening wave: CLEAN median 0.0788   DIRTY median 0.2823
+
+----------------------------------------------------------------------------------------------------------------------
+SECONDARY 2 (no bar) -- the primary on the items E85 never touched AT ALL (fully disjoint)
+----------------------------------------------------------------------------------------------------------------------
+   disjoint cells 93 of 93; CLEAN 55, DIRTY 38
+   hold_CLEAN 0.3455   hold_DIRTY 0.3158   margin +0.0297
+   (E85's own statistic was 12 of 13 = 0.9231 on a symmetric all-waves definition.)
+
+----------------------------------------------------------------------------------------------------------------------
+SECONDARY 3 (no bar) -- per ANCHOR (B39: the anchor main effect is reported, not tested)
+----------------------------------------------------------------------------------------------------------------------
+   g20_any         cells  31  CLEAN  21 hold 0.1905   DIRTY  10 hold 0.4000   margin -0.2095
+   account_t_d     cells  31  CLEAN  23 hold 0.4348   DIRTY   8 hold 0.6250   margin -0.1902
+   save_any_t_d    cells  31  CLEAN  11 hold 0.4545   DIRTY  20 hold 0.1500   margin +0.3045
+
+----------------------------------------------------------------------------------------------------------------------
+SECONDARY 4 (no bar) -- the class paths, most common first; and the non-monotone share
+----------------------------------------------------------------------------------------------------------------------
+       12  mixed-lens -> mixed-lens -> mixed-lens
+       11  aligned -> aligned -> mixed-lens
+        9  mixed-lens -> aligned -> mixed-lens
+        8  independent -> independent -> independent
+        6  aligned -> aligned -> aligned
+        5  independent -> independent -> mixed-lens
+        4  mixed-lens -> mixed-lens -> aligned
+        3  restatement -> mixed-lens -> mixed-lens
+        3  mixed-lens -> independent -> aligned
+        3  restatement -> restatement -> restatement
+        3  mixed-lens -> aligned -> aligned
+        3  independent -> mixed-lens -> mixed-lens
+        3  mixed-lens -> independent -> independent
+        3  independent -> aligned -> mixed-lens
+   non-monotone r_w paths: 56 of 93 = 0.6022
+
+----------------------------------------------------------------------------------------------------------------------
+GATES
+----------------------------------------------------------------------------------------------------------------------
+   G3: all three anchors are declared headline variants (g20_any, account_t_d, save_any_t_d).
+   G4: every cell holds >= 30 economies in all three waves on ONE fixed set. nominal n 31-77 (median 77);
+       Kish neff 2.85-7.25 (median 7.25).  B10: no
+       significance language attaches to nominal n.  B25: pan_dev is the parent frame.
+   G6 / B12 on the three widest CLEAN cells, economies NAMED:
+      fin32_n33            x g20_any         droptop5 2014:+0.574 2017:+0.534 2021:+0.763   largest 2021 LOO China +1.0760
+      fin32_n33            x account_t_d     droptop5 2014:+0.526 2017:+0.500 2021:+0.768   largest 2021 LOO China +0.6623
+      fin32_n33_34d        x g20_any         droptop5 2014:+0.574 2017:+0.479 2021:+0.216   largest 2021 LOO China +0.4001
+
+======================================================================================================================
+VERDICT (rule fixed at registration)
+======================================================================================================================
+   L1  hold_CLEAN 0.3455 >= 0.70          -> FAIL
+   L2  margin     +0.0297 >= +0.20          -> FAIL
+
+   -> DISCARD as registered.
+   Registered prediction was hold_CLEAN in [0.75, 0.95] and margin above +0.40: hold_CLEAN MISS, margin MISS.
+   SECONDARY 1-4 earn nothing, as declared at registration.
+   Descriptive cross-sectional statement.  Nothing here identifies anything.
+
+Committed artifact: e86_grid.csv

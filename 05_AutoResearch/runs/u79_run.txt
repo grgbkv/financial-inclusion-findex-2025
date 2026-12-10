@@ -1,0 +1,46 @@
+============================================================================================================
+U79 — primary-or-less account deficit within developing economies, LO reweighted to sec+ age/sex/urban (DFL)
+============================================================================================================
+B46 worked cell: HI 60, LO 35, LO at HI age/sex/urban mix 41 -> D +25, A +6, R +19, share 0.24.
+B30 account value set [0, 1]  null 0
+B30 educ value set [1.0, 2.0, 3.0]  null 588
+B30 female value set [1, 2]  null 0
+B30 urbanicity value set [1.0, 2.0]  null 2526
+B30 inc_q value set [1.0, 2.0, 3.0, 4.0, 5.0]  null 1020
+B30 emp_in value set [1.0, 2.0]  null 4020
+B30 internet_use value set [0, 1]  null 0
+income-group map missing for economies: []
+M3 (B62) education cells vs country education-frame account_t_d 2024: 267 cells / 140 economies; median |dev| 0.000pp, p90 0.000, max 0.000 -> OK
+   HI: median |dev| 0.000pp (n 140)
+   LO: median |dev| 0.000pp (n 127)
+B62 grep v22: 'educ' 260 lines; documented micro divergence on educ: none found (M3 on educ cited to U73/U76 as unavailable by age band; the education-frame cell check above is new)
+all with account/educ/wgt 143,502; complete case on PRE+DOWN 136,370 (4.97% dropped)
+economies entering (both cells >= 30): 124 of 138
+M3 headline: {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 123}
+developing economies 90 (high-income 34); M2 83 of 90; below M2: ['Armenia', 'Cambodia', 'Congo, Dem. Rep.', 'Georgia', 'Kazakhstan', 'Moldova', 'Russian Federation']
+Kish neff (B6): economy-cluster 86.0 of 90; respondent-level 60,016 of 91,159
+
+raw D +22.01pp (unweighted-econ mean +22.65); log-odds D +1.111
+PRIMARY  A_pre +0.63pp [-0.45,+1.73]   R_pre +21.38pp [+19.63,+23.01]   share A/D 0.028
+  (c) log-odds absorbed +0.019 [-0.034,+0.072] (of log-odds D +1.111, share 0.017)
+  (d) B28 breadth 42 of 83 = 0.506
+  (e) unweighted A_pre +1.11pp
+  B61 per-economy medians: D +23.00  A_pre +0.42  share 0.042 (economies with D >= 3pp: 89)
+  legs {'a D>=3 & share>=.50': False, 'b A CI lower>0': np.False_, 'c logit absorbed CI lower>0': np.False_, 'd breadth>=.60': False, 'e unweighted A>0': True}
+VERDICT (primary): DISCARD (OPPOSITE)
+P1 share 0.028 vs U64 income share 0.317 (min separation 0.05) -> HIT
+P2 age band alone absorbs -1.02pp -> HIT
+
+SECONDARIES (no bars)
+  SEC1 FULL A +6.55pp -> residual +15.46pp (share absorbed 0.298)
+  SEC2 alone: ageb -1.02  female +0.63  urbanicity +0.87  inc_q +2.48  emp_in +1.59  internet_use +5.70
+  SEC3 M2 economies with D < 0 (primary-or-less ahead): 0 of 83: 
+  SEC4 high-income n 34: D +13.91  A_pre +0.25  A_full +3.09
+  SEC5 share of LO weight at cap 0.0050; uncapped A_pre +0.71
+  SEC6 LOO largest move of A_pre +0.19pp (Nepal); without top-5 (India, Indonesia, Brazil, Pakistan, Nigeria): D +22.22 A_pre +0.70 share 0.032
+       pop_adult-weighted: D +18.13  A_pre -0.98  R_pre +19.11
+  SEC7 B53 split-half D: r +0.671, Spearman-Brown +0.803 (n 83)
+  SEC7 B53 split-half A_pre: r +0.373, Spearman-Brown +0.544 (n 83)
+  SEC7 B53 split-half R_pre: r +0.533, Spearman-Brown +0.695
+
+wrote u79_economies.csv

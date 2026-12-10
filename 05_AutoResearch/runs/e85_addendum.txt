@@ -1,0 +1,30 @@
+E85 ADDENDUM -- POST-HOC, LABELLED, EARNING NOTHING.  Composition of the family.
+====================================================================================================
+cells 30, distinct items 15
+
+1. MODULE COMPOSITION.  coverage.py partitions `fing2p` as its own module at 9 of 11 = 82.0%
+   used -- NOT thin.  E85's module rule is a name-prefix PROXY and assigns it to `fin`.
+   cells in coverage.py's thin `fin` (23.7% used) : 26 of 30  (13 items)
+   cells coverage.py would call `fing2p` (82.0%)  : 4 of 30  (2 items: fing2p_card, fing2p_mob)
+
+   the PRIMARY recomputed on the thin-module cells ALONE (post-hoc, earns nothing):
+      median range_w 0.1689 / range_u 0.1019   pass share 0.8077 / 0.9615
+   as registered, on all 30 cells:
+      median range_w 0.1785 / range_u 0.1025   pass share 0.7667 / 0.8667
+
+2. THE 30 CELLS ARE NOT 30 INDEPENDENT INSTRUMENTS.
+   item pairs whose r_w series are collinear to |r| > 0.999 across the primary waves:
+      fin24aN ~ fin24aP at anchor g20_any: r = -1.0000  (complementary construction)
+
+   distinct question BLOCKS behind the 15 items, by name stem:
+      fin37        6  fin37, fin37_39_acc, fin37_39a, fin37_39b, fin37_39c, fin37_39d
+      fin42        2  fin42, fin42_acc
+      fing2p       2  fing2p_card, fing2p_mob
+      fin10        1  fin10
+      fin24aN      1  fin24aN
+      fin24aP      1  fin24aP
+      fin2         1  fin2_t_d
+      fin30        1  fin30
+   8 blocks behind 15 items behind 30 cells.  Any
+   reading of the pass share as 30 independent tests overstates the evidence; the verdict's
+   bar is a median, which is unaffected in direction but not in effective precision.

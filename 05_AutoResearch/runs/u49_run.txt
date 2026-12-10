@@ -1,0 +1,198 @@
+================================================================================================================
+U49 — `ask_med` as a free pre-test for M3, on the 74 pairs U38's code set discarded
+      agenda item 40.4 · pays rule B17 (micro quota, due 2026-09-27)
+================================================================================================================
+
+B46 — THE WORKED CELL, printed before anything is computed:
+   ask_med = (100, 40), dev_med = (0.0, 30.0)  ->  Spearman = -1.00   <= -0.50 and NEGATIVE  ->  PASS
+   The inequality and the English agree.
+
+================================================================================================================
+CLAUSE 1 — CANDIDATE FAMILY: identically-named micro/country columns, excluding `con*`
+================================================================================================================
+   identically-named columns in both files : 116
+   of which `con*` (U38 ruled on those)    : 42
+   CANDIDATES for this experiment          : 74
+
+================================================================================================================
+CLAUSE 0 (B30 c1 + c3) — OBSERVED VALUE SETS, and why U38's detector discarded all of them
+================================================================================================================
+u38_scheme
+categorical    73
+binary12        1
+
+   DERIVED scheme (DK/RF = {3, 4} removed instead of {7,8,9,97,98,99}):
+derived_scheme
+binary12    74
+
+   observed value sets present in the family : ['1|2', '1|2|3', '1|2|3|4']
+   AFFIRMATIVE VALUE = 1 under every scheme present (B30 addendum: a detector that gets
+   the scheme right can still get the DIRECTION wrong, and the majority scheme will not
+   warn you).  Every column below is recoded 1 -> 1, every other non-null value -> 0.
+
+   columns that are two-valued Yes/No once DK/RF is read correctly : 74 of 74
+
+================================================================================================================
+CLAUSE 2 (B45) — FRESHNESS AT CELL GRAIN, pinned to 2d73561 (B44)
+================================================================================================================
+   A candidate is excluded only where a COMMITTED ARTIFACT COMPUTES THE SAME RELATION on it
+   — a micro-versus-country deviation. Being named somewhere excludes nothing.
+
+column         excluded by
+fh1            u38_addendum.csv, u38_addendum.txt
+fh2            u38_addendum.csv, u38_addendum.txt
+fin11_0        u48_addendum.txt
+fin11_1        u48_addendum.txt
+fin11a         e72x_addendum.txt, e72x_bases.csv
+fin11b         e72x_addendum.txt, e72x_bases.csv
+fin11c         e72x_addendum.txt, e72x_bases.csv
+fin11d         e72x_addendum.txt, e72x_bases.csv
+fin11e         e72x_addendum.txt, e72x_bases.csv
+fin11f         e72x_addendum.txt, e72x_bases.csv
+fin13f         e72x_bases.csv
+fin14a         e72x_bases.csv
+fin14b         e72x_bases.csv
+fin14c         e72x_bases.csv, u48_addendum.txt
+fin14d         e72x_bases.csv
+fin15          u48_addendum.txt
+fin16          u48_addendum.txt
+fin17a         u38_addendum.csv, u38_addendum.txt
+fin17b         u33_addendum.txt
+fin17c         u33_addendum.txt, u38_addendum.csv, u38_addendum.txt
+fin17e         u33_addendum.txt
+fin17f         u33_addendum.txt
+fin19          u48_addendum.txt
+fin20          u48_addendum.txt
+fin21          e72x_bases.csv, u48_addendum.txt
+fin22a         u38_addendum.csv, u38_addendum.txt
+fin22b         u38_addendum.csv, u38_addendum.txt
+fin22d         u38_addendum.csv, u38_addendum.txt
+fin22e         u38_addendum.csv, u38_addendum.txt
+fin24d1        e72x_bases.csv
+fin24d2        e72x_bases.csv
+fin26b         u48_addendum.txt
+fin28          e72x_bases.csv
+fin29          e72x_bases.csv
+fin3           u48_addendum.txt
+fin31a         e72x_bases.csv
+fin31b         e72x_bases.csv
+fin31d         e72x_bases.csv
+fin32          e72x_addendum.txt, e72x_bases.csv
+fin34a         e72x_addendum.txt, e72x_bases.csv
+fin34b         e72x_addendum.txt, e72x_bases.csv
+fin34c         e72x_addendum.txt, e72x_bases.csv
+fin35          u48_addendum.txt
+fin37          e72x_bases.csv
+fin38          e72x_bases.csv
+fin41          u48_addendum.txt
+fin43c         e72x_bases.csv
+fin7           u48_addendum.txt
+fin8           u48_addendum.txt
+fin9a          e72x_addendum.txt, e72x_bases.csv
+fin9b          e72x_addendum.txt, e72x_bases.csv
+
+   EXCLUDED as peeked on the same relation : 51
+   FRESH pairs                             : 23
+   B44 set difference against the registration's declared list of 22 excluders:
+     missing from the detector's output : []
+     extra in the detector's output     : ['fin11a', 'fin11b', 'fin11c', 'fin11d', 'fin11e', 'fin11f', 'fin13f', 'fin14a', 'fin14b', 'fin14d', 'fin17b', 'fin17e', 'fin17f', 'fin24d1', 'fin24d2', 'fin28', 'fin29', 'fin31a', 'fin31b', 'fin31d', 'fin32', 'fin34a', 'fin34b', 'fin34c', 'fin37', 'fin38', 'fin43c', 'fin9a', 'fin9b']
+   `fin36a` carries its ask_med (the PREDICTOR) in u48x_structure.csv and no deviation
+   anywhere, so it stays IN; the primary is reported both with and without it.
+
+================================================================================================================
+CLAUSE 3 (B32 addendum) — PER-ARM GATES, with the drop reason COMPUTED per cell (B30 c2)
+================================================================================================================
+   fresh candidates                      : 23
+   ENTERED (>= 10 comparable economies) : 20
+   dropped below the economy floor        : 3  ['fin34d', 'fin36a', 'fin43d']
+
+   per-arm drop totals across the family (the two are NOT interchangeable, B32 addendum):
+     economies lost to the MICRO arm   (< 30 non-null respondents) : 329
+     economies lost to the COUNTRY arm (no 2024 group=='all' value)     : 0
+
+col             ask_med  n_ec   dev_med   dev_max  dropA  dropB    M3
+fin42            100.00    90     0.000     0.000      0      0  PASS
+fin30            100.00    90     0.000     0.000      0      0  PASS
+fh2a             100.00    90     0.000     0.000      0      0  PASS
+fin22f           100.00    90     0.000     0.000      0      0  PASS
+fin24c           100.00    98     0.000     0.000      0      0  PASS
+fin26a            65.90    98     9.297    36.700      0      0  FAIL
+fin25e2           65.90    98    11.095    41.585      0      0  FAIL
+fin25e1           64.80    90     9.329    34.548      0      0  FAIL
+fin13e            49.60    36    14.788    39.999      0      0  FAIL
+fin10             45.69    98     8.032    29.055      0      0  FAIL
+fin22a_1          28.87    75     5.300    29.514      2      0  FAIL
+fin22c            11.78    93    25.757    55.526      5      0  FAIL
+fin43a            11.30    84    11.221    82.188      6      0  FAIL
+fin43b            11.30    84     9.661    62.413      6      0  FAIL
+fin44             11.30    84    36.037    84.697      6      0  FAIL
+fin24d3           10.83    91    18.136    51.536      7      0  FAIL
+fin13f_1           8.97    29    38.562    66.178      7      0  FAIL
+fin22g             6.85    79    57.779    89.793     19      0  FAIL
+fin22h             4.50    65    68.235    94.065     33      0  FAIL
+fin31c             1.15    15    54.280    86.974     75      0  FAIL
+
+================================================================================================================
+PRIMARY (B31, continuous) — Spearman rho(ask_med, dev_med); predicted sign NEGATIVE (B15)
+================================================================================================================
+   frame (B36): the 20 FRESH pairs surviving clause 3
+   rho              = -0.9040   bar <= -0.50   -> PASS
+   2000-draw pair bootstrap 95% interval = [-0.9599, -0.7219]   upper bound bar <= -0.30   -> PASS
+   without `fin36a` (ask_med committed, dev not) : rho = -0.9040 on 20 pairs
+
+================================================================================================================
+B33 — THE AGGREGATOR IS NAMED (Spearman, a RANK aggregator) AND CARRIES A MAGNITUDE COMPANION
+================================================================================================================
+group                                 n   mean dev    median       min       max M3 pass
+ask_med >= 99.99                      5      0.000     0.000     0.000     0.000 5 of 5
+ask_med <  99.99                     15     25.167    14.788     5.300    68.235 0 of 15
+
+   group-mean difference = +25.167pp   bar >= 20pp   -> PASS
+   SEPARATION MARGIN  min(dev|low ask) - max(dev|high ask) = +5.300pp   (separated)
+
+================================================================================================================
+DERIVED SUMMARY, DECLARED LOSSY (B31) — the 2x2 of M3 pass x ask split
+================================================================================================================
+   M3 pass rate, ask_med >= 99.99 : 100.00%  (5 of 5)
+   M3 pass rate, ask_med <  99.99 :   0.00%  (0 of 15)
+   difference = +100.00pp   bar >= 50pp   -> PASS
+   This is a CATEGORISATION of the same effect and cannot rescue a failing primary (B31).
+
+================================================================================================================
+EXCEPTIONS, NAMED RATHER THAN COUNTED
+================================================================================================================
+   HIGH-ask FAILS (0):
+   LOW-ask PASSES (0):
+
+================================================================================================================
+DECLARED SECONDARY LEGS (registered in advance; they do not decide the primary)
+================================================================================================================
+   LEG 1 — DK/RF DROPPED from the denominator: rho = -0.8926 on 20 pairs; M3 pass 5 of 20
+           (primary treatment, DK/RF -> 0: rho = -0.9040; M3 pass 5 of 20)
+   LEG 2 — the M2 floor of 100 respondents per economy: rho = -0.8453 on 19 pairs (from 20)
+           economies lost to the MICRO arm at this floor: 641 against 329 at 30
+           pairs lost entirely: ['fin31c']
+           The registration named this asymmetry in advance: a stricter floor removes
+           economies preferentially from the LOW-ask columns that carry one side of the bar.
+
+================================================================================================================
+PEEKED REFERENCE (E85 precedent) — the 22 excluded pairs. EARNS NOTHING.
+================================================================================================================
+   rho on the peeked set = -0.8130 on 51 pairs   (frame: the 22 excluded, B36)
+   high ask: 12 of 13 pass; low ask: 0 of 38 pass
+   the registration's named counterexample `fin22a`: ask 100.00, dev_med 2.932pp, dev_max 30.167pp -> FAIL
+
+================================================================================================================
+VERDICT
+================================================================================================================
+   PRIMARY  (rho <= -0.50 AND CI upper <= -0.30) : PASS
+   B33 COMPANION (group means differ by >= 20pp)  : PASS
+   REGISTERED STATUS: keep
+
+   B22: this measures CROSS-PAIR variation in a property of the INSTRUMENT. It is not a
+   within-country position claim and not a gradient claim, so B28 and B29 are NOT ENGAGED.
+   B35: `ask_med` is a DENOMINATOR statistic — the share of respondents carrying a value —
+   and is NOT worded as a claim about who the questionnaire asked.
+   M3 is the OUTCOME here, not a gate. M1 is enforced by micro.py; M2 is leg 2.
+
+written: u49_coding.csv, u49_pairs.csv, u49_leg_dropdkrf.csv, u49_leg_m2floor.csv, u49_peeked_reference.csv

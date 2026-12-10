@@ -1,0 +1,1081 @@
+item,axis,sub,anchor,n,r_w,r_u,klass
+fiaccount_t_d,education,prim edu or less,g20_any,74,0.5659809117144445,0.5625262657276406,aligned
+fiaccount_t_d,education,prim edu or less,account_t_d,74,0.9445547813821895,0.8071735853515719,restatement
+fiaccount_t_d,education,secondary edu or more,g20_any,74,0.5809626593553896,0.5157628003565387,aligned
+fiaccount_t_d,education,secondary edu or more,account_t_d,74,0.8832355471672826,0.6951898251502324,mixed-lens
+fiaccount_t_d,age_cat,age 25+,g20_any,74,0.523207610219584,0.6371366285372232,aligned
+fiaccount_t_d,age_cat,age 25+,account_t_d,74,0.9238843091341443,0.8168322815040636,restatement
+fiaccount_t_d,age_cat,ages 15-24,g20_any,74,0.4780231429481946,0.6367162971629148,aligned
+fiaccount_t_d,age_cat,ages 15-24,account_t_d,74,0.9100656943711956,0.7776273533495495,mixed-lens
+fiaccount_t_d,laborforce,in laborforce,g20_any,74,0.49900014683086447,0.6560605595182107,aligned
+fiaccount_t_d,laborforce,in laborforce,account_t_d,74,0.9106450323737879,0.8054676943790398,restatement
+fiaccount_t_d,laborforce,out of laborforce,g20_any,74,0.5154197539043576,0.6356181662095582,aligned
+fiaccount_t_d,laborforce,out of laborforce,account_t_d,74,0.9407294203889222,0.839501502825738,restatement
+mobileaccount_t_d,education,prim edu or less,g20_any,54,0.5780350566644882,0.6806332526239789,aligned
+mobileaccount_t_d,education,prim edu or less,account_t_d,54,0.1135144087614408,0.3856270251942439,mixed-lens
+mobileaccount_t_d,education,secondary edu or more,g20_any,54,0.6493504891492102,0.6283735756348815,aligned
+mobileaccount_t_d,education,secondary edu or more,account_t_d,54,0.5298355227521734,0.4476627587833136,aligned
+mobileaccount_t_d,age_cat,age 25+,g20_any,54,0.650260845250593,0.6479967278008008,aligned
+mobileaccount_t_d,age_cat,age 25+,account_t_d,54,0.19255037700701735,0.41918903689487463,mixed-lens
+mobileaccount_t_d,age_cat,ages 15-24,g20_any,54,0.7726812525985249,0.7121289852662237,aligned
+mobileaccount_t_d,age_cat,ages 15-24,account_t_d,54,0.38912844113428624,0.5893827393338955,aligned
+mobileaccount_t_d,laborforce,in laborforce,g20_any,54,0.6802819916966325,0.6457633686384338,aligned
+mobileaccount_t_d,laborforce,in laborforce,account_t_d,54,0.24453552715051724,0.4661834935549191,mixed-lens
+mobileaccount_t_d,laborforce,out of laborforce,g20_any,54,0.5792306404152904,0.6016253576006365,aligned
+mobileaccount_t_d,laborforce,out of laborforce,account_t_d,54,0.12696881517041708,0.34031253140780704,mixed-lens
+borrow_any_t_d,education,prim edu or less,g20_any,75,-0.09304325094708213,-0.03027217966316359,independent
+borrow_any_t_d,education,prim edu or less,account_t_d,75,-0.016964040178519095,-0.20754471507155564,independent
+borrow_any_t_d,education,secondary edu or more,g20_any,75,0.30899361774689854,0.18676651098558733,mixed-lens
+borrow_any_t_d,education,secondary edu or more,account_t_d,75,0.1921588191998633,0.020103535918106617,independent
+borrow_any_t_d,age_cat,age 25+,g20_any,75,-0.02554441074217221,-0.03446917285679127,independent
+borrow_any_t_d,age_cat,age 25+,account_t_d,75,0.004414461089575194,-0.17892860817387976,independent
+borrow_any_t_d,age_cat,ages 15-24,g20_any,75,0.19868096496280277,0.192810668705052,independent
+borrow_any_t_d,age_cat,ages 15-24,account_t_d,75,0.053326579367675216,0.04621471951291633,independent
+borrow_any_t_d,laborforce,in laborforce,g20_any,75,0.09952415560165248,-0.008988287576474723,independent
+borrow_any_t_d,laborforce,in laborforce,account_t_d,75,0.1294983453003931,-0.15436009697232916,independent
+borrow_any_t_d,laborforce,out of laborforce,g20_any,75,-0.10899085026704129,-0.05767677929866782,independent
+borrow_any_t_d,laborforce,out of laborforce,account_t_d,75,-0.2038642629887717,-0.2358327970379066,independent
+fin4_d,education,prim edu or less,g20_any,57,0.5874364039025483,0.5947757808738501,aligned
+fin4_d,education,prim edu or less,account_t_d,57,0.8645259141992401,0.7329430140779445,mixed-lens
+fin4_d,education,secondary edu or more,g20_any,57,0.5653272552067274,0.5757538830241677,aligned
+fin4_d,education,secondary edu or more,account_t_d,57,0.6177675052731567,0.63310791281901,aligned
+fin4_d,age_cat,age 25+,g20_any,57,0.5116301989931524,0.6408595017057835,aligned
+fin4_d,age_cat,age 25+,account_t_d,57,0.7261937228623853,0.7089805926420961,aligned
+fin4_d,age_cat,ages 15-24,g20_any,57,0.26629103617782646,0.5971549683128999,mixed-lens
+fin4_d,age_cat,ages 15-24,account_t_d,57,0.7837655019941441,0.6844268820495404,aligned
+fin4_d,laborforce,in laborforce,g20_any,57,0.528778446544847,0.6334547278963344,aligned
+fin4_d,laborforce,in laborforce,account_t_d,57,0.7010501388783271,0.6911248874349485,aligned
+fin4_d,laborforce,out of laborforce,g20_any,57,0.4152351605433129,0.654646859585773,aligned
+fin4_d,laborforce,out of laborforce,account_t_d,57,0.8538470511702273,0.7725744840198712,mixed-lens
+dig_acc,education,prim edu or less,g20_any,73,0.8552910368320479,0.9036874889087506,restatement
+dig_acc,education,prim edu or less,account_t_d,73,0.31686407987434034,0.7194922426857827,aligned
+dig_acc,education,secondary edu or more,g20_any,73,0.9808290282129627,0.9647626296154894,restatement
+dig_acc,education,secondary edu or more,account_t_d,73,0.7273941850579616,0.8853510689194781,mixed-lens
+dig_acc,age_cat,age 25+,g20_any,73,0.905157645495541,0.9473246975484402,restatement
+dig_acc,age_cat,age 25+,account_t_d,73,0.3512654059618326,0.8172056591221344,mixed-lens
+dig_acc,age_cat,ages 15-24,g20_any,73,0.9895605087030092,0.9815708421307492,restatement
+dig_acc,age_cat,ages 15-24,account_t_d,73,0.5945353896075423,0.9225580649612196,mixed-lens
+dig_acc,laborforce,in laborforce,g20_any,73,0.9393562037602589,0.9521778459224642,restatement
+dig_acc,laborforce,in laborforce,account_t_d,73,0.4287321542246039,0.8419362788339184,mixed-lens
+dig_acc,laborforce,out of laborforce,g20_any,73,0.9040018523320036,0.9371189331134104,restatement
+dig_acc,laborforce,out of laborforce,account_t_d,73,0.33293043586838095,0.7986974902436278,aligned
+fin11e,education,prim edu or less,g20_any,38,0.31169685061218905,0.3411297896094557,aligned
+fin11e,education,prim edu or less,account_t_d,38,0.27802189134053473,0.2806251987253345,independent
+fin11e,education,secondary edu or more,g20_any,38,-0.5401586410516123,-0.6670593212394952,counter-moving
+fin11e,education,secondary edu or more,account_t_d,38,-0.4610941512322106,-0.6325843063183824,counter-moving
+fin11e,age_cat,age 25+,g20_any,38,-0.026588248347677243,-0.293285608987389,independent
+fin11e,age_cat,age 25+,account_t_d,38,0.05564961601600952,-0.25808582266258295,independent
+fin11e,age_cat,ages 15-24,g20_any,38,0.09285137299435497,-0.2533852465296803,independent
+fin11e,age_cat,ages 15-24,account_t_d,38,0.12522528097915767,-0.3150538875616319,mixed-lens
+fin11e,laborforce,in laborforce,g20_any,38,-0.25548892226209285,-0.44347206768798947,mixed-lens
+fin11e,laborforce,in laborforce,account_t_d,38,-0.045554728700260685,-0.3459589184642757,mixed-lens
+fin11e,laborforce,out of laborforce,g20_any,38,0.05000947223687533,-0.28266203304087334,independent
+fin11e,laborforce,out of laborforce,account_t_d,38,0.06241951980523911,-0.2755215197639272,independent
+fin26a,education,prim edu or less,g20_any,52,0.7989542314592951,0.7444290022422319,aligned
+fin26a,education,prim edu or less,account_t_d,52,0.301517073062788,0.555957075382164,aligned
+fin26a,education,secondary edu or more,g20_any,52,0.831973722892171,0.7572083757727298,mixed-lens
+fin26a,education,secondary edu or more,account_t_d,52,0.4828467727895394,0.6581128966661077,aligned
+fin26a,age_cat,age 25+,g20_any,52,0.8233474576643857,0.7793974465179034,mixed-lens
+fin26a,age_cat,age 25+,account_t_d,52,0.17522306616589728,0.6532344143168537,mixed-lens
+fin26a,age_cat,ages 15-24,g20_any,52,0.8343035818341504,0.7873428260510139,mixed-lens
+fin26a,age_cat,ages 15-24,account_t_d,52,0.46254705723006767,0.7310759093922756,aligned
+fin26a,laborforce,in laborforce,g20_any,52,0.8779665813257175,0.7859403824572766,mixed-lens
+fin26a,laborforce,in laborforce,account_t_d,52,0.3462242243082498,0.7024161947105391,aligned
+fin26a,laborforce,out of laborforce,g20_any,52,0.8374811972213323,0.7829559609388479,mixed-lens
+fin26a,laborforce,out of laborforce,account_t_d,52,0.2555132856146644,0.615398922181781,mixed-lens
+fin26b,education,prim edu or less,g20_any,42,0.6005059109427265,0.6356324913122183,aligned
+fin26b,education,prim edu or less,account_t_d,42,0.17469568755788273,0.50728467949799,mixed-lens
+fin26b,education,secondary edu or more,g20_any,42,0.601805248793721,0.6326961804768974,aligned
+fin26b,education,secondary edu or more,account_t_d,42,0.40027381117474875,0.621726928456279,aligned
+fin26b,age_cat,age 25+,g20_any,42,0.6712177434920301,0.6550938945418203,aligned
+fin26b,age_cat,age 25+,account_t_d,42,-0.02072779953661276,0.5992963505064661,mixed-lens
+fin26b,age_cat,ages 15-24,g20_any,42,0.7382803352415931,0.6974472622092694,aligned
+fin26b,age_cat,ages 15-24,account_t_d,42,0.1891171734505037,0.7014294736008202,mixed-lens
+fin26b,laborforce,in laborforce,g20_any,42,0.7548228571239742,0.6673900244420548,aligned
+fin26b,laborforce,in laborforce,account_t_d,42,0.10990706667534322,0.621358323551996,mixed-lens
+fin26b,laborforce,out of laborforce,g20_any,42,0.5422244902544792,0.6322035883141518,aligned
+fin26b,laborforce,out of laborforce,account_t_d,42,-0.025658802027764768,0.5818220282639215,mixed-lens
+fin27a,education,prim edu or less,g20_any,31,0.6023916051413881,0.5686820133392417,aligned
+fin27a,education,prim edu or less,account_t_d,31,0.5748490884650024,0.4435369232220408,aligned
+fin27a,education,secondary edu or more,g20_any,31,0.6073012002816993,0.5875927924045423,aligned
+fin27a,education,secondary edu or more,account_t_d,31,0.612865685287493,0.5684283612807604,aligned
+fin27a,age_cat,age 25+,g20_any,31,0.4574348564425086,0.5338947286554059,aligned
+fin27a,age_cat,age 25+,account_t_d,31,0.5034062693444239,0.524977334063576,aligned
+fin27a,age_cat,ages 15-24,g20_any,31,0.6262479643388736,0.6418227469216946,aligned
+fin27a,age_cat,ages 15-24,account_t_d,31,0.6388374934133347,0.6646618350404514,aligned
+fin27a,laborforce,in laborforce,g20_any,31,0.5875917430872365,0.5926046660204557,aligned
+fin27a,laborforce,in laborforce,account_t_d,31,0.5894505700789807,0.5808819115301151,aligned
+fin27a,laborforce,out of laborforce,g20_any,31,0.580026220733392,0.616817246770851,aligned
+fin27a,laborforce,out of laborforce,account_t_d,31,0.6339258931840901,0.5899768988116926,aligned
+fin17a_17a1_d,education,prim edu or less,g20_any,69,0.6841752952198961,0.6477956427096723,aligned
+fin17a_17a1_d,education,prim edu or less,account_t_d,69,0.5483901564727202,0.5089437066052543,aligned
+fin17a_17a1_d,education,secondary edu or more,g20_any,69,0.7308037145282966,0.6704362195922733,aligned
+fin17a_17a1_d,education,secondary edu or more,account_t_d,69,0.694197475864598,0.5940697348784005,aligned
+fin17a_17a1_d,age_cat,age 25+,g20_any,69,0.7303388648465226,0.6767874759265659,aligned
+fin17a_17a1_d,age_cat,age 25+,account_t_d,69,0.5033959173965453,0.5943723796363468,aligned
+fin17a_17a1_d,age_cat,ages 15-24,g20_any,69,0.8515736307180959,0.807011426016332,restatement
+fin17a_17a1_d,age_cat,ages 15-24,account_t_d,69,0.6325098939298891,0.7829272711317831,aligned
+fin17a_17a1_d,laborforce,in laborforce,g20_any,69,0.7687682164184972,0.6850577609075299,aligned
+fin17a_17a1_d,laborforce,in laborforce,account_t_d,69,0.5155567925655538,0.6361763455303039,aligned
+fin17a_17a1_d,laborforce,out of laborforce,g20_any,69,0.6741773687772533,0.6794250832508038,aligned
+fin17a_17a1_d,laborforce,out of laborforce,account_t_d,69,0.5599759821003119,0.5597236786096708,aligned
+fin17a,education,prim edu or less,g20_any,47,0.48896313044629547,0.5094395774176138,aligned
+fin17a,education,prim edu or less,account_t_d,47,0.5727908482175611,0.5615344361129336,aligned
+fin17a,education,secondary edu or more,g20_any,47,0.5055849182399932,0.479305250662171,aligned
+fin17a,education,secondary edu or more,account_t_d,47,0.5884563443468185,0.5490403443721219,aligned
+fin17a,age_cat,age 25+,g20_any,47,0.540338041744424,0.5238976335110057,aligned
+fin17a,age_cat,age 25+,account_t_d,47,0.3033263739571695,0.5657840713440829,aligned
+fin17a,age_cat,ages 15-24,g20_any,47,0.6565534683279773,0.5964847395431864,aligned
+fin17a,age_cat,ages 15-24,account_t_d,47,0.4854431839427011,0.6949375736719907,aligned
+fin17a,laborforce,in laborforce,g20_any,47,0.6371522404825418,0.5150763041507376,aligned
+fin17a,laborforce,in laborforce,account_t_d,47,0.32060790098038655,0.5633130879255561,aligned
+fin17a,laborforce,out of laborforce,g20_any,47,0.3642778165230367,0.580238540250913,aligned
+fin17a,laborforce,out of laborforce,account_t_d,47,0.5601712765220419,0.6767339589152721,aligned
+fin17b,education,prim edu or less,g20_any,35,0.5892070781961795,0.5661440936685624,aligned
+fin17b,education,prim edu or less,account_t_d,35,-0.02723341571930198,0.3292627406695809,mixed-lens
+fin17b,education,secondary edu or more,g20_any,35,0.662669888440601,0.4461161109061021,aligned
+fin17b,education,secondary edu or more,account_t_d,35,0.11657594038090634,0.23038207730781457,independent
+fin17b,age_cat,age 25+,g20_any,35,0.64986700571497,0.4488903193295712,aligned
+fin17b,age_cat,age 25+,account_t_d,35,-0.14545540850729163,0.23505936681654216,independent
+fin17b,age_cat,ages 15-24,g20_any,35,0.8384995002064348,0.6701975496177555,mixed-lens
+fin17b,age_cat,ages 15-24,account_t_d,35,0.04497947833701681,0.517499814818101,mixed-lens
+fin17b,laborforce,in laborforce,g20_any,35,0.694756405018477,0.48227411771376805,aligned
+fin17b,laborforce,in laborforce,account_t_d,35,-0.07861807513866774,0.30890705292003545,mixed-lens
+fin17b,laborforce,out of laborforce,g20_any,35,0.5663317853997041,0.4122744898476558,aligned
+fin17b,laborforce,out of laborforce,account_t_d,35,-0.16197175341484232,0.1729701808348619,independent
+fin17c,education,prim edu or less,g20_any,39,0.18237643025125186,0.28492302510580425,independent
+fin17c,education,prim edu or less,account_t_d,39,-0.25120906771354706,-0.030580242209167482,independent
+fin17c,education,secondary edu or more,g20_any,39,-0.015880260897148234,-0.0019132033072731605,independent
+fin17c,education,secondary edu or more,account_t_d,39,-0.49220796047869314,-0.3145068309856802,counter-moving
+fin17c,age_cat,age 25+,g20_any,39,0.23780754566098528,0.1960402329789954,independent
+fin17c,age_cat,age 25+,account_t_d,39,-0.2946365365033323,-0.09351617043840159,independent
+fin17c,age_cat,ages 15-24,g20_any,39,0.04855204725776179,-0.05183928755795859,independent
+fin17c,age_cat,ages 15-24,account_t_d,39,-0.4349049613214577,-0.23881764234275926,mixed-lens
+fin17c,laborforce,in laborforce,g20_any,39,0.09800495519939209,0.035662573668568814,independent
+fin17c,laborforce,in laborforce,account_t_d,39,-0.4324249065993335,-0.18529104545060757,mixed-lens
+fin17c,laborforce,out of laborforce,g20_any,39,0.14591014459208604,0.07179042961909313,independent
+fin17c,laborforce,out of laborforce,account_t_d,39,-0.34360189057196894,-0.20994486391871583,mixed-lens
+fin22d,education,prim edu or less,g20_any,61,-0.15427388176704335,-0.21555979193029318,independent
+fin22d,education,prim edu or less,account_t_d,61,0.11087297176254705,-0.3494499641832601,mixed-lens
+fin22d,education,secondary edu or more,g20_any,61,-0.04799164030451327,-0.09003764384802303,independent
+fin22d,education,secondary edu or more,account_t_d,61,0.18711455510303499,-0.1986383087908725,independent
+fin22d,age_cat,age 25+,g20_any,61,-0.24016140691481477,-0.29205422582049845,independent
+fin22d,age_cat,age 25+,account_t_d,61,0.12991885928733712,-0.4040662522304881,mixed-lens
+fin22d,age_cat,ages 15-24,g20_any,61,-0.1769408092837381,-0.04947890033030965,independent
+fin22d,age_cat,ages 15-24,account_t_d,61,0.08878301901549568,-0.14078236061210597,independent
+fin22d,laborforce,in laborforce,g20_any,61,-0.3295545400741343,-0.36395609918349414,counter-moving
+fin22d,laborforce,in laborforce,account_t_d,61,0.15395260333754582,-0.46492058095533373,mixed-lens
+fin22d,laborforce,out of laborforce,g20_any,61,-0.27244209073093856,-0.2898815842021115,independent
+fin22d,laborforce,out of laborforce,account_t_d,61,-0.07094900276340012,-0.39046883229184215,mixed-lens
+fin22e,education,prim edu or less,g20_any,33,0.2737178345864904,0.060842275944752805,independent
+fin22e,education,prim edu or less,account_t_d,33,-0.17714250893906744,-0.050836095560839074,independent
+fin22e,education,secondary edu or more,g20_any,33,-0.10425941812156025,-0.2160344377837159,independent
+fin22e,education,secondary edu or more,account_t_d,33,-0.46912397619694457,-0.30957267050974574,counter-moving
+fin22e,age_cat,age 25+,g20_any,33,0.2868638169445375,0.0390465744765007,independent
+fin22e,age_cat,age 25+,account_t_d,33,-0.24929896744850916,-0.05055242060977185,independent
+fin22e,age_cat,ages 15-24,g20_any,33,-0.12548120865752665,-0.30406992114167963,mixed-lens
+fin22e,age_cat,ages 15-24,account_t_d,33,-0.441555835771806,-0.3656168713370229,counter-moving
+fin22e,laborforce,in laborforce,g20_any,33,0.14178763015683543,-0.08980619139157758,independent
+fin22e,laborforce,in laborforce,account_t_d,33,-0.3243777892592463,-0.17113861521549675,mixed-lens
+fin22e,laborforce,out of laborforce,g20_any,33,-0.256429680963625,-0.27158865173053814,independent
+fin22e,laborforce,out of laborforce,account_t_d,33,-0.5703108931104194,-0.3349612668200013,counter-moving
+fin22a_22a1_22g_d,education,prim edu or less,g20_any,56,0.3951976395473955,0.4130276063453912,aligned
+fin22a_22a1_22g_d,education,prim edu or less,account_t_d,56,0.33529995226783627,0.36661393395668623,aligned
+fin22a_22a1_22g_d,education,secondary edu or more,g20_any,56,0.700973820534406,0.5974352365256542,aligned
+fin22a_22a1_22g_d,education,secondary edu or more,account_t_d,56,0.34990916308453535,0.5443979345871842,aligned
+fin22a_22a1_22g_d,age_cat,age 25+,g20_any,56,0.6724329583977121,0.624328082650925,aligned
+fin22a_22a1_22g_d,age_cat,age 25+,account_t_d,56,0.2913213016516097,0.5743324648900029,mixed-lens
+fin22a_22a1_22g_d,age_cat,ages 15-24,g20_any,56,0.7266241873806479,0.6766590502378902,aligned
+fin22a_22a1_22g_d,age_cat,ages 15-24,account_t_d,56,0.35701783881619453,0.6146722684254669,aligned
+fin22a_22a1_22g_d,laborforce,in laborforce,g20_any,56,0.7583545056976839,0.6549674743908258,aligned
+fin22a_22a1_22g_d,laborforce,in laborforce,account_t_d,56,0.4134482194426542,0.6110140633922064,aligned
+fin22a_22a1_22g_d,laborforce,out of laborforce,g20_any,56,0.6009156548304991,0.634590590531932,aligned
+fin22a_22a1_22g_d,laborforce,out of laborforce,account_t_d,56,0.10570411775524581,0.5478622918267941,mixed-lens
+fin22a,education,prim edu or less,g20_any,45,0.17884031020831553,0.20996973449203696,independent
+fin22a,education,prim edu or less,account_t_d,45,0.2686835348472864,0.24196815541975586,independent
+fin22a,education,secondary edu or more,g20_any,45,0.5875137994102981,0.4268035710124811,aligned
+fin22a,education,secondary edu or more,account_t_d,45,0.2391276567073043,0.4058931494708156,mixed-lens
+fin22a,age_cat,age 25+,g20_any,45,0.5473334514830736,0.4465675553813731,aligned
+fin22a,age_cat,age 25+,account_t_d,45,0.18181937440391846,0.4133836925577339,mixed-lens
+fin22a,age_cat,ages 15-24,g20_any,45,0.6145663392945245,0.49250144517373656,aligned
+fin22a,age_cat,ages 15-24,account_t_d,45,0.28729779332674193,0.48865195467524936,mixed-lens
+fin22a,laborforce,in laborforce,g20_any,45,0.6536400006534308,0.47480089545579457,aligned
+fin22a,laborforce,in laborforce,account_t_d,45,0.29501339322568915,0.4295489787681041,mixed-lens
+fin22a,laborforce,out of laborforce,g20_any,45,0.4653057792833825,0.4661896552910587,aligned
+fin22a,laborforce,out of laborforce,account_t_d,45,0.09540597308017068,0.48104437314070714,mixed-lens
+fin22b,education,prim edu or less,g20_any,75,-0.2340400253885001,-0.054099519931508334,independent
+fin22b,education,prim edu or less,account_t_d,75,-0.25310098475342474,-0.23215328789089845,independent
+fin22b,education,secondary edu or more,g20_any,75,-0.0013441053204980066,0.07798235923570518,independent
+fin22b,education,secondary edu or more,account_t_d,75,-0.0988083199082103,-0.09321283041609785,independent
+fin22b,age_cat,age 25+,g20_any,75,-0.21956600295140496,-0.0930092562839342,independent
+fin22b,age_cat,age 25+,account_t_d,75,-0.2597829032744944,-0.2386962785617001,independent
+fin22b,age_cat,ages 15-24,g20_any,75,0.15754350979094997,0.2599758669193101,independent
+fin22b,age_cat,ages 15-24,account_t_d,75,-0.13618800735934122,0.10968482123102641,independent
+fin22b,laborforce,in laborforce,g20_any,75,-0.2170243528875151,-0.11433103952684212,independent
+fin22b,laborforce,in laborforce,account_t_d,75,-0.23537694204188517,-0.24985512455297373,independent
+fin22b,laborforce,out of laborforce,g20_any,75,-0.1510617731127117,-0.036244260415924635,independent
+fin22b,laborforce,out of laborforce,account_t_d,75,-0.38836192105366885,-0.21939165102287436,mixed-lens
+fin24sav,education,prim edu or less,g20_any,55,-0.011652060272328811,-0.07415670212908067,independent
+fin24sav,education,prim edu or less,account_t_d,55,-0.1404088732370708,-0.1009268042374318,independent
+fin24sav,education,secondary edu or more,g20_any,55,0.20028141471597805,0.21778028236052557,independent
+fin24sav,education,secondary edu or more,account_t_d,55,0.11584204299048251,0.18413945458567157,independent
+fin24sav,age_cat,age 25+,g20_any,55,0.387240514262245,0.3380200376345439,aligned
+fin24sav,age_cat,age 25+,account_t_d,55,-0.06868677939095379,0.28560118924828604,independent
+fin24sav,age_cat,ages 15-24,g20_any,55,0.19052740481115685,0.06515747815025356,independent
+fin24sav,age_cat,ages 15-24,account_t_d,55,-0.12751788761292834,0.11828378966657743,independent
+fin24sav,laborforce,in laborforce,g20_any,55,0.48903291675855953,0.35929559032820674,aligned
+fin24sav,laborforce,in laborforce,account_t_d,55,-0.07345425223862254,0.3206250424871331,mixed-lens
+fin24sav,laborforce,out of laborforce,g20_any,55,0.0009158635901504883,0.09959679444436244,independent
+fin24sav,laborforce,out of laborforce,account_t_d,55,-0.05672660133503398,0.17521682157714996,independent
+fin24fam,education,prim edu or less,g20_any,75,-0.09411823112120007,-0.09362746234607595,independent
+fin24fam,education,prim edu or less,account_t_d,75,-0.20467488077877985,-0.018691108096581126,independent
+fin24fam,education,secondary edu or more,g20_any,75,-0.404513735131107,-0.34435481560234615,counter-moving
+fin24fam,education,secondary edu or more,account_t_d,75,-0.3649290344015558,-0.26483320468555455,mixed-lens
+fin24fam,age_cat,age 25+,g20_any,75,-0.2285929846795758,-0.18502607906994248,independent
+fin24fam,age_cat,age 25+,account_t_d,75,-0.2925348368319366,-0.09505207769280864,independent
+fin24fam,age_cat,ages 15-24,g20_any,75,-0.06347109904941396,-0.10160199618593789,independent
+fin24fam,age_cat,ages 15-24,account_t_d,75,-0.1806610652366167,-0.062309774164074024,independent
+fin24fam,laborforce,in laborforce,g20_any,75,-0.22233140870768991,-0.12074800024734741,independent
+fin24fam,laborforce,in laborforce,account_t_d,75,-0.3055193117898365,-0.06160142831605288,mixed-lens
+fin24fam,laborforce,out of laborforce,g20_any,75,0.016776558621683223,-0.06427809387389959,independent
+fin24fam,laborforce,out of laborforce,account_t_d,75,-0.14246020422792682,-0.014097368865014353,independent
+fin24work,education,prim edu or less,g20_any,66,0.061989315068967384,0.11383887497781342,independent
+fin24work,education,prim edu or less,account_t_d,66,0.33304712679170645,0.02591288873192249,mixed-lens
+fin24work,education,secondary edu or more,g20_any,66,0.26281613193127074,0.2681181454443867,independent
+fin24work,education,secondary edu or more,account_t_d,66,0.13688749821655022,0.13908483239544764,independent
+fin24work,age_cat,age 25+,g20_any,66,0.16197497995002116,0.19739665823790278,independent
+fin24work,age_cat,age 25+,account_t_d,66,0.27216627643427893,0.09442799291490414,independent
+fin24work,age_cat,ages 15-24,g20_any,66,0.3120744315567481,0.2679888172802404,mixed-lens
+fin24work,age_cat,ages 15-24,account_t_d,66,0.27645383928824296,0.20492724091036854,independent
+fin24work,laborforce,in laborforce,g20_any,66,0.16488400748704274,0.1344397240268137,independent
+fin24work,laborforce,in laborforce,account_t_d,66,0.19023878195715543,0.11071417797817419,independent
+fin24work,laborforce,out of laborforce,g20_any,66,0.031632929277294476,0.10077591916201314,independent
+fin24work,laborforce,out of laborforce,account_t_d,66,0.2519562456913661,-0.014572596931570205,independent
+fin24sell,education,prim edu or less,g20_any,37,-0.23797719231029496,-0.009410872139093997,independent
+fin24sell,education,prim edu or less,account_t_d,37,-0.6066503432372503,-0.23829764916621263,mixed-lens
+fin24sell,education,secondary edu or more,g20_any,37,-0.0997706320287164,-0.16665710340603754,independent
+fin24sell,education,secondary edu or more,account_t_d,37,-0.4090487886383256,-0.25213897543414576,mixed-lens
+fin24sell,age_cat,age 25+,g20_any,37,-0.09510648206135976,-0.17990503919838405,independent
+fin24sell,age_cat,age 25+,account_t_d,37,-0.5170611229353217,-0.3274041042495171,counter-moving
+fin24sell,age_cat,ages 15-24,g20_any,37,-0.06388466376731887,-0.27912663061896825,independent
+fin24sell,age_cat,ages 15-24,account_t_d,37,-0.5380038239300959,-0.4217840278308595,counter-moving
+fin24sell,laborforce,in laborforce,g20_any,37,-0.07517216945865053,-0.16337463792891635,independent
+fin24sell,laborforce,in laborforce,account_t_d,37,-0.48307097826409856,-0.28968578369005,mixed-lens
+fin24sell,laborforce,out of laborforce,g20_any,37,-0.19953287587704402,-0.3453497195862003,mixed-lens
+fin24sell,laborforce,out of laborforce,account_t_d,37,-0.5740162632787912,-0.4890874985053181,counter-moving
+fin24aVD,education,prim edu or less,g20_any,75,-0.154488658176941,-0.18988728692513646,independent
+fin24aVD,education,prim edu or less,account_t_d,75,0.3572894467710438,-0.1813053082044199,mixed-lens
+fin24aVD,education,secondary edu or more,g20_any,75,-0.1674258627821158,-0.0701055963093416,independent
+fin24aVD,education,secondary edu or more,account_t_d,75,0.24185934457584746,-0.09409014061631416,independent
+fin24aVD,age_cat,age 25+,g20_any,75,-0.3185628713367822,-0.32851332823277707,counter-moving
+fin24aVD,age_cat,age 25+,account_t_d,75,0.2850949875341022,-0.3255534683627082,mixed-lens
+fin24aVD,age_cat,ages 15-24,g20_any,75,-0.35594903637761643,-0.07998274685138093,mixed-lens
+fin24aVD,age_cat,ages 15-24,account_t_d,75,0.182954001828126,-0.12525773685082342,independent
+fin24aVD,laborforce,in laborforce,g20_any,75,-0.38829666315687206,-0.37086489670234846,counter-moving
+fin24aVD,laborforce,in laborforce,account_t_d,75,0.18339215060720654,-0.39120758853783016,mixed-lens
+fin24aVD,laborforce,out of laborforce,g20_any,75,-0.20579661392349785,-0.17559806882013143,independent
+fin24aVD,laborforce,out of laborforce,account_t_d,75,0.3879423340355038,-0.21391085941518986,mixed-lens
+fin24aSD,education,prim edu or less,g20_any,75,0.03301006758663031,0.12879636001616793,independent
+fin24aSD,education,prim edu or less,account_t_d,75,-0.31986926604453664,0.07829035192415659,mixed-lens
+fin24aSD,education,secondary edu or more,g20_any,75,-0.07101518081032052,-0.07221156244336266,independent
+fin24aSD,education,secondary edu or more,account_t_d,75,-0.24850759185053334,-0.022076125499036245,independent
+fin24aSD,age_cat,age 25+,g20_any,75,0.10439067025789493,0.1394890840687508,independent
+fin24aSD,age_cat,age 25+,account_t_d,75,-0.3641156693130955,0.13153239002647144,mixed-lens
+fin24aSD,age_cat,ages 15-24,g20_any,75,0.39785216881955165,0.1618762922150295,mixed-lens
+fin24aSD,age_cat,ages 15-24,account_t_d,75,-0.009285511176451969,0.2383472992131152,independent
+fin24aSD,laborforce,in laborforce,g20_any,75,0.1817657438701953,0.16530495562012465,independent
+fin24aSD,laborforce,in laborforce,account_t_d,75,-0.24843788571533135,0.20547319970940595,independent
+fin24aSD,laborforce,out of laborforce,g20_any,75,0.12412374285333701,0.020956007106259843,independent
+fin24aSD,laborforce,out of laborforce,account_t_d,75,-0.3355599374098889,0.054045767423329075,mixed-lens
+fin24aND,education,prim edu or less,g20_any,63,0.3832569624014019,0.12589993566495158,mixed-lens
+fin24aND,education,prim edu or less,account_t_d,63,0.29063483236655024,0.1352059683780011,independent
+fin24aND,education,secondary edu or more,g20_any,63,0.20033747843897393,0.047463252983172215,independent
+fin24aND,education,secondary edu or more,account_t_d,63,0.13094034230517185,0.08349210269879566,independent
+fin24aND,age_cat,age 25+,g20_any,63,0.303080012920882,0.2020293447146232,mixed-lens
+fin24aND,age_cat,age 25+,account_t_d,63,0.2480514163797985,0.2477779169970256,independent
+fin24aND,age_cat,ages 15-24,g20_any,63,0.19024524697721715,-0.059441814639986414,independent
+fin24aND,age_cat,ages 15-24,account_t_d,63,0.15957288568223618,-0.024852292059628054,independent
+fin24aND,laborforce,in laborforce,g20_any,63,0.32076113203409223,0.22968281903865753,mixed-lens
+fin24aND,laborforce,in laborforce,account_t_d,63,0.29029518952405825,0.27938618767364115,independent
+fin24aND,laborforce,out of laborforce,g20_any,63,0.261305409897568,0.08491994907582816,independent
+fin24aND,laborforce,out of laborforce,account_t_d,63,0.22968643641398656,0.16036954302669304,independent
+fin24aSD_ND,education,prim edu or less,g20_any,75,0.22537580058879256,0.21768668083947587,independent
+fin24aSD_ND,education,prim edu or less,account_t_d,75,-0.19067149458259305,0.17282330590342976,independent
+fin24aSD_ND,education,secondary edu or more,g20_any,75,0.17855566864854203,0.07357648714009596,independent
+fin24aSD_ND,education,secondary edu or more,account_t_d,75,-0.16632740032899138,0.09388455348821169,independent
+fin24aSD_ND,age_cat,age 25+,g20_any,75,0.3284548538083443,0.3122626688956971,aligned
+fin24aSD_ND,age_cat,age 25+,account_t_d,75,-0.1958191204155362,0.30275138975076904,mixed-lens
+fin24aSD_ND,age_cat,ages 15-24,g20_any,75,0.48044891050908806,0.1559096403180271,mixed-lens
+fin24aSD_ND,age_cat,ages 15-24,account_t_d,75,0.05102058120444761,0.20896623263768416,independent
+fin24aSD_ND,laborforce,in laborforce,g20_any,75,0.40768779924233045,0.3697786786750802,aligned
+fin24aSD_ND,laborforce,in laborforce,account_t_d,75,-0.08764235017115048,0.39779262195621706,mixed-lens
+fin24aSD_ND,laborforce,out of laborforce,g20_any,75,0.2724981237426685,0.1314294958533203,independent
+fin24aSD_ND,laborforce,out of laborforce,account_t_d,75,-0.21630171640056436,0.1615907654057806,independent
+fin24aP,education,prim edu or less,g20_any,75,0.07328171560382098,0.05410762879251497,independent
+fin24aP,education,prim edu or less,account_t_d,75,0.3494352055835197,0.009850002221536272,mixed-lens
+fin24aP,education,secondary edu or more,g20_any,75,0.010290351838331163,0.04202910756371873,independent
+fin24aP,education,secondary edu or more,account_t_d,75,0.14370655350372866,0.03895694668107351,independent
+fin24aP,age_cat,age 25+,g20_any,75,-0.011196316260132828,0.031609246366068426,independent
+fin24aP,age_cat,age 25+,account_t_d,75,0.26220622881799616,0.019958075528126288,independent
+fin24aP,age_cat,ages 15-24,g20_any,75,0.33420201414427086,0.20441088436108099,mixed-lens
+fin24aP,age_cat,ages 15-24,account_t_d,75,0.4567093738005688,0.2318663181503399,mixed-lens
+fin24aP,laborforce,in laborforce,g20_any,75,0.07926784799320953,0.12904812511152836,independent
+fin24aP,laborforce,in laborforce,account_t_d,75,0.3519956495564608,0.16388839928568302,mixed-lens
+fin24aP,laborforce,out of laborforce,g20_any,75,0.07109512434121819,-0.022262909129867968,independent
+fin24aP,laborforce,out of laborforce,account_t_d,75,0.29500366755407986,-0.037040466947509385,independent
+fin24sav_SD_ND,education,prim edu or less,g20_any,42,0.0046709655364569665,-0.10279878941063687,independent
+fin24sav_SD_ND,education,prim edu or less,account_t_d,42,0.006776902180225857,-0.0790193958327373,independent
+fin24sav_SD_ND,education,secondary edu or more,g20_any,42,0.3360750526501087,0.24963589394576033,mixed-lens
+fin24sav_SD_ND,education,secondary edu or more,account_t_d,42,0.328368004578453,0.2694515503169746,mixed-lens
+fin24sav_SD_ND,age_cat,age 25+,g20_any,42,0.36872610279927875,0.37669174324299054,aligned
+fin24sav_SD_ND,age_cat,age 25+,account_t_d,42,0.35174947744138924,0.39790859540088075,aligned
+fin24sav_SD_ND,age_cat,ages 15-24,g20_any,42,0.1797062249138303,0.05823537161586612,independent
+fin24sav_SD_ND,age_cat,ages 15-24,account_t_d,42,0.2230338801302012,0.1374774430221207,independent
+fin24sav_SD_ND,laborforce,in laborforce,g20_any,42,0.4604086541882683,0.40572693000259946,aligned
+fin24sav_SD_ND,laborforce,in laborforce,account_t_d,42,0.43888740466049947,0.44782177112744537,aligned
+fin24sav_SD_ND,laborforce,out of laborforce,g20_any,42,0.14413442295952722,0.18743151817466747,independent
+fin24sav_SD_ND,laborforce,out of laborforce,account_t_d,42,0.2281224663876197,0.2885919786674399,independent
+fin24fam_SD_ND,education,prim edu or less,g20_any,71,0.15437217689340707,0.030054682318174222,independent
+fin24fam_SD_ND,education,prim edu or less,account_t_d,71,-0.22204172288509513,0.05733133897851845,independent
+fin24fam_SD_ND,education,secondary edu or more,g20_any,71,-0.2079394086213391,-0.3156986538574294,mixed-lens
+fin24fam_SD_ND,education,secondary edu or more,account_t_d,71,-0.44473863476830566,-0.25959503425218333,mixed-lens
+fin24fam_SD_ND,age_cat,age 25+,g20_any,71,0.07982328822809476,-0.06158168628780838,independent
+fin24fam_SD_ND,age_cat,age 25+,account_t_d,71,-0.36400778122259797,-0.021864077161474055,mixed-lens
+fin24fam_SD_ND,age_cat,ages 15-24,g20_any,71,0.22053707902675387,-0.10798830465474266,independent
+fin24fam_SD_ND,age_cat,ages 15-24,account_t_d,71,-0.1537758580332437,-0.06033164392836421,independent
+fin24fam_SD_ND,laborforce,in laborforce,g20_any,71,0.10378737628667638,0.01935376756068177,independent
+fin24fam_SD_ND,laborforce,in laborforce,account_t_d,71,-0.31095247254824604,0.06947564303896142,mixed-lens
+fin24fam_SD_ND,laborforce,out of laborforce,g20_any,71,0.21483911588615887,-0.0065427625676555065,independent
+fin24fam_SD_ND,laborforce,out of laborforce,account_t_d,71,-0.2670525424890905,0.03283178979452823,independent
+fin24work_SD_ND,education,prim edu or less,g20_any,42,-0.04582249346315188,0.30141491200965714,mixed-lens
+fin24work_SD_ND,education,prim edu or less,account_t_d,42,-0.11601196104220624,0.18100707080406017,independent
+fin24work_SD_ND,education,secondary edu or more,g20_any,42,-0.04962056196823396,0.2033723409563366,independent
+fin24work_SD_ND,education,secondary edu or more,account_t_d,42,-0.00465096896205701,0.15940289599873916,independent
+fin24work_SD_ND,age_cat,age 25+,g20_any,42,-0.059288655141037865,0.294612918509694,independent
+fin24work_SD_ND,age_cat,age 25+,account_t_d,42,-0.017263795889131562,0.2585344471650312,independent
+fin24work_SD_ND,age_cat,ages 15-24,g20_any,42,0.46737568579387245,0.4305329251023442,aligned
+fin24work_SD_ND,age_cat,ages 15-24,account_t_d,42,0.48451820748968616,0.40821773399519634,aligned
+fin24work_SD_ND,laborforce,in laborforce,g20_any,42,0.2178151948820578,0.2722922199128586,independent
+fin24work_SD_ND,laborforce,in laborforce,account_t_d,42,0.3025210328928849,0.3015836322276324,aligned
+fin24work_SD_ND,laborforce,out of laborforce,g20_any,42,-0.16131466870025762,0.2517490259499024,independent
+fin24work_SD_ND,laborforce,out of laborforce,account_t_d,42,-0.15293959930028792,0.1440222519308531,independent
+fin24fam_VD,education,prim edu or less,g20_any,67,-0.21752496192187232,-0.14159816755185772,independent
+fin24fam_VD,education,prim edu or less,account_t_d,67,0.017854785463692104,-0.08820738250081556,independent
+fin24fam_VD,education,secondary edu or more,g20_any,67,-0.28545198121284027,-0.010760023655328438,independent
+fin24fam_VD,education,secondary edu or more,account_t_d,67,0.041676876687923886,0.015347780593253858,independent
+fin24fam_VD,age_cat,age 25+,g20_any,67,-0.3810853133507075,-0.20988792946914148,mixed-lens
+fin24fam_VD,age_cat,age 25+,account_t_d,67,0.03031066197718814,-0.14741611305990618,independent
+fin24fam_VD,age_cat,ages 15-24,g20_any,67,-0.3881097858359155,0.038184511761362935,mixed-lens
+fin24fam_VD,age_cat,ages 15-24,account_t_d,67,-0.002574730473220023,0.00010911325611820126,independent
+fin24fam_VD,laborforce,in laborforce,g20_any,67,-0.41200238419808644,-0.15573962188776183,mixed-lens
+fin24fam_VD,laborforce,in laborforce,account_t_d,67,-0.0776822383946365,-0.17775809563538264,independent
+fin24fam_VD,laborforce,out of laborforce,g20_any,67,-0.25804025272234865,-0.07184857004068206,independent
+fin24fam_VD,laborforce,out of laborforce,account_t_d,67,0.19550789737133678,-0.07196701503856566,independent
+fh1,education,prim edu or less,g20_any,66,0.3787923856220163,0.41884049812165314,aligned
+fh1,education,prim edu or less,account_t_d,66,-0.12869812428939034,0.1549362336417206,independent
+fh1,education,secondary edu or more,g20_any,66,0.35272954856269645,0.40405465699465065,aligned
+fh1,education,secondary edu or more,account_t_d,66,-0.05899951472883605,0.18722954248472115,independent
+fh1,age_cat,age 25+,g20_any,66,0.4215632447809205,0.3760571858744952,aligned
+fh1,age_cat,age 25+,account_t_d,66,-0.1260102705043243,0.1739418656842052,independent
+fh1,age_cat,ages 15-24,g20_any,66,0.5032811550355564,0.4739068490223903,aligned
+fh1,age_cat,ages 15-24,account_t_d,66,0.01026993012018557,0.29994953206001035,independent
+fh1,laborforce,in laborforce,g20_any,66,0.3966585886688737,0.3118005355339018,aligned
+fh1,laborforce,in laborforce,account_t_d,66,-0.18019216056031276,0.13816021389692176,independent
+fh1,laborforce,out of laborforce,g20_any,66,0.3838650271463761,0.3520948746588199,aligned
+fh1,laborforce,out of laborforce,account_t_d,66,-0.1328044276326303,0.11794524179315997,independent
+fin28,education,prim edu or less,g20_any,43,0.5793721676312272,0.5091259461576558,aligned
+fin28,education,prim edu or less,account_t_d,43,0.360195146163047,0.3092440786068414,aligned
+fin28,education,secondary edu or more,g20_any,43,0.3720534468481777,0.3584624293099311,aligned
+fin28,education,secondary edu or more,account_t_d,43,0.23664857834110298,0.16897718189511002,independent
+fin28,age_cat,age 25+,g20_any,43,0.4579987929946723,0.45429241212358284,aligned
+fin28,age_cat,age 25+,account_t_d,43,0.3345542716415211,0.3063228054446742,aligned
+fin28,age_cat,ages 15-24,g20_any,43,0.3387335615646139,0.45655735831034566,aligned
+fin28,age_cat,ages 15-24,account_t_d,43,0.23510570568994157,0.365778973444236,mixed-lens
+fin28,laborforce,in laborforce,g20_any,43,0.451285503865324,0.45002072485665207,aligned
+fin28,laborforce,in laborforce,account_t_d,43,0.3508207039730973,0.3434796694731297,aligned
+fin28,laborforce,out of laborforce,g20_any,43,0.4046240290338629,0.41424979263565637,aligned
+fin28,laborforce,out of laborforce,account_t_d,43,0.19277954547708592,0.22009852903713129,independent
+fh2,education,prim edu or less,g20_any,69,0.17561239218651498,0.39955343005565,mixed-lens
+fh2,education,prim edu or less,account_t_d,69,-0.24468550122919808,0.14600580014684733,independent
+fh2,education,secondary edu or more,g20_any,69,0.1895779432574431,0.36821764066841967,mixed-lens
+fh2,education,secondary edu or more,account_t_d,69,-0.1594530143152561,0.1747678328107543,independent
+fh2,age_cat,age 25+,g20_any,69,0.20559513716653074,0.29289442422277184,independent
+fh2,age_cat,age 25+,account_t_d,69,-0.2145292855387315,0.1065031002122538,independent
+fh2,age_cat,ages 15-24,g20_any,69,0.4517627321191676,0.49942019897650625,aligned
+fh2,age_cat,ages 15-24,account_t_d,69,-0.12158332404457209,0.33448650630396015,mixed-lens
+fh2,laborforce,in laborforce,g20_any,69,0.1281413022705774,0.20033639554523006,independent
+fh2,laborforce,in laborforce,account_t_d,69,-0.27102363130465845,0.04725626560805501,independent
+fh2,laborforce,out of laborforce,g20_any,69,0.187688735639193,0.28331967529842383,independent
+fh2,laborforce,out of laborforce,account_t_d,69,-0.3510137199676069,0.046059605258297796,mixed-lens
+fin29,education,prim edu or less,g20_any,50,0.5089206477065816,0.545925988746997,aligned
+fin29,education,prim edu or less,account_t_d,50,0.3064756738083752,0.31257804725179555,aligned
+fin29,education,secondary edu or more,g20_any,50,0.33458644776371355,0.405830886168195,aligned
+fin29,education,secondary edu or more,account_t_d,50,0.25047684009945054,0.21741828585158313,independent
+fin29,age_cat,age 25+,g20_any,50,0.3832503535148904,0.44653590581344066,aligned
+fin29,age_cat,age 25+,account_t_d,50,0.2813487052113587,0.2711013978938461,independent
+fin29,age_cat,ages 15-24,g20_any,50,0.5185160138745923,0.5090953939989797,aligned
+fin29,age_cat,ages 15-24,account_t_d,50,0.4819502869276851,0.41103899544007994,aligned
+fin29,laborforce,in laborforce,g20_any,50,0.2842642964911823,0.3877713624926425,mixed-lens
+fin29,laborforce,in laborforce,account_t_d,50,0.20001882125517287,0.25692495998707915,independent
+fin29,laborforce,out of laborforce,g20_any,50,0.43001777683728776,0.4312454168603418,aligned
+fin29,laborforce,out of laborforce,account_t_d,50,0.2805211850283793,0.21654498293607288,independent
+fin31a_31b,education,prim edu or less,g20_any,50,0.6404582320956637,0.6649148153165514,aligned
+fin31a_31b,education,prim edu or less,account_t_d,50,0.09505102403934411,0.5556470169300333,mixed-lens
+fin31a_31b,education,secondary edu or more,g20_any,50,0.7676673607589393,0.7529792191955842,aligned
+fin31a_31b,education,secondary edu or more,account_t_d,50,0.32619815187257833,0.6694801782555166,aligned
+fin31a_31b,age_cat,age 25+,g20_any,50,0.7339972642046636,0.742936088073023,aligned
+fin31a_31b,age_cat,age 25+,account_t_d,50,0.04662700559766778,0.6508257805278505,mixed-lens
+fin31a_31b,age_cat,ages 15-24,g20_any,50,0.7909951374323334,0.6662164547263792,aligned
+fin31a_31b,age_cat,ages 15-24,account_t_d,50,0.3080827106533349,0.5979509898528679,aligned
+fin31a_31b,laborforce,in laborforce,g20_any,50,0.7969633860812322,0.755109757324033,aligned
+fin31a_31b,laborforce,in laborforce,account_t_d,50,0.15074965575560934,0.6896371329149186,mixed-lens
+fin31a_31b,laborforce,out of laborforce,g20_any,50,0.7425837700725861,0.7159273238329199,aligned
+fin31a_31b,laborforce,out of laborforce,account_t_d,50,0.10508920391465626,0.6058949345627135,mixed-lens
+fin30,education,prim edu or less,g20_any,71,-0.11411298462086722,-0.08198212596532234,independent
+fin30,education,prim edu or less,account_t_d,71,-0.17995528161907307,0.08455427185611566,independent
+fin30,education,secondary edu or more,g20_any,71,0.2432794081062038,0.2969141084805918,independent
+fin30,education,secondary edu or more,account_t_d,71,0.05651809893469936,0.3765337050338584,mixed-lens
+fin30,age_cat,age 25+,g20_any,71,0.12704877628335726,0.26713821020741735,independent
+fin30,age_cat,age 25+,account_t_d,71,-0.10966610545150444,0.3642032447272721,mixed-lens
+fin30,age_cat,ages 15-24,g20_any,71,0.398142601773432,0.24050480630013127,mixed-lens
+fin30,age_cat,ages 15-24,account_t_d,71,0.3018758527355971,0.2912654072923848,mixed-lens
+fin30,laborforce,in laborforce,g20_any,71,0.20111401078737695,0.36358438713210034,mixed-lens
+fin30,laborforce,in laborforce,account_t_d,71,-0.009559948310618044,0.4617179173923403,mixed-lens
+fin30,laborforce,out of laborforce,g20_any,71,0.2916586677077329,0.2236196929657475,independent
+fin30,laborforce,out of laborforce,account_t_d,71,-0.042448520534423204,0.3083864067300286,mixed-lens
+fin31a,education,prim edu or less,g20_any,36,0.5737804730794004,0.45657220661032866,aligned
+fin31a,education,prim edu or less,account_t_d,36,0.6230371170337853,0.4504487066344277,aligned
+fin31a,education,secondary edu or more,g20_any,36,0.8244913425947387,0.7016932546431002,mixed-lens
+fin31a,education,secondary edu or more,account_t_d,36,0.7908561142095403,0.6776996606420875,aligned
+fin31a,age_cat,age 25+,g20_any,36,0.7333450647400414,0.6251759239485264,aligned
+fin31a,age_cat,age 25+,account_t_d,36,0.7380983253606963,0.6121828715643545,aligned
+fin31a,age_cat,ages 15-24,g20_any,36,0.7228665190670953,0.576967852129738,aligned
+fin31a,age_cat,ages 15-24,account_t_d,36,0.6794990701391734,0.5950189627226609,aligned
+fin31a,laborforce,in laborforce,g20_any,36,0.7960330561066703,0.673817611052411,aligned
+fin31a,laborforce,in laborforce,account_t_d,36,0.7712910314806273,0.654068022391242,aligned
+fin31a,laborforce,out of laborforce,g20_any,36,0.6009929221162937,0.5835406600033347,aligned
+fin31a,laborforce,out of laborforce,account_t_d,36,0.6552679880984799,0.5867004937272021,aligned
+fin31b,education,prim edu or less,g20_any,44,0.832058382282044,0.7164399074817059,mixed-lens
+fin31b,education,prim edu or less,account_t_d,44,0.7309689435367758,0.5576451464662199,aligned
+fin31b,education,secondary edu or more,g20_any,44,0.8617139124374119,0.6878465774740113,mixed-lens
+fin31b,education,secondary edu or more,account_t_d,44,0.8112514882292808,0.6048422121795588,mixed-lens
+fin31b,age_cat,age 25+,g20_any,44,0.8588355670101957,0.7344100466272568,mixed-lens
+fin31b,age_cat,age 25+,account_t_d,44,0.8255281269830661,0.6485248872937505,mixed-lens
+fin31b,age_cat,ages 15-24,g20_any,44,0.7493035329407678,0.6448046098373181,aligned
+fin31b,age_cat,ages 15-24,account_t_d,44,0.6873347969154076,0.6130903839521182,aligned
+fin31b,laborforce,in laborforce,g20_any,44,0.8718002687383521,0.7303182631417612,mixed-lens
+fin31b,laborforce,in laborforce,account_t_d,44,0.8566722331749151,0.6831479932624341,mixed-lens
+fin31b,laborforce,out of laborforce,g20_any,44,0.7505970280544833,0.6715890136882852,aligned
+fin31b,laborforce,out of laborforce,account_t_d,44,0.6651105710166286,0.5352097220230599,aligned
+fin31d,education,prim edu or less,g20_any,59,-0.30520670186492027,-0.27743834460478856,mixed-lens
+fin31d,education,prim edu or less,account_t_d,59,-0.2865628485932525,-0.09666597595980787,independent
+fin31d,education,secondary edu or more,g20_any,59,-0.5298648896944839,-0.3925901011538395,counter-moving
+fin31d,education,secondary edu or more,account_t_d,59,-0.45921853393551915,-0.2798010349485893,mixed-lens
+fin31d,age_cat,age 25+,g20_any,59,-0.42261539256339165,-0.31172141702459283,counter-moving
+fin31d,age_cat,age 25+,account_t_d,59,-0.3448238717950058,-0.16621185810292247,mixed-lens
+fin31d,age_cat,ages 15-24,g20_any,59,-0.3281644180911123,-0.3849842291859741,counter-moving
+fin31d,age_cat,ages 15-24,account_t_d,59,-0.1778548564721184,-0.3229281409622059,mixed-lens
+fin31d,laborforce,in laborforce,g20_any,59,-0.5373685529259458,-0.3512470426808139,counter-moving
+fin31d,laborforce,in laborforce,account_t_d,59,-0.36385401261070177,-0.18500860576186548,mixed-lens
+fin31d,laborforce,out of laborforce,g20_any,59,-0.06608218510384223,-0.14919343718825528,independent
+fin31d,laborforce,out of laborforce,account_t_d,59,-0.2548353189848648,-0.056402885487889805,independent
+fin32_n33_acc,education,prim edu or less,g20_any,37,0.6368090912787645,0.7064196793642418,aligned
+fin32_n33_acc,education,prim edu or less,account_t_d,37,0.41512384930997526,0.559009414639597,aligned
+fin32_n33_acc,education,secondary edu or more,g20_any,37,0.6926935302331302,0.6250766255583953,aligned
+fin32_n33_acc,education,secondary edu or more,account_t_d,37,0.13821770674510278,0.601768269410869,mixed-lens
+fin32_n33_acc,age_cat,age 25+,g20_any,37,0.6957844255630917,0.5972850053514506,aligned
+fin32_n33_acc,age_cat,age 25+,account_t_d,37,-0.10435067813148483,0.515157481356693,mixed-lens
+fin32_n33_acc,age_cat,ages 15-24,g20_any,37,0.8461933838948722,0.6759956131752384,mixed-lens
+fin32_n33_acc,age_cat,ages 15-24,account_t_d,37,0.15960386041396124,0.6480074386588336,mixed-lens
+fin32_n33_acc,laborforce,in laborforce,g20_any,37,0.7938535983543835,0.6731999858205688,aligned
+fin32_n33_acc,laborforce,in laborforce,account_t_d,37,0.18353915106864674,0.6208832760583564,mixed-lens
+fin32_n33_acc,laborforce,out of laborforce,g20_any,37,0.6664470241190044,0.6127319408213158,aligned
+fin32_n33_acc,laborforce,out of laborforce,account_t_d,37,-0.031573936391796995,0.5124021516510537,mixed-lens
+fin32_n33,education,prim edu or less,g20_any,66,0.09456313590989579,0.23390545044587377,independent
+fin32_n33,education,prim edu or less,account_t_d,66,0.5100018642877198,0.24668792271657464,mixed-lens
+fin32_n33,education,secondary edu or more,g20_any,66,0.36902645706822396,0.40191596720671746,aligned
+fin32_n33,education,secondary edu or more,account_t_d,66,0.4365927194698687,0.4347180776603968,aligned
+fin32_n33,age_cat,age 25+,g20_any,66,0.1416305328992055,0.44255641894043773,mixed-lens
+fin32_n33,age_cat,age 25+,account_t_d,66,0.5969503655714079,0.4699206746776796,aligned
+fin32_n33,age_cat,ages 15-24,g20_any,66,0.4871781024156879,0.42659429266582355,aligned
+fin32_n33,age_cat,ages 15-24,account_t_d,66,0.30370889642189225,0.456908233076967,aligned
+fin32_n33,laborforce,in laborforce,g20_any,66,0.00949941062346997,0.3772983105290755,mixed-lens
+fin32_n33,laborforce,in laborforce,account_t_d,66,0.3669975549622443,0.41555504307856905,aligned
+fin32_n33,laborforce,out of laborforce,g20_any,66,0.34749021875316166,0.4441068940471843,aligned
+fin32_n33,laborforce,out of laborforce,account_t_d,66,0.41553949734606194,0.4142130632601691,aligned
+fin32,education,prim edu or less,g20_any,71,0.14926025046484379,0.32140032758269155,mixed-lens
+fin32,education,prim edu or less,account_t_d,71,0.5413750296266238,0.3395646544521893,aligned
+fin32,education,secondary edu or more,g20_any,71,0.45526582589024256,0.477808122664766,aligned
+fin32,education,secondary edu or more,account_t_d,71,0.32502103244683395,0.5090014067010961,aligned
+fin32,age_cat,age 25+,g20_any,71,0.3436705237801943,0.6066990663142964,aligned
+fin32,age_cat,age 25+,account_t_d,71,0.6155892975098413,0.6218258938807042,aligned
+fin32,age_cat,ages 15-24,g20_any,71,0.5682375145449986,0.5003268574357219,aligned
+fin32,age_cat,ages 15-24,account_t_d,71,0.344445297707102,0.5373944842230287,aligned
+fin32,laborforce,in laborforce,g20_any,71,0.20197672450848198,0.5380636328379653,mixed-lens
+fin32,laborforce,in laborforce,account_t_d,71,0.3603088206435901,0.5707584294623309,aligned
+fin32,laborforce,out of laborforce,g20_any,71,0.38871480745763765,0.5128116249303135,aligned
+fin32,laborforce,out of laborforce,account_t_d,71,0.37010405463033935,0.48600833887489925,aligned
+fin32_acc,education,prim edu or less,g20_any,52,0.7812880418259023,0.7305928004849315,aligned
+fin32_acc,education,prim edu or less,account_t_d,52,0.5539345366175012,0.619704455909371,aligned
+fin32_acc,education,secondary edu or more,g20_any,52,0.7809084861795076,0.6903947163539487,aligned
+fin32_acc,education,secondary edu or more,account_t_d,52,0.30359773655335676,0.676964658227988,aligned
+fin32_acc,age_cat,age 25+,g20_any,52,0.8018061700633753,0.7208420568903079,mixed-lens
+fin32_acc,age_cat,age 25+,account_t_d,52,0.13971481352377155,0.666051812064298,mixed-lens
+fin32_acc,age_cat,ages 15-24,g20_any,52,0.8409176893089528,0.7205527360904932,mixed-lens
+fin32_acc,age_cat,ages 15-24,account_t_d,52,0.2661017731346126,0.7158975001498491,mixed-lens
+fin32_acc,laborforce,in laborforce,g20_any,52,0.8397119065270638,0.7160389872549763,mixed-lens
+fin32_acc,laborforce,in laborforce,account_t_d,52,0.27742960059362476,0.6830730874293193,mixed-lens
+fin32_acc,laborforce,out of laborforce,g20_any,52,0.6547672059041963,0.6068292764160473,aligned
+fin32_acc,laborforce,out of laborforce,account_t_d,52,-0.03276584756176219,0.5271569500625035,mixed-lens
+fin34a,education,prim edu or less,g20_any,42,0.5836378487232367,0.5631677456950646,aligned
+fin34a,education,prim edu or less,account_t_d,42,0.4265778090029725,0.5238104160114363,aligned
+fin34a,education,secondary edu or more,g20_any,42,0.716751797496983,0.6382396915084456,aligned
+fin34a,education,secondary edu or more,account_t_d,42,0.11800198624376529,0.6119149277569496,mixed-lens
+fin34a,age_cat,age 25+,g20_any,42,0.7482779998065987,0.6493915066431851,aligned
+fin34a,age_cat,age 25+,account_t_d,42,-0.05673337930386146,0.5750852467217139,mixed-lens
+fin34a,age_cat,ages 15-24,g20_any,42,0.7628770565466578,0.6042659411479557,aligned
+fin34a,age_cat,ages 15-24,account_t_d,42,0.19509334084063473,0.6053915152708568,mixed-lens
+fin34a,laborforce,in laborforce,g20_any,42,0.8105926756153915,0.6567220372310444,mixed-lens
+fin34a,laborforce,in laborforce,account_t_d,42,0.162529346886961,0.6117831828493491,mixed-lens
+fin34a,laborforce,out of laborforce,g20_any,42,0.580356721218494,0.5666733870019758,aligned
+fin34a,laborforce,out of laborforce,account_t_d,42,-0.15555108502146858,0.5056247562538572,mixed-lens
+fin34c,education,prim edu or less,g20_any,30,0.1617645657283959,-0.10924981891497042,independent
+fin34c,education,prim edu or less,account_t_d,30,0.4129335170008221,0.026211716558573163,mixed-lens
+fin34c,education,secondary edu or more,g20_any,30,-0.6210729157681905,-0.5697749179666158,counter-moving
+fin34c,education,secondary edu or more,account_t_d,30,-0.5651355218415993,-0.5808506592467708,counter-moving
+fin34c,age_cat,age 25+,g20_any,30,0.03809746034321299,-0.41147262504251647,mixed-lens
+fin34c,age_cat,age 25+,account_t_d,30,0.4827071459528903,-0.33010317403653583,mixed-lens
+fin34c,age_cat,ages 15-24,g20_any,30,-0.16151260217928678,-0.35937013176616533,mixed-lens
+fin34c,age_cat,ages 15-24,account_t_d,30,-0.47936352762585394,-0.36124803745953027,counter-moving
+fin34c,laborforce,in laborforce,g20_any,30,-0.38579455501441834,-0.42047023657276444,counter-moving
+fin34c,laborforce,in laborforce,account_t_d,30,-0.07793109030037076,-0.3251230151094662,mixed-lens
+fin34c,laborforce,out of laborforce,g20_any,30,0.2667454613665996,-0.13358478063260495,independent
+fin34c,laborforce,out of laborforce,account_t_d,30,0.23201202059965664,-0.013158092366419929,independent
+fin37_38_39_acc,education,prim edu or less,g20_any,30,0.8166141123451893,0.5814216811306947,mixed-lens
+fin37_38_39_acc,education,prim edu or less,account_t_d,30,0.45508700687680204,0.6242217481280147,aligned
+fin37_38_39_acc,education,secondary edu or more,g20_any,30,0.5907454809952124,0.599957134567177,aligned
+fin37_38_39_acc,education,secondary edu or more,account_t_d,30,0.6996903393738598,0.6093384639914449,aligned
+fin37_38_39_acc,age_cat,age 25+,g20_any,30,0.5390467785357703,0.5434083235686301,aligned
+fin37_38_39_acc,age_cat,age 25+,account_t_d,30,0.6452574130153661,0.5994803124185607,aligned
+fin37_38_39_acc,age_cat,ages 15-24,g20_any,30,0.7235236735343797,0.5847682634199499,aligned
+fin37_38_39_acc,age_cat,ages 15-24,account_t_d,30,0.5956486421556209,0.5545274484154044,aligned
+fin37_38_39_acc,laborforce,in laborforce,g20_any,30,0.36607197913241213,0.29764933682040123,mixed-lens
+fin37_38_39_acc,laborforce,in laborforce,account_t_d,30,0.690220191099158,0.44043867086347477,aligned
+fin37_38_39_acc,laborforce,out of laborforce,g20_any,30,0.7602962435997119,0.6943034036262419,aligned
+fin37_38_39_acc,laborforce,out of laborforce,account_t_d,30,0.40824821337281836,0.593658325759631,aligned
+fin37_38,education,prim edu or less,g20_any,47,0.21463217608967466,0.25751203367501535,independent
+fin37_38,education,prim edu or less,account_t_d,47,0.08165347175758308,0.3748628054114041,mixed-lens
+fin37_38,education,secondary edu or more,g20_any,47,0.299228548923026,0.36386161938666167,mixed-lens
+fin37_38,education,secondary edu or more,account_t_d,47,0.39139928508987204,0.40827626820832075,aligned
+fin37_38,age_cat,age 25+,g20_any,47,0.17133156499958554,0.3847973799474564,mixed-lens
+fin37_38,age_cat,age 25+,account_t_d,47,0.38662866668993756,0.4599270071556092,aligned
+fin37_38,age_cat,ages 15-24,g20_any,47,0.615851526009529,0.5538942558698571,aligned
+fin37_38,age_cat,ages 15-24,account_t_d,47,0.38941442799292814,0.5388509168902957,aligned
+fin37_38,laborforce,in laborforce,g20_any,47,0.05708503478911182,0.17972950844027835,independent
+fin37_38,laborforce,in laborforce,account_t_d,47,0.30322420598793687,0.25893281120426503,mixed-lens
+fin37_38,laborforce,out of laborforce,g20_any,47,0.5130543784989329,0.49740202691902635,aligned
+fin37_38,laborforce,out of laborforce,account_t_d,47,0.37007203350984014,0.5222610480234282,aligned
+fin37,education,prim edu or less,g20_any,36,0.08967867285182689,0.15765490377111166,independent
+fin37,education,prim edu or less,account_t_d,36,0.002071399631943967,0.32613729966978044,mixed-lens
+fin37,education,secondary edu or more,g20_any,36,0.19504991335509375,0.230156714620981,independent
+fin37,education,secondary edu or more,account_t_d,36,0.4107287781788774,0.31653341376790856,aligned
+fin37,age_cat,age 25+,g20_any,36,-0.029927085015263345,0.11798550659070343,independent
+fin37,age_cat,age 25+,account_t_d,36,0.2411873926280366,0.26750319347302265,independent
+fin37,age_cat,ages 15-24,g20_any,36,0.6182392480570557,0.5073526860733172,aligned
+fin37,age_cat,ages 15-24,account_t_d,36,0.3381938168646002,0.4777235148789287,aligned
+fin37,laborforce,in laborforce,g20_any,36,-0.003582121817967755,0.06232309822916849,independent
+fin37,laborforce,in laborforce,account_t_d,36,0.20645731874222245,0.1799163534335272,independent
+fin37,laborforce,out of laborforce,g20_any,36,0.35362343787133743,0.39241800964587004,aligned
+fin37,laborforce,out of laborforce,account_t_d,36,0.3262948219528244,0.4850933434796338,aligned
+fin2_t_d,education,prim edu or less,g20_any,61,0.7240070713489813,0.641059428493741,aligned
+fin2_t_d,education,prim edu or less,account_t_d,61,0.48096403577374125,0.7176894594565228,aligned
+fin2_t_d,education,secondary edu or more,g20_any,61,0.651009387800066,0.5817019090173694,aligned
+fin2_t_d,education,secondary edu or more,account_t_d,61,0.6570098121371961,0.6848088235226026,aligned
+fin2_t_d,age_cat,age 25+,g20_any,61,0.7649046716998448,0.6902958053268531,aligned
+fin2_t_d,age_cat,age 25+,account_t_d,61,0.4738226084951826,0.749074083624888,aligned
+fin2_t_d,age_cat,ages 15-24,g20_any,61,0.6965809482046139,0.6338951411569882,aligned
+fin2_t_d,age_cat,ages 15-24,account_t_d,61,0.5918116685069933,0.7031266311188795,aligned
+fin2_t_d,laborforce,in laborforce,g20_any,61,0.7604243172746522,0.6998656377190281,aligned
+fin2_t_d,laborforce,in laborforce,account_t_d,61,0.5591010302019643,0.7577349128954458,aligned
+fin2_t_d,laborforce,out of laborforce,g20_any,61,0.7472906937101618,0.6899309820576044,aligned
+fin2_t_d,laborforce,out of laborforce,account_t_d,61,0.43838371140833476,0.7700349287420433,aligned
+fin42,education,prim edu or less,g20_any,43,0.1806133099784904,-0.012230636668080594,independent
+fin42,education,prim edu or less,account_t_d,43,0.060648805299190464,-0.13985025667951256,independent
+fin42,education,secondary edu or more,g20_any,43,0.19917358902202528,-0.033123915183010604,independent
+fin42,education,secondary edu or more,account_t_d,43,0.06641543741161007,-0.17033070078841087,independent
+fin42,age_cat,age 25+,g20_any,43,0.2372679383562835,-0.13794893379012266,independent
+fin42,age_cat,age 25+,account_t_d,43,0.13236330233457194,-0.22842121039118982,independent
+fin42,age_cat,ages 15-24,g20_any,43,-0.023843918187942414,-0.10140222726055599,independent
+fin42,age_cat,ages 15-24,account_t_d,43,-0.13844322487142416,-0.23363248400938985,independent
+fin42,laborforce,in laborforce,g20_any,43,0.0333353247648745,-0.3121038310803555,mixed-lens
+fin42,laborforce,in laborforce,account_t_d,43,-0.10137767631864945,-0.3825392009124127,mixed-lens
+fin42,laborforce,out of laborforce,g20_any,43,0.050833601173492234,-0.11567318298474859,independent
+fin42,laborforce,out of laborforce,account_t_d,43,-0.040423429693080624,-0.2376534323902441,independent
+fin43c,education,prim edu or less,g20_any,30,0.08807059398816335,-0.053106956595869954,independent
+fin43c,education,prim edu or less,account_t_d,30,-0.047590272508522456,-0.14521262360884937,independent
+fin43c,education,secondary edu or more,g20_any,30,-0.1746330279060624,-0.25826358346288925,independent
+fin43c,education,secondary edu or more,account_t_d,30,-0.33076736601473605,-0.34695547354213285,counter-moving
+fin43c,age_cat,age 25+,g20_any,30,0.017503638076873662,-0.2505546017109568,independent
+fin43c,age_cat,age 25+,account_t_d,30,-0.10681184015996449,-0.30149903541113576,mixed-lens
+fin43c,age_cat,ages 15-24,g20_any,30,-0.1923770276126876,-0.1958387031504847,independent
+fin43c,age_cat,ages 15-24,account_t_d,30,-0.30191873846468736,-0.3014662041491011,counter-moving
+fin43c,laborforce,in laborforce,g20_any,30,-0.1937017481285883,-0.395798074149501,mixed-lens
+fin43c,laborforce,in laborforce,account_t_d,30,-0.31125456423700265,-0.4136291847742214,counter-moving
+fin43c,laborforce,out of laborforce,g20_any,30,-0.051344122985912934,-0.11625616514930955,independent
+fin43c,laborforce,out of laborforce,account_t_d,30,-0.15703143141174902,-0.21555490002568625,independent
+fin45a,education,prim edu or less,g20_any,42,0.055863301627300105,0.06776532059701643,independent
+fin45a,education,prim edu or less,account_t_d,42,-0.4517076393056522,0.06580792496360607,mixed-lens
+fin45a,education,secondary edu or more,g20_any,42,0.2991359065169188,0.2572611733708371,independent
+fin45a,education,secondary edu or more,account_t_d,42,-0.3658445511651084,0.2130393504865518,mixed-lens
+fin45a,age_cat,age 25+,g20_any,42,0.3754933489357305,0.23315743750690468,mixed-lens
+fin45a,age_cat,age 25+,account_t_d,42,-0.25763382721696865,0.1921476971581053,independent
+fin45a,age_cat,ages 15-24,g20_any,42,0.4525245171924571,0.2822556698741137,mixed-lens
+fin45a,age_cat,ages 15-24,account_t_d,42,-0.1473147906481269,0.24598445672239755,independent
+fin45a,laborforce,in laborforce,g20_any,42,0.5288929070132089,0.283096765766088,mixed-lens
+fin45a,laborforce,in laborforce,account_t_d,42,-0.17302827917457972,0.19333440822046163,independent
+fin45a,laborforce,out of laborforce,g20_any,42,0.32253290979039195,0.2531356958248518,mixed-lens
+fin45a,laborforce,out of laborforce,account_t_d,42,-0.26290129998477413,0.2260069370065435,independent
+fin45c,education,prim edu or less,g20_any,70,-0.013032387867614648,-0.22383039380533434,independent
+fin45c,education,prim edu or less,account_t_d,70,-0.19697349444251921,-0.2208806384606057,independent
+fin45c,education,secondary edu or more,g20_any,70,0.03644131557222068,-0.08170648120180694,independent
+fin45c,education,secondary edu or more,account_t_d,70,-0.225143928391891,-0.07034282396891663,independent
+fin45c,age_cat,age 25+,g20_any,70,0.2110927001286632,-0.04270684504958939,independent
+fin45c,age_cat,age 25+,account_t_d,70,-0.11226025870094467,-0.06928990594327022,independent
+fin45c,age_cat,ages 15-24,g20_any,70,-0.03313685135746804,-0.25041435414448654,independent
+fin45c,age_cat,ages 15-24,account_t_d,70,-0.32436624961957433,-0.27009235513530877,mixed-lens
+fin45c,laborforce,in laborforce,g20_any,70,0.13895548002784575,-0.0923833477382321,independent
+fin45c,laborforce,in laborforce,account_t_d,70,-0.18343138185919902,-0.10085254344771817,independent
+fin45c,laborforce,out of laborforce,g20_any,70,0.102495803647442,-0.18410838837215596,independent
+fin45c,laborforce,out of laborforce,account_t_d,70,-0.15832147100230395,-0.17578326651298964,independent
+fin45d,education,prim edu or less,g20_any,75,-0.24361762759103797,-0.08697406336527254,independent
+fin45d,education,prim edu or less,account_t_d,75,-0.26310342627770894,-0.07960107243042709,independent
+fin45d,education,secondary edu or more,g20_any,75,-0.23923849522295995,-0.1604804282987245,independent
+fin45d,education,secondary edu or more,account_t_d,75,-0.3531553249740407,-0.12008298138169834,mixed-lens
+fin45d,age_cat,age 25+,g20_any,75,-0.31973230055950846,-0.19506052826322715,mixed-lens
+fin45d,age_cat,age 25+,account_t_d,75,-0.34803357923315476,-0.17965880570858656,mixed-lens
+fin45d,age_cat,ages 15-24,g20_any,75,-0.08916928333527935,0.021554870845195022,independent
+fin45d,age_cat,ages 15-24,account_t_d,75,-0.2151083757104871,0.045782849283872946,independent
+fin45d,laborforce,in laborforce,g20_any,75,-0.22978480476260016,-0.15140916307641025,independent
+fin45d,laborforce,in laborforce,account_t_d,75,-0.2971088491754882,-0.13809217844915456,independent
+fin45d,laborforce,out of laborforce,g20_any,75,-0.3038162583918428,-0.16293485637235347,mixed-lens
+fin45d,laborforce,out of laborforce,account_t_d,75,-0.32293383884808197,-0.12110285703732873,mixed-lens
+fin45e,education,prim edu or less,g20_any,49,0.09323133347702946,0.3347134625386602,mixed-lens
+fin45e,education,prim edu or less,account_t_d,49,0.18410910769556452,0.19727832153131142,independent
+fin45e,education,secondary edu or more,g20_any,49,0.20801876236932662,0.22589771182929705,independent
+fin45e,education,secondary edu or more,account_t_d,49,0.46636346401197326,0.12833504350747788,mixed-lens
+fin45e,age_cat,age 25+,g20_any,49,-0.11891824527363105,0.11178984543005108,independent
+fin45e,age_cat,age 25+,account_t_d,49,0.09408992093577567,0.05988042718012536,independent
+fin45e,age_cat,ages 15-24,g20_any,49,0.27769381722526476,0.28710449507290564,independent
+fin45e,age_cat,ages 15-24,account_t_d,49,0.4734102221570785,0.24228786011118666,mixed-lens
+fin45e,laborforce,in laborforce,g20_any,49,-0.12883278675307067,0.08198381954419803,independent
+fin45e,laborforce,in laborforce,account_t_d,49,0.16499220058175199,0.022047624441467583,independent
+fin45e,laborforce,out of laborforce,g20_any,49,0.19972219661394588,0.3677859039725151,mixed-lens
+fin45e,laborforce,out of laborforce,account_t_d,49,0.15823009684626,0.20932258775454463,independent
+fin25e2,education,prim edu or less,g20_any,52,0.7870320966038192,0.7249369997400504,aligned
+fin25e2,education,prim edu or less,account_t_d,52,0.22980146950975525,0.6226053898135151,mixed-lens
+fin25e2,education,secondary edu or more,g20_any,52,0.8605835233021462,0.7488495682391382,mixed-lens
+fin25e2,education,secondary edu or more,account_t_d,52,0.532420535566951,0.7331602818521629,aligned
+fin25e2,age_cat,age 25+,g20_any,52,0.8736728120234031,0.770531118512573,mixed-lens
+fin25e2,age_cat,age 25+,account_t_d,52,0.23548552607435713,0.7197559774667052,mixed-lens
+fin25e2,age_cat,ages 15-24,g20_any,52,0.8995869108121468,0.7955311650892964,mixed-lens
+fin25e2,age_cat,ages 15-24,account_t_d,52,0.3894286825379527,0.7763432790676618,aligned
+fin25e2,laborforce,in laborforce,g20_any,52,0.9023410426383999,0.7856810091307789,mixed-lens
+fin25e2,laborforce,in laborforce,account_t_d,52,0.3313331493554458,0.7358354157834035,aligned
+fin25e2,laborforce,out of laborforce,g20_any,52,0.8702731538212684,0.8111341117530274,restatement
+fin25e2,laborforce,out of laborforce,account_t_d,52,0.28115440332185293,0.7499192495871132,mixed-lens
+fin9b,education,prim edu or less,g20_any,50,0.625916709554945,0.6321376285053049,aligned
+fin9b,education,prim edu or less,account_t_d,50,0.7071938806437805,0.6602982619228882,aligned
+fin9b,education,secondary edu or more,g20_any,50,0.6318330258638196,0.6686574704201903,aligned
+fin9b,education,secondary edu or more,account_t_d,50,0.7435049305193114,0.7226334915262446,aligned
+fin9b,age_cat,age 25+,g20_any,50,0.7319727816400075,0.7161297145764267,aligned
+fin9b,age_cat,age 25+,account_t_d,50,0.43409012163722444,0.7325118307993962,aligned
+fin9b,age_cat,ages 15-24,g20_any,50,0.5554119275647678,0.6068141866541331,aligned
+fin9b,age_cat,ages 15-24,account_t_d,50,0.5428274950207852,0.6671979946427801,aligned
+fin9b,laborforce,in laborforce,g20_any,50,0.7557537226731306,0.7122566551338516,aligned
+fin9b,laborforce,in laborforce,account_t_d,50,0.49097940968273407,0.7194519010723833,aligned
+fin9b,laborforce,out of laborforce,g20_any,50,0.5331562006323834,0.6727925312807744,aligned
+fin9b,laborforce,out of laborforce,account_t_d,50,0.5768393282539526,0.7456650153268962,aligned
+fing2p_acc,education,prim edu or less,g20_any,38,0.6714057951515232,0.5100542763145572,aligned
+fing2p_acc,education,prim edu or less,account_t_d,38,0.5122191516413764,0.6097268047960639,aligned
+fing2p_acc,education,secondary edu or more,g20_any,38,0.6116121945938202,0.48544592207668813,aligned
+fing2p_acc,education,secondary edu or more,account_t_d,38,0.4649958913710059,0.4898423393884406,aligned
+fing2p_acc,age_cat,age 25+,g20_any,38,0.5951879054143213,0.5389080356539164,aligned
+fing2p_acc,age_cat,age 25+,account_t_d,38,0.4965072008675742,0.5624550007722654,aligned
+fing2p_acc,age_cat,ages 15-24,g20_any,38,0.7423562250274296,0.6572778466214805,aligned
+fing2p_acc,age_cat,ages 15-24,account_t_d,38,0.6020776063691096,0.6554845555111672,aligned
+fing2p_acc,laborforce,in laborforce,g20_any,38,0.6017033324461646,0.4248212266754589,aligned
+fing2p_acc,laborforce,in laborforce,account_t_d,38,0.496437416762156,0.44652660979184916,aligned
+fing2p_acc,laborforce,out of laborforce,g20_any,38,0.6264221706172801,0.6351385441294215,aligned
+fing2p_acc,laborforce,out of laborforce,account_t_d,38,0.4842180639458697,0.6564110733409295,aligned
+fing2p_fin,education,prim edu or less,g20_any,32,0.6563187392896428,0.5488899510818185,aligned
+fing2p_fin,education,prim edu or less,account_t_d,32,0.5451446851600029,0.6000161646656331,aligned
+fing2p_fin,education,secondary edu or more,g20_any,32,0.6413258800659782,0.5843134601592459,aligned
+fing2p_fin,education,secondary edu or more,account_t_d,32,0.4478996857277851,0.5424569101966513,aligned
+fing2p_fin,age_cat,age 25+,g20_any,32,0.5791110623689679,0.5932359154804079,aligned
+fing2p_fin,age_cat,age 25+,account_t_d,32,0.49843158374191127,0.5617573752102701,aligned
+fing2p_fin,age_cat,ages 15-24,g20_any,32,0.7553227574660023,0.7114223483541758,aligned
+fing2p_fin,age_cat,ages 15-24,account_t_d,32,0.6879703539403449,0.7061483075053736,aligned
+fing2p_fin,laborforce,in laborforce,g20_any,32,0.6021400693042289,0.4361013792925306,aligned
+fing2p_fin,laborforce,in laborforce,account_t_d,32,0.4733640093789246,0.43055657034770956,aligned
+fing2p_fin,laborforce,out of laborforce,g20_any,32,0.6010094777922714,0.6474430218707622,aligned
+fing2p_fin,laborforce,out of laborforce,account_t_d,32,0.553328035197398,0.6191570849011083,aligned
+fing2p,education,prim edu or less,g20_any,59,0.28101397762911695,0.2576653272296433,independent
+fing2p,education,prim edu or less,account_t_d,59,0.3130349380926621,0.38516822398451517,aligned
+fing2p,education,secondary edu or more,g20_any,59,0.3120926923424545,0.3005877875289826,aligned
+fing2p,education,secondary edu or more,account_t_d,59,0.27225620338746226,0.3240733746340843,mixed-lens
+fing2p,age_cat,age 25+,g20_any,59,0.257106935194447,0.4243086293045037,mixed-lens
+fing2p,age_cat,age 25+,account_t_d,59,0.3687061133120052,0.46984482966386726,aligned
+fing2p,age_cat,ages 15-24,g20_any,59,0.6368960054840792,0.5351370347651783,aligned
+fing2p,age_cat,ages 15-24,account_t_d,59,0.5022024705986684,0.5412018689415503,aligned
+fing2p,laborforce,in laborforce,g20_any,59,0.20294173205673735,0.3849194376831074,mixed-lens
+fing2p,laborforce,in laborforce,account_t_d,59,0.2549783141432186,0.4205567918802581,mixed-lens
+fing2p,laborforce,out of laborforce,g20_any,59,0.5418823531887087,0.5052707307339692,aligned
+fing2p,laborforce,out of laborforce,account_t_d,59,0.532878201281384,0.556534845225001,aligned
+g20_made,education,prim edu or less,g20_any,70,0.807433237124155,0.8528465984911094,restatement
+g20_made,education,prim edu or less,account_t_d,70,0.2804888287971668,0.6352475110313495,mixed-lens
+g20_made,education,secondary edu or more,g20_any,70,0.9594238101972731,0.9086234741988697,restatement
+g20_made,education,secondary edu or more,account_t_d,70,0.6847949691272843,0.7783298248539572,aligned
+g20_made,age_cat,age 25+,g20_any,70,0.886393511286417,0.898870628816191,restatement
+g20_made,age_cat,age 25+,account_t_d,70,0.3288116151253765,0.7398056582006326,aligned
+g20_made,age_cat,ages 15-24,g20_any,70,0.9694628565284072,0.9555924978736599,restatement
+g20_made,age_cat,ages 15-24,account_t_d,70,0.48452123782125256,0.8608561885975939,mixed-lens
+g20_made,laborforce,in laborforce,g20_any,70,0.9244621793809897,0.9046697717883205,restatement
+g20_made,laborforce,in laborforce,account_t_d,70,0.37424928637490046,0.7738035471237127,aligned
+g20_made,laborforce,out of laborforce,g20_any,70,0.8627713390762735,0.8667689749481545,restatement
+g20_made,laborforce,out of laborforce,account_t_d,70,0.29498391139972663,0.6861640198759507,mixed-lens
+g20_received,education,prim edu or less,g20_any,69,0.9278858877202948,0.9283426842667205,restatement
+g20_received,education,prim edu or less,account_t_d,69,0.784998291273778,0.8808527494590214,mixed-lens
+g20_received,education,secondary edu or more,g20_any,69,0.9390790251640282,0.9373248933003274,restatement
+g20_received,education,secondary edu or more,account_t_d,69,0.6625474537577264,0.883392593778061,mixed-lens
+g20_received,age_cat,age 25+,g20_any,69,0.9364123899385898,0.9428913402492015,restatement
+g20_received,age_cat,age 25+,account_t_d,69,0.7140980716107344,0.8909498228146098,mixed-lens
+g20_received,age_cat,ages 15-24,g20_any,69,0.9645262029107734,0.9520669160395422,restatement
+g20_received,age_cat,ages 15-24,account_t_d,69,0.602397277715146,0.9018586165677952,mixed-lens
+g20_received,laborforce,in laborforce,g20_any,69,0.9418651485896069,0.9496500545826756,restatement
+g20_received,laborforce,in laborforce,account_t_d,69,0.6694387750767457,0.9050541902993625,mixed-lens
+g20_received,laborforce,out of laborforce,g20_any,69,0.9106235552098307,0.9308091714535125,restatement
+g20_received,laborforce,out of laborforce,account_t_d,69,0.6819147726709386,0.865343000001275,mixed-lens
+merchant_pay,education,prim edu or less,g20_any,54,0.7916585848037607,0.7317029970878961,aligned
+merchant_pay,education,prim edu or less,account_t_d,54,0.2438193472348399,0.6354368054181856,mixed-lens
+merchant_pay,education,secondary edu or more,g20_any,54,0.8510802686513467,0.7506611796922585,mixed-lens
+merchant_pay,education,secondary edu or more,account_t_d,54,0.5448768773253866,0.7405693103661403,aligned
+merchant_pay,age_cat,age 25+,g20_any,54,0.8661777555606552,0.7779399126889832,mixed-lens
+merchant_pay,age_cat,age 25+,account_t_d,54,0.24717380311493864,0.7331527910728366,mixed-lens
+merchant_pay,age_cat,ages 15-24,g20_any,54,0.8996839899201406,0.8121827204157983,restatement
+merchant_pay,age_cat,ages 15-24,account_t_d,54,0.3874234020598268,0.8040317285810961,mixed-lens
+merchant_pay,laborforce,in laborforce,g20_any,54,0.8968784366338999,0.7965787659401176,mixed-lens
+merchant_pay,laborforce,in laborforce,account_t_d,54,0.328997013505575,0.7524817784108573,aligned
+merchant_pay,laborforce,out of laborforce,g20_any,54,0.8715567476856007,0.8202767894132917,restatement
+merchant_pay,laborforce,out of laborforce,account_t_d,54,0.29897153212512795,0.7680702358358216,mixed-lens
+save_any_t_d,education,prim edu or less,g20_any,75,0.262002534730677,0.38457562573891735,mixed-lens
+save_any_t_d,education,prim edu or less,account_t_d,75,0.017888991751289916,0.20020096855922112,independent
+save_any_t_d,education,secondary edu or more,g20_any,75,0.5430947901564617,0.5396374003993379,aligned
+save_any_t_d,education,secondary edu or more,account_t_d,75,0.3909209762054101,0.4299883489335954,aligned
+save_any_t_d,age_cat,age 25+,g20_any,75,0.5006837919742343,0.5096240072067648,aligned
+save_any_t_d,age_cat,age 25+,account_t_d,75,0.1681499128351596,0.37426475981450963,mixed-lens
+save_any_t_d,age_cat,ages 15-24,g20_any,75,0.6858416956710938,0.6978487889005417,aligned
+save_any_t_d,age_cat,ages 15-24,account_t_d,75,0.28333669772163617,0.6359011380912858,mixed-lens
+save_any_t_d,laborforce,in laborforce,g20_any,75,0.48777987130512396,0.49122188673452083,aligned
+save_any_t_d,laborforce,in laborforce,account_t_d,75,0.1120550440794281,0.39144635787210075,mixed-lens
+save_any_t_d,laborforce,out of laborforce,g20_any,75,0.42937401243317563,0.5200668367567645,aligned
+save_any_t_d,laborforce,out of laborforce,account_t_d,75,0.10370660416800845,0.35584187511259713,mixed-lens
+fin5m,education,prim edu or less,g20_any,52,0.6333951062906469,0.4990382881963519,aligned
+fin5m,education,prim edu or less,account_t_d,52,0.496326896736651,0.5974457638351881,aligned
+fin5m,education,secondary edu or more,g20_any,52,0.6920371422652172,0.5156137521537938,aligned
+fin5m,education,secondary edu or more,account_t_d,52,0.5557253188984809,0.5788391044655585,aligned
+fin5m,age_cat,age 25+,g20_any,52,0.7430542898788206,0.6166229089366958,aligned
+fin5m,age_cat,age 25+,account_t_d,52,0.405084963565863,0.6479527309389185,aligned
+fin5m,age_cat,ages 15-24,g20_any,52,0.5643385988518921,0.4859248713030862,aligned
+fin5m,age_cat,ages 15-24,account_t_d,52,0.5821133627145061,0.5720994703318169,aligned
+fin5m,laborforce,in laborforce,g20_any,52,0.7604373756901242,0.6158782146385499,aligned
+fin5m,laborforce,in laborforce,account_t_d,52,0.48616319147855463,0.644947554359091,aligned
+fin5m,laborforce,out of laborforce,g20_any,52,0.694750578500278,0.6351264527929789,aligned
+fin5m,laborforce,out of laborforce,account_t_d,52,0.4784726177132458,0.7060444501746249,aligned
+fin6w,education,prim edu or less,g20_any,30,0.6709684759591904,0.7375399706347571,aligned
+fin6w,education,prim edu or less,account_t_d,30,-0.007237158669004178,0.5196766832784255,mixed-lens
+fin6w,education,secondary edu or more,g20_any,30,0.809196721450979,0.835224155297706,restatement
+fin6w,education,secondary edu or more,account_t_d,30,0.03059982124493114,0.673031684636119,mixed-lens
+fin6w,age_cat,age 25+,g20_any,30,0.8370168403836937,0.8084580534069369,restatement
+fin6w,age_cat,age 25+,account_t_d,30,-0.2701051283476087,0.6073751046298294,mixed-lens
+fin6w,age_cat,ages 15-24,g20_any,30,0.8436427166256224,0.7663622967836751,mixed-lens
+fin6w,age_cat,ages 15-24,account_t_d,30,0.022492003655120642,0.6596208256196635,mixed-lens
+fin6w,laborforce,in laborforce,g20_any,30,0.8810176354370463,0.8345484353602206,restatement
+fin6w,laborforce,in laborforce,account_t_d,30,-0.09118983005104501,0.6831714031066892,mixed-lens
+fin6w,laborforce,out of laborforce,g20_any,30,0.7285030812401111,0.7632693010749426,aligned
+fin6w,laborforce,out of laborforce,account_t_d,30,-0.08739299002801411,0.5827011505732544,mixed-lens
+fin6m,education,prim edu or less,g20_any,48,0.5849581096134726,0.4121563796337753,aligned
+fin6m,education,prim edu or less,account_t_d,48,0.5816291018055705,0.5370369837653653,aligned
+fin6m,education,secondary edu or more,g20_any,48,0.44133462378514066,0.3342489589951552,aligned
+fin6m,education,secondary edu or more,account_t_d,48,0.5411181607343973,0.3827647510537191,aligned
+fin6m,age_cat,age 25+,g20_any,48,0.5080042706190437,0.47670139878140305,aligned
+fin6m,age_cat,age 25+,account_t_d,48,0.5468146900933855,0.5138134679678446,aligned
+fin6m,age_cat,ages 15-24,g20_any,48,0.4683457847717656,0.4614120911157381,aligned
+fin6m,age_cat,ages 15-24,account_t_d,48,0.6162396126518835,0.5211134549208395,aligned
+fin6m,laborforce,in laborforce,g20_any,48,0.4844629922996842,0.38776091525638917,aligned
+fin6m,laborforce,in laborforce,account_t_d,48,0.5630897944711449,0.398193511215221,aligned
+fin6m,laborforce,out of laborforce,g20_any,48,0.6092228986888428,0.5620808957834142,aligned
+fin6m,laborforce,out of laborforce,account_t_d,48,0.5710746300803443,0.6486757131448713,aligned
+fin9a,education,prim edu or less,g20_any,53,0.4276047205630497,0.5421870668185789,aligned
+fin9a,education,prim edu or less,account_t_d,53,0.785427361384445,0.6141703499086454,aligned
+fin9a,education,secondary edu or more,g20_any,53,0.30586897556063175,0.49864242646965784,aligned
+fin9a,education,secondary edu or more,account_t_d,53,0.699389409660933,0.6001368495710838,aligned
+fin9a,age_cat,age 25+,g20_any,53,0.39316112667813374,0.5689004332473253,aligned
+fin9a,age_cat,age 25+,account_t_d,53,0.6061298189094063,0.6281707860542837,aligned
+fin9a,age_cat,ages 15-24,g20_any,53,0.20464833718990894,0.5145146326450882,mixed-lens
+fin9a,age_cat,ages 15-24,account_t_d,53,0.6810302953848403,0.6201569947074722,aligned
+fin9a,laborforce,in laborforce,g20_any,53,0.3523303398578033,0.5738320573715006,aligned
+fin9a,laborforce,in laborforce,account_t_d,53,0.6151409586327213,0.618983239086416,aligned
+fin9a,laborforce,out of laborforce,g20_any,53,0.1818105363734977,0.5679644938257257,mixed-lens
+fin9a,laborforce,out of laborforce,account_t_d,53,0.6991079779434076,0.6882402506145842,aligned
+fin17dm,education,prim edu or less,g20_any,35,0.7922936660345741,0.6791078995363521,aligned
+fin17dm,education,prim edu or less,account_t_d,35,0.549965811787917,0.5303036256957884,aligned
+fin17dm,education,secondary edu or more,g20_any,35,0.7181840138720695,0.6277448067533687,aligned
+fin17dm,education,secondary edu or more,account_t_d,35,0.6118541375260581,0.5910093931111796,aligned
+fin17dm,age_cat,age 25+,g20_any,35,0.8161218039558666,0.6393709885949712,mixed-lens
+fin17dm,age_cat,age 25+,account_t_d,35,0.05161727919221271,0.4987404637253068,mixed-lens
+fin17dm,age_cat,ages 15-24,g20_any,35,0.7887879207504448,0.7530780922386227,aligned
+fin17dm,age_cat,ages 15-24,account_t_d,35,0.38631997411881686,0.7722063784865433,aligned
+fin17dm,laborforce,in laborforce,g20_any,35,0.8403269037391194,0.6428813384996112,mixed-lens
+fin17dm,laborforce,in laborforce,account_t_d,35,0.18578046083429747,0.5908942255839568,mixed-lens
+fin17dm,laborforce,out of laborforce,g20_any,35,0.6595268783870362,0.7036943360661256,aligned
+fin17dm,laborforce,out of laborforce,account_t_d,35,0.38610412602960176,0.5919217267538845,aligned
+fin17dlm,education,prim edu or less,g20_any,31,0.6598157054636774,0.4151199653727095,aligned
+fin17dlm,education,prim edu or less,account_t_d,31,0.2325621403176077,0.2847893014088436,independent
+fin17dlm,education,secondary edu or more,g20_any,31,0.4661411055885254,0.01056860840011738,mixed-lens
+fin17dlm,education,secondary edu or more,account_t_d,31,-0.09358284952149759,-0.12619845663116436,independent
+fin17dlm,age_cat,age 25+,g20_any,31,0.6304010588608362,0.26357652583331476,mixed-lens
+fin17dlm,age_cat,age 25+,account_t_d,31,0.013239360005633064,0.16796098779886937,independent
+fin17dlm,age_cat,ages 15-24,g20_any,31,0.7894910383441389,0.5535782442949179,aligned
+fin17dlm,age_cat,ages 15-24,account_t_d,31,-0.05941199243415387,0.4437717186347327,mixed-lens
+fin17dlm,laborforce,in laborforce,g20_any,31,0.5810595282189642,0.27829904925347,mixed-lens
+fin17dlm,laborforce,in laborforce,account_t_d,31,-0.09237494636356773,0.2077980446923977,independent
+fin17dlm,laborforce,out of laborforce,g20_any,31,0.563666163478402,0.23027120985990399,mixed-lens
+fin17dlm,laborforce,out of laborforce,account_t_d,31,-0.03336154620392812,0.054646876204088306,independent
+fin3,education,prim edu or less,g20_any,59,0.7409275730365878,0.7182681308933752,aligned
+fin3,education,prim edu or less,account_t_d,59,0.33564327599248683,0.6889801990130756,aligned
+fin3,education,secondary edu or more,g20_any,59,0.7472070511405441,0.6958450925270463,aligned
+fin3,education,secondary edu or more,account_t_d,59,0.6748273654369488,0.7400474994351907,aligned
+fin3,age_cat,age 25+,g20_any,59,0.7967910757136142,0.7646620092131461,aligned
+fin3,age_cat,age 25+,account_t_d,59,0.2966930020589827,0.7568842033266984,mixed-lens
+fin3,age_cat,ages 15-24,g20_any,59,0.7534321293005457,0.707148217077204,aligned
+fin3,age_cat,ages 15-24,account_t_d,59,0.5454652503457509,0.748322601978278,aligned
+fin3,laborforce,in laborforce,g20_any,59,0.821725293356455,0.7582265511243298,mixed-lens
+fin3,laborforce,in laborforce,account_t_d,59,0.4312171519746867,0.7507731772382931,aligned
+fin3,laborforce,out of laborforce,g20_any,59,0.7780378257724999,0.752435647123013,aligned
+fin3,laborforce,out of laborforce,account_t_d,59,0.33574699667140556,0.7729367024123459,aligned
+fin19,education,prim edu or less,g20_any,38,0.09830809780225433,0.31295934590964225,mixed-lens
+fin19,education,prim edu or less,account_t_d,38,0.04567430280749191,0.31637488519091983,mixed-lens
+fin19,education,secondary edu or more,g20_any,38,0.4865302090906187,0.5682766194699751,aligned
+fin19,education,secondary edu or more,account_t_d,38,0.4858163305644915,0.5857638498894587,aligned
+fin19,age_cat,age 25+,g20_any,38,0.44547900395989065,0.5597461972765085,aligned
+fin19,age_cat,age 25+,account_t_d,38,0.45600907590694,0.5645388145679323,aligned
+fin19,age_cat,ages 15-24,g20_any,38,0.40626134163023847,0.42174552905455104,aligned
+fin19,age_cat,ages 15-24,account_t_d,38,0.4175868013239125,0.44939064414392105,aligned
+fin19,laborforce,in laborforce,g20_any,38,0.36362923252471857,0.44083515694462827,aligned
+fin19,laborforce,in laborforce,account_t_d,38,0.4158317091117963,0.4762971161790303,aligned
+fin19,laborforce,out of laborforce,g20_any,38,0.3823684642423346,0.5496368759617035,aligned
+fin19,laborforce,out of laborforce,account_t_d,38,0.34034570853323476,0.5315120165939635,aligned
+fin24ba,education,prim edu or less,g20_any,68,-0.2712212876777242,-0.25154752919829626,independent
+fin24ba,education,prim edu or less,account_t_d,68,-0.023195467550871145,-0.27668606025780096,independent
+fin24ba,education,secondary edu or more,g20_any,68,-0.3079740686279632,-0.3523614169877211,counter-moving
+fin24ba,education,secondary edu or more,account_t_d,68,0.06224330024508652,-0.3387375225971661,mixed-lens
+fin24ba,age_cat,age 25+,g20_any,68,-0.4465043689483061,-0.3333108102272999,counter-moving
+fin24ba,age_cat,age 25+,account_t_d,68,-0.11766792737054542,-0.3428822784275114,mixed-lens
+fin24ba,age_cat,ages 15-24,g20_any,68,-0.4892388855696178,-0.38115520585429635,counter-moving
+fin24ba,age_cat,ages 15-24,account_t_d,68,-0.047419715333615456,-0.3430287339184423,mixed-lens
+fin24ba,laborforce,in laborforce,g20_any,68,-0.4334675067262999,-0.3787200528825605,counter-moving
+fin24ba,laborforce,in laborforce,account_t_d,68,-0.1515111006721868,-0.406463607610583,mixed-lens
+fin24ba,laborforce,out of laborforce,g20_any,68,-0.4407122357544171,-0.2847549811280214,mixed-lens
+fin24ba,laborforce,out of laborforce,account_t_d,68,0.029351023226848565,-0.2672605077626216,independent
+fin24bb,education,prim edu or less,g20_any,75,0.059477481071627925,-0.044248478791500255,independent
+fin24bb,education,prim edu or less,account_t_d,75,0.43947748302299483,0.035636958654815955,mixed-lens
+fin24bb,education,secondary edu or more,g20_any,75,-0.13922221895488504,-0.17436266460456637,independent
+fin24bb,education,secondary edu or more,account_t_d,75,0.27113696876504084,-0.11988906639975157,independent
+fin24bb,age_cat,age 25+,g20_any,75,-0.16468929555555653,-0.06676167738216972,independent
+fin24bb,age_cat,age 25+,account_t_d,75,0.32154432308419695,0.026017728862794572,mixed-lens
+fin24bb,age_cat,ages 15-24,g20_any,75,-0.21006145187628175,-0.11750944944204972,independent
+fin24bb,age_cat,ages 15-24,account_t_d,75,0.20364635736252581,-0.05824602525138492,independent
+fin24bb,laborforce,in laborforce,g20_any,75,-0.1667844052640023,-0.07498401614835322,independent
+fin24bb,laborforce,in laborforce,account_t_d,75,0.2706224708954771,0.005065682933854283,independent
+fin24bb,laborforce,out of laborforce,g20_any,75,-0.09646465723506538,-0.06916597337901434,independent
+fin24bb,laborforce,out of laborforce,account_t_d,75,0.40706748774338003,0.033688152436827566,mixed-lens
+fin24bc,education,prim edu or less,g20_any,75,0.21669578188057959,0.16892168128371865,independent
+fin24bc,education,prim edu or less,account_t_d,75,0.07809484936950185,0.10778837331754246,independent
+fin24bc,education,secondary edu or more,g20_any,75,-0.03081049414228708,-0.005753042837811141,independent
+fin24bc,education,secondary edu or more,account_t_d,75,-0.17063872234460203,-0.005439859934101728,independent
+fin24bc,age_cat,age 25+,g20_any,75,0.13983993419829488,0.04730060940087827,independent
+fin24bc,age_cat,age 25+,account_t_d,75,-0.028988747629763948,0.012816810614151053,independent
+fin24bc,age_cat,ages 15-24,g20_any,75,0.35194279911433834,0.17689106915859784,mixed-lens
+fin24bc,age_cat,ages 15-24,account_t_d,75,0.24541499691824592,0.1872349399368451,independent
+fin24bc,laborforce,in laborforce,g20_any,75,0.12231768445421234,0.09742680410758774,independent
+fin24bc,laborforce,in laborforce,account_t_d,75,0.033050829953247145,0.09019872715802378,independent
+fin24bc,laborforce,out of laborforce,g20_any,75,0.19967776926177416,-0.02660333473474658,independent
+fin24bc,laborforce,out of laborforce,account_t_d,75,-0.03329863478044616,-0.0507948616741624,independent
+fin24bd,education,prim edu or less,g20_any,74,0.19805876345145942,0.18251588932868062,independent
+fin24bd,education,prim edu or less,account_t_d,74,-0.08207423961814071,0.13198005103128588,independent
+fin24bd,education,secondary edu or more,g20_any,74,0.37904076360134686,0.3813006937900896,aligned
+fin24bd,education,secondary edu or more,account_t_d,74,-0.008458528718391858,0.33276234701217633,mixed-lens
+fin24bd,age_cat,age 25+,g20_any,74,0.4566710001033949,0.2830494070980377,mixed-lens
+fin24bd,age_cat,age 25+,account_t_d,74,0.042548445550749214,0.22162452440658717,independent
+fin24bd,age_cat,ages 15-24,g20_any,74,0.5326628351778839,0.34881474541795127,aligned
+fin24bd,age_cat,ages 15-24,account_t_d,74,0.09414593565907972,0.2855054082391437,independent
+fin24bd,laborforce,in laborforce,g20_any,74,0.45587095587705,0.2908244818030987,mixed-lens
+fin24bd,laborforce,in laborforce,account_t_d,74,0.04471846006071348,0.2511543853820893,independent
+fin24bd,laborforce,out of laborforce,g20_any,74,0.36170116429860616,0.22774677449655742,mixed-lens
+fin24bd,laborforce,out of laborforce,account_t_d,74,-0.06632093727791709,0.12984379149256783,independent
+fin24c,education,prim edu or less,g20_any,65,-0.1648123554242375,-0.16500838822308647,independent
+fin24c,education,prim edu or less,account_t_d,65,-0.13381439206220194,-0.22292467120110543,independent
+fin24c,education,secondary edu or more,g20_any,65,-0.24089283977826145,-0.1936965102486132,independent
+fin24c,education,secondary edu or more,account_t_d,65,-0.24328769437451953,-0.2509195700070574,independent
+fin24c,age_cat,age 25+,g20_any,65,-0.23719621626074122,-0.27776651411912934,independent
+fin24c,age_cat,age 25+,account_t_d,65,-0.19877644353686777,-0.33896616053293943,mixed-lens
+fin24c,age_cat,ages 15-24,g20_any,65,-0.19648785588530424,-0.19178813140097248,independent
+fin24c,age_cat,ages 15-24,account_t_d,65,-0.22311909459599724,-0.2599856057635907,independent
+fin24c,laborforce,in laborforce,g20_any,65,-0.28446955985576655,-0.31765306377027897,mixed-lens
+fin24c,laborforce,in laborforce,account_t_d,65,-0.24136221784878725,-0.3768905955102482,mixed-lens
+fin24c,laborforce,out of laborforce,g20_any,65,-0.15228575427417132,-0.22006699903228344,independent
+fin24c,laborforce,out of laborforce,account_t_d,65,-0.15644257119917873,-0.2781838326220295,independent
+fin24d1,education,prim edu or less,g20_any,39,-0.24449055658844915,-0.11311649810204344,independent
+fin24d1,education,prim edu or less,account_t_d,39,-0.40526797802227116,-0.19185653559925023,mixed-lens
+fin24d1,education,secondary edu or more,g20_any,39,-0.34695243260252834,-0.13696004168328366,mixed-lens
+fin24d1,education,secondary edu or more,account_t_d,39,-0.4623733131111816,-0.24555414800922806,mixed-lens
+fin24d1,age_cat,age 25+,g20_any,39,-0.3701652542340444,-0.25669116572407535,mixed-lens
+fin24d1,age_cat,age 25+,account_t_d,39,-0.48415663527761293,-0.338481522562454,counter-moving
+fin24d1,age_cat,ages 15-24,g20_any,39,-0.06848067930899263,-0.1914239848853791,independent
+fin24d1,age_cat,ages 15-24,account_t_d,39,-0.3216188382271082,-0.2998749898943818,mixed-lens
+fin24d1,laborforce,in laborforce,g20_any,39,-0.35768478789769076,-0.26816580203928647,mixed-lens
+fin24d1,laborforce,in laborforce,account_t_d,39,-0.4399889380067219,-0.3438529882066835,counter-moving
+fin24d1,laborforce,out of laborforce,g20_any,39,-0.14682661232302585,-0.18407587928235314,independent
+fin24d1,laborforce,out of laborforce,account_t_d,39,-0.37064703996046205,-0.28672883262472343,mixed-lens
+fin24d2,education,prim edu or less,g20_any,36,-0.24316307040509147,-0.21060889723883489,independent
+fin24d2,education,prim edu or less,account_t_d,36,-0.4387178740085691,-0.3114967823780155,counter-moving
+fin24d2,education,secondary edu or more,g20_any,36,-0.30835340920127374,-0.24690245068073072,mixed-lens
+fin24d2,education,secondary edu or more,account_t_d,36,-0.36386690523221243,-0.32080339058096,counter-moving
+fin24d2,age_cat,age 25+,g20_any,36,-0.28143771001016865,-0.3364711707595175,mixed-lens
+fin24d2,age_cat,age 25+,account_t_d,36,-0.4224661931208398,-0.40809459931586234,counter-moving
+fin24d2,age_cat,ages 15-24,g20_any,36,-0.19826907363117544,-0.3376374811705593,mixed-lens
+fin24d2,age_cat,ages 15-24,account_t_d,36,-0.4454637877879315,-0.42308690827867823,counter-moving
+fin24d2,laborforce,in laborforce,g20_any,36,-0.3544719590793972,-0.37607547674039543,counter-moving
+fin24d2,laborforce,in laborforce,account_t_d,36,-0.4693647418409024,-0.43955186146456654,counter-moving
+fin24d2,laborforce,out of laborforce,g20_any,36,-0.17064374505157762,-0.3011256431524618,mixed-lens
+fin24d2,laborforce,out of laborforce,account_t_d,36,-0.37816347831303154,-0.3728645083937593,counter-moving
+fin25e1,education,prim edu or less,g20_any,41,0.7728840098970572,0.7593361351350347,aligned
+fin25e1,education,prim edu or less,account_t_d,41,0.034525420194868435,0.6476775842254326,mixed-lens
+fin25e1,education,secondary edu or more,g20_any,41,0.8524560503035855,0.741987432576965,mixed-lens
+fin25e1,education,secondary edu or more,account_t_d,41,0.4976350120868221,0.7370078394941532,aligned
+fin25e1,age_cat,age 25+,g20_any,41,0.8862010479150579,0.7638616715623601,mixed-lens
+fin25e1,age_cat,age 25+,account_t_d,41,0.03668255961444499,0.7142468893259681,mixed-lens
+fin25e1,age_cat,ages 15-24,g20_any,41,0.9005941947231202,0.7912991449443804,mixed-lens
+fin25e1,age_cat,ages 15-24,account_t_d,41,0.3813481384700294,0.770280621829454,aligned
+fin25e1,laborforce,in laborforce,g20_any,41,0.9178606860269434,0.787260781190624,mixed-lens
+fin25e1,laborforce,in laborforce,account_t_d,41,0.23625497002613732,0.7445118215569739,mixed-lens
+fin25e1,laborforce,out of laborforce,g20_any,41,0.8502204407776571,0.8070649612665013,restatement
+fin25e1,laborforce,out of laborforce,account_t_d,41,0.1283132162496867,0.73305755560612,mixed-lens
+fin25e2b,education,prim edu or less,g20_any,74,0.32084132506144786,0.46148193242215135,aligned
+fin25e2b,education,prim edu or less,account_t_d,74,0.8435298984560354,0.6789842659995652,mixed-lens
+fin25e2b,education,secondary edu or more,g20_any,74,-0.24265636773350635,-0.043280999655774206,independent
+fin25e2b,education,secondary edu or more,account_t_d,74,0.194892598333619,0.008698950161044963,independent
+fin25e2b,age_cat,age 25+,g20_any,74,-0.06401043467951734,0.18794017398621982,independent
+fin25e2b,age_cat,age 25+,account_t_d,74,0.5949581806986027,0.35387247826582,aligned
+fin25e2b,age_cat,ages 15-24,g20_any,74,-0.21137335580287994,0.17202268490519193,independent
+fin25e2b,age_cat,ages 15-24,account_t_d,74,0.490675879224357,0.2535891340448481,mixed-lens
+fin25e2b,laborforce,in laborforce,g20_any,74,-0.3409328607508744,-0.07466509508442201,mixed-lens
+fin25e2b,laborforce,in laborforce,account_t_d,74,0.34704895516100076,0.07103886679346763,mixed-lens
+fin25e2b,laborforce,out of laborforce,g20_any,74,0.16030144766645624,0.4578288447065913,mixed-lens
+fin25e2b,laborforce,out of laborforce,account_t_d,74,0.7943428868681339,0.6469981441958326,aligned
+fin25e4d,education,prim edu or less,g20_any,63,0.4756868805453331,0.5554306271746474,aligned
+fin25e4d,education,prim edu or less,account_t_d,63,0.9159880903127727,0.742206100066308,mixed-lens
+fin25e4d,education,secondary edu or more,g20_any,63,-0.1718121638945472,-0.002520457188719623,independent
+fin25e4d,education,secondary edu or more,account_t_d,63,0.2351955349608905,0.025234146964648412,independent
+fin25e4d,age_cat,age 25+,g20_any,63,-0.004867956918627941,0.14176805728978034,independent
+fin25e4d,age_cat,age 25+,account_t_d,63,0.6577662443086406,0.3046688341623635,aligned
+fin25e4d,age_cat,ages 15-24,g20_any,63,-0.13236364369996786,0.20532016457588578,independent
+fin25e4d,age_cat,ages 15-24,account_t_d,63,0.5925177126077816,0.2607851918333892,mixed-lens
+fin25e4d,laborforce,in laborforce,g20_any,63,-0.27713009428883034,-0.10328283090007923,independent
+fin25e4d,laborforce,in laborforce,account_t_d,63,0.45154083839300674,0.03760463594367369,mixed-lens
+fin25e4d,laborforce,out of laborforce,g20_any,63,0.2598484397542395,0.48514292684912014,mixed-lens
+fin25e4d,laborforce,out of laborforce,account_t_d,63,0.8548934544096211,0.6161602064829856,mixed-lens
+fh2a,education,prim edu or less,g20_any,47,0.22643687368677684,0.025703055011549958,independent
+fh2a,education,prim edu or less,account_t_d,47,0.24978798503995892,0.02889266237420053,independent
+fh2a,education,secondary edu or more,g20_any,47,0.1447956323887392,-0.07393459017867209,independent
+fh2a,education,secondary edu or more,account_t_d,47,0.04062935012043955,-0.14792758040839815,independent
+fh2a,age_cat,age 25+,g20_any,47,0.13201228434458004,0.01299859605267507,independent
+fh2a,age_cat,age 25+,account_t_d,47,0.088922090425148,-0.01248102039805335,independent
+fh2a,age_cat,ages 15-24,g20_any,47,0.29947996780098557,0.0458305980673438,independent
+fh2a,age_cat,ages 15-24,account_t_d,47,0.28439667349737313,0.0460536243296337,independent
+fh2a,laborforce,in laborforce,g20_any,47,0.07970310914238977,-0.05409273086487453,independent
+fh2a,laborforce,in laborforce,account_t_d,47,0.05653357438952074,-0.06530557805148952,independent
+fh2a,laborforce,out of laborforce,g20_any,47,0.24432706076137692,0.012025072531495441,independent
+fh2a,laborforce,out of laborforce,account_t_d,47,0.1788777577657145,0.01366096451984018,independent
+fin36b,education,prim edu or less,g20_any,39,0.5235214052882152,0.6386725351231692,aligned
+fin36b,education,prim edu or less,account_t_d,39,0.31125907449974294,0.5068541922297161,aligned
+fin36b,education,secondary edu or more,g20_any,39,0.7639784248370881,0.6295293952795189,aligned
+fin36b,education,secondary edu or more,account_t_d,39,0.16687881677790495,0.5988876201397039,mixed-lens
+fin36b,age_cat,age 25+,g20_any,39,0.7449911401656983,0.6042983826684449,aligned
+fin36b,age_cat,age 25+,account_t_d,39,-0.1480627261222125,0.510048999763104,mixed-lens
+fin36b,age_cat,ages 15-24,g20_any,39,0.8464213669473629,0.6626218866475979,mixed-lens
+fin36b,age_cat,ages 15-24,account_t_d,39,0.22006975292693737,0.6470616529803315,mixed-lens
+fin36b,laborforce,in laborforce,g20_any,39,0.8312886318195433,0.6649589428529394,mixed-lens
+fin36b,laborforce,in laborforce,account_t_d,39,0.14763970876390967,0.610184867246943,mixed-lens
+fin36b,laborforce,out of laborforce,g20_any,39,0.5419350114383131,0.5620278908747443,aligned
+fin36b,laborforce,out of laborforce,account_t_d,39,-0.12310808864742487,0.47128155731730925,mixed-lens
+fin8,education,prim edu or less,g20_any,54,0.4040827985234861,0.5333026445808187,aligned
+fin8,education,prim edu or less,account_t_d,54,0.8388799302373433,0.6734615862870372,mixed-lens
+fin8,education,secondary edu or more,g20_any,54,0.37912668914824776,0.5309322735378333,aligned
+fin8,education,secondary edu or more,account_t_d,54,0.7653417607491634,0.6510068639478168,aligned
+fin8,age_cat,age 25+,g20_any,54,0.3884295707895225,0.5908534355794383,aligned
+fin8,age_cat,age 25+,account_t_d,54,0.7027902211223322,0.6882539559628971,aligned
+fin8,age_cat,ages 15-24,g20_any,54,0.31628467458325454,0.5341721623029978,aligned
+fin8,age_cat,ages 15-24,account_t_d,54,0.7331710885434717,0.6727462472465753,aligned
+fin8,laborforce,in laborforce,g20_any,54,0.5037357549800661,0.6247210292388101,aligned
+fin8,laborforce,in laborforce,account_t_d,54,0.6815885514455052,0.7048326016545893,aligned
+fin8,laborforce,out of laborforce,g20_any,54,0.13438102172725946,0.5308453084662141,mixed-lens
+fin8,laborforce,out of laborforce,account_t_d,54,0.8006183462969146,0.7055395827930976,mixed-lens
+fin22f,education,prim edu or less,g20_any,66,-0.08992498088056022,-0.14606023174900534,independent
+fin22f,education,prim edu or less,account_t_d,66,0.03245317905144976,-0.27310107505038433,independent
+fin22f,education,secondary edu or more,g20_any,66,-0.026445606101247677,-0.05080381491497633,independent
+fin22f,education,secondary edu or more,account_t_d,66,0.1359988752608829,-0.12526210932775764,independent
+fin22f,age_cat,age 25+,g20_any,66,-0.1468726670348522,-0.2522743481934585,independent
+fin22f,age_cat,age 25+,account_t_d,66,0.05172841708304147,-0.3183271212371608,mixed-lens
+fin22f,age_cat,ages 15-24,g20_any,66,-0.3186724865168027,-0.17422098037428171,mixed-lens
+fin22f,age_cat,ages 15-24,account_t_d,66,-0.0002793140916605913,-0.24360599118908394,independent
+fin22f,laborforce,in laborforce,g20_any,66,-0.23336877881607643,-0.327589638346751,mixed-lens
+fin22f,laborforce,in laborforce,account_t_d,66,0.06921369803788992,-0.37411926510022536,mixed-lens
+fin22f,laborforce,out of laborforce,g20_any,66,-0.3142567085123756,-0.30132109643017635,counter-moving
+fin22f,laborforce,out of laborforce,account_t_d,66,-0.10732653228579582,-0.3776093526903366,mixed-lens
+fh1_fh2,education,prim edu or less,g20_any,71,0.23921161664460797,0.3639776958193999,mixed-lens
+fh1_fh2,education,prim edu or less,account_t_d,71,-0.2292963805287503,0.09930724229181051,independent
+fh1_fh2,education,secondary edu or more,g20_any,71,0.271464339506177,0.3244020744547622,mixed-lens
+fh1_fh2,education,secondary edu or more,account_t_d,71,-0.0923501614434305,0.12592498925931106,independent
+fh1_fh2,age_cat,age 25+,g20_any,71,0.297456893871834,0.2655029236693026,independent
+fh1_fh2,age_cat,age 25+,account_t_d,71,-0.18958673115516125,0.07451600416397176,independent
+fh1_fh2,age_cat,ages 15-24,g20_any,71,0.47217454823284877,0.4450931795277579,aligned
+fh1_fh2,age_cat,ages 15-24,account_t_d,71,-0.0663729554640762,0.2723286959224347,independent
+fh1_fh2,laborforce,in laborforce,g20_any,71,0.242742006613839,0.15689760072453254,independent
+fh1_fh2,laborforce,in laborforce,account_t_d,71,-0.24570103363483214,-0.0022580093336945534,independent
+fh1_fh2,laborforce,out of laborforce,g20_any,71,0.2587701008837975,0.2779498609617792,independent
+fh1_fh2,laborforce,out of laborforce,account_t_d,71,-0.29164246676712297,0.03921594563126749,independent
+fin28_29,education,prim edu or less,g20_any,59,0.4842063889961237,0.5271489605924852,aligned
+fin28_29,education,prim edu or less,account_t_d,59,-0.0294434368207335,0.2534312757899271,independent
+fin28_29,education,secondary edu or more,g20_any,59,0.39585649678563134,0.40475952405186644,aligned
+fin28_29,education,secondary edu or more,account_t_d,59,-0.033058560609182074,0.1822195287610489,independent
+fin28_29,age_cat,age 25+,g20_any,59,0.4799147147819376,0.41820663815369297,aligned
+fin28_29,age_cat,age 25+,account_t_d,59,-0.05959135132424656,0.21082894494244692,independent
+fin28_29,age_cat,ages 15-24,g20_any,59,0.5860147681904678,0.5184962197581192,aligned
+fin28_29,age_cat,ages 15-24,account_t_d,59,0.014514842663369009,0.34435485138550864,mixed-lens
+fin28_29,laborforce,in laborforce,g20_any,59,0.4684275987069622,0.35469036818024197,aligned
+fin28_29,laborforce,in laborforce,account_t_d,59,-0.07055915693592864,0.19065704316221663,independent
+fin28_29,laborforce,out of laborforce,g20_any,59,0.4589252186625414,0.4387164489137843,aligned
+fin28_29,laborforce,out of laborforce,account_t_d,59,-0.15678660203833733,0.17944824813465668,independent
+internet,education,prim edu or less,g20_any,75,0.330539722613726,0.13844186562039554,mixed-lens
+internet,education,prim edu or less,account_t_d,75,0.08391390561474446,0.22073732232305115,independent
+internet,education,secondary edu or more,g20_any,75,0.28074970950669875,0.07758246056253001,independent
+internet,education,secondary edu or more,account_t_d,75,0.2965287472515296,0.19586803611419748,independent
+internet,age_cat,age 25+,g20_any,75,0.46093398077328934,0.31096189839044974,aligned
+internet,age_cat,age 25+,account_t_d,75,0.10634705797400583,0.3976589527290483,mixed-lens
+internet,age_cat,ages 15-24,g20_any,75,0.5155675469840323,0.2577188108248821,mixed-lens
+internet,age_cat,ages 15-24,account_t_d,75,0.25288391912351665,0.35080980460155725,mixed-lens
+internet,laborforce,in laborforce,g20_any,75,0.49062725891076675,0.4032981014511773,aligned
+internet,laborforce,in laborforce,account_t_d,75,0.14765473700349638,0.49317183987432045,mixed-lens
+internet,laborforce,out of laborforce,g20_any,75,0.4853999359637473,0.2582557793468786,mixed-lens
+internet,laborforce,out of laborforce,account_t_d,75,0.13099355084956976,0.35294990103190704,mixed-lens

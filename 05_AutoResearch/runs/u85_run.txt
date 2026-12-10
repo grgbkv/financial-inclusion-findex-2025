@@ -1,0 +1,55 @@
+============================================================================================================
+U85 — women's GOVERNMENT-TRANSFER receipt (receive_transfers) gap within developing economies, women reweighted to men's age/education (DFL)
+============================================================================================================
+B46 worked cell: men 12, women 14, women at men's age/educ mix 13 -> D -2, A -1, R -1 -> 'women are not behind on government-transfer receipt; DISCARD on (a)'.
+B30 receive_transfers value set [1.0, 2.0, 3.0, 4.0, 5.0]  null 52189
+B30 account value set [0, 1]  null 0
+B30 educ value set [1.0, 2.0, 3.0]  null 588
+B30 female value set [1, 2]  null 0
+B30 inc_q value set [1.0, 2.0, 3.0, 4.0, 5.0]  null 1020
+B30 emp_in value set [1.0, 2.0]  null 4020
+B30 internet_use value set [0, 1]  null 0
+twin candidate fin37: C1 gender cells median |dev| 0.033pp (90 cells)
+twin candidate fin38: C1 gender cells median |dev| 7.946pp (48 cells)
+twin candidate fin37_38: C1 gender cells median |dev| 5.219pp (120 cells)
+COUNTRY TWIN chosen: fin37 (median |dev| 0.033pp) -> IDENTIFIED
+M3 coding y_c1: 90 cells, median |dev| 0.033pp
+M3 coding y_c2: 90 cells, median |dev| 0.000pp
+PRIMARY coding chosen on M3 only: y_c2
+income-group map missing for economies: []
+coding re-verification: account rate within code 1 = 1.0000 (U14: 1.000)
+M3 (B62) gender cells vs country gender-frame fin37 2024: 90 cells / 45 economies; median |dev| 0.000pp, p90 0.000, max 0.000 -> OK
+   HI: median |dev| 0.000pp (n 45)
+   LO: median |dev| 0.000pp (n 45)
+all with receive_transfers/female/wgt 91,901; complete case on PRE+DOWN 90,527 (1.50% dropped)
+economies entering (both cells >= 30): 89 of 89
+M3 headline: {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 89}
+developing economies 85 (high-income 4); M2 85 of 85; below M2: []
+Kish neff (B6): economy-cluster 81.1 of 85; respondent-level 56,877 of 86,523
+
+raw D -1.13pp (unweighted-econ mean -0.89); log-odds D -0.077; men's / women's pooled rate 11.0 / 12.1%
+PRIMARY  R_pre -1.04pp [-2.00,-0.13]   A_pre -0.08pp [-0.27,+0.08]   residual share R/D 0.925
+  (c) log-odds residual -0.072 [-0.160,+0.019] (of log-odds D -0.077)
+  (d) B28 breadth R_pre,e > 0: 38 of 85 = 0.447
+  (e) unweighted R_pre -0.87pp
+  B61 per-economy medians: D -0.48  A_pre -0.06  R_pre -0.30 (economies with D >= 3pp: 12 of 85)
+  legs {'a D>=3 & R/D>=.60': False, 'b R CI lower>0': np.False_, 'c logit residual CI lower>0': False, 'd breadth>=.60': False, 'e unweighted R>0': False}
+VERDICT (primary): DISCARD
+P1 D -1.13pp vs +3pp (registered: women not materially behind) -> HIT
+P2 emp_in alone +0.10pp vs inc_q alone -0.28pp (min separation 0.5pp) -> UNINFORMATIVE
+
+SECONDARIES (no bars)
+  SEC1 FULL A -0.08pp -> residual -1.05pp (share absorbed 0.070)
+  SEC2 alone: ageb -0.02  educ -0.14  inc_q -0.28  emp_in +0.10  internet_use -0.07
+  SEC3 M2 economies with D < 0 (women ahead): 48 of 85
+  SEC4 high-income n 4: D -3.22  A_pre -0.28  A_full -0.81
+  SEC8 access-absorption (not pre-determined): PRE + account A +0.71pp -> residual -1.84pp (share absorbed -0.631)
+  SEC5 share of LO weight at cap 0.0000; uncapped A_pre -0.08
+  SEC6 LOO largest move of A_pre +0.04pp (Egypt, Arab Rep.); without top-5 (India, Indonesia, Brazil, Pakistan, Nigeria): D -0.81 A_pre -0.12 share 0.146
+       pop_adult-weighted: D -3.83  A_pre +0.22  R_pre -4.04
+  SEC7 B53 split-half D: r +0.464, Spearman-Brown +0.634 (n 85)
+  SEC7 B53 split-half A_pre: r +0.293, Spearman-Brown +0.453 (n 85)
+  SEC7 B53 split-half R_pre: r +0.398, Spearman-Brown +0.570
+  SEC9 mirror not engaged (D -1.13 > -3pp)
+
+wrote u85_economies.csv

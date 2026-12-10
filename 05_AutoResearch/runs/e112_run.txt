@@ -1,0 +1,53 @@
+============================================================================================================
+E112 — persistence of the age (25+ - 15-24) log-odds gap in emergency funds (fin24aP), developing panel
+============================================================================================================
+B46 worked cell: A 1.2/1.0, B 0.3/0.4, C 0.7/0.6 -> r POSITIVE -> 'lagged most in 2014, lag most in 2024'.
+
+G3: {'gate': 'G3_variant', 'ok': False, 'concept': 'resilience', 'role': 'UNREGISTERED'} (declared reading: 'possible to come up with emergency funds')
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+G4 fin24aP 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+SEC9 structural check (group=='all', developing panel): median fin24aP + fin24aN per wave: {2014: 1.0, 2017: 1.0, 2021: 1.0, 2024: 1.0}
+
+B20 balanced set (both cells all four waves, account gap 2014/2024, headline, pop): n 73 (developing panel 77)
+  dropped 4, 3.5% of dev pop; largest ['Russian Federation', 'Madagascar', 'Niger']
+B51: sub-100 2024 age_cat economies in the set: 6 ['Albania', 'Bulgaria', 'Georgia', 'North Macedonia', 'Serbia', 'Ukraine'] (2024-only limit: the listing covers 2024 cells)
+PRIMARY set n 67; B25 Kish neff 6.88 of 67; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: China, India, Indonesia, Brazil, Pakistan
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(G2014, G2024) on fin24aP
+------------------------------------------------------------------------------------------------------------
+r_w +0.187 [-0.164,+0.490]   r_u +0.316 [+0.066,+0.541]
+G6/E4: r_w without top-5 +0.161, retention 0.86, ok True; r_u without top-5 +0.310
+lens passes: w False  u True
+VERDICT (primary): KEEP-UNWEIGHTED
+B51 sensitivity (sub-100 kept, unbarred, n 73): w +0.186  u +0.296
+PREDICTION: r_u fund +0.316 vs r_u account +0.324 (account w +0.446) -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 cross-wave matrix r_w / r_u:
+     2014: 2017 +0.249/+0.420  2021 +0.366/+0.411  2024 +0.187/+0.316
+     2017: 2014 +0.249/+0.420  2021 +0.229/+0.357  2024 +0.378/+0.444
+     2021: 2014 +0.366/+0.411  2017 +0.229/+0.357  2024 +0.553/+0.462
+     2024: 2014 +0.187/+0.316  2017 +0.378/+0.444  2021 +0.553/+0.462
+SEC2 B50/B52 adjacent-wave r: 2014->2017 w +0.249 u +0.420  2017->2021 w +0.229 u +0.357  2021->2024 w +0.553 u +0.462
+SEC3 B16 path (median / pop-weighted mean / share G>0 [within-country position, B22]):
+     2014: +0.067 / +0.064 / 0.582   (pp median +1.58)
+     2017: +0.030 / +0.083 / 0.552   (pp median +0.70)
+     2021: -0.271 / -0.534 / 0.284   (pp median -1.73)
+     2024: -0.210 / -0.220 / 0.328   (pp median -1.85)
+SEC4 B13 pp twin r(Gpp2014, Gpp2024): w +0.220  u +0.338
+SEC5 partial | account gap 2014, 2024: w +0.089  u +0.307;  | logit headline fin24aP 2014, 2024: w +0.150  u +0.324
+SEC6 B12 largest LOO: w +0.114 (Turkiye); u +0.080 (Turkiye)
+SEC7 region-demeaned r_u +0.266
+SEC8 Kish neff 6.88 of 67 (parent pan_dev 2024 7.52)
+
+wrote e112_cells.csv
+SEC10 three-axis comparison on 61 economies common to E110/E111/E112: r_u fund 2014->2024 age_cat +0.259 | education +0.383 | laborforce +0.095
+SEC11 cross-axis 2024 co-variation age_cat vs education fund gap (n 62): r_u -0.605  r_w -0.534
+SEC11 cross-axis 2024 co-variation age_cat vs laborforce fund gap (n 65): r_u +0.161  r_w +0.144

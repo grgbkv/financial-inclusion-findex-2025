@@ -1,0 +1,93 @@
+====================================================================================================
+U42 -- do con30 and con31 PARTITION the sample at respondent level?  (micro; pays B17)
+micro 2024: 144,090 respondents, 140 economies, single-wave.
+====================================================================================================
+
+----------------------------------------------------------------------------------------------------
+B30 -- observed value set, detected scheme and DERIVED affirmative code, every column used
+----------------------------------------------------------------------------------------------------
+column             scheme  affirmative observed core values        n_valid
+con30a           binary12            1 [np.float64(1.0), np.float64(2.0)]    51761
+con30b           binary12            1 [np.float64(1.0), np.float64(2.0)]    51749
+con30c           binary12            1 [np.float64(1.0), np.float64(2.0)]    51775
+con30d           binary12            1 [np.float64(1.0), np.float64(2.0)]    51741
+con30e           binary12            1 [np.float64(1.0), np.float64(2.0)]    51712
+con30f           binary12            1 [np.float64(1.0), np.float64(2.0)]    51736
+con30g           binary12            1 [np.float64(1.0), np.float64(2.0)]    51680
+con30h           binary12            1 [np.float64(1.0), np.float64(2.0)]    51771
+con31a           binary12            1 [np.float64(1.0), np.float64(2.0)]    19583
+con31b           binary12            1 [np.float64(1.0), np.float64(2.0)]    19139
+con31c           binary12            1 [np.float64(1.0), np.float64(2.0)]    19333
+con31d           binary12            1 [np.float64(1.0), np.float64(2.0)]    19541
+con31e           binary12            1 [np.float64(1.0), np.float64(2.0)]    19422
+con31f           binary12            1 [np.float64(1.0), np.float64(2.0)]    19381
+con31g           binary12            1 [np.float64(1.0), np.float64(2.0)]    19569
+con31h           binary12            1 [np.float64(1.0), np.float64(2.0)]    19518
+internet_use     binary01            1 [np.int64(0), np.int64(1)]   144090
+The affirmative code is DERIVED (value 1 where present), not assumed, and is 1 under both schemes.
+
+----------------------------------------------------------------------------------------------------
+QUALIFYING RULE (B32's per-arm clause): |A30| >= 30 AND |A31| >= 30 AND |A30 u A31| >= 100 (M2)
+Drop reasons are COMPUTED PER CELL (B30 clause 2), never inferred from the gates in force.
+----------------------------------------------------------------------------------------------------
+economies in file: 140   qualifying: 75
+   dropped, reason `A30<30;A31<30;union<100`: 65
+   per-arm drop counts, NOT interchangeable (B32 addendum): A30 arm fails in 65 economies, A31 arm fails in 65, both in 65
+   qualifying economies carry |A30| 137-1656 and |A31| 36-699
+   `at least one letter` vs `all eight letters` (B33 companion): A30 identical in 5 of 75 economies, A31 in 0 of 75
+
+----------------------------------------------------------------------------------------------------
+CLAIM A (PRIMARY) -- do the two arms PARTITION the sample?
+   aggregator: MEDIAN across qualifying economies (a RANK aggregator -- B33 companions printed)
+----------------------------------------------------------------------------------------------------
+BAR A1 -- DISJOINTNESS, median |A30 & A31| / |A30 u A31| <= 0.05
+   A1 unweighted                      median   0.0665  mean   0.0721  min   0.0083  max   0.1955  pass-share  0.387 (29 of 75)
+   A1 weighted twin (M1)              median   0.0643  mean   0.0700  min   0.0062  max   0.1865  pass-share  0.360 (27 of 75)
+   -> FAIL   [registered prediction PASS -> MISSED]
+
+BAR A2 -- COVERAGE, median |A30 u A31| / N_e >= 0.95
+   A2 unweighted                      median   0.8830  mean   0.8715  min   0.5130  max   0.9890  pass-share  0.147 (11 of 75)
+   A2 weighted twin (M1)              median   0.8783  mean   0.8492  min   0.4705  max   0.9883  pass-share  0.133 (10 of 75)
+   -> FAIL   [registered prediction PASS -> MISSED]
+
+----------------------------------------------------------------------------------------------------
+CLAIM B -- is the routing CONNECTIVITY?  per-economy Jaccard, unweighted, weighted twin beside
+----------------------------------------------------------------------------------------------------
+BAR B1 (FRESH) -- median J(A31, internet_use != affirmative) >= 0.80
+   B1 unweighted                      median   0.4094  mean   0.4101  min   0.1395  max   0.7671  pass-share  0.000 (0 of 75)
+   B1 weighted twin (M1)              median   0.4054  mean   0.4027  min   0.1579  max   0.7749  pass-share  0.000 (0 of 75)
+   -> FAIL   [registered prediction PASS -> MISSED]
+
+ROW B2 -- DECLARED REFERENCE ROW, PEEKED (U39 ruled it). NO STATUS MAY BE WRITTEN ON IT.
+   B2 unweighted (reference only)     median   0.9365  mean   0.9140  min   0.6138  max   0.9927  pass-share  0.907 (68 of 75)
+   B2 weighted twin (reference)       median   0.9270  mean   0.9073  min   0.5896  max   0.9941  pass-share  0.893 (67 of 75)
+
+----------------------------------------------------------------------------------------------------
+FALSIFICATION LEG (B37) -- instrument comparability INSIDE each arm's own asked set
+   E77 measured 4.19 vs 1.63 selections per respondent using the WHOLE POPULATION as denominator
+   (median ratio 2.52 against a bar of 2.00, and the leg FIRED). Here the denominator is the arm.
+----------------------------------------------------------------------------------------------------
+   mean per-respondent affirmative count, con30a-h among A30: median 3.826  mean 3.893  min 2.184  max 5.217
+   mean per-respondent affirmative count, con31a-h among A31: median 2.589  mean 2.587  min 1.331  max 4.171
+   ratio larger/smaller, unweighted   median   1.5213  mean   1.6279  min   1.0036  max   2.9926  pass-share  0.760 (57 of 75)
+   ratio, weighted twin (M1)          median   1.4837  mean   1.5366  min   1.0059  max   2.7806  pass-share  0.880 (66 of 75)
+   -> leg does NOT fire at median ratio 1.521 against a bar of 2.00   [registered prediction: does NOT fire -> HIT]
+
+----------------------------------------------------------------------------------------------------
+REGISTERED FAILURE BRANCH for B1 -- rank EVERY candidate base against A31 (U39's procedure)
+----------------------------------------------------------------------------------------------------
+   115 candidates scored on >= 10 qualifying economies. Top five:
+      NOT con9                           median J 0.9932  on 75 economies
+      NOT con31e                         median J 0.8793  on 75 economies
+      NOT con10                          median J 0.8759  on 75 economies
+      NOT con31g                         median J 0.8421  on 75 economies
+      NOT con31c                         median J 0.7494  on 75 economies
+
+====================================================================================================
+VERDICT (registered rule: keep iff A1 and A2 and B1 clear AND the leg does not fire)
+====================================================================================================
+   A1 disjointness  median 0.0665 vs bar <= 0.05   FAIL
+   A2 coverage      median 0.8830 vs bar >= 0.95   FAIL
+   B1 connectivity  median 0.4094 vs bar >= 0.80   FAIL
+   B37 leg          median 1.5213 vs bar <= 2.00   does not fire
+   => DISCARD

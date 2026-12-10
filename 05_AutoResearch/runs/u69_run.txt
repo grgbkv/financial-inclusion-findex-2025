@@ -1,0 +1,55 @@
+============================================================================================================
+U69 — U64's residual income account gap (R_pre) vs the unbanked cost barrier (fin11c), cross-half, developing, 2024
+============================================================================================================
+B46 worked cell: A cost 40% of unbanked / R_pre +14pp, B 10% / +5, C 25% / +9 -> r POSITIVE -> 'the unmatched income account gap is widest where the unbanked most often say accounts are too expensive'.
+B30 account value set [0, 1]  null 0
+B30 inc_q value set [1.0, 2.0, 3.0, 4.0, 5.0]  null 1020
+B30 internet_use value set [0, 1]  null 0
+B30 fin11c value set [1.0, 2.0, 3.0, 4.0]  null 121817
+B30 fin11b value set [1.0, 2.0, 3.0, 4.0]  null 121817
+B30 internet_use scheme binary01; affirmative code 1
+U64 complete case reproduced: 138,489 respondents
+
+------------------------------------------------------------------------------------------------------------
+IDENTIFICATION PASS (mapping only; M3 / B40) — micro share coded 1 vs country file, group all 2024
+------------------------------------------------------------------------------------------------------------
+  micro fin11c [unbanked_answering] vs country fin11c: n 57  median |dev|  13.908pp  max  42.695
+  micro fin11c [unbanked_answering] vs country fin11b: n 57  median |dev|  10.599pp  max  43.354
+  micro fin11c [all_respondents   ] vs country fin11c: n 57  median |dev|   0.000pp  max   0.000
+  micro fin11c [all_respondents   ] vs country fin11b: n 57  median |dev|   5.485pp  max  22.742
+  micro fin11b [unbanked_answering] vs country fin11c: n 57  median |dev|  26.428pp  max  73.067
+  micro fin11b [unbanked_answering] vs country fin11b: n 57  median |dev|  19.940pp  max  72.551
+  micro fin11b [all_respondents   ] vs country fin11c: n 57  median |dev|   5.485pp  max  22.742
+  micro fin11b [all_respondents   ] vs country fin11b: n 57  median |dev|   0.000pp  max   0.000
+fin11c identified (best median |dev| 0.000pp vs rival fin11b 5.485pp)
+U64 M2 developing set 91; with 2024 pop_adult 91; asked fin11 54; >= 100 unbanked answering fin11c: complete case 50 (full file 50, structural count registered 50)
+Kish neff 5.72 of 50; parent pan_dev 2024 7.52 of 77 (B25)
+SEC9 B51 sub-100 2024 income cells in set: 0 []
+R_pre reproduction vs u64_economies.csv: max |dev| 0.0000pp
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — ten-seed mean cross-half r_split(X cost barrier among unbanked, Y R_pre)  [B54]
+------------------------------------------------------------------------------------------------------------
+per-seed r_split w/u: 690:-0.022/+0.261  691:-0.076/+0.218  692:-0.047/+0.244  693:-0.027/+0.229  694:+0.009/+0.247  695:+0.028/+0.241  696:-0.027/+0.255  697:-0.060/+0.236  698:-0.048/+0.200  699:-0.070/+0.217
+ten-seed MEAN r_split_w -0.034 [range -0.076,+0.028]   r_split_u +0.235 [range +0.200,+0.261]
+FIRST SEED (690) r_split_w -0.022 [-0.354,+0.450]   r_split_u +0.261 [+0.023,+0.483]  (bootstrap on the first registered seed; it does not resample the split)
+  pairings: w -0.182 / +0.138;  u +0.185 / +0.337
+G6/E4 top-5 (India, Indonesia, Brazil, Pakistan, Nigeria): r_split_w +0.264, retention -12.09, ok False; r_split_u +0.267
+lens passes: w False  u False
+VERDICT (primary): DISCARD
+PREDICTION (B56): cost r_split_u +0.235 - distance r_split_u +0.192 = +0.043 -> UNINFORMATIVE
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 distance (fin11b) ten-seed cross-half: w -0.138 [range -0.182,-0.072]  u +0.192 [range +0.173,+0.226]
+SEC2 NAIVE full-sample (micro X, U64 R_pre): r_w -0.031  r_u +0.257;  country-file fin11c X (n 49): r_w +0.702  r_u +0.497 (unread, B54); naive distance r_u +0.216
+SEC3 cross-half partial | raw gap D (seed 690): w +0.052  u +0.077;  cross-half r(X, D) w -0.066 u +0.251
+SEC4 B53 split-half (seed 690): X r +0.874 SB +0.933;  R_pre r +0.538 SB +0.699
+SEC5 poorest-40%-unbanked cost rate (cell >= 100, n 37), naive vs R_pre: w -0.332  u +0.175
+SEC6 naive partial | logit national unbanked share 2024: w +0.260  u +0.269;  r(X, unbanked share) u +0.007
+SEC7 region-demeaned naive r_u +0.141
+SEC8 B12 largest LOO (naive): w +0.258 (India); u +0.063 (Viet Nam)
+SEC9 Kish neff 5.72 of 50; median cost rate 22.0% of unbanked (IQR 16.4-30.2); median distance 37.9%; median R_pre +9.95pp; median D +14.03pp
+
+wrote u69_economies.csv

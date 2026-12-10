@@ -1,0 +1,26 @@
+================================================================================================================
+E84 -- IS A FOUR-WAY ORIENTATION CLASS A PROPERTY OF THE ITEM, OR OF THE WAVE?
+The fourth dimension named by B41 and the only one never run.  pan_dev, group=='all'.
+Four independent cross-sections [2014, 2017, 2021, 2024]; anchors ['g20_any', 'account_t_d'] (B38, two declared).
+B14/B16 NOT engaged -- cross-sectional classes only, no delta and no long difference.
+B20 DENOMINATOR clause IS engaged: every cell uses ONE fixed common economy set, held
+identical across all four waves (an economy enters only if item and anchor are non-null
+for it in ALL FOUR waves).
+================================================================================================================
+
+----------------------------------------------------------------------------------------------------------------
+FAMILY -- B34, fixed to the INTERSECTION (the first of B34's two permitted options)
+----------------------------------------------------------------------------------------------------------------
+   clause 1 (module, B2 thin cell): `fin` + `fin24` level columns             : 101
+   committed result artifacts scanned (identifier columns only)              : 57
+   distinct item/pair/col identifiers they mention                           : 418
+   clause 3 (freshness): excluded because a committed artifact names them     : 99
+      fin10, fin15, fin16, fin19, fin20, fin21, fin24aN, fin24aND, fin24aP, fin24aSD, fin24aSD_ND, fin24aVD, fin24ba, fin24bb, fin24bc, fin24bd, fin24bor, fin24bor_SD_ND, fin24bor_VD, fin24c, fin24d1, fin24d2, fin24d3, fin24fam, fin24fam_SD_ND, fin24fam_VD, fin24other, fin24other_SD_ND, fin24other_VD, fin24sav, fin24sav_SD_ND, fin24sav_VD, fin24sell, fin24sell_SD_ND, fin24sell_VD, fin24work, fin24work_SD_ND, fin24work_VD, fin26a, fin26b, fin27a, fin27b, fin28, fin28_29, fin29, fin2_t_d, fin3, fin30, fin35, fin36a, fin36b, fin37, fin37_38, fin37_38_39_acc, fin37_38_39a, fin37_38_39b, fin37_38_39c, fin37_38_39d, fin37_39_acc, fin37_39a, fin37_39b, fin37_39c, fin37_39d, fin38, fin38_39_acc, fin38_39a, fin38_39b, fin38_39c, fin38_39d, fin40a, fin40b, fin41, fin42, fin42_acc, fin44, fin45a, fin45b, fin45c, fin45d, fin45e, fin4_d, fin5lm, fin5m, fin5n, fin5w, fin6lm, fin6m, fin6n, fin6w, fin7, fin8, fin9a, fin9b, fing2p, fing2p_acc, fing2p_card, fing2p_cash, fing2p_fin, fing2p_mob
+   surviving clauses 1 + 3                                                    : 2
+
+   clause 2 (wave): the fixed common set must retain >= 30 economies across all four waves.
+   surviving all three clauses: 0 item x anchor cells (0 distinct items)
+   dropped by clause 2        : 4 cells
+      fixed common set: 4
+
+NO CELL SURVIVED THE FAMILY RULE.  The verdict is INCONCLUSIVE as registered.

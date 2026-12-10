@@ -1,0 +1,30 @@
+====================================================================================================
+U42 ADDENDUM -- POST-HOC DIAGNOSTIC. Earns nothing. Registered verdict already fixed at DISCARD.
+====================================================================================================
+
+Q1 -- DIRECTIONAL set statistics (U40's leak_out / leak_in), not Jaccard alone
+     leak_out = median |A \ B| / |A|  (share of the ASKED set outside the candidate)
+     leak_in  = median |B \ A| / |B|  (share of the CANDIDATE outside the asked set)
+----------------------------------------------------------------------------------------------------
+   A31 vs {con9 == 2}          (failure branch) J 0.9932   leak_out 0.0068   leak_in 0.0000   (75 economies)
+   A31 vs {internet_use != 1}  (REGISTERED, failed) J 0.4094   leak_out 0.2190   leak_in 0.5076   (75 economies)
+   A30 vs {internet_use == 1}  (reference, peeked) J 0.9365   leak_out 0.0635   leak_in 0.0000   (75 economies)
+   A30 vs {con9 == 1}          (the mirror, for symmetry) J 0.8673   leak_out 0.1327   leak_in 0.0000   (75 economies)
+
+Q2 -- the overlap and the gap: who is asked BOTH arms, and who is asked NEITHER?
+----------------------------------------------------------------------------------------------------
+   asked BOTH arms:    median 0.0600 of respondents (mean 0.0627, max 0.1840)
+   asked NEITHER arm:  median 0.1170 of respondents (mean 0.1285, max 0.4870)
+
+   connectivity composition, median across the 75 qualifying economies:
+      share online, whole sample        0.6620
+      share online, A31 (the OFFLINE arm) 0.2190
+      share online, asked BOTH arms     1.0000
+      share online, asked NEITHER arm   0.0000
+   => if con31 were the offline arm, `share online, A31` would be near 0.
+
+Q3 -- E77's leg computed both ways on the SAME 75 economies, side by side
+----------------------------------------------------------------------------------------------------
+   E77's denominator (whole connectivity population): median ratio 2.5861  [E77 reported 2.52 at country level]
+   U42's denominator (each arm's own asked set):      median ratio 1.5213  [bar 2.00 -> does not fire]
+   the two readings of one quantity differ by +1.0648

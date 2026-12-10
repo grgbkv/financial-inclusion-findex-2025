@@ -1,0 +1,40 @@
+============================================================================================================
+U50 — government transfers: the fifth payment stream (parent U23)
+============================================================================================================
+
+B46 worked cell: primary 80.0, tertiary 90.0 -> gap +10.0: >= +5.0 (A), < +14.16 (B), POSITIVE. English and inequality agree.
+
+CODING CHECK — receive_transfers value set: {1.0: 7184, 2.0: 1764, 3.0: 1942, 4.0: 80677, 5.0: 334, nan: 52189}
+   account rate within code 1: 1.0000
+
+CONDITIONAL — accountholding transfer recipients (the registered base)
+   educ 1: rate  76.26%   n   3206   Kish neff   2157.4   economies  90   M2 ok
+   educ 2: rate  80.02%   n   4647   Kish neff   3188.5   economies  90   M2 ok
+   educ 3: rate  83.67%   n   1126   Kish neff    710.3   economies  81   M2 ok
+
+UNCONDITIONAL — all transfer recipients (SECONDARY 1 base)
+   educ 1: rate  57.53%   n   4303   Kish neff   2879.0   economies  90   M2 ok
+   educ 2: rate  69.08%   n   5369   Kish neff   3661.9   economies  90   M2 ok
+   educ 3: rate  79.72%   n   1176   Kish neff    744.6   economies  81   M2 ok
+
+============================================================================================================
+PRIMARY
+============================================================================================================
+gap (tertiary - primary), conditional: +7.41pp   95% economy-cluster CI [+1.76, +13.25]   (90 economies, 2000 draws; share of draws >= +5.0: 0.822)
+   LEG A  gap >= +5.0:                                  PASS
+   LEG B  gap < +14.16 AND CI upper < +26.07:          PASS   (point +7.41, upper +13.25)
+   M2 on both cells: ok
+
+VERDICT: KEEP
+
+U23 reference (conditional gaps): pensions +6.51 · agriculture +14.16 · utilities +26.07 · wages +35.28
+
+SECONDARY 1 — access absorption (no bar; predicted >= 50%)
+   unconditional gap +22.18pp CI [+14.26, +30.53]   conditional +7.41pp   absorption 66.6%   (U23 pensions 69.0%, ruler ~64%)
+
+SECONDARY 2 — within-economy gap, economies with n >= 100 in BOTH education cells
+   0 economies qualify -> 'pooled only, composition unverified' (U23 precedent; NOT a pass)
+   (frame fact) economies with >= 30 in both cells: 5; max min-cell n 64
+
+M3 — `account` against the country file, contributing economies (tol 1pp)
+   {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 90}

@@ -1,0 +1,53 @@
+============================================================================================================
+E148 — GENDER gap persistence 2014 -> 2024 by digital-payment DIRECTION (g20_made, g20_received)
+============================================================================================================
+B46 worked cell (made-up): made r_u +0.55 [+0.30,+0.72], received r_u +0.20 [-0.10,+0.45] -> KEEP-PARTIAL (MADE-ONLY).
+G4 g20_made 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 g20_made 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 g20_made 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 g20_made 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 71, 'pop_share': 0.686}
+G4 g20_received 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 g20_received 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 g20_received 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 g20_received 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 71, 'pop_share': 0.686}
+B20 balanced set: 41; B51 sub-100 removed 0 -> PRIMARY n 41
+dropped 36 (46.0% of dev pop); largest: China, Pakistan, Bangladesh, Russian Federation, Egypt, Arab Rep.
+B6/B25 Kish neff 4.66 of 41
+
+B16 paths g20_made (median): men / women / gap pp / log-odds gap
+  2014:  28.0  21.1  +6.14  +0.302
+  2017:  37.7  30.5  +7.94  +0.344
+  2021:  53.9  41.2  +9.56  +0.440
+  2024:  50.1  41.7  +7.41  +0.350
+  4x4 wave matrix r_u / r_w (g20_made):
+   +1.00/+1.00  +0.70/+0.89  +0.62/+0.88  +0.63/+0.87
+   +0.70/+0.89  +1.00/+1.00  +0.60/+0.87  +0.73/+0.93
+   +0.62/+0.88  +0.60/+0.87  +1.00/+1.00  +0.63/+0.88
+   +0.63/+0.87  +0.73/+0.93  +0.63/+0.88  +1.00/+1.00
+
+B16 paths g20_received (median): men / women / gap pp / log-odds gap
+  2014:  28.0  20.5  +5.67  +0.374
+  2017:  34.4  27.8  +5.83  +0.299
+  2021:  40.7  29.9  +8.56  +0.393
+  2024:  49.3  39.6  +6.90  +0.342
+  4x4 wave matrix r_u / r_w (g20_received):
+   +1.00/+1.00  +0.77/+0.79  +0.54/+0.38  +0.56/+0.58
+   +0.77/+0.79  +1.00/+1.00  +0.59/+0.49  +0.65/+0.75
+   +0.54/+0.38  +0.59/+0.49  +1.00/+1.00  +0.44/+0.50
+   +0.56/+0.58  +0.65/+0.75  +0.44/+0.50  +1.00/+1.00
+------------------------------------------------------------------------------------------------------------
+PRIMARY g20_made: r_w +0.872 [+0.620,+0.959]  r_u +0.633 [+0.395,+0.790]  top-5 (India, Indonesia, Brazil, Nigeria, Mexico) r_w without +0.718 retention 0.82 G6 True; r_u without +0.573  -> lens w True u True
+PRIMARY g20_received: r_w +0.584 [+0.145,+0.868]  r_u +0.557 [+0.273,+0.763]  top-5 (India, Indonesia, Brazil, Nigeria, Mexico) r_w without +0.772 retention 1.32 G6 True; r_u without +0.581  -> lens w True u True
+VERDICT (primary): KEEP (BOTH-DIRECTIONS)
+PREDICTION both r_u >= +0.30 -> HIT
+
+SECONDARIES (no bars)
+  SEC1 within-wave r(G_made, G_received) u/w: 2014 +0.75/+0.84  2017 +0.74/+0.73  2021 +0.68/+0.41  2024 +0.71/+0.63
+  SEC2 partial persistence of g20_made net of g20_received (2014, 2024): u +0.455 w +0.812
+  SEC2 partial persistence of g20_received net of g20_made (2014, 2024): u +0.362 w +0.576
+  SEC3 r_u(made) - r_u(received) +0.076 [-0.167,+0.332]
+  SEC4 g20_made: LOO r_u range [+0.585, +0.686]; region-demeaned r_u +0.488
+  SEC4 g20_received: LOO r_u range [+0.479, +0.608]; region-demeaned r_u +0.541
+  SEC5 g20_any (E134 column) on this set (n 41): r_u +0.585 r_w +0.615
+
+wrote e148_cells.csv

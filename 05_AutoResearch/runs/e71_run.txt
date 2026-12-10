@@ -1,0 +1,79 @@
+======================================================================================================================
+E71 — the B20 reporting-set audit over ALL 429 country columns (agenda item 24.2)
+======================================================================================================================
+universe: 429 numeric indicator columns | USED by the ledger 126 | UNTOUCHED 303
+detector reads findings.tsv + RESEARCH_LOG.md truncated at this cycle's own pre-registration, so today's `fin25` columns score as UNTOUCHED
+
+eligible columns: used 88, untouched 42 | cells: used 206, untouched 75
+
+======================================================================================================================
+REGISTERED BARS
+======================================================================================================================
+                                             USED      UNTOUCHED
+cells                                    206.0000        75.0000
+exactly balanced %                        55.8252        38.6667
+median |disc| pp                           0.0000         0.0555
+mean |disc| pp                             0.9994         2.1981
+p75 |disc| pp                              0.4207         0.7264
+p90 |disc| pp                              3.5464         7.0475
+max |disc| pp                             31.2222        27.2870
+share |disc|>=2.0pp %                     14.0777        17.3333
+
+  P1  median ratio untouched/used = used median is 0.0000 and untouched is > 0 -> convention: PASS   (bar >= 1.5x)  -> PASS
+  P2  share |disc|>=2.0pp: untouched 17.3% - used 14.1% = +3.3 pp  (bar >= 5.0) -> FAIL
+
+  ==> BRANCH B: DISCARD as registered — the registered alternative stands: E55's bound generalises to the whole file and the ledger's column choice is NOT a B20 selection
+
+======================================================================================================================
+SECONDARY 1 (no bar) — by transition, both regions (E55: it was ONE window)
+======================================================================================================================
+transition   USED  cells / >=2pp / median              UNTOUCHED  same
+2011->2014       6 /  0 (  0.0%) /  0.000     0 /  0 (  0.0%) /    nan
+2014->2017      50 /  2 (  4.0%) /  0.000    13 /  2 ( 15.4%) /  0.000
+2017->2021      64 /  2 (  3.1%) /  0.000    21 /  3 ( 14.3%) /  0.000
+2021->2024      86 / 25 ( 29.1%) /  0.394    41 /  8 ( 19.5%) /  0.347
+
+======================================================================================================================
+SECONDARY 2 (no bar) — the ten largest UNTOUCHED cells by |discrepancy|, named
+======================================================================================================================
+column         window       n_t  n_t1   bal   drop drop pop%   d_unbal     d_bal      disc  largest dropper
+fin32_acc_s    2021->2024    45    52    38      7    59.8%    -20.94     +6.34    -27.29  China
+fin32_n33_acc_s 2021->2024    33    37    27      6    28.4%    -12.43     +8.79    -21.22  Russian Federation
+fin28_29_s     2021->2024    48    59    45      3    46.4%    -11.89     +6.43    -18.33  China
+fin28_s        2021->2024    36    43    30      6    61.2%     -7.22     +8.14    -15.36  China
+fin29_s        2021->2024    40    50    36      4    56.6%    -10.26     +3.80    -14.07  China
+fin32_n33_34c_s 2017->2021    34    30    18     16    76.9%     +3.53     -9.10    +12.63  India
+fing2p_fin_s   2017->2021    35    39    34      1     1.4%     -3.21     +4.13     -7.34  Kenya
+fing2p_fin_s   2021->2024    39    32    29     10    44.6%    +11.78    +18.95     -7.17  China
+fing2p_acc_s   2021->2024    43    38    33     10    42.4%     +8.96    +15.81     -6.86  China
+fin32_n33_34c_s 2014->2017    36    34    26     10    46.8%     -6.42    -13.09     +6.67  China
+
+======================================================================================================================
+SECONDARY 3 (no bar) — the ten largest USED cells, for comparison with E55's table
+======================================================================================================================
+fin34a_s       2021->2024    40    42    32      8    64.9%    -23.77     +7.45    -31.22  China
+g20_made       2021->2024    77    71    71      6    32.3%    -12.71     +2.45    -15.17  China
+fin31b_s       2021->2024    33    44    29      4    19.2%     +2.74    +12.39     -9.64  Russian Federation
+g20_received   2021->2024    77    71    71      6    32.3%     +0.37     +8.92     -8.55  China
+fin34a         2021->2024    77    71    71      6    32.3%     -4.28     +3.55     -7.83  China
+fin32_acc      2021->2024    77    71    71      6    32.3%     -3.21     +4.40     -7.61  China
+fin31a_31b_s   2021->2024    47    50    41      6    51.4%     -2.41     +5.02     -7.44  China
+fin31d         2021->2024    77    71    71      6    32.3%     +6.10     -0.38     +6.48  China
+fin32          2021->2024    77    71    71      6    32.3%     +2.01     +8.38     -6.37  China
+fin34c_s       2017->2021    39    38    28     11    66.9%     +1.71     -4.02     +5.73  India
+
+======================================================================================================================
+REGISTERED MECHANISM CHECK (B15 directional; reported separately from the bars)
+======================================================================================================================
+  used       non-trivial-drop cells  60 | sign(disc)==sign(retained-dropped) in  58 =  96.7% | mean |disc|  3.230 vs  0.083 elsewhere
+  untouched  non-trivial-drop cells  29 | sign(disc)==sign(retained-dropped) in  26 =  89.7% | mean |disc|  5.350 vs  0.211 elsewhere
+  (E55 on the used region as it stood on 2026-08-21: 38 of 40 = 95.0%)
+
+======================================================================================================================
+SECONDARY 4 (no bar) — the `_s` conditional-column robustness read, NOT used to move a bar
+======================================================================================================================
+  used       all cells: 206, >=2pp  14.1% | excluding `_s`: 192, >=2pp  10.4% (`_s` cells dropped: 14)
+  untouched  all cells:  75, >=2pp  17.3% | excluding `_s`:  61, >=2pp   0.0% (`_s` cells dropped: 14)
+  P2 recomputed without `_s`: untouched 0.0% - used 10.4% = -10.4 pp -> would FAIL
+
+full cell table written to e71_cells.csv (281 cells)

@@ -1,0 +1,82 @@
+======================================================================================================================
+U39 ADDENDUM — UNREGISTERED DIAGNOSTIC (earns nothing, carries no verdict)
+======================================================================================================================
+
+D1 — does the registered qualifying rule admit NON-FIELDING economies?
+   economies in the micro file                     : 140
+   qualifying under the REGISTERED rule |A u B|>=100: 140
+   of those, economies where con30a was NEVER ASKED (|A| < 100): 65
+   their Jaccard is 0 BY CONSTRUCTION and they are 46.4% of the registered denominator
+   non-fielding economies, |A| exactly: [0]
+
+   MEDIAN JACCARD, the two populations separated:
+      over ALL qualifying economies (the REGISTERED statistic) : 0.7738 (n=140)
+      over FIELDING economies only (|A| >= 100)                : 0.9363 (n=75)
+      over fielding economies, p10 0.8136  min 0.6138  max 0.9927
+
+   the same split for all eight items:
+   item        n_field  med J all med J field min J field
+   con30a           75     0.7738     0.9363     0.6138
+   con30b           75     0.7728     0.9363     0.6138
+   con30c           75     0.7757     0.9360     0.6138
+   con30d           75     0.7740     0.9342     0.6138
+   con30e           75     0.7749     0.9347     0.6138
+   con30f           75     0.7749     0.9347     0.6149
+   con30g           75     0.7735     0.9360     0.6121
+   con30h           75     0.7749     0.9370     0.6138
+
+D2 — DIRECTION of containment, fielding economies only
+   item            |A\B|/|A|      |B\A|/|B|   reading
+   con30a             0.0635         0.0000   B subset A
+   con30b             0.0630         0.0000   B subset A
+   con30c             0.0630         0.0000   B subset A
+   con30d             0.0630         0.0000   B subset A
+   con30e             0.0630         0.0014   B subset A
+   con30f             0.0630         0.0000   B subset A
+   con30g             0.0630         0.0018   B subset A
+   con30h             0.0630         0.0000   B subset A
+
+D3 — if A is a strict subset of B, which candidate C makes A = B & C?
+   candidate pool 114; target A = con30a asked set, restricted to fielding economies
+   top ten `internet_use & C` candidates:
+      internet_use & internet_use             med J 0.9363  (75 fielding economies)
+      internet_use & con14                    med J 0.8203  (75 fielding economies)
+      internet_use & 1-con30f                 med J 0.8120  (75 fielding economies)
+      internet_use & con16                    med J 0.7780  (75 fielding economies)
+      internet_use & con9                     med J 0.7744  (75 fielding economies)
+      internet_use & 1-con23                  med J 0.7429  (75 fielding economies)
+      internet_use & 1-con30h                 med J 0.7398  (75 fielding economies)
+      internet_use & con27                    med J 0.7240  (75 fielding economies)
+      internet_use & con11                    med J 0.7221  (75 fielding economies)
+      internet_use & 1-con20                  med J 0.6948  (75 fielding economies)
+
+   and the same search WITHOUT the internet conjunct, for comparison:
+      internet_use                           med J 0.9363  (75 fielding economies)
+      1-con30f                               med J 0.8922  (75 fielding economies)
+      con9                                   med J 0.8665  (75 fielding economies)
+      1-con30h                               med J 0.8175  (75 fielding economies)
+      con14                                  med J 0.7485  (75 fielding economies)
+      con16                                  med J 0.7304  (75 fielding economies)
+
+D5 — RECONCILIATION with E72x: the micro asked-set share against the country `internet` column
+   ALL fielding economies   n= 75 | median(asked_share - country internet)  +3.536 pp  p90|dev|  8.443  max|dev|  22.029
+                                median(micro internet_use - country internet)  +0.000 pp  (M3 control)
+   developing only          n= 74 | median(asked_share - country internet)  +3.529 pp  p90|dev|  8.450  max|dev|  22.029
+                                median(micro internet_use - country internet)  +0.000 pp  (M3 control)
+   reading: E72x's implied base is an AGGREGATE SHARE. If the asked-set share matches the country `internet` column to a fraction of a pp while the respondent-level SET does not, then the arithmetic identification is of a NUMBER and not of a SET, which is the distinction U39 was registered to draw.
+   six largest |asked - country internet| gaps:
+      Zimbabwe                 asked  53.67  country internet  31.64  d  +22.03  (micro internet_use  31.64)
+      Comoros                  asked  58.44  country internet  43.36  d  +15.08  (micro internet_use  43.36)
+      Mali                     asked  59.35  country internet  45.99  d  +13.36  (micro internet_use  45.99)
+      Nepal                    asked  62.01  country internet  50.12  d  +11.88  (micro internet_use  50.12)
+      Burkina Faso             asked  42.23  country internet  31.32  d  +10.92  (micro internet_use  31.32)
+      Sri Lanka                asked  52.30  country internet  42.97  d   +9.33  (micro internet_use  42.97)
+
+D4 — the Claim B block: are those six columns asked of ONE set, and is `con16` really `con14`?
+   col      n_field_ec   pairwise med J against the other five
+   con11            75   con12 0.9882  con14 0.9900  con16 0.8259  con17 0.9747  con18 0.9886
+   con12            75   con11 0.9882  con14 0.9950  con16 0.8281  con17 0.9834  con18 0.9938
+   con14            75   con11 0.9900  con12 0.9950  con16 0.8350  con17 0.9854  con18 0.9941
+   con16            75   con11 0.8259  con12 0.8281  con14 0.8350  con17 0.8224  con18 0.8326
+   con17            75   con11 0.9747  con12 0.9834  con14 0.9854  con16 0.8224  con18 0.9834
+   con18            75   con11 0.9886  con12 0.9938  con14 0.9941  con16 0.8326  con17 0.9834

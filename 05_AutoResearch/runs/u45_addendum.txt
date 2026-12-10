@@ -1,0 +1,72 @@
+========================================================================================================
+U45 ADDENDUM -- post-hoc, unregistered.  Earns nothing; no status moves (B26).
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+1. AN IDENTITY FOUND WHILE CHECKING THE OUTPUT: the country file's `con1` column IS the
+   ARM-A SHARE, and it reproduces the micro computation to four decimals.
+--------------------------------------------------------------------------------------------------------
+   economies compared                          : 76
+   |country con1 - micro arm-A share| in pp    : median 0.0000  max 0.0000
+   r(country con1, g20_any)   r_w +0.7473   r_u +0.4794
+   E78's committed screen row for con1 x g20_any: r_w +0.7473  r_u +0.4794  class `aligned`
+   U45's Claim B for p_B x g20_any              : r_w -0.7473  r_u -0.4794  `counter-moving`
+   These are the SAME NUMBER with the sign flipped, because p_B = 1 - (arm-A share).
+   E78's single strongest ALIGNED `con` item is the ROUTING RATE of the block, inverted.
+
+--------------------------------------------------------------------------------------------------------
+2. ON WHICH BASE IS AN ARM-B COUNTRY COLUMN PUBLISHED?  If the affirmative answers can
+   only come from arm B, a POPULATION-based column is bounded above by p_B and a
+   CONDITIONAL one is not.
+--------------------------------------------------------------------------------------------------------
+   arm-B country columns found: 31
+
+   column            n   mean pp   <= p_B in  r_w vs p_B  r_u vs p_B  r_w vs g20
+   con2a            60     12.50       1.000     +0.9842     +0.9740     -0.5504
+   con2b            60      6.60       1.000     +0.8661     +0.7797     -0.3370
+   con2c            60      4.24       1.000     +0.9207     +0.7948     -0.4486
+   con2d            60      6.78       1.000     +0.9112     +0.8432     -0.4558
+   con2e            60      3.75       1.000     +0.8771     +0.6989     -0.5130
+   con2f            60      4.61       1.000     +0.8078     +0.6077     -0.3352
+   con2g            60      6.90       1.000     +0.9017     +0.8177     -0.4456
+   con3a            60      9.28       1.000     +0.9446     +0.9313     -0.5024
+   con3b            60      0.62       1.000     +0.7193     +0.4780     -0.1722
+   con3c            60      0.55       1.000     +0.4422     +0.6441     -0.3215
+   con3d            60      2.16       1.000     +0.7565     +0.4084     -0.4373
+   con3e            60      1.32       1.000     +0.5483     +0.3858     -0.4694
+   con3f            60      0.57       1.000     -0.0113     +0.1305     -0.1487
+   con3g            60      1.53       1.000     +0.8115     +0.4785     -0.5629
+   con4             60      7.83       1.000     +0.9290     +0.8767     -0.4363
+   con5a            60      3.46       1.000     +0.6996     +0.2515     -0.2959
+   con5b            60      4.20       1.000     +0.7882     +0.8170     -0.3958
+   con6             60      1.33       1.000     +0.6452     +0.6314     -0.3326
+   con7             60      2.25       1.000     +0.7854     +0.5882     -0.3102
+   con8             60      6.58       1.000     +0.9524     +0.8987     -0.6101
+
+   columns whose value is <= p_B in EVERY economy : 20 of 20
+   mean r_w against p_B                           : +0.7640  median +0.8097  min -0.0113  max +0.9842
+   mean r_w against g20_any                       : -0.4040
+
+   READING (post-hoc, earns nothing).  A column bounded above by p_B in every economy
+   and correlating with p_B at magnitude is published on the POPULATION base: its
+   cross-economy variation carries the routing rate inside it.  Because the routing
+   rate reads -0.7473 / -0.4794 against `g20_any` (U45 Claim B, registered), such a
+   column is counter-moving with the anchor BEFORE anything the question asks.
+
+--------------------------------------------------------------------------------------------------------
+3. THE WORDING CONSEQUENCE FOR E78 -- a DEMOTION IN WORDING, never a status change (B26).
+--------------------------------------------------------------------------------------------------------
+   E78 stays `keep` and every number in it stands.  What may no longer be written is the
+   sentence that a `con` item is counter-moving with the digital-payment headline WITHOUT
+   naming which ARM of the `con1` fork the item sits on, because:
+     (i)  U45x's declared-peeked join found 19 of E78's 20 counter-moving cells on ARM B
+          and 0 of 60 arm-A cells counter-moving (mean r_w: arm A +0.1605, arm B -0.2198;
+          against g20_any alone, +0.2714 against -0.4040);
+     (ii) U45 Claim A (registered) found arm B is the less financially-included tail on
+          all seven characteristics, at -35.69 / -37.21 / -49.01pp on account / digital
+          payment / internet use, with within-country same-sign shares 1.00 / 0.98 / 1.00;
+    (iii) U45 Claim B (registered) found the routing rate itself counter-moving with
+          `g20_any` at r_w -0.7473 / r_u -0.4794, bootstrap [-0.8734, -0.3418].
+   The three together are a MECHANISM for a class, not a refutation of a measurement.
+   Sizing which part of any individual E78 cell is routing requires a fresh registration
+   on a statistic named in advance (B26); nothing here attempts it.

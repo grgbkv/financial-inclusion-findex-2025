@@ -1,0 +1,68 @@
+============================================================================================================
+U51 — five-stream rank test: institutional < private education gaps? (subject parent none)
+============================================================================================================
+B46 worked cell: P +6, T +8, A +15, U +26, W +35 -> D = 15 - 8 = +7 > 0 -> ordering holds; A +7, T +9 -> D = -2 -> breaks.
+
+B30 receive_pensions value set: {1.0: 6236, 2.0: 1501, 3.0: 1005, 4.0: 82956, 5.0: 203, nan: 52189}
+   account rate within code 1: 1.0000
+   educ 1: rate  82.99%  n   2151  Kish neff   1473.4  economies  89  M2 ok
+   educ 3: rate  89.50%  n   1191  Kish neff    790.7  economies  81  M2 ok
+   gap +6.51pp
+
+B30 receive_transfers value set: {1.0: 7184, 2.0: 1764, 3.0: 1942, 4.0: 80677, 5.0: 334, nan: 52189}
+   account rate within code 1: 1.0000
+   educ 1: rate  76.26%  n   3206  Kish neff   2157.4  economies  90  M2 ok
+   educ 3: rate  83.67%  n   1126  Kish neff    710.3  economies  81  M2 ok
+   gap +7.41pp
+
+B30 receive_agriculture value set: {1.0: 3724, 2.0: 9289, 3.0: 872, 4.0: 77841, 5.0: 175, nan: 52189}
+   account rate within code 1: 1.0000
+   educ 1: rate  35.18%  n   3211  Kish neff   2170.4  economies  90  M2 ok
+   educ 3: rate  49.34%  n    874  Kish neff    569.6  economies  87  M2 ok
+   gap +14.16pp
+
+B30 pay_utilities value set: {1.0: 19404, 2.0: 24320, 3.0: 2324, 4.0: 45609, 5.0: 244, nan: 52189}
+   account rate within code 1: 0.9670
+   educ 1: rate  41.88%  n   7602  Kish neff   5127.8  economies  90  M2 ok
+   educ 3: rate  67.95%  n   6861  Kish neff   4653.0  economies  89  M2 ok
+   gap +26.07pp
+
+B30 receive_wages value set: {1.0: 18570, 2.0: 8656, 3.0: 833, 4.0: 63640, 5.0: 202, nan: 52189}
+   account rate within code 1: 0.9974
+   educ 1: rate  56.58%  n   3729  Kish neff   2617.4  economies  90  M2 ok
+   educ 3: rate  91.86%  n   5901  Kish neff   4069.9  economies  89  M2 ok
+   gap +35.28pp
+
+============================================================================================================
+PRIMARY
+============================================================================================================
+economies in union: 90; draws kept 2000 (dropped 0)
+point gaps: pensions +6.51 · transfers +7.41 · agriculture +14.16 · utilities +26.07 · wages +35.28
+D = min(private) - max(institutional): +6.75pp   95% CI [-3.56, +14.79]
+   derived (lossy): share of draws with D > 0 = 0.891
+B33 companion M = mean(private) - mean(institutional): +18.21pp  95% CI [+11.26, +24.43]  share > 0 1.000
+pairwise private - institutional (share of draws > 0, 95% CI):
+   receive_agriculture  - receive_pensions     +7.65  share>0 0.960  CI [-1.00, +16.11]
+   pay_utilities        - receive_pensions    +19.56  share>0 1.000  CI [+12.06, +26.53]
+   receive_wages        - receive_pensions    +28.77  share>0 1.000  CI [+20.88, +36.19]
+   receive_agriculture  - receive_transfers    +6.75  share>0 0.905  CI [-3.46, +16.11]
+   pay_utilities        - receive_transfers   +18.66  share>0 1.000  CI [+9.08, +27.25]
+   receive_wages        - receive_transfers   +27.87  share>0 1.000  CI [+17.39, +37.14]
+binding private stream (argmin) share: receive_agriculture 0.995, pay_utilities 0.005, receive_wages 0.000
+   LEG interval lower bound > 0: FAIL   M2 all ten cells: ok
+
+VERDICT: DISCARD
+
+SECONDARY 1 (B34) — intersection of economies contributing to all ten cells
+   76 economies; gaps pensions +6.00 · transfers +7.05 · agriculture +14.55 · utilities +29.24 · wages +34.98
+   D +7.50 CI [-3.58, +16.21] share>0 0.900 | M +19.73 CI [+12.08, +26.25]
+
+SECONDARY 2 (B28/B29) — economies with n >= 100 in BOTH education cells
+   receive_pensions     qualifying   0  -> B29-UNENFORCEABLE (named, not passed)
+   receive_transfers    qualifying   0  -> B29-UNENFORCEABLE (named, not passed)
+   receive_agriculture  qualifying   0  -> B29-UNENFORCEABLE (named, not passed)
+   pay_utilities        qualifying   8  -> B29-UNENFORCEABLE (named, not passed)
+   receive_wages        qualifying   1  -> B29-UNENFORCEABLE (named, not passed)
+
+M3 — `account` against the country file (tol 1pp)
+   {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 76}

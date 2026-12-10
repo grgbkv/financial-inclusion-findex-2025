@@ -1,0 +1,26 @@
+================================================================================================
+E75 ADDENDUM -- UNREGISTERED DIAGNOSTIC. No bar, no verdict, no promotion (B31).
+================================================================================================
+
+1. THE GRID'S WAVE DIMENSION IS A NESTED-SUBSET COMPARISON, not a repeated measurement of
+   one family. Measured rather than assumed:
+   2014:  5 eligible pairs,  4 of them still eligible in 2024 (lost: fin32_n33_34c)
+   2017: 10 eligible pairs,  9 of them still eligible in 2024 (lost: fin32_n33_34c)
+   2021: 15 eligible pairs, 14 of them still eligible in 2024 (lost: fin32_n33_34c)
+   2024: 51 eligible pairs -- 37 of them report in NO earlier wave.
+   SECONDARY 1's aligned subsets: 2017 6, 2021 12, 2024 39;
+   18 of 2024's 39 are `con*` consumer-protection columns, which report in NO
+   earlier wave. All 6 of 2017's aligned pairs are still aligned in 2024.
+
+2. THE DECISIVE SPLIT: 2024's SECONDARY-1 mean, restricted to the pairs the earlier waves
+   could contain, against the pairs 2024 ADDS.
+   all 39 aligned pairs               n=39  mean d_r_w -0.199  median -0.187  min -0.925  share <= -0.10 0.69
+   the 6 also aligned in 2017         n= 6  mean d_r_w -0.096  median -0.038  min -0.258  share <= -0.10 0.33
+   the pairs 2024 ADDS                n=27  mean d_r_w -0.296  median -0.231  min -0.925  share <= -0.10 0.89
+   of those, the con* block           n=18  mean d_r_w -0.262  median -0.218  min -0.561  share <= -0.10 0.89
+   2017's own reading of those same 6 pairs: mean d_r_w +0.048; 2021's: +0.131
+   Read as the hypothesis for a later registration, NOT as a result of this one.
+
+3. B29 -- CELLS WHERE SECONDARY 1 IS NOT COMPUTABLE ON A LENS, named with their counts.
+   save_any_t_d@2017: aligned pairs weighted 3, unweighted 0 -- SECONDARY 1 is B29-UNENFORCEABLE on the unweighted lens and is NAMED, not passed and not counted as a plain failure.
+   Every other fresh cell has 3-31 aligned pairs on both lenses.

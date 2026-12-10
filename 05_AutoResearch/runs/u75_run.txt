@@ -1,0 +1,48 @@
+============================================================================================================
+U75 — education absorption of the 65+ account deficit vs education composition gap / gradient, cross-half
+============================================================================================================
+B46 worked cell: A dE +5pp, A_e +0.5; B +20pp, +3; C +40pp, +6 -> r POSITIVE -> 'where the middle-aged are much better educated than the old, more of the old-age account deficit lines up with composition'.
+35-54 or 65+ with account/age/wgt: 70,506; complete case: 68,779 (2.45% dropped; U73 68,779)
+M2 set (both cells >= 100, pop_adult present): 82 (structural registered 82)
+M3 account vs account_t_d: {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 81}
+M3 (B62): educ enters X and Z; no published country rate is the share educ>=2 within an age band, so no M3 is computable on it — cited record: U73 (educ as covariate; no micro educ divergence documented in v20). Limitation.
+
+Kish neff (pop_adult) 6.36 of 82
+median A_e +1.21pp (U73 M2 median +1.21); median dE +17.0pp; median Z +16.4pp; Z NaN (educ cell < 30) in 19 economies
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — cross-half r(dE, A_e), mean over 10 seeds
+------------------------------------------------------------------------------------------------------------
+  seed 75: r_u +0.455  r_w +0.583
+  seed 76: r_u +0.480  r_w +0.670
+  seed 77: r_u +0.438  r_w +0.364
+  seed 78: r_u +0.442  r_w +0.567
+  seed 79: r_u +0.416  r_w +0.576
+  seed 80: r_u +0.452  r_w +0.569
+  seed 81: r_u +0.476  r_w +0.650
+  seed 82: r_u +0.467  r_w +0.602
+  seed 83: r_u +0.445  r_w +0.602
+  seed 84: r_u +0.455  r_w +0.599
+MEAN r_u +0.453 (range +0.416 to +0.480)   MEAN r_w +0.578 (range +0.364 to +0.670)
+bootstrap CI (seed 75 split, 2,000 economy draws): r_u [+0.300, +0.590]  r_w [+0.367, +0.744]  (seed-75 point: u +0.455 w +0.583)
+G6/E4 (seed 75): top-5 CHN, IND, USA, BRA, JPN; r_w without +0.573, retention 0.98, ok True; r_u without +0.445
+lens passes: u True  w True
+VERDICT (primary): KEEP
+PREDICTION (composition beats gradient, sep 0.05): cross-half r_u(A,dE) +0.453 - r_u(A,Z) +0.192 (range +0.105 to +0.260) = +0.261 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 naive full-sample r(dE, A): u +0.568  w +0.698;  r(Z, A): u +0.455  w +0.711;  r(dE, Z) u +0.152
+SEC2 B53 split-half reliability of A_e (mean over seeds) +0.543, Spearman-Brown +0.704
+SEC2 B53 split-half reliability of dE (mean over seeds) +0.879, Spearman-Brown +0.936
+SEC2 B53 split-half reliability of Z gradient (mean over seeds) +0.602, Spearman-Brown +0.752
+SEC3 Spearman cross-half mean +0.410
+SEC4 region-demeaned cross-half r_u mean +0.499  (regions 7)
+SEC5 developing   n 41: naive r_u(dE,A) +0.605  cross-half mean +0.464
+SEC5 high-income  n 41: naive r_u(dE,A) +0.509  cross-half mean +0.436
+SEC6 B12 largest LOO on naive r_u: +0.042 (HKG)
+SEC7 A_e median by dE tercile: low (dE +5pp) +0.23, mid (dE +17pp) +0.94, high (dE +41pp) +6.58
+SEC8 Kish neff 6.36 of 82
+
+wrote u75_economies.csv

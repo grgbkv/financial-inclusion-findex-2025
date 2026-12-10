@@ -1,0 +1,262 @@
+========================================================================================================================
+E73x — EXPLORATORY mapping pass: the `con30*` consumer-protection block (developing panel)
+========================================================================================================================
+`con` columns in the country file: 133 (78 level, 55 `_s` conditional share)
+
+1. WAVE COVERAGE AND LEVEL — con30 block, level and share
+column                   2011            2014            2017            2021            2024
+con30a                 --/  0          --/  0          --/  0          --/  0        38.3/ 60
+con30b                 --/  0          --/  0          --/  0          --/  0        41.5/ 60
+con30c                 --/  0          --/  0          --/  0          --/  0        46.1/ 60
+con30d                 --/  0          --/  0          --/  0          --/  0        40.4/ 60
+con30e                 --/  0          --/  0          --/  0          --/  0        26.1/ 60
+con30f                 --/  0          --/  0          --/  0          --/  0         6.4/ 60
+con30g                 --/  0          --/  0          --/  0          --/  0        18.7/ 60
+con30h                 --/  0          --/  0          --/  0          --/  0        11.1/ 60
+con30a_s               --/  0          --/  0          --/  0          --/  0        66.3/ 57
+con30b_s               --/  0          --/  0          --/  0          --/  0        73.3/ 57
+con30c_s               --/  0          --/  0          --/  0          --/  0        79.6/ 59
+con30d_s               --/  0          --/  0          --/  0          --/  0        69.8/ 57
+con30e_s               --/  0          --/  0          --/  0          --/  0        45.1/ 54
+con30f_s               --/  0          --/  0          --/  0          --/  0        15.6/ 12
+con30g_s               --/  0          --/  0          --/  0          --/  0        34.0/ 45
+con30h_s               --/  0          --/  0          --/  0          --/  0        22.8/ 30
+g20_any                --/  0        35.1/ 77        45.4/ 77        56.4/ 77        60.9/ 76
+internet               --/  0          --/  0          --/  0          --/  0        66.1/ 77
+(cell = weighted developing-panel level pp / number of economies reporting)
+B20/B14/B16 NOT ENGAGED: the block reports in 2024 only, so there is no path, no long difference and no delta anywhere in this experiment.
+
+2. ARITHMETIC STRUCTURE — is the block a PARTITION, a MULTI-SELECT battery, or a LADDER?
+   sum of the eight SHARES per economy (n=11 complete): median 459.26  min 397.69  max 499.35
+   sum of the eight LEVELS per economy (n=60 complete): median 246.82  min 48.51  max 459.06
+   reading: ~100 => partition (mutually exclusive) · >>100 => multi-select battery · <<100 => an incomplete set
+
+3. IMPLIED BASE, re-derived independently of E72x (base = level / share, per economy)
+item           n implied base     internet   med|dev|pp     p90|dev|   max|dev|
+con30a        57        71.89        70.10       0.8216       2.9643    10.7711
+con30b        57        71.61        70.10       0.7632       2.8346     7.2808
+con30c        59        71.95        68.72       1.1639       2.5038     4.7434
+con30d        57        71.70        70.10       0.6643       1.6388     4.0984
+con30e        54        71.71        70.59       0.4091       1.2215     2.2090
+con30f        12        81.12        80.97       0.1132       0.2962     0.4644
+con30g        45        73.73        73.73       0.2212       0.7548     1.0251
+con30h        30        79.99        79.90       0.2281       0.6031     1.1354
+
+4. PARALLEL BLOCKS — con31* / con32*, inventoried for CONTEXT ONLY and EXCLUDED from E73
+   (E72x put their implied base near `1 - internet`, a DIFFERENT denominator; mixing denominators in one screen is exactly what B20 forbids)
+   con31    8 level columns, 2024 developing-panel economy counts con31a:60, con31b:60, con31c:60, con31d:60, con31e:60, con31f:60, con31g:60, con31h:60
+   con32    8 level columns, 2024 developing-panel economy counts con32a:60, con32b:60, con32c:60, con32d:60, con32e:60, con32f:60, con32g:60, con32h:60
+
+5. REGISTERED FAMILY RULE — `_s` share reported by >= 30 developing-panel economies in 2024 (the G4 floor)
+   con30a     share n2024 =  57   IN
+   con30b     share n2024 =  57   IN
+   con30c     share n2024 =  59   IN
+   con30d     share n2024 =  57   IN
+   con30e     share n2024 =  54   IN
+   con30f     share n2024 =  12   OUT (below the G4 floor)
+   con30g     share n2024 =  45   IN
+   con30h     share n2024 =  30   IN
+   family: 7 of 8 items -> con30a, con30b, con30c, con30d, con30e, con30g, con30h
+
+========================================================================================================================
+E73 — DENOMINATOR: the fixed common set, and the registered fallback
+========================================================================================================================
+  fixed common set (all 7 family shares + all 7 levels + both anchors): 29 economies
+  anchor-only set: 76 economies; 47 drop (76.1% of 2024 developing-panel adult pop)
+     largest droppers: China (25.9%), India (23.7%), Pakistan (3.4%), Nigeria (2.9%), Bangladesh (2.7%), Mexico (2.1%)
+  REGISTERED FALLBACK RULE: fixed common set is used iff it holds >= 30 economies. It holds 29 -> FALLBACK: PER-ITEM COMMON SETS, declared
+  n = 76, Kish n_eff = 7.2 (B10: no significance language attaches to the nominal n)
+
+  PER-ITEM SET SIZES (fallback declared):
+     con30a     n =  57  Kish n_eff =   6.7
+     con30b     n =  57  Kish n_eff =   6.7
+     con30c     n =  59  Kish n_eff =   6.9
+     con30d     n =  57  Kish n_eff =   6.8
+     con30e     n =  54  Kish n_eff =   6.2
+     con30g     n =  45  Kish n_eff =   5.3
+     con30h     n =  30  Kish n_eff =   9.7
+
+========================================================================================================================
+E73 — screen | PRIMARY — con30*_s CONDITIONAL SHARE vs g20_any, 2024 dev panel (pp scale)
+========================================================================================================================
+item                r_w      r_u  class (LOSSY SUMMARY)           G6 droptop  boot [2.5,97.5]       p_boot
+con30a_s         +0.014   -0.146  independent                         -0.004  [-0.468,+0.483]   0.9590
+                   largest LOO (B12): Pakistan +0.203
+con30b_s         -0.072   +0.168  independent                         +0.318  [-0.428,+0.410]   0.8520
+                   largest LOO (B12): Pakistan +0.195
+con30c_s         -0.035   +0.106  independent                         +0.141  [-0.367,+0.296]   0.8500
+                   largest LOO (B12): Pakistan +0.133
+con30d_s         +0.276   +0.300  independent                         +0.171  [-0.102,+0.598]   0.1330
+                   largest LOO (B12): Bangladesh +0.147
+con30e_s         +0.365   +0.322  aligned                             +0.513  [+0.052,+0.653]   0.0240
+                   largest LOO (B12): Indonesia +0.118
+con30g_s         +0.374   +0.384  aligned                             +0.440  [-0.058,+0.650]   0.0800
+                   largest LOO (B12): Thailand -0.112
+con30h_s         +0.350   +0.181  mixed-lens(aligned/independent)      +0.219  [-0.086,+0.725]   0.1130
+                   largest LOO (B12): Indonesia -0.209
+
+  CONTINUOUS SUMMARY (the registered object, B31): mean r_w +0.182 | mean r_u +0.188 | min r_w -0.072 (con30b_s) | max r_w +0.374 (con30g_s)
+  BH at q=0.10 over this block's own 7-test family: rejects 0 of 7 -> none
+     con30e_s       p_boot 0.0240  vs critical 0.0143  -
+     con30g_s       p_boot 0.0800  vs critical 0.0286  -
+     con30h_s       p_boot 0.1130  vs critical 0.0429  -
+     con30d_s       p_boot 0.1330  vs critical 0.0571  -
+     con30c_s       p_boot 0.8500  vs critical 0.0714  -
+     con30b_s       p_boot 0.8520  vs critical 0.0857  -
+     con30a_s       p_boot 0.9590  vs critical 0.1000  -
+
+  B21 — ascent depth (fewest greedy removals lifting |r_u| over 0.30) beside the G6 fragility view:
+     con30h_s       ascent depth 2  Mauritania, Mongolia | G6 droptop5 +0.219
+
+========================================================================================================================
+E73 — screen | PRIMARY TWIN (B13 extension) — con30*_s vs g20_any, LOG-ODDS scale
+========================================================================================================================
+item                r_w      r_u  class (LOSSY SUMMARY)           G6 droptop  boot [2.5,97.5]       p_boot
+con30a_s         -0.039   -0.201  independent                         -0.036  [-0.506,+0.469]   0.8640
+                   largest LOO (B12): Pakistan +0.249
+con30b_s         -0.103   +0.091  independent                         +0.280  [-0.467,+0.396]   0.7740
+                   largest LOO (B12): Pakistan +0.221
+con30c_s         -0.061   +0.124  independent                         +0.123  [-0.394,+0.315]   0.7640
+                   largest LOO (B12): Pakistan +0.151
+con30d_s         +0.262   +0.301  mixed-lens(independent/aligned)      +0.167  [-0.103,+0.573]   0.1580
+                   largest LOO (B12): Bangladesh +0.152
+con30e_s         +0.374   +0.301  aligned                             +0.507  [+0.057,+0.648]   0.0210
+                   largest LOO (B12): Indonesia +0.111
+con30g_s         +0.353   +0.383  aligned                             +0.417  [-0.048,+0.648]   0.0820
+                   largest LOO (B12): Viet Nam +0.111
+con30h_s         +0.386   +0.131  mixed-lens(aligned/independent)      +0.226  [-0.091,+0.745]   0.1270
+                   largest LOO (B12): Indonesia -0.224
+
+  CONTINUOUS SUMMARY (the registered object, B31): mean r_w +0.167 | mean r_u +0.161 | min r_w -0.103 (con30b_s) | max r_w +0.386 (con30h_s)
+  BH at q=0.10 over this block's own 7-test family: rejects 0 of 7 -> none
+     con30e_s       p_boot 0.0210  vs critical 0.0143  -
+     con30g_s       p_boot 0.0820  vs critical 0.0286  -
+     con30h_s       p_boot 0.1270  vs critical 0.0429  -
+     con30d_s       p_boot 0.1580  vs critical 0.0571  -
+     con30c_s       p_boot 0.7640  vs critical 0.0714  -
+     con30b_s       p_boot 0.7740  vs critical 0.0857  -
+     con30a_s       p_boot 0.8640  vs critical 0.1000  -
+
+  B21 — ascent depth (fewest greedy removals lifting |r_u| over 0.30) beside the G6 fragility view:
+     con30d_s       ascent depth 0  - | G6 droptop5 +0.167
+     con30h_s       ascent depth 1  Mongolia | G6 droptop5 +0.226
+
+========================================================================================================================
+E73 — screen | SECONDARY 1a — con30*_s SHARE vs internet (the block's own base)
+========================================================================================================================
+item                r_w      r_u  class (LOSSY SUMMARY)           G6 droptop  boot [2.5,97.5]       p_boot
+con30a_s         +0.183   -0.110  independent                         -0.137  [+nan,+nan]      nan
+                   largest LOO (B12): India -0.334
+con30b_s         -0.188   -0.071  independent                         -0.035  [+nan,+nan]      nan
+                   largest LOO (B12): Pakistan +0.107
+con30c_s         +0.202   +0.162  independent                         +0.116  [+nan,+nan]      nan
+                   largest LOO (B12): India -0.312
+con30d_s         +0.372   +0.294  mixed-lens(aligned/independent)      +0.146  [+nan,+nan]      nan
+                   largest LOO (B12): India -0.127
+con30e_s         +0.364   -0.095  mixed-lens(aligned/independent)      +0.040  [+nan,+nan]      nan
+                   largest LOO (B12): India -0.315
+con30g_s         +0.251   -0.192  independent                         +0.131  [+nan,+nan]      nan
+                   largest LOO (B12): Viet Nam +0.148
+con30h_s         -0.101   -0.421  mixed-lens(independent/counter-moving)      -0.294  [+nan,+nan]      nan
+                   largest LOO (B12): Indonesia -0.227
+
+  CONTINUOUS SUMMARY (the registered object, B31): mean r_w +0.155 | mean r_u -0.062 | min r_w -0.188 (con30b_s) | max r_w +0.372 (con30d_s)
+
+  B21 — ascent depth (fewest greedy removals lifting |r_u| over 0.30) beside the G6 fragility view:
+     con30d_s       ascent depth 1  Tanzania | G6 droptop5 +0.146
+     con30e_s       ascent depth 5  Bangladesh, Jordan, Thailand, Turkiye, West Bank and Gaza | G6 droptop5 +0.040
+     con30h_s       ascent depth 0  - | G6 droptop5 -0.294
+
+========================================================================================================================
+E73 — screen | SECONDARY 1b — con30* LEVEL vs internet (containment comparison)
+========================================================================================================================
+item                r_w      r_u  class (LOSSY SUMMARY)           G6 droptop  boot [2.5,97.5]       p_boot
+con30a           +0.867   +0.867  restatement                         +0.825  [+nan,+nan]      nan
+                   largest LOO (B12): Philippines +0.028
+con30b           +0.919   +0.897  restatement                         +0.908  [+nan,+nan]      nan
+                   largest LOO (B12): India -0.015
+con30c           +0.942   +0.935  restatement                         +0.944  [+nan,+nan]      nan
+                   largest LOO (B12): Uzbekistan +0.017
+con30d           +0.955   +0.937  restatement                         +0.933  [+nan,+nan]      nan
+                   largest LOO (B12): India -0.009
+con30e           +0.836   +0.761  mixed-lens(restatement/aligned)      +0.766  [+nan,+nan]      nan
+                   largest LOO (B12): India -0.034
+con30g           +0.749   +0.624  aligned                             +0.649  [+nan,+nan]      nan
+                   largest LOO (B12): Viet Nam +0.061
+con30h           +0.667   +0.620  aligned                             +0.568  [+nan,+nan]      nan
+                   largest LOO (B12): Viet Nam +0.090
+
+  CONTINUOUS SUMMARY (the registered object, B31): mean r_w +0.848 | mean r_u +0.806 | min r_w +0.667 (con30h) | max r_w +0.955 (con30d)
+
+  B21 — ascent depth (fewest greedy removals lifting |r_u| over 0.30) beside the G6 fragility view:
+     con30e         ascent depth 0  - | G6 droptop5 +0.766
+
+========================================================================================================================
+E73 — screen | SECONDARY 2 (no bar) — con30* LEVEL vs g20_any
+========================================================================================================================
+item                r_w      r_u  class (LOSSY SUMMARY)           G6 droptop  boot [2.5,97.5]       p_boot
+con30a           +0.426   +0.177  mixed-lens(aligned/independent)      +0.322  [+nan,+nan]      nan
+                   largest LOO (B12): Brazil -0.163
+con30b           +0.481   +0.324  aligned                             +0.473  [+nan,+nan]      nan
+                   largest LOO (B12): Indonesia +0.051
+con30c           +0.424   +0.262  mixed-lens(aligned/independent)      +0.382  [+nan,+nan]      nan
+                   largest LOO (B12): Brazil -0.066
+con30d           +0.510   +0.334  aligned                             +0.421  [+nan,+nan]      nan
+                   largest LOO (B12): Brazil -0.081
+con30e           +0.521   +0.365  aligned                             +0.543  [+nan,+nan]      nan
+                   largest LOO (B12): Indonesia +0.092
+con30g           +0.594   +0.534  aligned                             +0.551  [+nan,+nan]      nan
+                   largest LOO (B12): Indonesia +0.068
+con30h           +0.602   +0.377  aligned                             +0.462  [+nan,+nan]      nan
+                   largest LOO (B12): Brazil -0.075
+
+  CONTINUOUS SUMMARY (the registered object, B31): mean r_w +0.508 | mean r_u +0.339 | min r_w +0.424 (con30c) | max r_w +0.602 (con30h)
+
+  B21 — ascent depth (fewest greedy removals lifting |r_u| over 0.30) beside the G6 fragility view:
+     con30a         ascent depth 3  Kenya, Lebanon, West Bank and Gaza | G6 droptop5 +0.322
+     con30c         ascent depth 1  Lebanon | G6 droptop5 +0.382
+
+========================================================================================================================
+E73 — REGISTERED VERDICT. The CONTINUOUS statistics decide; the class table is a declared LOSSY summary (B31)
+========================================================================================================================
+  P1  block mean   REGISTERED SIGN POSITIVE both lenses
+      mean r_w +0.182 | mean r_u +0.188   -> HIT
+      and against the standing association bar |r| >= 0.30 on both lenses: FAIL
+
+  P2  block minimum   REGISTERED PREDICTION min_i r_w > -0.30 (no counter-mover)
+      min r_w -0.072 on con30b_s (r_u +0.168, class independent)   -> HIT
+
+  FULL COUNTER-MOVING TEST (both lenses + log-odds twin + G6 sign + E4 retention >= 0.5 + bootstrap excluding zero + BH q=0.10): NONE
+
+  pp vs LOG-ODDS TWIN, item by item (a SIGN disagreement means the pp reading is the artifact):
+     con30a       pp +0.014/-0.146  independent                  | twin -0.039/-0.201  independent                  SIGN DISAGREEMENT
+     con30b       pp -0.072/+0.168  independent                  | twin -0.103/+0.091  independent                  
+     con30c       pp -0.035/+0.106  independent                  | twin -0.061/+0.124  independent                  
+     con30d       pp +0.276/+0.300  independent                  | twin +0.262/+0.301  mixed-lens(independent/aligned) 
+     con30e       pp +0.365/+0.322  aligned                      | twin +0.374/+0.301  aligned                      
+     con30g       pp +0.374/+0.384  aligned                      | twin +0.353/+0.383  aligned                      
+     con30h       pp +0.350/+0.181  mixed-lens(aligned/independent) | twin +0.386/+0.131  mixed-lens(aligned/independent) 
+
+------------------------------------------------------------------------------------------------------------------------
+  SECONDARY 1 — CONTAINMENT (out-of-sample test of v9 s8.10 on a module that did not build it)
+  REGISTERED: mean_i |r_w(share, internet)| < mean_i |r_w(level, internet)|, bar 0.20 on the difference
+      mean |r_w| LEVEL vs internet   +0.848
+      mean |r_w| SHARE vs internet   +0.237
+      difference +0.610 against bar 0.20   -> HIT
+      item by item (level -> share, both vs internet):
+         con30a       level r_w +0.867  ->  share r_w +0.183   d -0.684
+         con30b       level r_w +0.919  ->  share r_w -0.188   d -1.107
+         con30c       level r_w +0.942  ->  share r_w +0.202   d -0.740
+         con30d       level r_w +0.955  ->  share r_w +0.372   d -0.582
+         con30e       level r_w +0.836  ->  share r_w +0.364   d -0.472
+         con30g       level r_w +0.749  ->  share r_w +0.251   d -0.498
+         con30h       level r_w +0.667  ->  share r_w -0.101   d -0.769
+
+========================================================================================================================
+E73 — VERDICT AS REGISTERED
+========================================================================================================================
+  PREDICTION HOLDS on P2: no `con30` item is counter-moving under the full gate set.
+  => v9 s8.1's PAYMENT-AND-LIABILITY boundary survives its FIRST test on a module outside all four previously tested classes (payments, balance sheet, assets, welfare).
+  P1 (the association bar that decides whether this earns a STATUS): mean r_w +0.182 / mean r_u +0.188 vs bar 0.30 -> DISCARD on the association bar; the boundary confirmation is a secondary that earns no status
+
+  per-item table written to e73_items.csv

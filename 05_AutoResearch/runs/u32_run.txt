@@ -1,0 +1,68 @@
+======================================================================================================================
+U32 — the `fin22a` micro/country defect: five declared candidates against two declared twins
+======================================================================================================================
+  module base (fin22a non-missing): 102954 respondents, 98 economies
+  fin22a_1 (the follow-up split)  : 29567 respondents, 77 economies
+  M3 tolerance applied: median |dev| <= 0.10pp AND max |dev| <= 1.00pp
+  country twins available: fin22a, fin22a_22a1_22g_d
+
+======================================================================================================================
+PRIMARY — every declared candidate x every declared twin (C5 is the twin axis)
+======================================================================================================================
+  cand construction               twin       median|dev|   max|dev|  n_econ
+  C1   fin22a==1 / module base    fin22a          2.932     30.167      98
+  C1   fin22a==1 / module base    fin22a_22a1_22g_d      4.523     31.077      98
+  C2   (fin22a|fin22a_1)==1 / base fin22a          3.527     29.693      98
+  C2   (fin22a|fin22a_1)==1 / base fin22a_22a1_22g_d      2.775     29.903      98
+  C3   fin22a_1 where asked       fin22a          4.572     33.967      98
+  C3   fin22a_1 where asked       fin22a_22a1_22g_d      4.828     34.966      98
+  C4   fin22a==1 / DK,RF dropped  fin22a          2.885     30.139      98
+  C4   fin22a==1 / DK,RF dropped  fin22a_22a1_22g_d      4.516     31.040      98
+
+  BEST candidate x twin by (median, max): C2 x fin22a_22a1_22g_d  ->  median 2.775pp  max 29.903pp
+
+======================================================================================================================
+REGISTERED VERDICT
+======================================================================================================================
+  C2 x fin22a_22a1_22g_d: median 2.775pp (bar 0.10), max 29.903pp (bar 1.00)
+  ==> UNEXPLAINED — the block stands as written
+
+  economies above the 1.00pp tolerance under the best candidate: 67 of 98
+     Turkiye                      |dev|  29.903pp
+     Brazil                       |dev|  28.739pp
+     Croatia                      |dev|  23.596pp
+     China                        |dev|  21.740pp
+     Saudi Arabia                 |dev|  21.085pp
+     Argentina                    |dev|  18.826pp
+     Ukraine                      |dev|  14.349pp
+     North Macedonia              |dev|  13.429pp
+     Romania                      |dev|  13.084pp
+     Serbia                       |dev|  12.195pp
+     Poland                       |dev|  11.158pp
+     Mauritius                    |dev|   9.741pp
+     Costa Rica                   |dev|   9.578pp
+     Iran, Islamic Rep.           |dev|   9.131pp
+     Venezuela, RB                |dev|   8.448pp
+     ... and 52 more
+
+======================================================================================================================
+SECONDARY 1 (no bar) — divergence STRUCTURE: is the diverging set the `fin22a_1` set?
+======================================================================================================================
+  C1   x fin22a             diverging  70 of  98;   49 of them are fin22a_1 economies ( 77 fin22a_1 economies in the comparison set)
+  C1   x fin22a_22a1_22g_d  diverging  93 of  98;   72 of them are fin22a_1 economies ( 77 fin22a_1 economies in the comparison set)
+  C2   x fin22a             diverging  81 of  98;   60 of them are fin22a_1 economies ( 77 fin22a_1 economies in the comparison set)
+  C2   x fin22a_22a1_22g_d  diverging  67 of  98;   46 of them are fin22a_1 economies ( 77 fin22a_1 economies in the comparison set)
+  C3   x fin22a             diverging  88 of  98;   67 of them are fin22a_1 economies ( 77 fin22a_1 economies in the comparison set)
+  C3   x fin22a_22a1_22g_d  diverging  95 of  98;   74 of them are fin22a_1 economies ( 77 fin22a_1 economies in the comparison set)
+  C4   x fin22a             diverging  70 of  98;   49 of them are fin22a_1 economies ( 77 fin22a_1 economies in the comparison set)
+  C4   x fin22a_22a1_22g_d  diverging  93 of  98;   72 of them are fin22a_1 economies ( 77 fin22a_1 economies in the comparison set)
+
+======================================================================================================================
+SECONDARY 2 (no bar) — the four M3-EXACT full-base items re-checked, so a fix that breaks what already works is rejected
+======================================================================================================================
+  fin22b   median |dev|   0.000pp   max   0.000pp   n_econ  98   M3-EXACT
+  fin22d   median |dev|   0.000pp   max   0.000pp   n_econ  98   M3-EXACT
+  fin22e   median |dev|   0.000pp   max   0.000pp   n_econ  98   M3-EXACT
+  fin22f   median |dev|   0.000pp   max   0.000pp   n_econ  90   M3-EXACT
+
+  Note (B22): this is a measurement audit. It makes no claim about within-country position or cross-economy variation, and nothing here is a trend statement (single wave).

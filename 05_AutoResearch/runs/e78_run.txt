@@ -1,0 +1,195 @@
+========================================================================================================
+E78 -- four-way orientation screen on the con1-con29 block against THREE anchors
+54 level columns; anchors ['g20_any', 'account_t_d', 'save_any_t_d']; pan_dev 2024; G4 floor 30 economies
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+PRIMARY -- the four-way class of every item against every anchor
+--------------------------------------------------------------------------------------------------------
+item                                  g20_any                        account_t_d                       save_any_t_d
+                 r_w      r_u          class       r_w      r_u          class       r_w      r_u          class
+con1           0.747    0.479        aligned     0.267    0.524     mixed-lens     0.670    0.059     mixed-lens 
+con2a         -0.550   -0.429 counter-moving    -0.036   -0.484     mixed-lens    -0.340   -0.029     mixed-lens 
+con2b         -0.337   -0.522 counter-moving     0.391   -0.430     mixed-lens    -0.427   -0.297     mixed-lens 
+con2c         -0.449   -0.489 counter-moving     0.089   -0.494     mixed-lens    -0.301   -0.150     mixed-lens 
+con2d         -0.456   -0.608 counter-moving     0.253   -0.520     mixed-lens    -0.494   -0.325 counter-moving 
+con2e         -0.513   -0.387 counter-moving     0.010   -0.400     mixed-lens    -0.481   -0.213     mixed-lens 
+con2f         -0.335   -0.467 counter-moving     0.364   -0.358     mixed-lens    -0.419   -0.327 counter-moving 
+con2g         -0.446   -0.477 counter-moving     0.244   -0.426     mixed-lens    -0.498   -0.273     mixed-lens 
+con3a         -0.502   -0.356 counter-moving    -0.056   -0.438     mixed-lens    -0.257    0.055    independent 
+con3b         -0.172   -0.308     mixed-lens     0.580   -0.143     mixed-lens    -0.386   -0.243     mixed-lens 
+con3c         -0.321   -0.329 counter-moving    -0.395   -0.405 counter-moving     0.062   -0.041    independent 
+con3d         -0.437   -0.536 counter-moving     0.261   -0.336     mixed-lens    -0.508   -0.465 counter-moving 
+con3e         -0.469   -0.127     mixed-lens    -0.372   -0.223     mixed-lens    -0.365   -0.065     mixed-lens 
+con3f         -0.149   -0.147    independent    -0.183   -0.084    independent     0.050   -0.161    independent 
+con3g         -0.563   -0.369 counter-moving     0.048   -0.262    independent    -0.617   -0.448 counter-moving 
+con4          -0.436   -0.378 counter-moving     0.213   -0.388     mixed-lens    -0.413   -0.090     mixed-lens 
+con5a         -0.296   -0.324     mixed-lens     0.447   -0.150     mixed-lens    -0.448   -0.375 counter-moving 
+con5b         -0.396   -0.223     mixed-lens    -0.109   -0.328     mixed-lens    -0.216    0.109    independent 
+con6          -0.333   -0.127     mixed-lens    -0.113   -0.252    independent    -0.235    0.151    independent 
+con7          -0.310   -0.292     mixed-lens     0.346   -0.317     mixed-lens    -0.360   -0.080     mixed-lens 
+con8          -0.610   -0.499 counter-moving    -0.034   -0.489     mixed-lens    -0.401   -0.138     mixed-lens 
+con9a          0.725    0.331        aligned     0.371    0.421        aligned     0.616   -0.174     mixed-lens 
+con9b         -0.518   -0.141     mixed-lens    -0.383   -0.248     mixed-lens    -0.401    0.318     mixed-lens 
+con10          0.368    0.028     mixed-lens     0.024    0.042    independent     0.110   -0.111    independent 
+con11          0.570    0.504        aligned     0.063    0.498     mixed-lens     0.456    0.244     mixed-lens 
+con12d         0.582    0.513        aligned     0.052    0.542     mixed-lens     0.291    0.037    independent 
+con12w        -0.054   -0.168    independent    -0.195   -0.176    independent     0.413    0.233     mixed-lens 
+con12m         0.271   -0.055    independent    -0.112   -0.089    independent     0.400    0.151     mixed-lens 
+con12lm       -0.099   -0.220    independent    -0.283   -0.247    independent     0.412    0.175     mixed-lens 
+con13         -0.172   -0.283    independent    -0.374   -0.302 counter-moving     0.414    0.165     mixed-lens 
+con14          0.552    0.485        aligned    -0.054    0.504     mixed-lens     0.478    0.054     mixed-lens 
+con15             --       --     untestable        --       --     untestable        --       --     untestable 
+con16          0.508    0.455        aligned    -0.092    0.470     mixed-lens     0.458    0.052     mixed-lens 
+con17a         0.582    0.552        aligned     0.061    0.562     mixed-lens     0.605    0.155     mixed-lens 
+con17b        -0.325   -0.216     mixed-lens     0.068   -0.191    independent    -0.608   -0.025     mixed-lens 
+con17c        -0.013   -0.048    independent    -0.327   -0.003     mixed-lens    -0.025   -0.152    independent 
+con17d         0.006    0.035    independent    -0.226   -0.021    independent     0.053   -0.035    independent 
+con18          0.590    0.459        aligned     0.173    0.513     mixed-lens     0.292   -0.012    independent 
+con19          0.554    0.452        aligned     0.047    0.484     mixed-lens     0.356    0.021     mixed-lens 
+con20         -0.238   -0.178    independent    -0.284   -0.116    independent    -0.079   -0.164    independent 
+con21          0.541    0.551        aligned    -0.070    0.426     mixed-lens     0.497    0.573        aligned 
+con22          0.264    0.334     mixed-lens     0.159    0.184    independent     0.297    0.604     mixed-lens 
+con23          0.560    0.315        aligned    -0.035    0.183    independent     0.627    0.551        aligned 
+con26d         0.458    0.221     mixed-lens     0.212    0.330     mixed-lens     0.110   -0.213    independent 
+con26w         0.030    0.101    independent    -0.350    0.029     mixed-lens     0.326    0.243     mixed-lens 
+con26m         0.244    0.094    independent    -0.053    0.071    independent     0.194    0.073    independent 
+con26lm        0.023    0.023    independent    -0.226   -0.094    independent     0.469    0.393        aligned 
+con27          0.548    0.374        aligned     0.288    0.382     mixed-lens     0.271    0.012    independent 
+con28d         0.309    0.241     mixed-lens    -0.129    0.120    independent     0.581    0.531        aligned 
+con28w        -0.165   -0.062    independent    -0.557   -0.126     mixed-lens     0.281    0.127    independent 
+con28m         0.467    0.300     mixed-lens     0.534    0.380        aligned    -0.080   -0.247    independent 
+con28lm        0.158    0.058    independent     0.444    0.047     mixed-lens     0.179    0.269    independent 
+con28n         0.021   -0.058    independent    -0.108   -0.071    independent     0.398    0.019     mixed-lens 
+con29          0.178   -0.005    independent    -0.210    0.099    independent     0.033   -0.262    independent 
+
+Tested cells: 159 of 162 item x anchor cells (1 items untestable at the G4 floor -- reported as UNTESTABLE, never as failures, B23).
+
+Class counts by anchor:
+anchor                restatement          aligned      independent   counter-moving       mixed-lens
+g20_any                         0               12               15               13               13
+account_t_d                     0                2               17                2               32
+save_any_t_d                    0                4               18                5               26
+
+B33 -- the aggregator is a COUNT over items; magnitude companions printed beside it:
+anchor            mean r_w  mean r_u   min r_w   min r_u   max r_w   max r_u  share r_w<=-.30
+g20_any              0.004    -0.036    -0.610    -0.608     0.747     0.552            0.358
+account_t_d          0.012    -0.034    -0.557    -0.520     0.580     0.562            0.132
+save_any_t_d         0.038     0.005    -0.617    -0.465     0.670     0.604            0.321
+
+COUNTER-MOVING cells on BOTH lenses: 20   (after excluding items that are a `restatement` of ANY anchor: 20)
+Distinct items meeting the keep condition: 15
+
+--------------------------------------------------------------------------------------------------------
+B6 / G6 / B12 / BH inference layer on every cell meeting the keep condition
+--------------------------------------------------------------------------------------------------------
+item       anchor            n   neff      r_w      r_u  boot_lo  boot_hi  p_boot  droptop5   E4ret            largest LOO
+con2a      g20_any          60   7.00   -0.550   -0.429   -0.767   -0.271  0.0000    -0.487    0.89           India -0.630
+con2b      g20_any          60   7.00   -0.337   -0.522   -0.770   -0.087  0.0085    -0.530    1.57           India -0.645
+con2c      g20_any          60   7.00   -0.449   -0.489   -0.690   -0.216  0.0015    -0.437    0.97           India -0.530
+con2d      g20_any          60   7.00   -0.456   -0.608   -0.826   -0.202  0.0015    -0.697    1.53           India -0.722
+con2d      save_any_t_d     60   7.00   -0.494   -0.325   -0.738   -0.115  0.0075    -0.221    0.45      Bangladesh -0.610
+con2e      g20_any          60   7.00   -0.513   -0.387   -0.735   -0.213  0.0015    -0.418    0.81        Pakistan -0.396
+con2f      g20_any          60   7.00   -0.335   -0.467   -0.714   -0.104  0.0040    -0.418    1.25           India -0.524
+con2f      save_any_t_d     60   7.00   -0.419   -0.327   -0.743    0.057  0.0460    -0.054    0.13           India -0.270
+con2g      g20_any          60   7.00   -0.446   -0.477   -0.801   -0.163  0.0025    -0.553    1.24           India -0.689
+con3a      g20_any          60   7.00   -0.502   -0.356   -0.697   -0.240  0.0005    -0.426    0.85          Brazil -0.421
+con3c      g20_any          60   7.00   -0.321   -0.329   -0.530   -0.071  0.0110    -0.295    0.92           Ghana -0.378
+con3c      account_t_d      60   7.00   -0.395   -0.405   -0.589   -0.097  0.0085    -0.374    0.95      Bangladesh -0.449
+con3d      g20_any          60   7.00   -0.437   -0.536   -0.776   -0.242  0.0000    -0.679    1.55           India -0.592
+con3d      save_any_t_d     60   7.00   -0.508   -0.465   -0.756   -0.176  0.0005    -0.369    0.73      Bangladesh -0.616
+con3g      g20_any          60   7.00   -0.563   -0.369   -0.770   -0.310  0.0005    -0.566    1.01           India -0.677
+con3g      save_any_t_d     60   7.00   -0.617   -0.448   -0.780   -0.318  0.0005    -0.449    0.73           India -0.555
+con4       g20_any          60   7.00   -0.436   -0.378   -0.751   -0.129  0.0060    -0.487    1.12           India -0.626
+con5a      save_any_t_d     60   7.00   -0.448   -0.375   -0.705   -0.112  0.0050    -0.260    0.58           India -0.344
+con8       g20_any          60   7.00   -0.610   -0.499   -0.812   -0.373  0.0000    -0.601    0.99           India -0.715
+con13      account_t_d      60   7.00   -0.374   -0.302   -0.607   -0.005  0.0230    -0.206    0.55           India -0.204
+
+BH at q = 0.10 over the SCREENED FAMILY (all tested cells, two-sided bootstrap p):
+   family size 159 cells; BH applied to the 20 keep-condition cells' p_boot within that family size.
+   con2a      g20_any        p_boot 0.0000  BH crit 0.00063  REJECT
+   con3d      g20_any        p_boot 0.0000  BH crit 0.00126  REJECT
+   con8       g20_any        p_boot 0.0000  BH crit 0.00189  REJECT
+   con3a      g20_any        p_boot 0.0005  BH crit 0.00252  REJECT
+   con3d      save_any_t_d   p_boot 0.0005  BH crit 0.00314  REJECT
+   con3g      g20_any        p_boot 0.0005  BH crit 0.00377  REJECT
+   con3g      save_any_t_d   p_boot 0.0005  BH crit 0.00440  REJECT
+   con2c      g20_any        p_boot 0.0015  BH crit 0.00503  REJECT
+   con2d      g20_any        p_boot 0.0015  BH crit 0.00566  REJECT
+   con2e      g20_any        p_boot 0.0015  BH crit 0.00629  REJECT
+   con2g      g20_any        p_boot 0.0025  BH crit 0.00692  REJECT
+   con2f      g20_any        p_boot 0.0040  BH crit 0.00755  REJECT
+   con5a      save_any_t_d   p_boot 0.0050  BH crit 0.00818  REJECT
+   con4       g20_any        p_boot 0.0060  BH crit 0.00881  REJECT
+   con2d      save_any_t_d   p_boot 0.0075  BH crit 0.00943  REJECT
+   con2b      g20_any        p_boot 0.0085  BH crit 0.01006  REJECT
+   con3c      account_t_d    p_boot 0.0085  BH crit 0.01069  REJECT
+   con3c      g20_any        p_boot 0.0110  BH crit 0.01132  REJECT
+   con13      account_t_d    p_boot 0.0230  BH crit 0.01195  no
+   con2f      save_any_t_d   p_boot 0.0460  BH crit 0.01258  no
+
+--------------------------------------------------------------------------------------------------------
+SECONDARY -- is a four-way CLASS anchor-invariant?  (B23: N counts ONLY items testable
+             against all three anchors; the rest are UNTESTED, never passes)
+--------------------------------------------------------------------------------------------------------
+Items testable against ALL THREE anchors: 53 of 54 (computable/non-computable split, B29's shape: 53 / 1)
+IDENTICAL class under all three anchors: 9 of 53 = 0.170
+Registered bar >= 0.60  ->  FAIL
+
+B33 companions on the secondary (the aggregator is a SHARE over items):
+   per-anchor-pair agreement, which the three-way share cannot show --
+   g20_any        vs account_t_d     19 of 53 = 0.358
+   g20_any        vs save_any_t_d    20 of 53 = 0.377
+   account_t_d    vs save_any_t_d    25 of 53 = 0.472
+
+Items whose class DIFFERS across anchors (the object of the correction the bar would open):
+   con1       g20_any=aligned | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con2a      g20_any=counter-moving | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con2b      g20_any=counter-moving | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con2c      g20_any=counter-moving | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con2d      g20_any=counter-moving | account_t_d=mixed-lens | save_any_t_d=counter-moving
+   con2e      g20_any=counter-moving | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con2f      g20_any=counter-moving | account_t_d=mixed-lens | save_any_t_d=counter-moving
+   con2g      g20_any=counter-moving | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con3a      g20_any=counter-moving | account_t_d=mixed-lens | save_any_t_d=independent
+   con3c      g20_any=counter-moving | account_t_d=counter-moving | save_any_t_d=independent
+   con3d      g20_any=counter-moving | account_t_d=mixed-lens | save_any_t_d=counter-moving
+   con3g      g20_any=counter-moving | account_t_d=independent | save_any_t_d=counter-moving
+   con4       g20_any=counter-moving | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con5a      g20_any=mixed-lens | account_t_d=mixed-lens | save_any_t_d=counter-moving
+   con5b      g20_any=mixed-lens | account_t_d=mixed-lens | save_any_t_d=independent
+   con6       g20_any=mixed-lens | account_t_d=independent | save_any_t_d=independent
+   con8       g20_any=counter-moving | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con9a      g20_any=aligned | account_t_d=aligned | save_any_t_d=mixed-lens
+   con10      g20_any=mixed-lens | account_t_d=independent | save_any_t_d=independent
+   con11      g20_any=aligned | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con12d     g20_any=aligned | account_t_d=mixed-lens | save_any_t_d=independent
+   con12w     g20_any=independent | account_t_d=independent | save_any_t_d=mixed-lens
+   con12m     g20_any=independent | account_t_d=independent | save_any_t_d=mixed-lens
+   con12lm    g20_any=independent | account_t_d=independent | save_any_t_d=mixed-lens
+   con13      g20_any=independent | account_t_d=counter-moving | save_any_t_d=mixed-lens
+   con14      g20_any=aligned | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con16      g20_any=aligned | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con17a     g20_any=aligned | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con17b     g20_any=mixed-lens | account_t_d=independent | save_any_t_d=mixed-lens
+   con17c     g20_any=independent | account_t_d=mixed-lens | save_any_t_d=independent
+   con18      g20_any=aligned | account_t_d=mixed-lens | save_any_t_d=independent
+   con19      g20_any=aligned | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con21      g20_any=aligned | account_t_d=mixed-lens | save_any_t_d=aligned
+   con22      g20_any=mixed-lens | account_t_d=independent | save_any_t_d=mixed-lens
+   con23      g20_any=aligned | account_t_d=independent | save_any_t_d=aligned
+   con26d     g20_any=mixed-lens | account_t_d=mixed-lens | save_any_t_d=independent
+   con26w     g20_any=independent | account_t_d=mixed-lens | save_any_t_d=mixed-lens
+   con26lm    g20_any=independent | account_t_d=independent | save_any_t_d=aligned
+   con27      g20_any=aligned | account_t_d=mixed-lens | save_any_t_d=independent
+   con28d     g20_any=mixed-lens | account_t_d=independent | save_any_t_d=aligned
+   con28w     g20_any=independent | account_t_d=mixed-lens | save_any_t_d=independent
+   con28m     g20_any=mixed-lens | account_t_d=aligned | save_any_t_d=independent
+   con28lm    g20_any=independent | account_t_d=mixed-lens | save_any_t_d=independent
+   con28n     g20_any=independent | account_t_d=independent | save_any_t_d=mixed-lens
+
+========================================================================================================
+VERDICT (registered rule)
+========================================================================================================
+PRIMARY   keep condition (>=1 counter-moving item on both lenses, not a restatement): MET   [registered prediction was FAIL -> MISSED]
+SECONDARY anchor-invariance 0.170 against a bar of 0.60: FAIL   [registered prediction was PASS -> MISSED]

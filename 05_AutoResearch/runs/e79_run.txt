@@ -1,0 +1,125 @@
+==========================================================================================================
+E79 -- is the weighted/unweighted LENS SPLIT a property of the ANCHOR?  (first anchor-subject experiment)
+pan_dev 2024 cross-section, 77 economies in frame; anchors ['account_t_d', 'g20_any', 'save_any_t_d']
+==========================================================================================================
+
+----------------------------------------------------------------------------------------------------------
+ITEM FAMILY (B32: named by the rule; B34: FIXED TO THE INTERSECTION, so every anchor gets the same members)
+----------------------------------------------------------------------------------------------------------
+country-file columns, excluding 8 structural and the 3 anchors : 426
+   numeric                                                     : 426
+   `con*` EXCLUDED as PEEKED (E78 screened them, B26)           : 133
+   pool (non-con)                                              : 293
+   FAMILY: common set with all three anchors >= 40 economies : 188
+   declared PEEKED reference family (con*, same rule)           : 96
+
+B2 -- module composition of the tested family, with the ledger-thinness statistic per module
+   module                in family   zero ledger mentions
+   fin                          72                     49
+   fin24                        32                     16
+   fin32                        15                      6
+   fin25                        11                      3
+   fin22                        10                      0
+   fin11                         9                      2
+   fin17                         9                      0
+   fin31                         8                      0
+   fin34                         5                      0
+   fh                            4                      0
+   fin43                         4                      0
+   g20                           2                      0
+   fiaccount_t_d                 1                      0
+   mobileaccount_t_d             1                      0
+   borrow_any_t_d                1                      0
+   dig_acc                       1                      0
+   inactive_t_d                  1                      0
+   merchant_pay                  1                      0
+   internet                      1                      0
+   TOTAL 188 items, of which 76 (40.4%) have ZERO mentions anywhere in RESEARCH_LOG.md
+   after dropping zero-variance / incomplete items: 188 main items (564 cells) and 96 peeked con items (288 cells)
+
+B6/B25 -- Kish neff: parent pan_dev 2024 frame on the three anchors = 7.17 (nominal n 76); per-item neff over the family median 7.22 [4.20, 17.52], nominal n median 71
+
+----------------------------------------------------------------------------------------------------------
+PRIMARY -- mean |d| = mean |r_w - r_u| per anchor.  AGGREGATOR: MEAN (magnitude-sensitive, B33);
+           companions median / min / max / item-level pass share printed beside it.
+----------------------------------------------------------------------------------------------------------
+   |d|   account_t_d                      mean   0.1899  median   0.1606  min   0.0007  max   0.6732
+   |d|   g20_any                          mean   0.1527  median   0.1031  min   0.0006  max   0.6115
+   |d|   save_any_t_d                     mean   0.2717  median   0.2229  min   0.0002  max   0.8389
+
+   anchor             mean |d|   signed mean d   mean r_w   mean r_u   sd(r_w)   sd(r_u)
+   account_t_d          0.1899         -0.0690     0.1945     0.2636    0.4150    0.3977
+   g20_any              0.1527          0.0148     0.2921     0.2773    0.4941    0.3962
+   save_any_t_d         0.2717          0.0668     0.2134     0.1466    0.4138    0.3077
+
+   largest mean |d| : save_any_t_d
+   larger usage anchor: save_any_t_d at 0.2717
+   MARGIN  account_t_d - save_any_t_d = -0.0818  against a registered bar of >= 0.05
+   B33 CELL-LEVEL COMPANION: account_t_d's |d| exceeds BOTH usage anchors' on 38.3% of the 188 items (72 items)
+   -> PRIMARY BAR FAIL   [registered prediction PASS -> MISSED]
+   -> registered SIGN of mean d for account_t_d: POSITIVE; observed -0.0690 -> MISSED
+
+----------------------------------------------------------------------------------------------------------
+B6 -- COUNTRY BOOTSTRAP on the MARGIN, 2000 draws, economies resampled with replacement,
+      the WHOLE grid recomputed inside each draw (not the items resampled).
+----------------------------------------------------------------------------------------------------------
+   margin bootstrap: point -0.0818  95% percentile interval [-0.1351, +0.1039]  (2000 usable draws)
+   share of draws with margin > 0: 0.2255
+   -> interval INCLUDES zero
+
+----------------------------------------------------------------------------------------------------------
+SECONDARY -- the four-way CLASS distribution per anchor; bar is the mixed-lens share
+----------------------------------------------------------------------------------------------------------
+   anchor               restatement         aligned  counter-moving     independent      mixed-lens
+   account_t_d            1   0.5%      69  36.7%      14   7.4%      40  21.3%      64  34.0%
+   g20_any                8   4.3%      62  33.0%      15   8.0%      44  23.4%      59  31.4%
+   save_any_t_d           1   0.5%      31  16.5%       5   2.7%      63  33.5%      88  46.8%
+
+   mixed-lens share: account_t_d 34.0%, g20_any 31.4%, save_any_t_d 46.8%
+   GAP account_t_d - g20_any (the LOWER usage anchor) = +2.7pp against a registered bar of >= 10.0pp
+   -> SECONDARY BAR FAIL   [registered prediction PASS -> MISSED]
+
+----------------------------------------------------------------------------------------------------------
+DECLARED PEEKED REFERENCE ROW (B26) -- the SAME statistics on the con1-con29 block.
+E78 measured this and logged it post-hoc as item 32.7. NO STATUS IS WRITTEN ON IT and the
+cycle's verdict rests on none of it. Carried for comparability only.
+----------------------------------------------------------------------------------------------------------
+   anchor             mean |d|   signed mean d   mixed-lens share   items
+   account_t_d          0.3148         -0.0219             61.5%      96
+   g20_any              0.1244          0.0245             24.0%      96
+   save_any_t_d         0.2389          0.0198             47.9%      96
+
+----------------------------------------------------------------------------------------------------------
+MECHANISM DIAGNOSTIC (registered as descriptive, earns nothing on its own):
+what is different about the ACCESS anchor's own cross-economy distribution?
+----------------------------------------------------------------------------------------------------------
+   anchor              w-mean    u-mean      w-sd      u-sd  sd ratio   r(level, log pop) w         u
+   account_t_d          75.16     60.77     20.15     20.89     0.965                 0.624     0.122
+   g20_any              60.90     52.16     21.99     20.92     1.051                 0.351     0.082
+   save_any_t_d         53.01     48.37     17.77     14.38     1.235                 0.244     0.107
+
+----------------------------------------------------------------------------------------------------------
+The ten items with the largest |d| against account_t_d, and their usage-anchor twins
+----------------------------------------------------------------------------------------------------------
+   item                      n                account_t_d                    g20_any               save_any_t_d
+                                    r_w     r_u        d       r_w     r_u        d       r_w     r_u        d 
+   fin32_acc_s              52   -0.000   0.673   -0.673    0.799   0.724    0.074    0.452   0.166    0.285 
+   fin34a_s                 42   -0.175   0.479   -0.654    0.720   0.519    0.201    0.454   0.076    0.378 
+   fin9b_s                  50   -0.156   0.474   -0.629    0.605   0.606   -0.001    0.646   0.375    0.270 
+   fin5n                    71    0.668   0.144    0.524   -0.081  -0.131    0.051   -0.348  -0.208   -0.140 
+   fin32_33                 71   -0.141   0.380   -0.521    0.340   0.421   -0.081    0.260  -0.093    0.353 
+   fin5m_s                  52   -0.255   0.227   -0.482    0.487   0.331    0.156    0.113  -0.253    0.366 
+   fin32_33_34a             71    0.026   0.506   -0.480    0.528   0.524    0.004    0.291  -0.088    0.380 
+   fin6n                    71    0.659   0.184    0.476   -0.088  -0.094    0.006   -0.344  -0.156   -0.188 
+   fin32_33_acc             71    0.007   0.480   -0.473    0.504   0.512   -0.008    0.298  -0.072    0.370 
+   fin32_n33_34c            71    0.083  -0.383    0.466   -0.518  -0.463   -0.054   -0.434  -0.288   -0.147 
+
+==========================================================================================================
+VERDICT (registered rule: keep iff the PRIMARY bar clears AND the bootstrap margin excludes 0)
+==========================================================================================================
+   PRIMARY   largest mean |d| is save_any_t_d; margin -0.0818 vs bar >= 0.05  FAIL
+   BOOTSTRAP [-0.1351, +0.1039]  INCLUDES 0
+   SECONDARY mixed-lens gap +2.7pp vs bar >= 10.0pp  FAIL  (cannot carry a keep alone)
+   => DISCARD
+   B22: this is a CROSS-ECONOMY statement about two cross-economy statistics. It is not a
+        within-country claim and it does not say either lens is the correct one.

@@ -1,0 +1,132 @@
+======================================================================================================================
+E87 -- FOUR-WAY ORIENTATION SCREEN on the untouched COUNTRY `fin` catch-all
+pan_dev, group=='all', wave 2024.  Three anchors (B38); two of them PRIMARY.
+B14/B16 not engaged (single wave).  B20 denominator clause engaged: ONE fixed economy set per
+item, identical across anchors.  B23: every cell is DEPTH 1 -- no invariance language anywhere.
+======================================================================================================================
+
+----------------------------------------------------------------------------------------------------------------------
+CLAUSE 0 -- detector PINNED to the gate revision (agenda item 40.3, the U47 defect)
+----------------------------------------------------------------------------------------------------------------------
+   pin 60bc461   `fin` columns 93   used at pin 34   untouched at pin 59   (36.6% used)
+   FAMILY R rebuilt by the rule            : 34 columns
+   SET DIFFERENCE against the REGISTERED list: 0 missing, 0 extra
+   pan_dev 2024: 77 economies, parent-frame Kish neff 7.52 (B25 reference)
+
+----------------------------------------------------------------------------------------------------------------------
+THE SCREEN -- one FIXED economy set per item, identical across the three anchors (B20)
+----------------------------------------------------------------------------------------------------------------------
+   cells: 102 (34 items x 3 anchors)   dropped 0 (every reason COMPUTED, B30 clause 2)
+
+item                   n  neff |            g20_any             |          account_t_d           |          save_any_t_d         
+                               |     r_w     r_u class         |     r_w     r_u class         |     r_w     r_u class        
+fin27a                76  7.17 |  0.8872  0.7044 mixed-lens    |  0.5468  0.6805 aligned       |  0.7703  0.2373 mixed-lens   
+fin27b                76  7.17 | -0.0930  0.2756 independent   |  0.0473  0.3424 mixed-lens    | -0.0171  0.1245 independent  
+fin28_29_s            59  6.81 |  0.7271  0.6848 aligned       |  0.2135  0.5497 mixed-lens    |  0.5545  0.6065 aligned      
+fin28_s               43 15.01 |  0.8147  0.7116 mixed-lens    |  0.7538  0.6302 aligned       |  0.2138  0.4675 mixed-lens   
+fin29_s               50 17.52 |  0.7404  0.7570 aligned       |  0.7231  0.6593 aligned       |  0.2709  0.5021 mixed-lens   
+fin36b                71  7.22 |  0.8147  0.7533 mixed-lens    |  0.4833  0.7516 aligned       |  0.4700  0.1915 mixed-lens   
+fin37_38_39_acc       71  7.22 |  0.5020  0.6133 aligned       |  0.7783  0.6940 aligned       | -0.0810  0.0036 independent  
+fin37_38_39a          71  7.22 |  0.4611  0.5799 aligned       |  0.7977  0.6751 aligned       | -0.1220 -0.0487 independent  
+fin37_38_39b          71  7.22 |  0.7195  0.5902 aligned       |  0.3424  0.5086 aligned       |  0.2999  0.3678 mixed-lens   
+fin37_39_acc          71  7.22 |  0.4359  0.5212 aligned       |  0.7535  0.6222 aligned       | -0.0541  0.1149 independent  
+fin37_39a             71  7.22 |  0.4035  0.4882 aligned       |  0.7760  0.6065 aligned       | -0.0928  0.0438 independent  
+fin37_39b             71  7.22 |  0.7159  0.5652 aligned       |  0.3636  0.4908 aligned       |  0.2853  0.4538 mixed-lens   
+fin38_39_acc          71  7.22 |  0.4144  0.4814 aligned       |  0.4396  0.5006 aligned       | -0.1260 -0.1733 independent  
+fin38_39a             71  7.22 |  0.4243  0.4781 aligned       |  0.5028  0.5021 aligned       | -0.1613 -0.1801 independent  
+fin38_39b             71  7.22 |  0.4453  0.3820 aligned       |  0.2201  0.3239 mixed-lens    |  0.1432  0.0880 independent  
+fin40a                71  7.22 |  0.4412  0.4508 aligned       |  0.4770  0.5334 aligned       | -0.1156 -0.1253 independent  
+fin40b                71  7.22 |  0.4321  0.6321 aligned       |  0.8539  0.6980 mixed-lens    | -0.0560  0.1090 independent  
+fin42_acc             71  7.22 |  0.4353  0.4767 aligned       |  0.2967  0.3247 mixed-lens    |  0.6361  0.6679 aligned      
+fin45a                76  7.17 |  0.6198  0.2385 mixed-lens    |  0.4872  0.2962 mixed-lens    |  0.4403 -0.0198 mixed-lens   
+fin45b                76  7.17 |  0.0296  0.0290 independent   |  0.0928 -0.0843 independent   |  0.2801  0.5042 mixed-lens   
+fin45c                76  7.17 |  0.5597 -0.0518 mixed-lens    |  0.2281 -0.0490 independent   |  0.5035 -0.1641 mixed-lens   
+fin45d                76  7.17 | -0.6160 -0.2092 mixed-lens    | -0.5148 -0.1773 mixed-lens    | -0.6770 -0.2327 mixed-lens   
+fin45e                76  7.17 | -0.4082 -0.0077 mixed-lens    |  0.0172 -0.0477 independent   | -0.1871  0.3742 mixed-lens   
+fin4_d                76  7.17 |  0.7444  0.6479 aligned       |  0.8542  0.7485 mixed-lens    |  0.4234 -0.0314 mixed-lens   
+fin5lm                71  7.22 |  0.0260  0.2086 independent   |  0.7230  0.4676 aligned       | -0.1342  0.1242 independent  
+fin5m_s               52  5.19 |  0.4872  0.3312 aligned       | -0.2551  0.2268 independent   |  0.1130 -0.2526 independent  
+fin5n                 71  7.22 | -0.0806 -0.1314 independent   |  0.6684  0.1440 mixed-lens    | -0.3483 -0.2079 mixed-lens   
+fin5w                 71  7.22 |  0.6857  0.5626 aligned       |  0.5090  0.5961 aligned       |  0.3627  0.1663 mixed-lens   
+fin6lm                71  7.22 |  0.0424  0.1933 independent   |  0.7369  0.4544 aligned       | -0.1521  0.1487 independent  
+fin6m_s               48  4.73 |  0.1153 -0.1831 independent   | -0.3188 -0.3050 counter-moving | -0.2345 -0.4462 mixed-lens   
+fin6n                 71  7.22 | -0.0883 -0.0941 independent   |  0.6592  0.1835 mixed-lens    | -0.3444 -0.1563 mixed-lens   
+fin6w                 71  7.22 |  0.7411  0.6578 aligned       |  0.4632  0.6883 aligned       |  0.3934  0.0920 mixed-lens   
+fin9a_s               53  5.34 |  0.0948  0.2278 independent   | -0.1024  0.1534 independent   |  0.3552  0.1196 mixed-lens   
+fin9b_s               50  4.89 |  0.6051  0.6059 aligned       | -0.1557  0.4735 mixed-lens    |  0.6457  0.3753 aligned      
+
+   class counts, per anchor (B23: k of N, of which 0 multi-window -- every cell is depth 1):
+      g20_any          aligned 19  independent 8  mixed-lens 7
+      account_t_d      aligned 17  mixed-lens 11  independent 5  counter-moving 1
+      save_any_t_d     mixed-lens 18  independent 13  aligned 3
+
+----------------------------------------------------------------------------------------------------------------------
+PRIMARY -- a SIXTH counter-moving margin class?  (sign registered NEGATIVE, B15)
+----------------------------------------------------------------------------------------------------------------------
+   counter-moving on BOTH lenses at g20_any         : 0
+   counter-moving on BOTH lenses at account_t_d     : 1  (fin6m_s)
+   COUNTER-MOVING AT BOTH PRIMARY ANCHORS                : 0
+
+   BH accounting over the whole 102-cell screen at q = 0.1, on `p_boot` for r_w
+   (B10: `neff` is printed beside every n and no significance language attaches to nominal n)
+      BH rejects 56 of 102 cells (threshold p_boot <= 0.0420)
+
+
+----------------------------------------------------------------------------------------------------------------------
+B42 LEG, declared in advance -- the partial on an identified conditioning base
+----------------------------------------------------------------------------------------------------------------------
+   `_s` conditional-share members of FAMILY R with a parent column in the file: 7
+   population-base members with NO identified routing fork at country level   : 27  -> leg reported UNAVAILABLE for these (B37 addendum precedent)
+
+item           parent       anchor             n   r_ia_w   r_ia_u   r_ic_w   r_ac_w    r_p_w    r_p_u  class raw      -> class|base
+fin28_29_s     fin28_29     g20_any           59  +0.7271  +0.6848  +0.7374  +0.4858  +0.6248  +0.6272  aligned        -> aligned
+fin28_29_s     fin28_29     account_t_d       59  +0.2135  +0.5497  +0.7374  -0.0791  +0.4037  +0.6164  mixed-lens     -> aligned
+fin28_29_s     fin28_29     save_any_t_d      59  +0.5545  +0.6065  +0.7374  +0.7804  -0.0496  +0.0191  aligned        -> independent
+fin28_s        fin28        g20_any           43  +0.8147  +0.7116  +0.6072  +0.4031  +0.7839  +0.6280  mixed-lens     -> aligned
+fin28_s        fin28        account_t_d       43  +0.7538  +0.6302  +0.6072  +0.2609  +0.7762  +0.6176  aligned        -> aligned
+fin28_s        fin28        save_any_t_d      43  +0.2138  +0.4675  +0.6072  +0.6849  -0.3490  -0.1291  mixed-lens     -> mixed-lens
+fin29_s        fin29        g20_any           50  +0.7404  +0.7570  +0.4519  +0.3762  +0.6901  +0.6958  aligned        -> aligned
+fin29_s        fin29        account_t_d       50  +0.7231  +0.6593  +0.4519  +0.2783  +0.6972  +0.6662  aligned        -> aligned
+fin29_s        fin29        save_any_t_d      50  +0.2709  +0.5021  +0.4519  +0.7233  -0.0908  -0.0480  mixed-lens     -> independent
+fin5m_s        fin5m        g20_any           52  +0.4872  +0.3312  +0.6809  +0.7189  -0.0044  -0.3225  aligned        -> mixed-lens
+fin5m_s        fin5m        account_t_d       52  -0.2551  +0.2268  +0.6809  +0.4486  -0.8565  -0.6441  independent    -> mixed-lens
+fin5m_s        fin5m        save_any_t_d      52  +0.1130  -0.2526  +0.6809  -0.0032  +0.1573  -0.3201  independent    -> mixed-lens
+fin6m_s        fin6m        g20_any           48  +0.1153  -0.1831  +0.4875  +0.5095  -0.1771  -0.5848  independent    -> mixed-lens
+fin6m_s        fin6m        account_t_d       48  -0.3188  -0.3050  +0.4875  +0.5695  -0.8311  -0.8003  counter-moving -> restatement
+fin6m_s        fin6m        save_any_t_d      48  -0.2345  -0.4462  +0.4875  -0.2503  -0.1331  -0.4652  mixed-lens     -> mixed-lens
+fin9a_s        fin9a        g20_any           53  +0.0948  +0.2278  +0.6245  +0.3104  -0.1333  -0.2971  independent    -> independent
+fin9a_s        fin9a        account_t_d       53  -0.1024  +0.1534  +0.6245  +0.6256  -0.8091  -0.5480  independent    -> mixed-lens
+fin9a_s        fin9a        save_any_t_d      53  +0.3552  +0.1196  +0.6245  +0.1854  +0.3119  +0.0471  mixed-lens     -> mixed-lens
+fin9b_s        fin9b        g20_any           50  +0.6051  +0.6059  +0.7257  +0.6857  +0.2147  +0.0938  aligned        -> independent
+fin9b_s        fin9b        account_t_d       50  -0.1557  +0.4735  +0.7257  +0.4653  -0.8102  -0.2943  mixed-lens     -> mixed-lens
+fin9b_s        fin9b        save_any_t_d      50  +0.6457  +0.3753  +0.7257  +0.1908  +0.7511  +0.4088  aligned        -> aligned
+   cells whose class does NOT survive the partial on its own base: 8 of 21
+
+----------------------------------------------------------------------------------------------------------------------
+SECONDARY 1 -- E78's three-anchor agreement, replicated OUT OF MODULE (B38); predicted LOW
+----------------------------------------------------------------------------------------------------------------------
+   items with a class under all three anchors : 34
+   SAME class under all three anchors          : 2 of 34 = 0.0588   (E78 on the `con` block: 9 of 53 = 0.1698; bar 0.60)
+   REGISTERED DIRECTION (agreement LOW, < 0.60): HIT
+
+   B41's TWO MANDATORY COMPANIONS (an absorbing class manufactures agreement):
+      agreements in which ALL THREE cells are `mixed-lens` : 2 of 2 = 1.0000
+      agreement recomputed with `mixed-lens` cells EXCLUDED: 0 of 10 = 0.0000
+
+   pairwise agreement (E78: 0.358 / 0.377 / 0.472):
+      g20_any          ~ account_t_d      0.4706
+      g20_any          ~ save_any_t_d     0.3824
+      account_t_d      ~ save_any_t_d     0.1765
+
+   items changing the SIGN of r_w AT MAGNITUDE across anchors (>= +0.30 at one, <= -0.30 at another): 2 of 34   (E78: 16 of 53)
+      fin5n                g20_any=-0.0806  account_t_d=+0.6684  save_any_t_d=-0.3483
+      fin6n                g20_any=-0.0883  account_t_d=+0.6592  save_any_t_d=-0.3444
+   agreement on r_w only  : 0.1765   (E78: r_w 0.170, r_u 0.396)
+   agreement on r_u only  : 0.3824   (E78: r_w 0.170, r_u 0.396)
+
+======================================================================================================================
+VERDICT: DISCARD as registered -- NO item is classed `counter-moving` on both lenses at
+both primary anchors.  There is no sixth counter-moving margin class in this module.
+SECONDARY 1 is reported and decides nothing.
+======================================================================================================================
+committed artifacts: e87_grid.csv, e87_classes.csv, e87_b42.csv

@@ -1,0 +1,53 @@
+============================================================================================================
+E132 — GENDER gap (men - women) in borrow_any_t_d, level persistence 2014 -> 2024, developing panel
+============================================================================================================
+B46 worked cell: A G14 +0.6 / G24 +0.5; B +0.0 / +0.1; C +0.3 / +0.3 -> r POSITIVE -> 'economies where men led women most in 2014 are broadly the same ones in 2024'.
+
+G3: DECLARED outside the registry (borrow_any_t_d; as E120/E110)
+G4 borrow_any_t_d 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 borrow_any_t_d 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 borrow_any_t_d 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 borrow_any_t_d 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 76, 'pop_share': 0.974}
+
+B20 balanced set (both cells 2014/2017/2021/2024, pop): n 76 (developing panel 77)
+  dropped 1, 2.6% of dev pop; largest ['Russian Federation']
+B51: sub-100 2024 gender economies in the set: 0 []
+
+B16 / 74.2 — HEADLINE level path first (group all, same set, %):
+  median 2014 46.0 2017 43.8 2021 48.0 2024 60.4 | share up 2017->2021 72%; up 2014->2017 38%; up 2021->2024 82%
+gap path (log-odds median / pop-weighted mean; pp median; share men ahead):
+  2014: +0.106 / +0.209   pp +2.49   ahead 78%
+  2017: +0.233 / +0.239   pp +5.35   ahead 89%
+  2021: +0.183 / +0.137   pp +4.41   ahead 83%
+  2024: +0.137 / +0.273   pp +3.26   ahead 75%
+PRIMARY set n 76; B25 Kish neff 7.17 of 76; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: China, India, Indonesia, Brazil, Pakistan
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(G2014, G2024)
+------------------------------------------------------------------------------------------------------------
+r_w +0.678 [+0.485,+0.800]   r_u +0.567 [+0.376,+0.701]
+G6/E4: r_w without top-5 +0.578, retention 0.85, ok True; r_u without top-5 +0.544
+lens passes: w True  u True
+VERDICT (primary): KEEP
+PREDICTION (decay, min separation 0.05): adjacent r_u +0.343, +0.333, +0.359 mean +0.345 vs 10-year +0.567 -> diff -0.222 -> MISS
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 cross-wave matrix (upper w / lower u):
+  2014:    .    +0.547  +0.103  +0.678 
+  2017: +0.343     .    +0.171  +0.687 
+  2021: +0.286  +0.333     .    +0.121 
+  2024: +0.567  +0.479  +0.359     .   
+SEC2 B13 pp twin r(P14, P24): w +0.683  u +0.573
+SEC3 step check (log-odds gap medians of moves): 14->17 +0.031, 17->21 -0.028, 21->24 -0.036; step -0.025
+SEC4 B12 largest LOO: w +0.032 (Bangladesh); u -0.039 (Malaysia); LOO u range [+0.527, +0.588]
+SEC5 region-demeaned r_u +0.556
+SEC6 B51 with the 0 sub-100 economies (n 76): w +0.678  u +0.567
+SEC7 Kish neff 7.17 of 76
+SEC8 restatement r(G_item, G_account) per wave (u / w), n 73 with account cells: 2014 +0.269 / +0.437; 2017 +0.437 / +0.504; 2021 +0.415 / +0.501; 2024 +0.439 / +0.326
+     missing account cells: ['Guinea', 'Madagascar', 'Niger']
+     account-gap persistence on this set r(GA14, GA24): u +0.676 w +0.550
+
+wrote e132_cells.csv

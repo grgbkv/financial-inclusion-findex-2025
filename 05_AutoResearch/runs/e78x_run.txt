@@ -1,0 +1,212 @@
+========================================================================================================
+E78x -- EXPLORATORY mapping pass: the con1-con29 block, the LAST untouched surface in either file
+country `con` columns total 133; already ruled (con30/31/32) 40; THIS BLOCK 93 = 54 levels + 39 `_s` twins
+Frame pan_dev, 2024. No anchor is touched anywhere in this file.
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+1. COVERAGE BY WAVE, LEVEL AND OBSERVED VALUE RANGE (B30 clause 1: print it, do not assume it)
+--------------------------------------------------------------------------------------------------------
+column        n2024   wlevel     min     max     med   _s     waves 11/14/17/21/24
+con1             77    82.95   45.83   98.34   87.38    n               0/0/0/0/77
+con2a            60    15.95    0.71   42.66    9.89    y               0/0/0/0/60
+con2b            60    13.74    0.58   26.90    4.64    y               0/0/0/0/60
+con2c            60     6.06    0.00   24.94    2.87    y               0/0/0/0/60
+con2d            60    11.99    0.43   21.87    5.37    y               0/0/0/0/60
+con2e            60     5.66    0.09   14.33    2.94    y               0/0/0/0/60
+con2f            60     7.78    0.34   14.61    3.88    y               0/0/0/0/60
+con2g            60    10.41    0.90   18.13    6.10    y               0/0/0/0/60
+con3a            60    10.94    0.32   36.70    6.96    y               0/0/0/0/60
+con3b            60     2.13    0.00    5.02    0.36    n               0/0/0/0/60
+con3c            60     0.41    0.00    3.82    0.28    n               0/0/0/0/60
+con3d            60     3.84    0.17    7.82    1.78    n               0/0/0/0/60
+con3e            60     1.42    0.00    7.62    0.77    n               0/0/0/0/60
+con3f            60     0.57    0.00    2.82    0.38    n               0/0/0/0/60
+con3g            60     2.25    0.09    5.92    1.32    n               0/0/0/0/60
+con4             60    10.48    0.80   20.76    6.54    y               0/0/0/0/60
+con5a            60     5.47    0.44   11.68    3.11    y               0/0/0/0/60
+con5b            60     4.88    0.07   17.70    2.47    y               0/0/0/0/60
+con6             60     1.15    0.00    6.46    0.96    n               0/0/0/0/60
+con7             60     3.01    0.26    8.35    2.08    n               0/0/0/0/60
+con8             60     9.32    0.52   19.77    5.44    n               0/0/0/0/60
+con9a            77    63.28    8.66   91.85   67.51    n               0/0/0/0/77
+con9b            77    19.45    3.03   62.19   17.25    n               0/0/0/0/77
+con10            60     2.99    0.00   16.46    2.49    y               0/0/0/0/60
+con11            60    59.14   30.66   86.98   64.29    y               0/0/0/0/60
+con12d           60    69.64   40.04   93.95   73.74    y               0/0/0/0/60
+con12w           60     4.68    1.73   11.64    5.16    y               0/0/0/0/60
+con12m           60     0.98    0.08    5.55    1.21    y               0/0/0/0/60
+con12lm          60     1.09    0.03    8.51    1.12    n               0/0/0/0/60
+con13            60     1.01    0.00    5.34    1.00    y               0/0/0/0/60
+con14            60    54.39   18.16   91.48   68.71    y               0/0/0/0/60
+con15             5    33.09   32.08   50.68   37.57    y                0/0/0/0/5
+con16            60    47.47   13.92   89.28   59.84    y               0/0/0/0/60
+con17a           60    37.55   11.23   74.90   41.33    y               0/0/0/0/60
+con17b           60    30.32   11.17   59.85   31.12    y               0/0/0/0/60
+con17c           60     2.67    0.00    8.28    1.62    y               0/0/0/0/60
+con17d           60     4.82    0.67   21.40    3.24    y               0/0/0/0/60
+con18            60    46.34   19.00   77.42   47.14    y               0/0/0/0/60
+con19            60    36.92   15.47   65.39   41.05    y               0/0/0/0/60
+con20            60    14.76    4.21   47.97   13.71    y               0/0/0/0/60
+con21            60    14.50    1.95   55.17   15.20    y               0/0/0/0/60
+con22            60     1.23    0.00    6.30    1.05    n               0/0/0/0/60
+con23            60     7.09    0.95   20.70    9.47    y               0/0/0/0/60
+con26d           60    46.47    1.91   89.03   43.90    y               0/0/0/0/60
+con26w           60     5.64    2.27   15.44    8.47    y               0/0/0/0/60
+con26m           60     1.88    0.65    7.42    2.53    y               0/0/0/0/60
+con26lm          60     1.97    0.19   11.70    2.36    y               0/0/0/0/60
+con27            60    43.72    8.89   80.97   43.55    y               0/0/0/0/60
+con28d           60     3.40    0.28   26.38    3.92    y               0/0/0/0/60
+con28w           60     7.77    0.80   68.41   11.09    y               0/0/0/0/60
+con28m           60    29.06    0.99   70.83   13.72    y               0/0/0/0/60
+con28lm          60     3.42    0.80   12.39    3.37    y               0/0/0/0/60
+con28n           60     0.03    0.00    0.37    0.00    n               0/0/0/0/60
+con29            60     5.15    0.27   23.69    5.39    y               0/0/0/0/60
+
+Level columns reporting in ANY wave before 2024: 0 of 54.
+=> B14/B16/B20 are not engaged by construction wherever that count is zero.
+Every level column is a FRACTION in [0,1] (max observed 0.9834) -- no 1/2 or 1-5 coding here.
+
+--------------------------------------------------------------------------------------------------------
+2. TESTABILITY: the B20 fixed common set per item (item + ALL THREE anchors present), G4 floor 30
+--------------------------------------------------------------------------------------------------------
+Developing-panel economies with all three anchors present in 2024: 76
+TESTABLE at n >= 30: 53 of 54 level columns
+UNTESTABLE (reported as untestable, never as failures -- B23): 1
+  con15(5)
+  testable n range 60-76, median 60
+
+--------------------------------------------------------------------------------------------------------
+3. QUESTION FAMILIES and WITHIN-FAMILY pairwise r (structure of the INSTRUMENT, not of an anchor)
+--------------------------------------------------------------------------------------------------------
+family      cols  testable  pairs    r_min    r_med    r_max
+con1           1         1      0       --       --       --
+con2           7         7     21    0.514    0.742    0.912
+con3           7         7     21   -0.081    0.239    0.595
+con4           1         1      0       --       --       --
+con5           2         2      1   -0.085   -0.085   -0.085
+con6           1         1      0       --       --       --
+con7           1         1      0       --       --       --
+con8           1         1      0       --       --       --
+con9           2         2      1   -0.907   -0.907   -0.907
+con10          1         1      0       --       --       --
+con11          1         1      0       --       --       --
+con12          4         4      6   -0.414    0.167    0.696
+con13          1         1      0       --       --       --
+con14          1         1      0       --       --       --
+con15          1         0      0       --       --       --
+con16          1         1      0       --       --       --
+con17          4         4      6   -0.663   -0.047    0.282
+con18          1         1      0       --       --       --
+con19          1         1      0       --       --       --
+con20          1         1      0       --       --       --
+con21          1         1      0       --       --       --
+con22          1         1      0       --       --       --
+con23          1         1      0       --       --       --
+con26          4         4      6   -0.585    0.150    0.609
+con27          1         1      0       --       --       --
+con28          5         5     10   -0.412   -0.100    0.192
+con29          1         1      0       --       --       --
+
+--------------------------------------------------------------------------------------------------------
+4. IMPLIED BASE BY ARITHMETIC (level / share), per `_s` twin
+   B35: this is a DENOMINATOR statement and may NOT be worded as a sample claim.
+--------------------------------------------------------------------------------------------------------
+share col         n  implied_med best candidate       dev_pp 2nd best             dev_pp
+con11_s          60        84.40 ALL (=1)              15.60 internet              17.86
+con12d_s         60        84.40 ALL (=1)              15.60 internet              17.86
+con14_s          60        84.40 ALL (=1)              15.60 internet              17.86
+con16_s          60        84.40 ALL (=1)              15.60 internet              17.86
+con17a_s         60        84.40 ALL (=1)              15.60 internet              17.86
+con17b_s         60        84.40 ALL (=1)              15.60 internet              17.86
+con18_s          60        84.40 ALL (=1)              15.60 internet              17.86
+con19_s          60        47.14 internet               9.90 g20_any               11.66
+con20_s          45        85.30 internet              10.58 ALL (=1)              14.70
+con21_s          45        85.30 ALL (=1)              14.70 internet              18.50
+con26d_s         53        70.71 internet               0.00 account_t_d           17.88
+con27_s          58        69.41 internet               0.00 fiaccount_t_d         18.05
+con28m_s         38        51.18 save_any_t_d          11.49 borrow_any_t_d        11.65
+con2a_s          29        21.59 merchant_pay          12.16 inactive_t_d          17.46
+con29_s          16        80.45 internet               0.00 account_t_d           17.79
+con3a_s          20        23.17 fiaccount_t_d         13.52 merchant_pay          15.72
+con4_s           18        25.07 merchant_pay          16.52 internet              17.27
+con28d_s         10        42.18 internet               5.24 fiaccount_t_d         12.52
+con28w_s         33        46.47 internet               8.90 fiaccount_t_d          9.26
+con23_s          29        87.22 ALL (=1)              12.78 internet              17.21
+con2d_s          11        33.53 mobileaccount_t_d     10.52 dig_acc               13.56
+con26w_s         20        65.41 internet               0.00 fiaccount_t_d         17.62
+
+Best-candidate frequency across the block's `_s` twins:
+   ALL (=1)               9 twins   dev median  15.60pp  min  12.78  max  15.60
+   internet               8 twins   dev median   2.62pp  min   0.00  max  10.58
+   merchant_pay           2 twins   dev median  14.34pp  min  12.16  max  16.52
+   save_any_t_d           1 twins   dev median  11.49pp  min  11.49  max  11.49
+   fiaccount_t_d          1 twins   dev median  13.52pp  min  13.52  max  13.52
+   mobileaccount_t_d      1 twins   dev median  10.52pp  min  10.52  max  10.52
+   twins matched within 1.0pp: 4 of 22
+
+--------------------------------------------------------------------------------------------------------
+5. MICRO LEG -- observed value set and per-economy non-null rate, every con column (B30 clause 1)
+   RATES ONLY. No set relation between any two columns is computed here (that is U42's object).
+--------------------------------------------------------------------------------------------------------
+micro `con` columns: 52  (con1-con29: 35, con30/31/32: 17)
+
+column      nonnull  n_econ>0  econ_rate_med     scheme observed value set                
+con1         144090       140         1.0000     multi4 [np.int64(1), np.int64(2), np.int64(3), np.int64(4)]
+con2a         12141        75         0.1389   binary12 [np.float64(1.0), np.float64(2.0)]
+con2b         11847        75         0.1380   binary12 [np.float64(1.0), np.float64(2.0)]
+con2c         11946        75         0.1369   binary12 [np.float64(1.0), np.float64(2.0)]
+con2d         12091        75         0.1389   binary12 [np.float64(1.0), np.float64(2.0)]
+con2e         12072        75         0.1370   binary12 [np.float64(1.0), np.float64(2.0)]
+con2f         11965        75         0.1389   binary12 [np.float64(1.0), np.float64(2.0)]
+con2g         12151        75         0.1389   binary12 [np.float64(1.0), np.float64(2.0)]
+con3           9857        75         0.1030     multi6 [np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0)]
+con4          12187        75         0.1389   binary12 [np.float64(1.0), np.float64(2.0)]
+con5           5154        75         0.0530   binary12 [np.float64(1.0), np.float64(2.0)]
+con6           5248        75         0.0570   binary12 [np.float64(1.0), np.float64(2.0)]
+con7           5238        75         0.0567   binary12 [np.float64(1.0), np.float64(2.0)]
+con8           6910        75         0.0720   binary12 [np.float64(1.0), np.float64(2.0)]
+con9          86029        95         0.8810   binary12 [np.float64(1.0), np.float64(2.0)]
+con10         19246        75         0.2260   binary12 [np.float64(1.0), np.float64(2.0)]
+con11         63994        75         0.8566   binary12 [np.float64(1.0), np.float64(2.0)]
+con12         64145        75         0.8580     multi4 [np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0)]
+con13          1711        75         0.0143   binary12 [np.float64(1.0), np.float64(2.0)]
+con14         64478        75         0.8570   binary12 [np.float64(1.0), np.float64(2.0)]
+con15          3065         5         0.4550   binary12 [np.float64(1.0), np.float64(2.0)]
+con16         51092        75         0.6970   binary12 [np.float64(1.0), np.float64(2.0)]
+con17         63436        75         0.8530     multi4 [np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0)]
+con18         64297        75         0.8580   binary12 [np.float64(1.0), np.float64(2.0)]
+con19         38937        75         0.5050   binary12 [np.float64(1.0), np.float64(2.0)]
+con20         64448        75         0.8570   binary12 [np.float64(1.0), np.float64(2.0)]
+con21         64509        75         0.8601   binary12 [np.float64(1.0), np.float64(2.0)]
+con22         14347        75         0.1550   binary12 [np.float64(1.0), np.float64(2.0)]
+con23         64477        75         0.8580   binary12 [np.float64(1.0), np.float64(2.0)]
+con24        144090       140         1.0000     multi4 [np.int64(1), np.int64(2), np.int64(3), np.int64(4)]
+con25         41989       140         0.2225   binary12 [np.float64(1.0), np.float64(2.0)]
+con26         47588        75         0.6510     multi4 [np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0)]
+con27         47833        75         0.6620   binary12 [np.float64(1.0), np.float64(2.0)]
+con28         36568        75         0.4650     multi4 [np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0)]
+con29         11183        75         0.1048   binary12 [np.float64(1.0), np.float64(2.0)]
+con30a        51761        75         0.7120   binary12 [np.float64(1.0), np.float64(2.0)]
+con30b        51749        75         0.7120   binary12 [np.float64(1.0), np.float64(2.0)]
+con30c        51775        75         0.7120   binary12 [np.float64(1.0), np.float64(2.0)]
+con30d        51741        75         0.7120   binary12 [np.float64(1.0), np.float64(2.0)]
+con30e        51712        75         0.7110   binary12 [np.float64(1.0), np.float64(2.0)]
+con30f        51736        75         0.7120   binary12 [np.float64(1.0), np.float64(2.0)]
+con30g        51680        75         0.7100   binary12 [np.float64(1.0), np.float64(2.0)]
+con30h        51771        75         0.7120   binary12 [np.float64(1.0), np.float64(2.0)]
+con31a        19583        75         0.2323   binary12 [np.float64(1.0), np.float64(2.0)]
+con31b        19139        75         0.2260   binary12 [np.float64(1.0), np.float64(2.0)]
+con31c        19333        75         0.2300   binary12 [np.float64(1.0), np.float64(2.0)]
+con31d        19541        75         0.2300   binary12 [np.float64(1.0), np.float64(2.0)]
+con31e        19422        75         0.2300   binary12 [np.float64(1.0), np.float64(2.0)]
+con31f        19381        75         0.2290   binary12 [np.float64(1.0), np.float64(2.0)]
+con31g        19569        75         0.2300   binary12 [np.float64(1.0), np.float64(2.0)]
+con31h        19518        75         0.2310   binary12 [np.float64(1.0), np.float64(2.0)]
+con32         15909        75         0.1886     multi6 [np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0)]
+
+B30 clause 1 + the DIRECTION obligation (2026-09-16): scheme counts over the micro `con` block --
+   binary12      44
+   multi4         6
+   multi6         2
+   affirmative code derived as 1 on 52 of 52 columns; the remainder are constant/multi and are named, not assumed.

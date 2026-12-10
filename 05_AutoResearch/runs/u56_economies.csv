@@ -1,0 +1,49 @@
+economy,code,nY,nO,pop,region,M,M_old,L,y,L_FI
+Argentina,ARG,120,722,35433130.0,Latin America & Caribbean (excluding high income),0.2432,0.0736,0.977,23.9488,0.1411
+Benin,BEN,166,435,8207504.0,Sub-Saharan Africa (excluding high income),0.6995,0.5815,0.1312,3.1203,0.1374
+Bolivia,BOL,132,463,8553476.0,Latin America & Caribbean (excluding high income),0.1156,0.0397,0.6478,16.0472,0.4703
+Botswana,BWA,129,593,1679590.0,Sub-Saharan Africa (excluding high income),0.4076,0.3017,-0.0193,-0.4686,-0.3241
+Brazil,BRA,113,737,169047814.0,Latin America & Caribbean (excluding high income),0.0222,0.0066,1.0029,24.4903,0.6623
+Burkina Faso,BFA,148,399,13262560.0,Sub-Saharan Africa (excluding high income),0.643,0.5811,-0.2418,-6.0229,-0.4806
+Cameroon,CMR,233,431,16524096.0,Sub-Saharan Africa (excluding high income),0.7649,0.6012,0.5884,14.6044,-0.2213
+Colombia,COL,112,442,41544122.0,Latin America & Caribbean (excluding high income),0.2631,0.2333,0.1215,2.9722,-0.0128
+Comoros,COM,114,404,532331.0,Sub-Saharan Africa (excluding high income),0.1575,0.0848,0.0093,0.2198,-0.1419
+"Congo, Dem. Rep.",COD,161,362,57033055.0,Sub-Saharan Africa (excluding high income),0.7803,0.6012,0.2252,5.3595,-0.8799
+"Congo, Rep.",COG,174,434,3655093.0,Sub-Saharan Africa (excluding high income),0.9135,0.658,0.2864,7.0858,-0.7404
+Cote d'Ivoire,CIV,128,515,18301587.0,Sub-Saharan Africa (excluding high income),0.8198,0.6668,-0.1401,-3.4254,-0.5106
+Ecuador,ECU,142,495,13484219.0,Latin America & Caribbean (excluding high income),0.002,0.0106,0.733,17.2349,0.7375
+Eswatini,SWZ,151,618,816208.0,Sub-Saharan Africa (excluding high income),0.4494,0.311,0.0671,1.632,-0.4828
+Ethiopia,ETH,145,443,78031387.0,Sub-Saharan Africa (excluding high income),0.0162,0.0044,0.0253,0.63,-0.0913
+Gabon,GAB,172,597,1573811.0,Sub-Saharan Africa (excluding high income),0.7732,0.576,0.1208,3.0182,-0.102
+"Gambia, The",GMB,133,320,1598990.0,Sub-Saharan Africa (excluding high income),0.1973,0.1888,-0.5584,-13.4919,-0.428
+Ghana,GHA,229,614,21563813.0,Sub-Saharan Africa (excluding high income),0.7236,0.4392,-0.2964,-4.7636,-0.9571
+Guinea,GIN,128,313,8464230.0,Sub-Saharan Africa (excluding high income),0.5367,0.5287,0.0604,1.5077,-0.6095
+India,IND,608,2102,1077731602.0,South Asia,0.01,0.0021,0.2381,5.1102,0.0859
+Indonesia,IDN,120,484,211076339.0,East Asia & Pacific (excluding high income),0.186,0.0327,0.6058,15.0292,0.1068
+"Iran, Islamic Rep.",IRN,126,795,69914781.0,Middle East & North Africa (excluding high income),0.0,0.0,0.622,14.0761,0.6579
+Kazakhstan,KAZ,107,786,14324777.0,Europe & Central Asia (excluding high income),0.065,0.0276,-0.3326,-7.9022,-0.5039
+Kenya,KEN,352,563,34616135.0,Sub-Saharan Africa (excluding high income),0.5485,0.4693,0.4103,9.7327,0.0257
+Lesotho,LSO,138,576,1504222.0,Sub-Saharan Africa (excluding high income),0.5706,0.4181,-0.3037,-7.5705,-0.7051
+Liberia,LBR,175,368,3295997.0,Sub-Saharan Africa (excluding high income),0.7262,0.7382,0.3775,9.3573,-0.0087
+Malawi,MWI,175,366,12384937.0,Sub-Saharan Africa (excluding high income),0.7758,0.7415,0.2491,6.1707,-0.1655
+Malaysia,MYS,128,748,27297352.0,East Asia & Pacific (excluding high income),0.0681,0.0038,0.3528,8.3407,0.1528
+Mali,MLI,134,490,12725942.0,Sub-Saharan Africa (excluding high income),0.7344,0.6328,-0.0171,-0.4256,0.1459
+Mauritius,MUS,136,792,1070318.0,Sub-Saharan Africa (excluding high income),0.0055,0.0,0.4911,11.6486,0.4317
+Mongolia,MNG,187,799,2344987.0,East Asia & Pacific (excluding high income),0.0032,0.0,0.8362,20.1757,0.7734
+Mozambique,MOZ,220,458,18581790.0,Sub-Saharan Africa (excluding high income),0.6042,0.5037,-0.1764,-3.8656,-0.3142
+Namibia,NAM,139,638,1858089.0,Sub-Saharan Africa (excluding high income),0.3154,0.0856,-0.6366,-15.7089,-0.9317
+Nigeria,NGA,183,601,133329232.0,Sub-Saharan Africa (excluding high income),0.0582,0.0551,0.0394,0.8824,-0.1373
+Peru,PER,123,476,25601447.0,Latin America & Caribbean (excluding high income),0.3455,0.1171,0.5701,14.0099,-0.1299
+Senegal,SEN,188,623,11094279.0,Sub-Saharan Africa (excluding high income),0.408,0.3582,-0.1725,-3.4761,-0.3148
+Sierra Leone,SLE,146,291,5200533.0,Sub-Saharan Africa (excluding high income),0.6805,0.5752,0.3152,7.8633,-0.6217
+South Africa,ZAF,144,667,46723498.0,Sub-Saharan Africa (excluding high income),0.0581,0.027,-0.2215,-5.3635,-0.2957
+Sri Lanka,LKA,113,713,17109247.0,South Asia,0.0201,0.0023,0.6874,14.6817,0.6874
+Tanzania,TZA,178,476,38155970.0,Sub-Saharan Africa (excluding high income),0.7084,0.6022,0.8945,21.7719,0.0179
+Thailand,THA,104,812,60882768.0,East Asia & Pacific (excluding high income),0.0407,0.0009,0.5547,12.9304,0.5263
+Togo,TGO,190,463,5593530.0,Sub-Saharan Africa (excluding high income),0.6156,0.3718,-0.3558,-8.8422,-0.5953
+Turkiye,TUR,123,724,66691005.0,Europe & Central Asia (excluding high income),0.0,0.0007,-0.0324,-0.7229,-0.0429
+Uganda,UGA,276,517,27277834.0,Sub-Saharan Africa (excluding high income),0.7567,0.5726,-0.1209,-2.5152,-0.8389
+"Venezuela, RB",VEN,101,805,20899114.0,Latin America & Caribbean (excluding high income),0.0264,0.0071,0.0717,1.3913,0.1301
+Viet Nam,VNM,148,537,76663207.0,East Asia & Pacific (excluding high income),0.0219,0.0071,-0.2794,-6.7117,-0.326
+Zambia,ZMB,251,581,12029200.0,Sub-Saharan Africa (excluding high income),0.7604,0.6252,-0.2195,-5.0893,-0.7056
+Zimbabwe,ZWE,117,417,9588258.0,Sub-Saharan Africa (excluding high income),0.753,0.5044,0.3042,6.1817,-0.6853

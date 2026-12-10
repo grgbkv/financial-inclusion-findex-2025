@@ -1,0 +1,41 @@
+============================================================================================================
+U73 — the 65+ vs 35-54 account deficit, reweighted to the 35-54 cell's educ/sex/urbanicity mix (pre-determined)
+============================================================================================================
+B46 worked cell: 35-54 70%, 65+ 58%, reweighted 65+ 62% -> D +12, A +4, D_res +8 -> a third lines up with pre-determined composition.
+B30 account value set [0, 1]  null 0
+B30 educ value set [1.0, 2.0, 3.0]  null 588
+B30 female value set [1, 2]  null 0
+B30 urbanicity value set [1.0, 2.0]  null 2526
+B30 inc_q value set [1.0, 2.0, 3.0, 4.0, 5.0]  null 1020
+B30 emp_in value set [1.0, 2.0]  null 4020
+B30 internet_use value set [0, 1]  null 0
+35-54 or 65+ with account/age/wgt: 70,506; complete case on educ/female/urbanicity: 68,779 (2.45% dropped)
+joint complete case (PRE + inc_q/emp_in/internet_use), secondary only: 66,725
+economies with both cells non-empty: 140
+M3: {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 139}
+M3 (B62): educ / female / urbanicity enter only as reweighting covariates; no registered rate is built on them.
+B62 grep v20: 'urbanicity' 22 lines; documented micro divergence lines: none
+M2: 82 of 140 economies have both cells >= 100 (pooled n 35-54 47,252, 65+ 21,527)
+Kish neff: economy-cluster 124.4 of 140; respondent-level 43,854 of 68,779
+
+raw D on the complete-case sample +6.32pp (U54 +6.40, U57 +6.22 on their samples); log-odds +0.513
+PRIMARY A_PRE (educ+female+urbanicity absorbed) +3.01pp [+2.28,+3.79]
+  (c) log-odds twin +0.220 [+0.165,+0.274]
+  (d) B28 breadth 60 of 82 M2 economies with A_e > 0 = 0.732
+  (e) unweighted twin +3.06pp [+2.36,+3.77]
+  B61 per-economy median A_e on M2 +1.21pp; median raw d +2.80pp
+  legs {'a A>=5pp': False, 'b CI lower>0': np.True_, 'c logit twin>0 CI': np.True_, 'd breadth>=.60': True, 'e unweighted same sign': np.True_}
+VERDICT (primary): DISCARD
+PREDICTION D_res_PRE +3.31pp [+1.36,+5.25] -> HIT
+
+SECONDARIES (no bars)
+  SEC1 each alone: educ +3.03  female -0.13  urbanicity +0.37
+       increments beyond educ: female -0.27  urbanicity +0.24  (PEEKED educ-alone U57 +3.01 on U57's sample)
+  SEC2 joint complete-case sample (138 economies): D +6.21  A_PRE +2.96  A_U57(4) +6.23  A_ALL6 +5.79
+  SEC3 developing   n 93: D +7.39  A_PRE +3.25  D_res +4.14  logit d +0.359 A +0.179
+  SEC3 high-income  n 47: D +4.55  A_PRE +2.60  D_res +1.95  logit d +0.767 A +0.288
+  SEC4 common support: weighted share of 65+ weight at the odds cap 0.0207; uncapped A_PRE +3.14pp
+  SEC5 B12 LOO largest move of A_PRE -0.10pp (Romania); G6-analog without top-5 (China, India, United States, Indonesia, Brazil): A_PRE +3.07pp
+  SEC6 M2 economies with A_e < 0 (17): Guatemala -3.5, El Salvador -2.1, India -1.9, Thailand -1.6, Hong Kong SAR, China -1.1, Kyrgyz Republic -0.8, Kosovo -0.7, New Zealand -0.6, Uzbekistan -0.5, Armenia -0.3
+
+wrote u73_economies.csv

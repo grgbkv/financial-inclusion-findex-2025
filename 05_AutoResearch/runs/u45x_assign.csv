@@ -1,0 +1,53 @@
+col,u44_top,closure_arm,purity_A,direct_arm,n_asked,agree
+con1,ALL respondents,ROOT,0.8787900018488958,mixed,144090,True
+con2a,con1 != 1,B,0.0,B,12235,True
+con2b,con1 != 1,B,0.0,B,12235,True
+con2c,con1 != 1,B,0.0,B,12235,True
+con2d,con1 != 1,B,0.0,B,12235,True
+con2e,con1 != 1,B,0.0,B,12235,True
+con2f,con1 != 1,B,0.0,B,12235,True
+con2g,con1 != 1,B,0.0,B,12235,True
+con3,con1 == 2,B,0.0,B,11376,True
+con4,con1 == 2,B,0.0,B,12235,True
+con5,con4 != 2,B,0.0,B,5275,True
+con6,con4 != 2,B,0.0,B,5275,True
+con7,con4 != 2,B,0.0,B,5275,True
+con8,con4 != 1,B,0.0,B,6960,True
+con9,con1 == 1,A,1.0,A,86358,True
+con10,con9 == 2,A,1.0,A,19430,True
+con11,con1 == 1,A,1.0,A,64663,True
+con12,con1 == 1,A,1.0,A,64663,True
+con13,-,unresolved,1.0,A,1727,True
+con14,con1 == 1,A,1.0,A,64663,True
+con15,-,unresolved,1.0,A,3067,True
+con16,con14 != 2,A,1.0,A,51145,True
+con17,con1 == 1,A,1.0,A,64663,True
+con18,con1 == 1,A,1.0,A,64663,True
+con19,con18 == 1,A,1.0,A,39010,True
+con20,con1 == 1,A,1.0,A,64663,True
+con21,con1 == 1,A,1.0,A,64663,True
+con22,con21 != 2,A,1.0,A,14359,True
+con23,con1 == 1,A,1.0,A,64663,True
+con24,ALL respondents,ROOT,0.8787900018488958,mixed,144090,True
+con25,con24 != 1,ROOT,0.6842443439874817,mixed,42248,True
+con26,internet_use != 0,internet,0.9466518409162584,mixed,47986,True
+con27,internet_use != 0,internet,0.9466518409162584,mixed,47986,True
+con28,con27 != 2,internet,0.9646878371123176,A,36722,True
+con29,con27 == 2,internet,0.8930749663304273,mixed,11264,True
+con30a,internet_use == 1,internet,0.95072213925186,A,51839,True
+con30b,internet_use == 1,internet,0.95072213925186,A,51839,True
+con30c,internet_use == 1,internet,0.95072213925186,A,51839,True
+con30d,internet_use == 1,internet,0.95072213925186,A,51839,True
+con30e,internet_use == 1,internet,0.95072213925186,A,51839,True
+con30f,internet_use != 0,internet,0.95072213925186,A,51839,True
+con30g,internet_use == 1,internet,0.95072213925186,A,51839,True
+con30h,internet_use == 1,internet,0.95072213925186,A,51839,True
+con31a,con9 != 1,A,1.0,A,19717,True
+con31b,con9 == 2,A,1.0,A,19717,True
+con31c,con9 == 2,A,1.0,A,19717,True
+con31d,con9 != 1,A,1.0,A,19717,True
+con31e,con9 == 2,A,1.0,A,19717,True
+con31f,con9 == 2,A,1.0,A,19717,True
+con31g,con9 != 1,A,1.0,A,19717,True
+con31h,con9 == 2,A,1.0,A,19717,True
+con32,con9 == 2,A,1.0,A,18633,True

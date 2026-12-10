@@ -1,0 +1,40 @@
+============================================================================================================
+E100 — does the headline account level account for E98's negative education x age gap co-variation?
+============================================================================================================
+B46 worked cell: S_raw,u -0.16 -> S_part,u -0.05 => D +0.11 >= +0.08 -> 'H carries ~2/3 of the negative co-variation'.
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+G4 2011: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+
+Pair set education x age_cat: n 65 (registered 65)
+Kish neff 6.77 (parent pan_dev 2024 7.52, B25)
+
+B16 paths (median): 2011: Gedu +1.25 Gage +0.63 H -0.87  2014: Gedu +1.11 Gage +0.66 H -0.38  2017: Gedu +0.95 Gage +0.55 H -0.05  2021: Gedu +1.02 Gage +0.38 H +0.30  2024: Gedu +1.08 Gage +0.41 H +0.54
+
+RAW (reproduces E98: S_w -0.465, S_u -0.161):
+  S_raw   w -0.465 [-0.629,-0.151]   u -0.161 [-0.310,-0.019]
+  S_part  w -0.469 [-0.596,-0.133]   u -0.180 [-0.319,-0.053]
+  D       w -0.004 [-0.043,+0.136]   u -0.019 [-0.070,+0.016]
+  retention S_part/S_raw: w 1.01  u 1.12
+  MECHANISM pooled r(H,G_edu) u +0.110 [-0.072,+0.299]  w +0.025 [-0.483,+0.290]
+            pooled r(H,G_age) u +0.001 [-0.185,+0.174]  w -0.150 [-0.378,+0.340]
+  G6 drop top-5 (China, India, Indonesia, Brazil, Pakistan): D_u -0.023 (sign kept True)  D_w -0.007  S_part_w -0.171 (E4 retention of S_part_w 0.36)
+  B12 LOO largest move of D_u +0.013 (Mongolia)
+
+PRIMARY legs: (a) D_u>=+0.08 False  (b) CI excl 0 False  (c) mechanism opposite signs |r|>=.20 False  (d) G6 sign True
+VERDICT (primary): DISCARD
+
+SECONDARIES (no bars)
+  SEC2 B50 adjacent-wave r: raw  La(edu) u +0.490 w +0.605 | Lb(age) u +0.568 w +0.616
+                          resid La(edu) u +0.469 w +0.614 | Lb(age) u +0.576 w +0.638
+  SEC2 disattenuated S_part (u) -0.346
+  SEC2 disattenuated S_part (w) -0.749
+  SEC4 same-wave twin C: raw u -0.194 w -0.500 | part u -0.219 w -0.542
+  SEC5 quadratic H control: S_part u -0.184 (D_u -0.023)  w -0.413 (D_w +0.052)
+  SEC3 B51: 10 of 65 economies have a sub-100 2024 education OR age_cat cell: Albania, Armenia, Bulgaria, Georgia, Kazakhstan, Moldova, North Macedonia, Russian Federation, Serbia, Ukraine
+       primary without them (n 55, unbarred; the listing is 2024-only): S_raw_u -0.226 S_part_u -0.244 D_u -0.019
+  SEC6 25+ share (micro wgt, 2024 only, n 65, median 0.768): same-wave 2024 r_u(Gedu,Gage) raw +0.114 | partial 25+ share +0.115 | partial H_2024 +0.092; r_u(share,Gedu) +0.220 r_u(share,Gage) +0.010

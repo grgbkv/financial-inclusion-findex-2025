@@ -1,0 +1,29 @@
+============================================================================================================
+U54 — do older adults (65+) hold accounts less often than prime-age adults (35-54) in the same economy? (2024)
+============================================================================================================
+B46 worked cell: 35-54 at 70%, 65+ at 55% -> d +15pp > 0 -> 'older adults hold accounts less often'.
+
+B30 account value set [0, 1]; age numeric non-null 144090 of 144090, min 15 max 100; non-numeric age values []
+B30 educ value set [1.0, 2.0, 3.0]
+analysis sample 144090 respondents, 140 economies
+economies with both cells non-empty: 140
+Kish neff: economy-cluster 122.6 of 140; respondent-level 92,582 of 144,090
+
+M3: {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 139}
+M2: pooled cells 35-54 n 48,273, 65+ n 22,233; 82 of 140 economies have both cells >= 100
+
+PRIMARY D +6.40pp [+4.38,+8.49]
+  B13 log-odds twin +0.534 [+0.382,+0.694]
+  breadth: 62 of 82 M2 economies with d_e > 0 = 0.756
+  B9 unweighted twin (unweighted rates, economies equal) +6.83pp [+4.83,+8.86]
+  legs {'a D>=5pp': True, 'b CI excl 0': np.True_, 'c logit>0 CI excl 0': np.True_, 'd breadth>=.60': True, 'e unweighted same sign': np.True_}
+VERDICT (primary): KEEP
+
+SECONDARIES (no bars)
+  SEC1 pooled six-band profile (raw wgt): 15-24 57.0 (n 25,252)  25-34 73.6 (n 29,544)  35-44 75.0 (n 26,813)  45-54 75.0 (n 21,460)  55-64 75.4 (n 18,788)  65+ 76.5 (n 22,233)
+  SEC1 PEEKED young deficit rate(35-54) - rate(15-24): +10.12pp
+  SEC2 education-standardised D +2.64pp vs raw +6.40pp on the same 140 economies; share accounted for by educ composition 0.587
+  SEC3 developing   n 93: D +7.40pp  logit +0.360  unweighted +8.31pp  breadth 0.683 of 41
+  SEC3 high-income  n 47: D +4.80pp  logit +0.814  unweighted +3.89pp  breadth 0.829 of 41
+  SEC5 B12 LOO largest move of D -0.42pp (Viet Nam); G6-analog without top-5 by pop (China, India, United States, Indonesia, Brazil): D +6.27pp
+  SEC6 M2 economies with d_e < 0 (19): Kosovo -18.2, Georgia -18.1, Lebanon -8.9, Jordan -8.4, Mexico -7.9, Uzbekistan -7.8, Morocco -7.7, Paraguay -6.6, Honduras -5.0, Thailand -4.3, Kyrgyz Republic -2.8, Armenia -2.4, Denmark -1.7, Estonia -1.6, India -1.6

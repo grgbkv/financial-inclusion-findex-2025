@@ -1,0 +1,164 @@
+============================================================================================================
+E81 -- is the SUBPOPULATION qualifier on an orientation class a LENS qualifier or a SIGN qualifier?
+pan_grp, developing panel, 2024; axes gender / income / urbanicity -- the three E80 did NOT take.
+B2: `urbanicity` = 2 ledger entries (E60x/E60), the thinnest country frame; `gender` = 0 standalone
+entries; `income` = 44 mentions, the control.  0 of the ledger's 14 orientation screens used any.
+============================================================================================================
+
+THE SIX SUBGROUP CELLS
+   gender       men                      | women                    economies 77
+   income       poorest 40%              | richest 60%              economies 77
+   urbanicity   rural                    | urban                    economies 77
+
+------------------------------------------------------------------------------------------------------------
+FAMILY (B32: named by the rule; B34: FIXED TO THE INTERSECTION of all six subgroup cells)
+------------------------------------------------------------------------------------------------------------
+   country-file columns, less 8 structural and the 2 anchors        : 427
+      numeric                                                       : 427
+      `con*` EXCLUDED as PEEKED (E78/E79/E80 screened them, B26)     : 133
+      pool (non-con)                                                : 294
+      FAMILY: present with both anchors in ALL SIX cells, >= 30 economies
+              in the intersection, non-degenerate                    : 91
+      per-item intersection size: median 54 [30, 76] economies
+
+B2 -- module composition of the tested family and its ledger thinness
+   module                in family   zero ledger mentions
+   fin                          29                     13
+   fin24                        20                      8
+   fin17                         6                      0
+   fin22                         6                      0
+   fin25                         5                      0
+   fh                            4                      0
+   fin31                         4                      0
+   fin32                         4                      0
+   fin34                         2                      0
+   g20                           2                      0
+   fiaccount_t_d                 1                      0
+   mobileaccount_t_d             1                      0
+   borrow_any_t_d                1                      0
+   dig_acc                       1                      0
+   fin11                         1                      0
+   fin43                         1                      0
+   merchant_pay                  1                      0
+   save_any_t_d                  1                      0
+   internet                      1                      0
+   TOTAL 91 items, 21 (23.1%) with ZERO mentions anywhere in RESEARCH_LOG.md
+
+   GRID: 1092 cells = 91 items x 6 subgroup cells x 2 anchors
+
+------------------------------------------------------------------------------------------------------------
+B6 / B25 -- Kish effective n, every cell against its nominal n, and the PARENT frame beside it
+------------------------------------------------------------------------------------------------------------
+   PARENT frame pan_dev group=='all' 2024 : neff 7.17 on nominal n 76
+   this experiment's per-item sets        : neff median 6.04 [2.96, 17.52] on nominal n median 54
+   B10: no significance language is attached to the nominal n anywhere in this output.
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY -- the SIGN / LENS decomposition of the subpopulation main effect.
+           BAR 1  margin = agree_w - agree_full >= 0.20
+           BAR 2  agree_w                       >= 0.80
+           AGGREGATOR: a SHARE over (item, axis, anchor) triples (B33).
+------------------------------------------------------------------------------------------------------------
+   triples tested: 546 = 91 items x 3 axes x 2 anchors   [B23: 0 of them multi-window -- single-wave design]
+
+   agree_full  (BOTH lenses must agree; E80's exact statistic) = 0.6557  (358 of 546)
+   agree_w     (class from r_w ALONE)                          = 0.7582  (414 of 546)
+   agree_u     (class from r_u ALONE; B33 companion, not a bar)= 0.7949  (434 of 546)
+   margin      = agree_w - agree_full                          = 0.1026
+
+   E80's comparator on the OTHER three axes: agree_sub 0.5685 (its agree_full; it computed no agree_w).
+   -> BAR 1 margin  0.1026 vs >= 0.20   FAIL  [registered PASS+POSITIVE -> MISSED; sign POSITIVE]
+   -> BAR 2 agree_w 0.7582 vs >= 0.80   FAIL  [registered PASS -> MISSED]
+
+   B33 -- the same three shares cut by axis and by anchor, so a pass over a structured
+          minority is visible:
+   cut                                 agree_full   agree_w   margin   cells
+   axis  gender                            0.6484    0.7473   0.0989     182
+   axis  income                            0.6319    0.7308   0.0989     182
+   axis  urbanicity                        0.6868    0.7967   0.1099     182
+   anchor g20_any                          0.6337    0.7729   0.1392     273
+   anchor account_t_d                      0.6777    0.7436   0.0659     273
+
+------------------------------------------------------------------------------------------------------------
+SECONDARY -- flip_sub: share of triples changing the SIGN of r_w AT MAGNITUDE
+             (|r_w| >= 0.30 on both sides, opposite signs).  BAR < 0.05.
+             Declared INFORMED BY E80's 0.0056 on the OTHER three axes -- this is an
+             out-of-sample test of that number, not a re-reading of it.
+------------------------------------------------------------------------------------------------------------
+   flip_sub = 0.0055  (3 of 546)
+   E78's anchor-side comparator: 16 of 53 items (0.302) flipped sign across anchors.
+   -> SECONDARY BAR PASS  [registered prediction PASS -> HIT]
+   the flipping triples:
+      fin24aSD             income       g20_any        +0.518 / -0.392
+      fin34c               gender       account_t_d    -0.319 / +0.821
+      fin34c               gender       g20_any        -0.552 / +0.520
+
+------------------------------------------------------------------------------------------------------------
+REGISTERED COMPANION (B33; a companion, not a bar) -- of the DISAGREEING triples, how many
+   are a `mixed-lens` on exactly ONE side?  E80's post-hoc figure was 80.7%,
+   tested here OUT OF SAMPLE on three axes it never saw.
+------------------------------------------------------------------------------------------------------------
+   disagreeing triples (agree_full)      : 188 of 546
+      `mixed-lens` on exactly ONE side    : 161 (85.6%)   [E80: 80.7%]
+      TWO DIFFERENT SUBSTANTIVE classes   : 27 (14.4%)   = 4.9% of ALL triples
+
+   The ten most common disagreeing class pairs:
+      aligned / mixed-lens                                73  (38.8% of disagreements)
+      independent / mixed-lens                            54  (28.7% of disagreements)
+      mixed-lens / restatement                            17  ( 9.0% of disagreements)
+      counter-moving / mixed-lens                         17  ( 9.0% of disagreements)
+      aligned / independent                               16  ( 8.5% of disagreements)
+      counter-moving / independent                        10  ( 5.3% of disagreements)
+      aligned / restatement                                1  ( 0.5% of disagreements)
+
+      |delta r_w| between subgroups, ALL triples mean   0.1474  median   0.1069  min   0.0001  max   1.1405
+   mean |delta r_w| among triples agreeing on agree_w    0.1052
+   mean |delta r_w| among triples DISagreeing on agree_w 0.2796
+
+------------------------------------------------------------------------------------------------------------
+B39 -- WHICH TERM OF THE GRID THE PRIMARY TESTS, with the variance decomposition of r_w
+       over the balanced items x 6 subgroup-cells x 2 anchors grid.
+------------------------------------------------------------------------------------------------------------
+   term                                    share of Var(r_w)
+   between ITEMS                                      74.1%
+   between ANCHORS                                     4.1%
+   SUBGROUP within axis                                0.2%
+   between AXES                                        0.0%
+   residual / interactions                            21.6%
+
+   THE REGISTERED PRIMARY TESTS THE SUBGROUP-WITHIN-AXIS TERM, decomposed into a SIGN
+   component and a LENS component.  B39's obligation is to say so BEFORE reading the
+   number; the registration did, and the number is printed here beside it.
+
+------------------------------------------------------------------------------------------------------------
+B6 -- COUNTRY BOOTSTRAP, 2000 draws: economies resampled with replacement and the WHOLE
+      grid recomputed inside each draw (the items are NOT resampled).  All three statistics.
+------------------------------------------------------------------------------------------------------------
+   statistic          point      95% percentile interval     bar                verdict
+   margin            0.1026   [  0.0220,   0.1319]     0.20              BELOW bar
+   agree_w           0.7582   [  0.6190,   0.7637]     0.80              BELOW bar
+   agree_full        0.6557   [  0.5458,   0.6795]       --  (reported, not a bar)
+   usable draws: 2000 of 2000
+   share of draws with margin >= 0.20: 0.0000
+   share of draws with agree_w >= 0.80: 0.0000
+
+============================================================================================================
+VERDICT (registered rule: keep iff BOTH bars clear AND both bootstrap intervals lie ABOVE
+         their bars)
+============================================================================================================
+   BAR 1  margin   0.1026 vs >= 0.20          FAIL
+   BAR 2  agree_w  0.7582 vs >= 0.80          FAIL
+   BOOTSTRAP margin [0.0220, 0.1319]   NOT above the bar
+   BOOTSTRAP agree_w [0.6190, 0.7637]  NOT above the bar
+   SECONDARY flip_sub 0.0055 vs < 0.05      PASS
+   => DISCARD
+
+   REGISTERED FAILURE BRANCH: the bar that failed is named above.  Where `margin` is small,
+   the subpopulation qualifier is SUBSTANTIVE and not merely a lens artifact.
+   B22: every statistic above is CROSS-ECONOMY VARIATION MEASURED INSIDE A SUBPOPULATION.
+        It is not a within-country statement and is not worded as one.
+   B23: single-wave design -- every pass count above is `k of N (of which 0 multi-window)`,
+        and no cell is described as invariant, replicated or all-windows.
+   B14/B16/B20-path: not engaged.  B20's denominator clause is discharged by the fixed
+        six-cell intersection -- the same economies populate every cell of the grid.
+   B26: declared in advance -- no status of any existing finding moves upward here.

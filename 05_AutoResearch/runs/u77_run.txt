@@ -1,0 +1,92 @@
+============================================================================================================
+U77 — identify the country twin of micro fin22a (formal borrowing), 2024, all economies
+============================================================================================================
+B30 fin22a value set [1.0, 2.0, 3.0, 4.0]  null 41136
+B30 fin22a_1 value set [1.0, 2.0, 3.0, 4.0]  null 114523
+B30 borrowed value set [0.0, 1.0]  null 41136
+
+ANCHOR borrowed vs borrow_any_t_d: n 98, median |dev| 0.000pp, p90 0.000, max 0.000 -> ok True
+
+GRID (n / median |dev| / p90 / max, pp):
+  C1 fin22a==1 | base 1-4          x fin22a              : n  98  med   2.932  p90  11.469  max  30.167  
+  C1 fin22a==1 | base 1-4          x fin22a_1            : n  77  med   5.299  p90  14.011  max  28.565  
+  C1 fin22a==1 | base 1-4          x fin22a_22a1_22g_d   : n  98  med   4.523  p90  16.760  max  31.077  
+  C2 fin22a==1 | base 1-2          x fin22a              : n  98  med   2.885  p90  11.396  max  30.139  
+  C2 fin22a==1 | base 1-2          x fin22a_1            : n  77  med   5.321  p90  14.030  max  28.565  
+  C2 fin22a==1 | base 1-2          x fin22a_22a1_22g_d   : n  98  med   4.516  p90  16.693  max  31.040  
+  C3 fin22a|fin22a_1 | base 1-4    x fin22a              : n  98  med   3.527  p90  13.781  max  29.693  
+  C3 fin22a|fin22a_1 | base 1-4    x fin22a_1            : n  77  med   6.302  p90  13.424  max  30.162  
+  C3 fin22a|fin22a_1 | base 1-4    x fin22a_22a1_22g_d   : n  98  med   2.775  p90  11.469  max  29.903  
+  C4 fin22a==1 | borrowers         x fin22a              : n  98  med   3.168  p90  11.359  max  23.982  
+  C4 fin22a==1 | borrowers         x fin22a_1            : n  77  med  10.026  p90  23.834  max  46.793  
+  C4 fin22a==1 | borrowers         x fin22a_22a1_22g_d   : n  98  med   4.153  p90  14.062  max  24.220  
+  C5 C1 unweighted                 x fin22a              : n  98  med   2.271  p90  10.412  max  31.023  
+  C5 C1 unweighted                 x fin22a_1            : n  77  med   5.157  p90  13.540  max  29.625  
+  C5 C1 unweighted                 x fin22a_22a1_22g_d   : n  98  med   4.204  p90  13.775  max  32.022  
+
+CLASSIFICATION: UNRESOLVED
+
+DIAGNOSTICS (C1 x fin22a; printed in every case, earn nothing):
+  signed dev median -2.932pp; share micro > country 0%; median ratio micro/country 0.770 (IQR 0.580-0.892)
+  by region: East Asia & Pacific (excluding high income) -1.34 (n 9); Europe & Central Asia (excluding high income) -4.17 (n 17); High income -12.12 (n 6); Latin America & Caribbean (excluding high income) -6.98 (n 16); Middle East & North Africa (excluding high income) -3.87 (n 10); South Asia (excluding high income) -0.95 (n 5); Sub-Saharan Africa (excluding high income) -0.80 (n 35)
+  by income: High income -12.12 (n 6); Low income -0.63 (n 16); Lower middle income -1.46 (n 40); Upper middle income -5.43 (n 36)
+  economies |dev| > 2pp: 56 of 98
+    TUR: micro 11.33 country 41.50 dev -30.17 | C3 11.80 country fin22a_1 3.63
+    BRA: micro 15.84 country 45.92 dev -30.08 | C3 18.18 country fin22a_1 9.02
+    HRV: micro 14.18 country 37.77 dev -23.60 | C3 14.18 country fin22a_1 nan
+    CHN: micro 19.01 country 40.75 dev -21.74 | C3 19.01 country fin22a_1 nan
+    SAU: micro 8.80 country 30.13 dev -21.33 | C3 9.45 country fin22a_1 3.17
+    ARG: micro 9.11 country 29.27 dev -20.16 | C3 13.78 country fin22a_1 7.48
+    UKR: micro 14.27 country 28.62 dev -14.35 | C3 14.27 country fin22a_1 nan
+    MKD: micro 12.33 country 25.76 dev -13.43 | C3 12.33 country fin22a_1 nan
+    ROU: micro 7.11 country 20.20 dev -13.08 | C3 7.11 country fin22a_1 nan
+    SRB: micro 10.34 country 22.54 dev -12.19 | C3 10.34 country fin22a_1 nan
+    POL: micro 8.29 country 19.44 dev -11.16 | C3 8.29 country fin22a_1 nan
+    MUS: micro 9.08 country 18.88 dev -9.80 | C3 9.14 country fin22a_1 0.15
+    IRN: micro 13.17 country 22.88 dev -9.71 | C3 14.60 country fin22a_1 1.84
+    CRI: micro 4.66 country 14.23 dev -9.58 | C3 4.66 country fin22a_1 nan
+    VEN: micro 4.74 country 13.79 dev -9.05 | C3 6.93 country fin22a_1 2.84
+    DOM: micro 19.85 country 28.63 dev -8.78 | C3 21.05 country fin22a_1 5.90
+    MEX: micro 6.52 country 14.84 dev -8.32 | C3 6.83 country fin22a_1 0.59
+    PER: micro 12.49 country 20.06 dev -7.57 | C3 13.84 country fin22a_1 3.60
+    MYS: micro 7.20 country 14.52 dev -7.33 | C3 7.89 country fin22a_1 1.90
+    BLZ: micro 11.37 country 18.53 dev -7.17 | C3 11.74 country fin22a_1 0.67
+    PAN: micro 7.82 country 14.68 dev -6.86 | C3 9.64 country fin22a_1 3.84
+    ECU: micro 9.29 country 16.08 dev -6.80 | C3 9.38 country fin22a_1 0.78
+    MNE: micro 9.14 country 15.90 dev -6.76 | C3 9.14 country fin22a_1 nan
+    KAZ: micro 26.49 country 32.78 dev -6.29 | C3 26.49 country fin22a_1 1.06
+    LBY: micro 6.73 country 12.17 dev -5.44 | C3 6.73 country fin22a_1 nan
+    BOL: micro 12.80 country 18.23 dev -5.43 | C3 14.08 country fin22a_1 1.59
+    IRQ: micro 5.42 country 10.84 dev -5.42 | C3 6.82 country fin22a_1 2.67
+    GEO: micro 19.33 country 24.41 dev -5.08 | C3 19.33 country fin22a_1 nan
+    BIH: micro 6.86 country 11.69 dev -4.83 | C3 6.86 country fin22a_1 nan
+    PSE: micro 2.10 country 6.80 dev -4.69 | C3 2.20 country fin22a_1 0.09
+    PRY: micro 12.91 country 17.57 dev -4.67 | C3 17.13 country fin22a_1 7.89
+    ZAF: micro 7.91 country 12.35 dev -4.44 | C3 8.86 country fin22a_1 1.68
+    COL: micro 7.99 country 12.40 dev -4.41 | C3 9.14 country fin22a_1 3.05
+    BGR: micro 9.79 country 13.96 dev -4.17 | C3 9.79 country fin22a_1 nan
+    JOR: micro 8.18 country 12.25 dev -4.07 | C3 8.77 country fin22a_1 1.28
+    NAM: micro 10.72 country 14.56 dev -3.84 | C3 18.45 country fin22a_1 9.95
+    LBN: micro 2.21 country 5.89 dev -3.68 | C3 2.25 country fin22a_1 0.04
+    LKA: micro 14.46 country 18.10 dev -3.63 | C3 14.73 country fin22a_1 0.36
+    THA: micro 13.34 country 16.93 dev -3.59 | C3 15.26 country fin22a_1 3.18
+    XKX: micro 6.05 country 9.62 dev -3.56 | C3 6.05 country fin22a_1 nan
+    TJK: micro 13.53 country 17.06 dev -3.53 | C3 13.60 country fin22a_1 0.34
+    SLV: micro 7.84 country 11.34 dev -3.50 | C3 8.25 country fin22a_1 0.51
+    EGY: micro 5.99 country 9.42 dev -3.44 | C3 7.00 country fin22a_1 1.04
+    OMN: micro 5.49 country 8.83 dev -3.34 | C3 5.49 country fin22a_1 nan
+    SEN: micro 14.25 country 17.56 dev -3.30 | C3 20.50 country fin22a_1 11.28
+    ALB: micro 7.57 country 10.85 dev -3.28 | C3 7.57 country fin22a_1 nan
+    MDA: micro 6.70 country 9.80 dev -3.10 | C3 6.70 country fin22a_1 nan
+    AZE: micro 19.19 country 22.22 dev -3.03 | C3 19.19 country fin22a_1 nan
+    VNM: micro 4.68 country 7.67 dev -2.99 | C3 5.12 country fin22a_1 0.77
+    ARM: micro 20.30 country 23.18 dev -2.88 | C3 20.86 country fin22a_1 1.94
+    BWA: micro 5.27 country 8.14 dev -2.88 | C3 21.02 country fin22a_1 19.40
+    DZA: micro 3.69 country 6.54 dev -2.85 | C3 3.69 country fin22a_1 nan
+    KGZ: micro 14.80 country 17.59 dev -2.79 | C3 15.34 country fin22a_1 1.66
+    MRT: micro 10.56 country 13.33 dev -2.77 | C3 10.56 country fin22a_1 nan
+    MOZ: micro 3.85 country 6.28 dev -2.43 | C3 12.68 country fin22a_1 10.18
+    UZB: micro 9.65 country 11.75 dev -2.10 | C3 9.65 country fin22a_1 nan
+  r(micro C1, country fin22a) across economies +0.7734
+
+wrote u77_grid.csv, u77_economies.csv

@@ -1,0 +1,41 @@
+======================================================================================================================
+U47x -- EXPLORATORY structural mapping pass on the UNTOUCHED micro `fin` columns
+Logged BEFORE the U47 registration (peek rule).  Structure only: NO correlation, NO class.
+======================================================================================================================
+   micro columns (excluding ids/weights)                    : 192
+   touched by the ledger                                    : 192 (100.0%)
+   UNTOUCHED                                                : 0
+   of those in coverage.py's `fin` catch-all module          : 0
+      
+   EXCLUDED with the reason declared at registration         : 0
+      
+      (the `con` routing-fork and digital-risk families E82/U45/U46/E83 have just worked;
+       B3's breadth purpose is not served by re-entering them)
+   U47x SCOPE                                               : 0 columns
+
+----------------------------------------------------------------------------------------------------------------------
+B30 -- value set, detected scheme, affirmative code, denominator, asked share, M2 economies
+----------------------------------------------------------------------------------------------------------------------
+col          n_nonmiss n_econ M2 econ ask_med% distinct scheme         aff   aff%  twin  values
+
+   'ask_med%' is the median over economies that field the column of the share of that economy's
+   respondents for whom it is non-missing -- the asked-set rate the B42 leg partials out.
+   'twin' = a country-file column of the SAME NAME exists (M3 is then available).
+   U47x ENDS HERE.  Nothing above is an outcome and no status rests on it.
+
+======================================================================================================================
+U47 -- REGISTERED four-way orientation screen, with a PROSPECTIVE B42 LEG
+pan_dev-free frame: the 2024 country file's group=='all' rows.  Anchors ['g20_any', 'account_t_d', 'save_any_t_d']
+(primary ['g20_any', 'account_t_d']; save_any_t_d reported under B38).
+OBJECT MEASURED (B22): CROSS-ECONOMY VARIATION.  Single wave, cross-sectional.
+======================================================================================================================
+
+----------------------------------------------------------------------------------------------------------------------
+FAMILY -- three eligibility clauses, drop reason COMPUTED per column (B30 clause 2)
+----------------------------------------------------------------------------------------------------------------------
+   economies carrying all three anchors and pop_adult in 2024 : 98
+   ELIGIBLE                                                   : 0 columns
+      
+   DROPPED, with the reason computed                           : 0
+
+NO COLUMN IS ELIGIBLE.  DISCARD ON COVERAGE as registered.

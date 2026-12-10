@@ -1,0 +1,87 @@
+========================================================================================================
+U33x — EXPLORATORY mapping pass on the micro `fin17` saving-modes block (peek rule)
+========================================================================================================
+
+FULL MODULE BASE: 102954 respondents, 98 economies (the set carrying `saved`, `fin17a`, `fin17c` — U24/U28/U29/U30's base)
+
+1) BLOCK STRUCTURE
+col       nonnull  econ                  base?  code distribution (weighted % of nonnull)
+fin17a     102954    98       FULL module base  {1: 20.57, 2: 78.76, 3: 0.28, 4: 0.39}
+fin17b      29567    77  conditional subsample  {1: 46.84, 2: 52.8, 3: 0.22, 4: 0.14}
+fin17c     102954    98       FULL module base  {1: 15.2, 2: 84.14, 3: 0.35, 4: 0.31}
+fin17d      26168    90  conditional subsample  {1: 15.07, 2: 45.36, 3: 35.23, 4: 3.24, 5: 1.1}
+fin17e      31417    98  conditional subsample  {1: 35.44, 2: 62.36, 3: 1.88, 4: 0.33}
+fin17f      31417    98  conditional subsample  {1: 30.91, 2: 68.69, 3: 0.21, 4: 0.19}
+
+   filter profile of the conditional columns (weighted rates inside the asked sample)
+col       account    saved  fin17a=1  anydigpay   educ2+
+fin17b      87.94    73.45    27.06    85.92    63.85
+fin17d      94.86   100.00    68.83    88.14    70.99
+fin17e      95.00    99.09    72.38    89.11    70.31
+fin17f      95.00    99.09    72.38    89.11    70.31
+
+2) CODING DECISION — residual codes 3/4/5, two treatments, decided by M3 below
+3) M3 IDENTIFICATION against the country file (2024, group=='all')
+col               treatment  econ  median|dev|   max|dev|  admissible (<=1.00pp median)
+fin17a          residual->0    98        0.000      0.000  YES
+fin17a    residual->missing    98        0.039      2.236  YES
+fin17b          residual->0    77       27.298     59.375  NO
+fin17b    residual->missing    77       27.422     59.375  NO
+fin17c          residual->0    98        0.000      0.000  YES
+fin17c    residual->missing    98        0.025      1.051  YES
+fin17e          residual->0    98       19.812     61.177  NO
+fin17e    residual->missing    98       20.776     61.772  NO
+fin17f          residual->0    98       18.208     44.770  NO
+fin17f    residual->missing    98       18.616     44.889  NO
+
+4) DENOMINATOR ARITHMETIC on the full module base
+   saved (any)           49.37%   population denominator
+   fin17a (formal)       20.57%   ->  41.7% of savers
+   fin17c (informal)     15.20%   ->  30.8% of savers
+   Kish neff on the base weights: 67,226 against a nominal 102,954
+
+========================================================================================================
+U33 — REGISTERED. Is `fin17c` (informal saving mode) RESOURCE-graded rather than ACCESS-graded?
+========================================================================================================
+
+Coding in force for the primary: residual -> 0 (M3 median |dev| 0.000pp; the other treatment gives 0.025pp)
+
+PRIMARY — `fin17c`, POPULATION denominator (all adults in the 98 module economies)
+--------------------------------------------------------------------------------------------------------
+  LEG 1 education (sec+ minus prim-)    14.12 vs  16.60  gap   -2.48pp  [  -4.68,  -0.31]  log-odds -0.191 [-0.343,-0.026]  n 67457/35073  econ 98
+  LEG 2 access    (acct minus unbanked)  17.67 vs  11.19  gap   +6.48pp  [  +4.55,  +8.33]  log-odds +0.533 [+0.379,+0.688]  n 67131/35823  econ 98
+    leg 1 bar: gap <= -5pp AND log-odds <= -0.20   -> FAIL
+    leg 2 bar: |gap| < 5pp AND CI contains zero    -> FAIL
+
+  LEG 3 — within-country generality (M2: unweighted n >= 100 in BOTH education cells)
+    qualifying economies 89 of 98 (9 fail M2); negative in 20 = 22.5% (bar 75%) -> FAIL; median gap +3.45pp
+
+  >>> REGISTERED VERDICT: DISCARD  (legs 0/0/0)
+
+SECONDARY 1 (no bar) — the same two gaps on the SAVER-CONDITIONAL denominator (saved == 1)
+--------------------------------------------------------------------------------------------------------
+  education   25.27 vs  40.45  gap  -15.18pp  [ -19.02, -11.46]  log-odds -0.697 [-0.865,-0.536]  n 38489/14018  econ 98
+  access      28.72 vs  37.76  gap   -9.04pp  [ -12.63,  -5.42]  log-odds -0.409 [-0.568,-0.254]  n 41994/10686  econ 98
+  denominator effect: education -2.48 -> -15.18pp (-12.70); access +6.48 -> -9.04pp (-15.52)
+
+SECONDARY 2 (registered signs) — the internal reference and the rest of the block
+--------------------------------------------------------------------------------------------------------
+col            base                           educ gap                         access gap
+fin17a       102954    +15.21pp lo +1.008 [+12.65,+18.01]    +30.24pp lo +3.213 [+25.87,+35.00]
+fin17b        29567    +10.27pp lo +0.416 [ +6.15,+14.02]    +28.73pp lo +1.303 [+25.10,+32.54]
+fin17c       102954     -2.48pp lo -0.191 [ -4.55, -0.34]     +6.48pp lo +0.533 [ +4.59, +8.41]
+fin17e        31417     +4.55pp lo +0.202 [ -0.42,+10.33]    +22.34pp lo +1.246 [+17.32,+27.25]
+fin17f        31417     +0.45pp lo +0.021 [ -6.92, +7.65]    +16.64pp lo +0.961 [+13.01,+19.71]
+  registered: fin17a education POSITIVE and access POSITIVE AND LARGE (the U28-Secondary-3 device)
+
+SECONDARY 3 (no bar) — the absorption line, for continuity only; NOT the primary
+--------------------------------------------------------------------------------------------------------
+  unconditional education gap -2.48pp; account-conditional -4.88pp -> absorption -96.8%
+  (U24 usage 56.9% - U24 welfare 8.6% - U28 liability -2.0% - U30 saving behaviour)
+
+GATES AND INFERENCE
+--------------------------------------------------------------------------------------------------------
+  M1 weighted throughout (enforced by micro.py). M2 smallest reported cell n = 35,073.
+  B10 Kish neff 67,226 against a nominal 102,954 — no significance language attaches to either.
+  B6 economy-cluster bootstrap, 2000 draws, on every gap above.
+  Single wave (2024). Cross-sectional description only — no trend language.

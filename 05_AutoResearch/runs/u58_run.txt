@@ -1,0 +1,35 @@
+============================================================================================================
+U58 — women's account deficit within developing economies, reweighted to men's age/education (DFL), 2024
+============================================================================================================
+B46 worked cell: men 60, women 50, women at men's age/educ 52 -> D +10, A +2, R +8, share 0.80.
+B30 account value set [0, 1]  null 0
+B30 female value set [1, 2]  null 0
+B30 educ value set [1.0, 2.0, 3.0]  null 588
+B30 inc_q value set [1.0, 2.0, 3.0, 4.0, 5.0]  null 1020
+B30 emp_in value set [1.0, 2.0]  null 4020
+B30 internet_use value set [0, 1]  null 0
+B30 urbanicity value set [1.0, 2.0]  null 2526
+income-group map missing for economies: []
+all with account/female/wgt 144,090; complete case on PRE+DOWN 138,489 (3.89% dropped)
+M3: {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 137}
+developing economies 91 (high-income 47); M2 91 of 91
+Kish neff: economy-cluster 87.1 of 91; respondent-level 60,797 of 92,522
+
+raw D +8.17pp (unweighted-econ mean +8.74); log-odds D +0.395
+PRIMARY  A_pre +0.98pp [+0.56,+1.40]   R_pre +7.19pp [+5.46,+8.87]   share R/D 0.880
+  (c) log-odds residual +0.348 [+0.259,+0.436]
+  (d) B28 breadth 75 of 91 = 0.824
+  (e) unweighted R_pre +7.36pp
+  legs {'a D>=3 & share>=.60': True, 'b R CI lower>0': np.True_, 'c logit resid CI lower>0': np.True_, 'd breadth>=.60': True, 'e unweighted R>0': True}
+VERDICT (primary): KEEP
+PREDICTION increment beyond PRE: inc_q +0.77pp  emp_in +3.62pp  internet_use +0.98pp -> largest emp_in -> HIT
+
+SECONDARIES (no bars)
+  SEC1 FULL A +5.80pp -> residual +2.36pp (share 0.289)
+  SEC2 alone: ageb -0.34  educ +1.23  inc_q +1.38  emp_in +4.18  internet_use +1.53
+  SEC3 urbanicity subset 91 economies: D +8.20  A_pre +0.99  A_pre+urb +0.84
+  SEC4 high-income n 47: D +1.88  A_pre +0.31  A_full +1.20
+  SEC5 share of women's weight at cap 0.0000; uncapped A_pre +0.98
+  SEC6 LOO largest move of R_pre -0.30pp (Algeria); without top-5 (India, Indonesia, Brazil, Pakistan, Nigeria): D +8.19 R_pre +7.20
+       pop_adult-weighted: D +6.49  R_pre +5.63
+  SEC9 M2 economies with R_pre < 0 (16): Philippines -11.4, Lao PDR -11.1, Uzbekistan -5.8, Argentina -4.1, Namibia -3.9, Georgia -3.8, Bulgaria -1.7, Indonesia -1.3, Thailand -1.3, India -1.2, Mongolia -1.2, Venezuela, RB -0.9

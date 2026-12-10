@@ -1,0 +1,68 @@
+========================================================================================================
+E80x -- EXPLORATORY.  Agenda item 33.8 was ANSWERED by E79 before it was written.
+Source: e79_grid.csv, committed 2026-09-18.  Earns nothing; writes no status (B26).
+========================================================================================================
+
+E79's family rule -- every numeric non-`con` country column whose 2024 pan_dev common set with
+all three anchors reaches 40 economies -- contains section 8's four counter-moving margins BY
+CONSTRUCTION.  The twelve cells item 33.8 asks for were therefore computed, and saved, a day
+before the item was written.
+
+--------------------------------------------------------------------------------------------------------
+THE TWELVE CELLS (plus fin31d_s, the variant section 8 actually cites for the fin31 margin)
+--------------------------------------------------------------------------------------------------------
+   item                n                          g20_any                      account_t_d                     save_any_t_d
+                              r_w     r_u           class       r_w     r_u           class       r_w     r_u           class 
+   fin31d             71   -0.401  -0.358  counter-moving   -0.268  -0.205     independent   -0.178  -0.433      mixed-lens 
+   fin31d_s           59   -0.730  -0.713  counter-moving   -0.301  -0.584  counter-moving   -0.285  -0.404      mixed-lens 
+   fin34c             71   -0.552  -0.486  counter-moving    0.024  -0.416      mixed-lens   -0.435  -0.290      mixed-lens 
+   fin22d             76   -0.557  -0.400  counter-moving   -0.160  -0.500      mixed-lens   -0.449   0.144      mixed-lens 
+   fin32_n33_34c      71   -0.518  -0.463  counter-moving    0.083  -0.383      mixed-lens   -0.434  -0.288      mixed-lens 
+
+--------------------------------------------------------------------------------------------------------
+ITEM 33.8's KEEP CONDITION: 'class preserved on all three anchors'
+--------------------------------------------------------------------------------------------------------
+   fin31d           classes ['counter-moving', 'independent', 'mixed-lens']  -> NOT preserved
+   fin31d_s         classes ['counter-moving', 'mixed-lens']  -> NOT preserved
+   fin34c           classes ['counter-moving', 'mixed-lens']  -> NOT preserved
+   fin22d           classes ['counter-moving', 'mixed-lens']  -> NOT preserved
+   fin32_n33_34c    classes ['counter-moving', 'mixed-lens']  -> NOT preserved
+
+   PRESERVED on all three anchors: 0 of 5 items (0.0%)
+   -> item 33.8's KEEP CONDITION FAILS; the FAILURE BRANCH it stated in advance is the one that fires.
+
+--------------------------------------------------------------------------------------------------------
+WHAT THE CELLS SAY, read against E78's anchor-agreement result (B38)
+--------------------------------------------------------------------------------------------------------
+   Every one of the four margins is `counter-moving` against `g20_any` and against NOTHING ELSE.
+   Against `account_t_d` : fin31d independent, fin31d_s counter-moving, fin34c mixed-lens, fin22d mixed-lens, fin32_n33_34c mixed-lens
+   Against `save_any_t_d`: fin31d mixed-lens, fin31d_s mixed-lens, fin34c mixed-lens, fin22d mixed-lens, fin32_n33_34c mixed-lens
+
+   E78's 53-item agreement was 9 of 53 (0.170).  On section 8's own four margins it is 0 of 5.
+   The margins are not an exception to B38; they are the extreme case of it.
+
+--------------------------------------------------------------------------------------------------------
+SIGN-AT-MAGNITUDE FLIPS across anchors (B38's own diagnostic, applied to these five items)
+--------------------------------------------------------------------------------------------------------
+   item               min r_w   max r_w     range  flips sign at |r_w| >= 0.30?
+   fin31d              -0.401    -0.178     0.223  no
+   fin31d_s            -0.730    -0.285     0.446  no
+   fin34c              -0.552     0.024     0.576  no
+   fin22d              -0.557    -0.160     0.397  no
+   fin32_n33_34c       -0.518     0.083     0.600  no
+
+========================================================================================================
+READING (exploratory; binds nothing, and NO status moves -- B26)
+========================================================================================================
+1. Item 33.8's failure branch fires: an orientation class on these four margins is
+   ANCHOR-SPECIFIC.  All four are counter-moving against the digital-payment headline and
+   none of them is counter-moving against either of the other two anchors.
+2. PAPER_DRAFT_v11 ALREADY CARRIES THE CORRECTED WORDING.  Its correction 1 reworded every
+   orientation class as 'counter-moving AGAINST THE DIGITAL-PAYMENT HEADLINE'.  So item 33.8
+   CLOSES WITHOUT OPENING A CORRECTION: the draft is already entitled to what it prints.
+3. The methodological point is the one worth keeping: the agenda called this 'the cheapest
+   outstanding test in the paper and the highest-priority live item' ONE DAY AFTER the
+   previous cycle had computed and committed the answer.  A mechanically-chosen family is
+   wide enough to answer questions nobody has asked yet, and the ledger has no index of what
+   its own saved grids contain.  That is a registrable gap in the loop's bookkeeping, not in
+   its statistics.

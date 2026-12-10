@@ -1,0 +1,54 @@
+============================================================================================================
+E121 — age gap in account ownership, 2014 -> 2024 narrowing vs mobile-money expansion, developing panel
+============================================================================================================
+B46 worked cell: A dM +40, N +0.5; B dM +2, N 0; C dM +15, N +0.2 -> r POSITIVE -> 'where mobile money spread most, the young closed more of their account gap with adults 25+'.
+
+G3: registry headline columns account_t_d, mobileaccount_t_d
+G4 account_t_d 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 account_t_d 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 mobileaccount_t_d 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 57, 'pop_share': 0.645}
+G4 mobileaccount_t_d 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 62, 'pop_share': 0.713}
+
+B20 set (age cells 2014/17/21/24, mobile 2014 & 2024, pop): n 53 (developing panel 77)
+  dropped 24, 33.6% of dev pop; largest ['China', 'Russian Federation', 'Ukraine', 'Algeria']
+B51: sub-100 2024 age_cat cells in the listing 44; in the set 0 [] (2024-only listing)
+
+B16 — HEADLINE level paths first (group all, same set, median %; mobile n non-null):
+  mobileaccount_t_d: 2014 2.8 (n 53)  2017 10.3 (n 50)  2021 21.8 (n 52)  2024 32.8 (n 53)
+  account_t_d: 2014 35.6 (n 53)  2017 45.8 (n 53)  2021 52.4 (n 53)  2024 59.3 (n 53)
+age gap path, account_t_d (log-odds median / pop-weighted mean; pp median; share 25+ ahead):
+  2014: +0.650 / +0.542   pp +11.92   ahead 91%
+  2017: +0.401 / +0.575   pp +8.39   ahead 94%
+  2021: +0.354 / +0.481   pp +6.24   ahead 87%
+  2024: +0.410 / +0.465   pp +7.84   ahead 83%
+X = dM median +24.6pp (IQR +14.4 to +41.7); dA median +20.0; N median +0.161, share narrowed 64%
+PRIMARY set n 53; B6 Kish neff 6.76 of 53; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: India, Indonesia, Brazil, Pakistan, Nigeria
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — r(dM, N)
+------------------------------------------------------------------------------------------------------------
+r_w +0.348 [-0.089,+0.618]   r_u +0.133 [-0.207,+0.455]
+G6/E4: r_w without top-5 +0.181, retention 0.52, ok True; r_u without top-5 +0.104
+lens passes: w False  u False
+VERDICT (primary): DISCARD
+PREDICTION: r_u(dM,N) +0.133 - r_u(dA,N) +0.209 = -0.076 -> MISS   (r_w(dA,N) -0.273)
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 partial r(dM, N | dA): w +0.423  u +0.010   (r(dM, dA): w +0.191 u +0.599)
+SEC2 pp twin r(dM, N_pp): w +0.336  u +0.165
+SEC3 age gap ON mobile money itself (25+ minus 15-24, pp; median, n, share 25+ ahead):
+  2014: +1.77 (n 10, ahead 60%)
+  2017: -0.23 (n 25, ahead 44%)
+  2021: -0.90 (n 40, ahead 45%)
+  2024: -0.08 (n 48, ahead 50%)
+SEC4 sub-span 2014->2021 r(dM, N) (n 52): w +0.646  u +0.201
+SEC5 LOO range u [+0.064, +0.267]  w [+0.199, +0.412] (largest-w-move Brazil)
+SEC6 region-demeaned r_u +0.072
+SEC7 2014 mobile LEVEL -> N: w +0.071  u -0.047
+SEC8 B52 adjacent-wave r_u of G: +0.265, +0.456, +0.544; 10-year +0.204
+SEC9 Kish neff 6.76 of 53
+
+wrote e121_cells.csv

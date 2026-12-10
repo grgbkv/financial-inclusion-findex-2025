@@ -1,0 +1,62 @@
+============================================================================================================
+E130 — age_cat borrow_any_t_d cell construction by wave (exploratory audit; agenda 85.3)
+============================================================================================================
+B46 worked cell: A all 40 / 25+ 44 / 15-24 24 -> s 0.80; account_t_d all 60 / 25+ 64 / 15-24 44 -> s 0.80 -> |diff| 0 -> consistent; borrow 15-24 46 -> all 40 outside [44,46] -> bracket fail.
+G3: DECLARED outside the registry (borrow_any_t_d, as E120/E128)
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+
+E128 balanced set reproduced from e128_cells.csv: n 70
+
+B16/B60 — median level paths on E128's set (%; all / 25+ / 15-24):
+  borrow_any_t_d 2014: 47.0 / 50.1 / 38.3  2017: 44.2 / 45.9 / 38.7  2021: 48.2 / 49.8 / 42.7  2024: 62.7 / 64.1 / 55.4
+  account_t_d  2014: 34.7 / 39.1 / 27.6  2017: 45.3 / 47.9 / 35.3  2021: 51.7 / 54.2 / 46.2  2024: 58.4 / 62.3 / 52.6
+
+------------------------------------------------------------------------------------------------------------
+CONSTRUCTION STATISTICS (all reporting economies per item x wave)
+------------------------------------------------------------------------------------------------------------
+  borrow_any_t_d 2014: n  77  bracket fail  0 (0.0%)  implied 25+ share median 0.701 IQR 0.092 (n 63)
+  borrow_any_t_d 2017: n  77  bracket fail  0 (0.0%)  implied 25+ share median 0.722 IQR 0.099 (n 47)
+  borrow_any_t_d 2021: n  77  bracket fail  0 (0.0%)  implied 25+ share median 0.752 IQR 0.110 (n 47)
+  borrow_any_t_d 2024: n  76  bracket fail  0 (0.0%)  implied 25+ share median 0.768 IQR 0.101 (n 51)
+  account_t_d  2014: n  74  bracket fail  0 (0.0%)  implied 25+ share median 0.706 IQR 0.101 (n 66)
+  account_t_d  2017: n  77  bracket fail  0 (0.0%)  implied 25+ share median 0.721 IQR 0.108 (n 56)
+  account_t_d  2021: n  77  bracket fail  0 (0.0%)  implied 25+ share median 0.752 IQR 0.094 (n 48)
+  account_t_d  2024: n  77  bracket fail  0 (0.0%)  implied 25+ share median 0.758 IQR 0.126 (n 52)
+
+(ii) median |s_borrow - s_acct| (pp) per wave, economies with both defined:
+  2014: median 0.00pp  p75 0.00  share > 10pp 0.0%  (n 54)
+  2017: median 0.00pp  p75 0.00  share > 10pp 0.0%  (n 38)
+  2021: median 0.00pp  p75 0.00  share > 10pp 0.0%  (n 32)
+  2024: median 0.00pp  p75 0.00  share > 10pp 0.0%  (n 40)
+
+(iii) within-wave r_u(G_borrow, G_acct) (log-odds age gaps), all economies with both:
+  2014: r_u +0.437  (n 74)
+  2017: r_u +0.586  (n 77)
+  2021: r_u +0.291  (n 77)
+  2024: r_u +0.463  (n 76)
+
+------------------------------------------------------------------------------------------------------------
+CLASSIFICATION
+------------------------------------------------------------------------------------------------------------
+  2014: (a) s-diff 0.00 vs max other 0.00 -> False;  (b) bracket fail 0.0% vs max other 0.0% -> False
+  2017: (a) s-diff 0.00 vs max other 0.00 -> False;  (b) bracket fail 0.0% vs max other 0.0% -> False
+  2021: (a) s-diff 0.00 vs max other 0.00 -> False;  (b) bracket fail 0.0% vs max other 0.0% -> False
+  2024: (a) s-diff 0.00 vs max other 0.00 -> False;  (b) bracket fail 0.0% vs max other 0.0% -> False
+CLASSIFICATION: CONSISTENT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARY — E128's r_u(G2014, G2024) dropping economies with a 2014 construction flag
+------------------------------------------------------------------------------------------------------------
+  flagged in 2014: 0 of 70 ()
+  r_u(G14, G24): all +0.272 (E128 +0.27); unflagged n 70 +0.272
+  r_u(G17, G24) on the same unflagged set +0.277 (all +0.277)
+
+------------------------------------------------------------------------------------------------------------
+STEP READING — median 2014->2017 change in the age log-odds gap on E128's set
+------------------------------------------------------------------------------------------------------------
+  borrow_any_t_d  gap medians 2014 +0.524 2017 +0.239 2021 +0.253 2024 +0.286 | median step 14->17 -0.170; 17->21 -0.012; 21->24 +0.044
+  account_t_d     gap medians 2014 +0.683 2017 +0.504 2021 +0.406 2024 +0.411 | median step 14->17 -0.131; 17->21 -0.030; 21->24 +0.015
+STEP READING: borrow -0.170, account -0.131 -> NEITHER
+
+Limitation: subgroup cell respondent n is not in the country file; 2014 cell noise cannot be measured directly.
+wrote e130_cells.csv

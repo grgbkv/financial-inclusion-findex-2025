@@ -1,0 +1,74 @@
+============================================================================================================
+E93 — does within-country gap closing go with headline account growth, across developing economies?
+============================================================================================================
+B46 worked cell: X=+40pp, gap 0.60->0.30 (Y=-0.30) beside flatter economies -> r NEGATIVE -> 'gaps closed most where ownership rose most'.
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+G4 2011: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+B25 parent pan_dev 2024 frame: n 77 Kish neff 7.52
+
+============================================================================================================
+AXIS education: adv 'secondary edu or more' vs disadv 'prim edu or less'
+============================================================================================================
+B20 balanced set n 65; dropped 12 (5.3% of dev pop), largest: Egypt, Arab Rep., Congo, Dem. Rep., Madagascar
+Kish neff 6.77 on n 65 (parent 7.52, B25)
+B16 path   2011  2014  2017  2021  2024
+  headline med   29.43  40.71  48.71  57.50  63.26 | wmean  42.70  56.67  66.55  72.48  77.20
+  gap LO med    +1.251 +1.106 +0.954 +1.017 +1.082 | wmean +1.254 +1.044 +1.139 +1.077 +1.057
+  gap pp med    +21.18 +21.10 +19.90 +20.69 +21.94
+  X mean +30.07pp sd 14.28 | Y mean -0.107 sd 0.570 | share of economies with gap narrowed 61.5%
+PRIMARY r_w -0.291 [-0.590,+0.276]  r_u -0.088 [-0.325,+0.142]  (2000 draws)
+  G6 {'gate': 'G6_jackknife', 'ok': True, 'r_full': -0.291, 'r_droptop': -0.082, 'n': 65}  E4 retention 0.28  -> counted False
+  B13 pp twin r_w -0.393 r_u +0.085  sign agree w True u False
+  B12 LOO w +0.347 (India)  u -0.050 (Argentina)
+  SECONDARY 1 partial | headline 2011: w -0.206  u +0.033
+  SECONDARY 3 diagnostic windows: 2011->2014 w +0.194 u -0.042 | 2014->2017 w -0.649 u -0.389 | 2017->2021 w +0.472 u +0.181 | 2021->2024 w +0.279 u -0.094
+
+============================================================================================================
+AXIS age_cat: adv 'age 25+' vs disadv 'ages 15-24'
+============================================================================================================
+B20 balanced set n 66; dropped 11 (5.1% of dev pop), largest: Egypt, Arab Rep., Congo, Dem. Rep., Madagascar
+Kish neff 6.80 on n 66 (parent 7.52, B25)
+B16 path   2011  2014  2017  2021  2024
+  headline med   29.55  40.61  48.78  57.75  62.35 | wmean  42.69  56.62  66.52  72.45  77.14
+  gap LO med    +0.634 +0.659 +0.540 +0.406 +0.415 | wmean +0.408 +0.479 +0.271 +0.315 +0.333
+  gap pp med    +11.20 +12.53 +10.85  +6.91  +7.92
+  X mean +29.77pp sd 14.38 | Y mean -0.171 sd 0.665 | share of economies with gap narrowed 63.6%
+PRIMARY r_w +0.170 [-0.338,+0.501]  r_u -0.251 [-0.453,-0.006]  (2000 draws)
+  G6 {'gate': 'G6_jackknife', 'ok': False, 'r_full': 0.17, 'r_droptop': -0.014, 'n': 66}  E4 retention -0.08  -> counted False
+  B13 pp twin r_w -0.046 r_u -0.092  sign agree w False u True
+  B12 LOO w -0.340 (India)  u +0.059 (Lebanon)
+  SECONDARY 1 partial | headline 2011: w +0.260  u -0.145
+  SECONDARY 3 diagnostic windows: 2011->2014 w +0.250 u -0.108 | 2014->2017 w +0.476 u -0.356 | 2017->2021 w -0.127 u -0.206 | 2021->2024 w +0.147 u +0.093
+
+============================================================================================================
+AXIS laborforce: adv 'in laborforce' vs disadv 'out of laborforce'
+============================================================================================================
+B20 balanced set n 61; dropped 16 (32.1% of dev pop), largest: China, Egypt, Arab Rep., Congo, Dem. Rep.
+Kish neff 7.03 on n 61 (parent 7.52, B25)
+B16 path   2011  2014  2017  2021  2024
+  headline med   29.43  40.51  47.76  55.35  60.87 | wmean  34.70  47.99  61.48  66.23  72.40
+  gap LO med    +1.123 +1.079 +0.904 +0.898 +0.948 | wmean +1.000 +0.962 +0.746 +0.722 +0.849
+  gap pp med    +18.04 +21.40 +18.60 +17.61 +18.00
+  X mean +29.13pp sd 14.51 | Y mean -0.194 sd 0.625 | share of economies with gap narrowed 63.9%
+PRIMARY r_w -0.027 [-0.296,+0.363]  r_u -0.021 [-0.274,+0.236]  (2000 draws)
+  G6 {'gate': 'G6_jackknife', 'ok': False, 'r_full': -0.027, 'r_droptop': 0.116, 'n': 61}  E4 retention -4.30  -> counted False
+  B13 pp twin r_w -0.281 r_u +0.160  sign agree w True u False
+  B12 LOO w +0.132 (India)  u -0.052 (Viet Nam)
+  SECONDARY 1 partial | headline 2011: w -0.027  u +0.067
+  SECONDARY 3 diagnostic windows: 2011->2014 w +0.206 u -0.053 | 2014->2017 w -0.145 u -0.094 | 2017->2021 w +0.265 u +0.085 | 2021->2024 w +0.138 u +0.006
+
+============================================================================================================
+VERDICT
+============================================================================================================
+      axis  n   neff    r_w    r_u  retention  partial_w  partial_u  counted  opposite
+ education 65 +6.765 -0.291 -0.088     +0.282     -0.206     +0.033    False     False
+   age_cat 66 +6.795 +0.170 -0.251     -0.082     +0.260     -0.145    False     False
+laborforce 61 +7.032 -0.027 -0.021     -4.296     -0.027     +0.067    False     False
+
+counted axes 0 of 3 (bar 2); opposite-pattern axes 0
+VERDICT: DISCARD

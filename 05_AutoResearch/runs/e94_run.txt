@@ -1,0 +1,39 @@
+============================================================================================================
+E94 — range-matched resampling: does restricting dev economies to the high-income spread reproduce E91?
+============================================================================================================
+B46 worked cell: U +0.60, M +0.35, H +0.30 -> M-U = -0.25 (NEGATIVE, <= -0.10) and |M-H| = 0.05 (<= 0.10): 'restriction brings dev r down to the high-income value'.
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'digital_payment', 'role': 'headline'}
+B20 dev set rebuilt: 71 (expected 71)
+B25 dev Kish neff 7.22 (parent 7.22)
+E91 hi set rebuilt: 40 (expected 40); hi Kish neff 9.19
+
+============================================================================================================
+WINDOW 2014->2017
+============================================================================================================
+-- UNWEIGHTED (primary): target SD 5.50 (dev full SD 10.09); bandwidth h 0.577; accepted 2000 of 5280 attempts
+   H (hi r) +0.254 | dev full r +0.642 | U (plain 40) median +0.646 [+0.517,+0.744]
+   M (matched) median +0.421 [+0.243,+0.608] | M-U -0.225 | |M-H| 0.166 | share matched r <= H 3.7%
+   location: matched mean d g20 +9.38 vs hi mean +4.10 vs dev mean +11.19 | matched median neff 3.96 | Thorndike-corrected H +0.434
+-- WEIGHTED (secondary, no bar): target SD 5.51 (dev full SD 7.97); bandwidth h 0.850; accepted 2000 of 13884 attempts
+   H (hi r) +0.348 | dev full r +0.640 | U (plain 40) median +0.648 [+0.472,+0.804]
+   M (matched) median +0.683 [+0.375,+0.835] | M-U +0.036 | |M-H| 0.335 | share matched r <= H 1.2%
+   location: matched mean d g20 +9.63 vs hi mean +4.10 vs dev mean +11.19 | matched median neff 4.13 | Thorndike-corrected H +0.474
+   PRIMARY legs: Leg1 True  Leg2 False
+
+============================================================================================================
+WINDOW 2017->2021
+============================================================================================================
+-- UNWEIGHTED (primary): target SD 5.44 (dev full SD 9.19); bandwidth h 0.691; accepted 2000 of 5302 attempts
+   H (hi r) +0.324 | dev full r +0.326 | U (plain 40) median +0.335 [+0.133,+0.487]
+   M (matched) median +0.186 [+0.080,+0.417] | M-U -0.150 | |M-H| 0.139 | share matched r <= H 79.7%
+   location: matched mean d g20 +9.00 vs hi mean +5.96 vs dev mean +8.65 | matched median neff 3.98 | Thorndike-corrected H +0.501
+-- WEIGHTED (secondary, no bar): target SD 4.42 (dev full SD 7.41); bandwidth h 0.597; accepted 2000 of 8975 attempts
+   H (hi r) +0.217 | dev full r +0.480 | U (plain 40) median +0.506 [+0.109,+0.664]
+   M (matched) median +0.270 [+0.008,+0.509] | M-U -0.236 | |M-H| 0.053 | share matched r <= H 36.5%
+   location: matched mean d g20 +9.11 vs hi mean +5.96 vs dev mean +8.65 | matched median neff 3.80 | Thorndike-corrected H +0.349
+   PRIMARY legs: Leg1 True  Leg2 False
+
+============================================================================================================
+Leg 1 both windows True; Leg 2 both windows False
+VERDICT: DISCARD — range restriction attenuates but does not reach the high-income value

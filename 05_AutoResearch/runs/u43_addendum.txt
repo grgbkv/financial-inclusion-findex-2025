@@ -1,0 +1,38 @@
+====================================================================================================
+U43 POST-HOC ADDENDUM -- POST-HOC, EARNS NOTHING. Three diagnostics the verdict raises.
+75 qualifying economies (the registered set).
+====================================================================================================
+
+----------------------------------------------------------------------------------------------------
+(i) THE ROUTING TREE -- U43's router and U42's router are two levels of ONE tree
+----------------------------------------------------------------------------------------------------
+   con1 is asked of ALL 144,090 respondents in all 140 economies (rate 1.000).
+   A_F                    ~ {con1 == 1}           median J 1.0000  min 0.9984  leak_out 0.0000  leak_in 0.0000
+   valid(con9)            ~ {con1 == 1}           median J 0.9986  min 0.9615  leak_out 0.0000  leak_in 0.0014
+   A31 (con31a-h asked)   ~ {con9 == 2}           median J 0.9932  min 0.7821  leak_out 0.0068  leak_in 0.0000
+   A31                    ~ {con9 == 2} AND {con1 == 1} median J 0.9932  min 0.7821  leak_out 0.0068  leak_in 0.0000
+   A31                    ~ {con1 == 1}           median J 0.2716  min 0.0377  leak_out 0.0000  leak_in 0.7284
+   READING: con1's value 1 admits respondents to the whole con9-con23 block; con9's value 2
+   then routes con31 INSIDE it. Two levels, two different questions, both exact.
+
+----------------------------------------------------------------------------------------------------
+(ii) DOES {con1 == 1} REPRODUCE THE COUNTRY FILE'S IMPLIED 84.40pp BASE?
+----------------------------------------------------------------------------------------------------
+   per-economy share of {con1 == 1}: unweighted median 86.11pp [50.30, 98.30]
+                                       weighted   median 84.24pp [45.83, 98.12]
+   POPULATION-WEIGHTED across the 60 qualifying economies that are also in pan_dev: 76.71pp
+   the country file's implied base for the seven columns (item 29.8 / E78x): 84.40pp
+   gap: -7.69pp
+
+----------------------------------------------------------------------------------------------------
+(iii) THE con16 ANOMALY -- CLAIM B's bar PASSED at median 0.9800 while its magnitude
+      companions (min 0.4066, 64.5% of cells clearing) say con16 sits on a NARROWER base.
+      What routes con16 itself?  Same candidate ranking, target = valid(con16).
+----------------------------------------------------------------------------------------------------
+   1362 candidates scored. TOP FIVE against valid(con16):
+      con14 == 1                 median J 1.0000   leak_out 0.0000   leak_in 0.0000
+      con14 != 2                 median J 1.0000   leak_out 0.0000   leak_in 0.0000
+      con1 == 1                  median J 0.8339   leak_out 0.0000   leak_in 0.1661
+      con1 != 2                  median J 0.8319   leak_out 0.0000   leak_in 0.1681
+      con12 != 4                 median J 0.8313   leak_out 0.0095   leak_in 0.1618
+   con16's per-economy valid rate: median 0.6970 against 0.853-0.858 for the other five.

@@ -1,0 +1,39 @@
+============================================================================================================
+U62 — U61's unmatched rural account deficit vs the rural internet-use gap, developing economies, 2024
+============================================================================================================
+B46 worked cell: A 1.5 logits / R +10pp, B 0.3 / +1, C 0.8 / +5 -> r POSITIVE -> 'rural adults lag most online, largest unmatched rural account deficit'.
+B30 account value set [0, 1]  null 0
+B30 urbanicity value set [1.0, 2.0]  null 2526
+B30 internet_use value set [0, 1]  null 0
+B30 internet_use scheme binary01; affirmative code 1 (derived; urbanicity 1 rural / 2 urban as U61)
+U61 complete case reproduced: 136,370 respondents
+U61 M2 developing set 88 (R_PRE column reproduced from D - A_PRE: max |diff| 0.0001)
+set with both country urbanicity internet cells, pop and national internet: n 88; lost []
+Kish neff 9.12 of 88; parent pan_dev 2024 7.52 of 77 (B25)
+SEC8 B51 sub-100 2024 urbanicity cells in set: 0 []
+SEC9 B50 n/a: the country urbanicity frame has one wave (2024); B53 split-half printed instead
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — cross-half r_split(X internet gap, Y R_pre)
+------------------------------------------------------------------------------------------------------------
+r_split_w +0.373 [+0.111,+0.644]   r_split_u +0.373 [+0.240,+0.501]
+  pairings: w +0.508 / +0.237;  u +0.462 / +0.284
+G6/E4 top-5 (India, Indonesia, Brazil, Pakistan, Nigeria): r_split_w +0.420, retention 1.13, ok True; r_split_u +0.367
+lens passes: w True  u True
+VERDICT (primary): KEEP
+NAIVE full-sample form (country X, U61 Y; diagnostic): r_w +0.469  r_u +0.477
+PREDICTION: partial r_u | logit national internet +0.328 (w +0.420), retention 0.69 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 X vs D: w +0.487  u +0.547
+SEC1 X vs A_PRE: w +0.408  u +0.463
+SEC2 X vs R_FULL: w +0.373  u +0.261
+SEC3 B13 pp twin X: w +0.271  u +0.468; median pp internet gap +10.89, median logit gap +0.653
+SEC4 region-demeaned r_u +0.377
+SEC5 B12 largest LOO (naive form): w -0.164 (Ethiopia); u -0.041 (Ethiopia)
+SEC6 B53 split-half (n 88): X r +0.627 SB +0.771;  Y=R_pre r +0.657 SB +0.793
+SEC7 M3 micro internet_use (complete case) vs country urbanicity internet cells: median |dev| 0.03pp, max 0.79pp (complete-case base differs from the full base)
+
+wrote u62_economies.csv

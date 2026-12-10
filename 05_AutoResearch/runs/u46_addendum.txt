@@ -1,0 +1,96 @@
+========================================================================================================
+U46 POST-HOC ADDENDUM -- earns nothing (B26).  Four disclosures.
+========================================================================================================
+
+--------------------------------------------------------------------------------------------------------
+1. `fin46 == 2` AND `fin46 != 1` TIE AT 1.0000.  ARE THEY THE SAME MASK?  (B30, applied to
+   the ROUTER rather than to the target)
+--------------------------------------------------------------------------------------------------------
+   fin46 observed value set : [1, 2, 3, 4]
+   non-null                 : 126,323 of 144,090 (87.7%)
+      fin46 = 1     116,363  (80.76% of the file, 92.12% of those asked)
+      fin46 = 2       9,826  ( 6.82% of the file,  7.78% of those asked)
+      fin46 = 3          58  ( 0.04% of the file,  0.05% of those asked)
+      fin46 = 4          76  ( 0.05% of the file,  0.06% of those asked)
+
+   |{fin46 == 2}| = 9,826   |{fin46 != 1}| = 9,960   symmetric difference 134
+   IDENTICAL MASKS: False
+   The two predicates are NOT identical: `!= 1` additionally admits fin46 = 3 and fin46 = 4,
+   which are NOT in the file-wide residual set {7,8,9,97,98,99} and so survive the valid-mask.
+   They differ by 134 respondents out of 9,826 -- 1.36% -- which is below the resolution of a
+   per-economy MEDIAN Jaccard, so both read 1.0000.  `== 2` is the TIGHTER predicate and is
+   the one adopted.  This is NOT a tie between two rival hypotheses about the router; it is
+   one router resolved to 1.36%.  U43's runner-up gap of 0.8721 was a real gap between
+   DIFFERENT predicates.  Stated so that no future read of `u46_targets.csv` treats the
+   margin-over-runner-up of 0.0000 as weakness -- and so that no one reads it as strength
+   either: the correct statement is that the router is `fin46`, resolved to a value.
+
+   the best candidate that is NOT a `fin46` predicate (the real runner-up):
+      as scored, every one of the 12 targets ranks `fin46` first; `u46_targets.csv` records
+      the third-ranked candidate per target: con11 != 1 at median J 0.1689
+
+--------------------------------------------------------------------------------------------------------
+2. MEDIAN J 1.0000, MIN J 0.7059 -- the PER-ECONOMY distribution, and which economies are not
+   exact.  (B33: a median that passes over a structured minority that fails.)
+--------------------------------------------------------------------------------------------------------
+   qualifying economies: 53
+   J exactly 1.0000 in 37 of 53   J >= 0.95 in 49   below 0.95 in 4
+   J: median 1.0000  mean 0.9873  min 0.7059
+   every economy below 1.0000:
+      Oman                         J 0.7059  asked   68  router   48  leak_out 0.2941  leak_in 0.0000
+      Lesotho                      J 0.9277  asked   83  router   77  leak_out 0.0723  leak_in 0.0000
+      Mexico                       J 0.9286  asked   42  router   39  leak_out 0.0714  leak_in 0.0000
+      Georgia                      J 0.9315  asked   73  router   68  leak_out 0.0685  leak_in 0.0000
+      South Africa                 J 0.9712  asked  104  router  101  leak_out 0.0288  leak_in 0.0000
+      North Macedonia              J 0.9730  asked   37  router   36  leak_out 0.0270  leak_in 0.0000
+      Eswatini                     J 0.9767  asked  129  router  126  leak_out 0.0233  leak_in 0.0000
+      Philippines                  J 0.9832  asked  297  router  292  leak_out 0.0168  leak_in 0.0000
+      Kenya                        J 0.9851  asked   67  router   66  leak_out 0.0149  leak_in 0.0000
+      Malaysia                     J 0.9853  asked   68  router   67  leak_out 0.0147  leak_in 0.0000
+      Congo, Dem. Rep.             J 0.9895  asked   95  router   94  leak_out 0.0105  leak_in 0.0000
+      Malawi                       J 0.9898  asked   98  router   97  leak_out 0.0102  leak_in 0.0000
+      Gambia, The                  J 0.9898  asked  196  router  194  leak_out 0.0102  leak_in 0.0000
+      Sierra Leone                 J 0.9963  asked  538  router  536  leak_out 0.0037  leak_in 0.0000
+      Togo                         J 0.9970  asked  334  router  333  leak_out 0.0030  leak_in 0.0000
+      Congo, Rep.                  J 0.9975  asked  393  router  392  leak_out 0.0025  leak_in 0.0000
+   THE DEPARTURE IS ONE-SIDED AND IT IS A leak_OUT, in all 16 economies: `leak_in` is
+   EXACTLY 0.0000 in every one of the 53, so no respondent in {fin46 == 2} was missed by the
+   battery, while in 16 economies the battery additionally reached a few respondents OUTSIDE
+   the router mask.  The direction matters: a router that never misses and occasionally
+   over-reaches is a routing rule with local field departures, not a different rule.  Oman is
+   the one substantial case at leak_out 0.2941 (20 of 68); the next largest is 0.0723.
+
+--------------------------------------------------------------------------------------------------------
+3. WHAT ROUTES `fin46` ITSELF -- the battery's position in the tree, stated not implied
+--------------------------------------------------------------------------------------------------------
+   `fin46` is asked of 126,323 respondents in 123 economies.
+   `con1` value counts, printed because the best mask found below is a `con1` predicate:
+      con1 = 1     129,126  (89.61% of the file)
+      con1 = 2      14,862  (10.31% of the file)
+      con1 = 3          41  ( 0.03% of the file)
+      con1 = 4          61  ( 0.04% of the file)
+   best value mask for `fin46`'s OWN asked set: `con1 != 3` at median per-economy J 1.0000 over 123 economies
+   CONTROL the search above did NOT include: `ALL respondents` reads median per-economy J 1.0000 over 123 economies.
+   THE LEVEL-UP RESULT IS A NULL WEARING A COLUMN NAME, AND IT MUST BE READ AS ONE.
+   `con1 == 3` is 41 respondents in the whole file, so
+   `{con1 != 3}` is `ALL respondents` minus a rounding error.  Within the 123 economies that
+   field `fin46` at all, `fin46` is asked of essentially EVERYONE; in the other 17 it is asked
+   of no one.  **`fin46`'s routing is at the ECONOMY level, not the respondent level**, and a
+   respondent-level value-mask instrument cannot see an economy-level decision.  The battery
+   is therefore ONE respondent-level level deep -- `{fin46 == 2}` -- sitting under an
+   economy-level fielding decision, and the claim that it is 'at least two levels deep' would
+   have been an artifact of a search whose pool omitted its own null hypothesis.
+   FILED AS A LIMITATION OF THE INSTRUMENT: U43's and U44's candidate pools DO include `ALL
+   respondents`; this addendum's level-up search did not, and it is corrected here rather
+   than left for a later cycle to find.
+
+--------------------------------------------------------------------------------------------------------
+4. THE 82-VS-53 ECONOMY QUESTION
+--------------------------------------------------------------------------------------------------------
+   economies fielding the battery (any valid response on fin48a): 82
+   economies clearing the per-arm gate (>= 100 respondents AND >= 30 asked): 53
+   the 29 fielding economies that do NOT qualify, with their asked-arm n:
+      Namibia (29), Iraq (25), Uzbekistan (24), Indonesia (22), India (21), Serbia (20), Ecuador (19), Brazil (17), Colombia (17), Costa Rica (17), Montenegro (17), Kyrgyz Republic (16), Russian Federation (16), Thailand (16), Lebanon (15), Mongolia (13), Venezuela, RB (13), Egypt, Arab Rep. (12), El Salvador (12), Panama (10), Peru (9), Bolivia (6), Paraguay (6), Viet Nam (5), Argentina (4), Mauritius (4), Algeria (1), Tunisia (1), Turkiye (1)
+   all 29 fail on the ASKED arm (n < 30), none on the respondent floor.
+   Per-arm gating (item 28.4 / B32) is what separates 'thin arm' from 'never fielded'; a
+   union gate would have admitted these as though their arms had been compared.

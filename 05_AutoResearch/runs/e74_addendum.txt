@@ -1,0 +1,38 @@
+============================================================================================
+E74 ADDENDUM (POST-HOC — earns nothing under B31; a hypothesis for a later registration)
+============================================================================================
+
+-- 1. Conditional reading of the primary: what the exclusion looks like as a probability --
+  axis         P(widen use)  P(widen use | narrow acc)  P(widen use | NOT narrow)   ratio
+  gender              46.8%                       9.7%                      83.9%    0.12
+  income              48.3%                      21.1%                      95.5%    0.22
+  education           56.5%                      16.7%                      93.8%    0.18
+  age_cat             35.5%                       8.3%                      73.1%    0.11
+  laborforce          43.3%                       3.2%                      86.2%    0.04
+
+-- 2. The arithmetic candidate: do the two gap CHANGES co-move across economies? --
+   (a positive correlation forces the exclusion: narrow-access economies narrow usage too)
+  axis          r_u(dL_acc, dL_use)      r_w   same-sign share
+  gender                     +0.854   +0.914             87.1%
+  income                     +0.856   +0.950             85.0%
+  education                  +0.887   +0.910             88.7%
+  age_cat                    +0.927   +0.663             83.9%
+  laborforce                 +0.881   +0.907             91.7%
+
+-- 3. Containment check: is the usage margin contained in the access margin? --
+   fraction of economies where the USAGE level is below the ACCESS level, per wave,
+   in BOTH subgroups (containment is exact where this is 1.000)
+  gender      2014:1.000  2017:1.000  2021:1.000  2024:1.000
+  income      2014:1.000  2017:1.000  2021:1.000  2024:0.992
+  education   2014:1.000  2017:1.000  2021:1.000  2024:0.992
+  age_cat     2014:1.000  2017:1.000  2021:1.000  2024:0.992
+  laborforce  2014:1.000  2017:1.000  2021:1.000  2024:1.000
+
+-- 4. The one lens disagreement, named (age_cat) --
+  five largest economies in the age_cat cell, with their two gap changes:
+    China                  dL_acc -0.217  dL_use +0.358  pop share  29.9%  JOINT PATTERN
+    India                  dL_acc +0.179  dL_use -0.012  pop share  27.4%  
+    Indonesia              dL_acc -0.350  dL_use -0.140  pop share   5.4%  
+    Brazil                 dL_acc -0.695  dL_use -0.931  pop share   4.3%  
+    Nigeria                dL_acc +0.712  dL_use +0.379  pop share   3.4%  
+============================================================================================

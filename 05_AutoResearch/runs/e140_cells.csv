@@ -1,0 +1,18 @@
+id,axis,item,n,regions,r_u,r_u_registered,reproduced,r_within,ci_lo,ci_hi,r_between,cls
+E110,laborforce,fin24aP,74,6,0.156,0.136,False,0.112,-0.131,0.297,0.64,not persistent
+E111,education,fin24aP,69,6,0.386,0.391,False,0.292,0.059,0.504,0.851,MIXED
+E112,age_cat,fin24aP,70,6,0.317,0.316,True,0.244,-0.067,0.542,0.542,MIXED
+E120,laborforce,borrow_any_t_d,74,6,0.298,0.298,True,0.229,-0.049,0.462,0.725,not persistent
+E123,education,g20_any,55,6,0.159,0.159,True,-0.045,-0.301,0.202,0.653,not persistent
+E124,laborforce,g20_any,60,6,0.223,0.223,True,0.024,-0.288,0.32,0.686,not persistent
+E125,age_cat,g20_any,56,6,0.34,0.34,True,0.117,-0.184,0.401,0.748,GEOGRAPHY
+E127,education,borrow_any_t_d,69,6,0.446,0.446,True,0.349,0.104,0.562,0.862,TRAIT
+E128,age_cat,borrow_any_t_d,70,6,0.272,0.272,True,0.265,-0.019,0.495,0.283,not persistent
+E129,education,fin22b,62,6,0.291,0.291,True,0.244,0.001,0.492,0.615,not persistent
+E132,gender,borrow_any_t_d,76,6,0.567,0.567,True,0.556,0.312,0.715,0.786,TRAIT
+E133,gender,fin24aP,76,6,0.109,0.109,True,0.066,-0.192,0.322,0.608,not persistent
+E134,gender,g20_any,62,6,0.565,0.565,True,0.363,0.088,0.582,0.965,TRAIT
+E135,gender,fin22b,69,6,0.358,0.358,True,0.437,0.164,0.606,0.099,TRAIT
+E137,gender,fin32,67,6,0.703,0.703,True,0.57,0.294,0.717,0.986,TRAIT
+E138,laborforce,fin32,66,6,0.428,0.428,True,0.062,-0.191,0.333,0.968,GEOGRAPHY
+E139,age_cat,fin32,62,6,0.378,0.378,True,0.35,0.137,0.564,0.382,TRAIT

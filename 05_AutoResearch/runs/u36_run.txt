@@ -1,0 +1,380 @@
+======================================================================================================================
+U36x — EXPLORATORY structural mapping pass (peek rule, 2026-07-11).
+        Membership, M3 identification and CONTAINMENT. No gap is computed here.
+======================================================================================================================
+
+FULL MODULE BASE: 102,954 respondents, 98 economies (the U24/U28/U29/U30/U33/U34 base).
+  Kish neff on its weights: 67,225 against a nominal 102,954
+
+1) MEMBERSHIP — re-run mechanically rather than inherited from U34x
+   rule: non-null count on the base == base size, AND binary after binarisation
+   col                     nonnull_on_base   econ   full base?  codes
+   account                         102,954     98          YES  [0, 1]
+   anydigpayment                   102,954     98          YES  [0, 1]
+   borrowed                        102,954     98          YES  [0, 1]
+   fin17a                          102,954     98          YES  [1, 2, 3, 4]
+   fin17c                          102,954     98          YES  [1, 2, 3, 4]
+   fin22b                          102,954     98          YES  [1, 2, 3, 4]
+   fin22d                          102,954     98          YES  [1, 2, 3, 4]
+   fin22e                          102,954     98          YES  [1, 2, 3, 4]
+   merchantpay_dig                 102,954     98          YES  [0, 1]
+   saved                           102,954     98          YES  [0, 1]
+   pool 10; on the full base: 10
+
+2) M3 IDENTIFICATION against the country file (2024, group=='all'); binarisation chosen per column by the smaller median |dev|
+   col                                twin          treatment   econ  median|dev|   max|dev|  admissible
+   account                     account_t_d        residual->0     98        0.000      0.000  YES
+   anydigpayment                   g20_any        residual->0     98        0.000      0.000  YES
+   borrowed                 borrow_any_t_d        residual->0     98        0.000      0.000  YES
+   fin17a                           fin17a        residual->0     98        0.000      0.000  YES
+   fin17a                           fin17a  residual->missing     98        0.039      2.236  YES
+   fin17c                           fin17c        residual->0     98        0.000      0.000  YES
+   fin17c                           fin17c  residual->missing     98        0.025      1.051  YES
+   fin22b                           fin22b        residual->0     98        0.000      0.000  YES
+   fin22b                           fin22b  residual->missing     98        0.035      2.129  YES
+   fin22d                           fin22d        residual->0     98        0.000      0.000  YES
+   fin22d                           fin22d  residual->missing     98        0.016      0.358  YES
+   fin22e                           fin22e        residual->0     98        0.000      0.000  YES
+   fin22e                           fin22e  residual->missing     98        0.004      0.415  YES
+   merchantpay_dig            merchant_pay        residual->0     98        0.000      0.000  YES
+   saved                      save_any_t_d        residual->0     98        0.000      0.000  YES
+
+3) CONTAINMENT — the arithmetic account of U36's primary assumes item ==> base.
+   Printed: weighted %% of the base with item==1 AND base==0 (a violation), and the
+   weighted rates that enter the ratio identity.
+   item           base         rate_item  rate_base    violation %  containment
+   fin17a         saved            20.57      49.37         0.0000  EXACT
+   fin17c         saved            15.20      49.37         0.0000  EXACT
+   fin22b         borrowed         32.79      58.25         0.0000  EXACT
+   fin22d         borrowed         19.94      58.25         0.0000  EXACT
+   fin22e         borrowed         10.15      58.25         0.0000  EXACT
+   saved          account          49.37      61.87        11.3010  VIOLATED
+   borrowed       account          58.25      61.87        19.6609  VIOLATED
+   anydigpayment  account          52.84      61.87         0.1528  VIOLATED
+   merchantpay_dig account          28.97      61.87         0.0000  EXACT
+   containment EXACT on 6 of 9 pairs, VIOLATED on 3 (B23 form)
+   -> where containment is exact the U36 Secondary-1 predictor is an IDENTITY, not a
+      discovery, and is reported as such. Registered in advance in this two-branch form.
+
+======================================================================================================================
+U36 — REGISTERED. Is the denominator's sign-flipping power a property of the AXIS,
+      or of an arithmetic margin any axis can cross?  (agenda item 23.1)
+======================================================================================================================
+
+INCOME AXIS  (richest 60% minus poorest 40%)   [fresh]
+----------------------------------------------------------------------------------------------------------------------
+  item             base        pop gap   pop lo  cond gap  cond lo  |LRb|-   pred   same-sign  verdict
+                                                                     |LRi|   flip     % (B28)
+  fin17a           saved        +11.61   +0.759    +10.24   +0.428  -0.257     no        96.9  no flip
+  fin17c           saved         +3.76   +0.298     -3.25   -0.151  +0.103    yes        79.4  FLIP
+  fin22b           borrowed      +0.87   +0.039     +0.41   +0.017  -0.007     no        60.8  no flip
+  fin22d           borrowed      -4.92   -0.305     -9.15   -0.404  -0.224     no        86.6  no flip
+  fin22e           borrowed      +1.57   +0.175     +2.38   +0.167  -0.139     no        73.2  no flip
+  saved            account      +16.85   +0.682    +15.50   +0.647  -0.118     no        97.9  no flip
+  borrowed         account       +1.11   +0.046     +0.58   +0.025  +0.220    yes        60.8  no flip
+  anydigpayment    account      +16.04   +0.648     +6.60   +0.498  -0.077     no        97.9  no flip
+  merchantpay_dig  account      +13.95   +0.708    +12.35   +0.501  -0.276     no        97.9  no flip
+
+AGE AXIS  (25+ minus 15-24)   [fresh]
+----------------------------------------------------------------------------------------------------------------------
+  item             base        pop gap   pop lo  cond gap  cond lo  |LRb|-   pred   same-sign  verdict
+                                                                     |LRi|   flip     % (B28)
+  fin17a           saved         +6.75   +0.444    +14.16   +0.605  -0.347     no        70.5  no flip
+  fin17c           saved         +0.71   +0.055     +1.85   +0.088  -0.033     no        72.7  no flip
+  fin22b           borrowed      -5.71   -0.254    -11.99   -0.500  -0.132     no        61.4  no flip
+  fin22d           borrowed      +2.61   +0.168     +3.35   +0.151  -0.100     no        81.8  no flip
+  fin22e           borrowed      +0.71   +0.080     +0.63   +0.044  -0.036     no        76.1  no flip
+  saved            account       -0.70   -0.028     -8.03   -0.349  +0.257     no        53.4  no flip
+  borrowed         account       +2.04   +0.084     -2.18   -0.094  +0.236    yes        79.5  FLIP
+  anydigpayment    account      +12.31   +0.495     -1.88   -0.154  +0.022    yes        76.1  FLIP
+  merchantpay_dig  account       +7.30   +0.371     -0.02   -0.001  +0.001    yes        52.3  FLIP
+
+LABORFORCE AXIS  (in labour force minus out)   [fresh]
+----------------------------------------------------------------------------------------------------------------------
+  item             base        pop gap   pop lo  cond gap  cond lo  |LRb|-   pred   same-sign  verdict
+                                                                     |LRi|   flip     % (B28)
+  fin17a           saved        +12.91   +0.925    +10.86   +0.471  -0.299     no       100.0  no flip
+  fin17c           saved         +9.06   +0.770     +5.80   +0.278  -0.196     no        94.8  no flip
+  fin22b           borrowed      +8.25   +0.378     -0.79   -0.032  +0.014    yes        91.7  FLIP
+  fin22d           borrowed      +3.84   +0.241     -2.67   -0.117  +0.076    yes        68.8  FLIP
+  fin22e           borrowed      +9.08   +1.156    +11.70   +0.925  -0.786     no       100.0  no flip
+  saved            account      +21.42   +0.875    +18.20   +0.754  -0.160     no       100.0  no flip
+  borrowed         account      +15.30   +0.630    +13.11   +0.553  +0.040    yes        96.9  no flip
+  anydigpayment    account      +20.80   +0.844     +9.64   +0.702  -0.116     no       100.0  no flip
+  merchantpay_dig  account      +15.87   +0.856    +13.88   +0.574  -0.332     no       100.0  no flip
+
+GENDER AXIS  (men minus women)   [fresh]
+----------------------------------------------------------------------------------------------------------------------
+  item             base        pop gap   pop lo  cond gap  cond lo  |LRb|-   pred   same-sign  verdict
+                                                                     |LRi|   flip     % (B28)
+  fin17a           saved         -5.49   -0.337     -7.35   -0.303  -0.177     no        89.8  no flip
+  fin17c           saved         +2.34   +0.182     +7.54   +0.355  -0.064     no        62.2  no flip
+  fin22b           borrowed      -3.93   -0.178     -3.25   -0.132  -0.058     no        81.6  no flip
+  fin22d           borrowed      +1.85   +0.116     +5.30   +0.236  -0.031     no        73.5  no flip
+  fin22e           borrowed      -0.95   -0.104     -0.55   -0.038  -0.031     no        66.3  no flip
+  saved            account       -4.48   -0.179     -3.04   -0.128  +0.035    yes        72.4  no flip
+  borrowed         account       -3.61   -0.149     -2.90   -0.124  +0.064    yes        75.5  no flip
+  anydigpayment    account       -8.73   -0.351     -3.39   -0.268  -0.039     no        88.8  no flip
+  merchantpay_dig  account       -5.36   -0.261     -2.78   -0.112  -0.059     no        85.7  no flip
+
+URBANICITY AXIS  (urban minus rural)   [fresh]
+----------------------------------------------------------------------------------------------------------------------
+  item             base        pop gap   pop lo  cond gap  cond lo  |LRb|-   pred   same-sign  verdict
+                                                                     |LRi|   flip     % (B28)
+  fin17a           saved         +8.42   +0.507    +11.12   +0.458  -0.265     no        89.5  no flip
+  fin17c           saved         -0.09   -0.007     -4.28   -0.203  +0.129     no        41.1  no flip
+  fin22b           borrowed      -1.96   -0.089     -0.27   -0.011  -0.005     no        47.4  no flip
+  fin22d           borrowed      -5.62   -0.362     -7.86   -0.355  -0.237     no        75.8  no flip
+  fin22e           borrowed      -1.00   -0.111     -0.78   -0.054  -0.045     no        45.3  no flip
+  saved            account       +6.75   +0.270     +5.07   +0.215  +0.026    yes        86.3  no flip
+  borrowed         account       -3.20   -0.131     -1.94   -0.083  +0.106     no        63.2  no flip
+  anydigpayment    account      +11.05   +0.446     +3.74   +0.300  -0.045     no        89.5  no flip
+  merchantpay_dig  account      +14.25   +0.686    +15.09   +0.610  -0.321     no        91.6  no flip
+
+EDUCATION AXIS  (secondary+ minus primary or less)   [PEEKED (U35 primary)]
+----------------------------------------------------------------------------------------------------------------------
+  item             base        pop gap   pop lo  cond gap  cond lo  |LRb|-   pred   same-sign  verdict
+                                                                     |LRi|   flip     % (B28)
+  fin17a           saved        +15.21   +1.008    +19.45   +0.831  -0.509     no        98.9  no flip
+  fin17c           saved         -2.48   -0.191    -15.18   -0.697  +0.147     no        22.5  no flip
+  fin22b           borrowed      -1.53   -0.069     -0.51   -0.021  -0.009     no        23.6  no flip
+  fin22d           borrowed     -10.26   -0.638    -16.25   -0.723  -0.471     no        73.0  no flip
+  fin22e           borrowed      -2.03   -0.221     -2.82   -0.195  -0.161     no        21.3  no flip
+  saved            account      +14.83   +0.598    +10.45   +0.437  +0.108    yes        98.9  no flip
+  borrowed         account       -2.19   -0.090     -2.00   -0.086  +0.379     no        28.1  no flip
+  anydigpayment    account      +27.71   +1.139    +11.94   +0.890  -0.140     no       100.0  no flip
+  merchantpay_dig  account      +29.19   +1.608    +31.24   +1.335  -0.785     no       100.0  no flip
+
+ACCESS AXIS  (accountholder minus unbanked)   [PEEKED (U35 secondary)]
+----------------------------------------------------------------------------------------------------------------------
+  item             base        pop gap   pop lo  cond gap  cond lo  |LRb|-   pred   same-sign  verdict
+                                                                     |LRi|   flip     % (B28)
+  fin17a           saved        +30.24   +3.213    +45.88   +2.787  -2.114     no       100.0  no flip
+  fin17c           saved         +6.48   +0.533     -9.04   -0.409  +0.274    yes        95.5  FLIP
+  fin22b           borrowed      +3.92   +0.179     -3.92   -0.160  +0.069    yes        87.6  FLIP
+  fin22d           borrowed      -2.13   -0.132    -10.55   -0.461  +0.085     no        29.2  no flip
+  fin22e           borrowed      +4.08   +0.473     +3.97   +0.286  -0.238     no        93.3  no flip
+  saved            account     DEGENERATE — the conditional base IS the axis; not testable
+  borrowed         account     DEGENERATE — the conditional base IS the axis; not testable
+  anydigpayment    account     DEGENERATE — the conditional base IS the axis; not testable
+  merchantpay_dig  account     DEGENERATE — the conditional base IS the axis; not testable
+
+======================================================================================================================
+U36 PRIMARY — decided on the FRESH cells only (the 14 peeked cells are excluded)
+======================================================================================================================
+  FRESH cells tested: 45 of a possible 45 (5 fresh axes x 9 item/base pairs); drops named above.
+     income       flips 1 of 9
+     age          flips 3 of 9
+     laborforce   flips 2 of 9
+     gender       flips 0 of 9
+     urbanicity   flips 0 of 9
+  FRESH FLIPS: 6 of 45 (13.3%)
+  PEEKED, re-computed and reported separately (not in the bar):
+     education   flips 0 of 9   (U35 read 0 of 9)
+     access      flips 2 of 5   (U35 read 2 of 5)
+
+  P1 bar (item 23.1's axis-identity mechanism): fresh flips <= 2   -> 6  FAIL
+  separation bar: access flip rate - mean fresh rate >= +40pp   -> +26.7pp  FAIL
+
+  >>> REGISTERED VERDICT: DISCARD
+      P2 BRANCH FIRES: fresh demographic flips >= 3 -> item 23.1's AXIS-IDENTITY
+      mechanism is REJECTED and the registered arithmetic account stands.
+
+SECONDARY 1 (registered bar) — the arithmetic predictor
+----------------------------------------------------------------------------------------------------------------------
+  predictor `sign(LR_item)==sign(LR_base) and |LR_base|>|LR_item|` agrees with the
+  observed flip verdict on 53 of 59 cells (89.8%); bar >= 90%  -> FAIL
+  containment violated on 3 pair(s) -> on those the predictor is a PREDICTION.
+    disagreement: income    borrowed         pred True observed False  (pp_flip False, lo_flip False)
+    disagreement: laborforce borrowed         pred True observed False  (pp_flip False, lo_flip False)
+    disagreement: gender    saved            pred True observed False  (pp_flip False, lo_flip False)
+    disagreement: gender    borrowed         pred True observed False  (pp_flip False, lo_flip False)
+    disagreement: urbanicity saved            pred True observed False  (pp_flip False, lo_flip False)
+    disagreement: education saved            pred True observed False  (pp_flip False, lo_flip False)
+
+SECONDARY 2 (registered sign, no bar) — axis ordering by SELECTION STRENGTH |LR_base|
+----------------------------------------------------------------------------------------------------------------------
+  registered prediction: access largest on both `saved` and `borrowed`; gender and urbanicity smallest.
+  axis              saved   borrowed    account
+  income            0.358      0.019      0.239
+  age               0.014      0.035      0.271
+  laborforce        0.469      0.269      0.309
+  gender            0.091      0.062      0.126
+  urbanicity        0.135      0.055      0.161
+  education         0.309      0.037      0.416
+  access            0.731      0.190 n/a (degenerate)
+  ordering on saved    : access > laborforce > income > education > urbanicity > gender > age
+  ordering on borrowed : laborforce > access > gender > urbanicity > education > age > income
+
+SECONDARY 3 (B28 compliance, mandatory since 2026-09-07)
+----------------------------------------------------------------------------------------------------------------------
+  within-country same-sign share computable on 59 of 59 cells (>= 10 economies)
+  cells at |gap| < 5pp: 28; of those, B28 FAILURES (share <= 50%): 8
+    B28 FAIL  urbanicity  fin17c           gap  -0.09pp  same-sign 41.1% of 95 economies
+    B28 FAIL  urbanicity  fin22b           gap  -1.96pp  same-sign 47.4% of 95 economies
+    B28 FAIL  urbanicity  fin22e           gap  -1.00pp  same-sign 45.3% of 95 economies
+    B28 FAIL  education   fin17c           gap  -2.48pp  same-sign 22.5% of 89 economies
+    B28 FAIL  education   fin22b           gap  -1.53pp  same-sign 23.6% of 89 economies
+    B28 FAIL  education   fin22e           gap  -2.03pp  same-sign 21.3% of 89 economies
+    B28 FAIL  education   borrowed         gap  -2.19pp  same-sign 28.1% of 89 economies
+    B28 FAIL  access      fin22d           gap  -2.13pp  same-sign 29.2% of 89 economies
+
+GATES AND INFERENCE (U36)
+----------------------------------------------------------------------------------------------------------------------
+  M1 weighted throughout (micro.py). M2 enforced pooled and per economy in both arms.
+  M3 run in U36x and binding on membership.
+  B6 economy-cluster bootstrap, 1000 draws, on every pooled and conditional gap.
+  B10/B25 parent frame neff 67,225 (nominal 102,954); each conditional child printed below.
+      child base saved     neff 33,689 against parent 67,225
+      child base borrowed  neff 39,173 against parent 67,225
+      child base account   neff 43,670 against parent 67,225
+  B13 log-odds twin decisive: a pp-only sign change is NOT counted as a flip.
+  B23 every cell has exactly ONE testable wave (2024) -> nothing here is replicated.
+  No significance language attaches to any nominal n (B10).
+
+======================================================================================================================
+U37 — REGISTERED AUDIT. Is B28 (adopted 2026-09-07) ENFORCEABLE on the
+      conditional-base micro keeps it was written to govern?  (agenda item 24.2)
+======================================================================================================================
+B26 DECLARED IN ADVANCE: this audit may write a DEMOTION and may not write a PROMOTION.
+
+ARM A — COMPLIANCE. Every standing micro keep on a CONDITIONAL denominator,
+        reproduced on the contrast ITS OWN registration recorded.
+----------------------------------------------------------------------------------------------------------------------
+  id    outcome              base         contrast            gap log-odds  econ same-sign  B28
+  M1    fin11a               unbanked     inc_q1_vs_q5     +10.34   +0.491    11      90.9  B28 n/a to the bar (|gap|>=5pp), same-sign 90.9%
+  U9    fin11d               unbanked     educ1_vs_3        +8.22   +0.330     1       n/a  NOT COMPUTABLE (1 qualifying economies < 10)
+  U10   anydigpayment        account      educ_hi_lo       +11.94   +0.890    64      98.4  B28 n/a to the bar (|gap|>=5pp), same-sign 98.4%
+  U15   anydigpayment        account      age_25_15         -1.88   -0.154    53      69.8  B28 ok (sub-5pp, same-sign 69.8%)
+  U17   anydigpayment        account      inc_hi_lo         +6.60   +0.498    83      85.5  B28 n/a to the bar (|gap|>=5pp), same-sign 85.5%
+  U18   anydigpayment        account      lf_in_out         +9.64   +0.702    83      89.2  B28 n/a to the bar (|gap|>=5pp), same-sign 89.2%
+  U14   receive_wages        wagestream   educ3_vs_1       +35.28   +2.159     1       n/a  NOT COMPUTABLE (1 qualifying economies < 10)
+  U23   pay_utilities        utilstream   educ3_vs_1       +26.07   +1.079     8       n/a  NOT COMPUTABLE (8 qualifying economies < 10)
+  U23   receive_pensions     penstream    educ3_vs_1        +6.51   +0.558     0       n/a  NOT COMPUTABLE (0 qualifying economies < 10)
+  U23   receive_agriculture  agristream   educ3_vs_1       +14.16   +0.585     0       n/a  NOT COMPUTABLE (0 qualifying economies < 10)
+
+  constructible cells: 10 of 10 (B23 form)
+
+  P1 bar (compliance): zero audited cells fail B28            -> 0 failures  PASS
+  P2 bar (reach): B28's share computable (>= 10 economies) on
+                  >= 80% of constructible cells               -> 5 of 10 = 50.0%  FAIL
+
+  >>> REGISTERED VERDICT: DISCARD
+      REGISTERED BRANCH FIRES: B28 as written is NOT ENFORCEABLE on the conditional
+      bases where a large part of the micro ledger lives. The compliance question is
+      answered where it can be asked and is UNASKABLE elsewhere — a rule-reach
+      result owed to the next distillation cycle, not a finding about the data.
+
+  cells where B28's share is NOT computable, named (B23: never silently dropped):
+      U9    fin11d          on unbanked        1 qualifying economies
+      U14   receive_wages   on wagestream      1 qualifying economies
+      U23   pay_utilities   on utilstream      8 qualifying economies
+      U23   receive_pensions on penstream       0 qualifying economies
+      U23   receive_agriculture on agristream      0 qualifying economies
+
+  DISCLOSED PEEK (pre-registered): §9.4 of PAPER_DRAFT_v8 already stated that ZERO
+  economies clear M2 in both education cells for the pension and agriculture streams and
+  that utilities qualifies 8. Those three cells are peeked ON TESTABILITY only — the B28
+  statistic has never been computed for any cell in this family. Primary without them:
+      P2 on the 7 undisclosed cells: 5 computable = 71.4%  FAIL
+
+  B26 CHECK — did any audited cell rule MORE favourably than its standing status?
+  (a promotion is forbidden here and would require a fresh registration)
+      4 of 5 computable cells clear both the 5pp bar and the within-country majority;
+      no status moves upward on that basis — reported only (B26).
+
+ARM B (registered secondary) — U34's TWO BARS on a denominator class U34 never covered
+----------------------------------------------------------------------------------------------------------------------
+  item             base      axis         cond gap log-odds   econ   same-sign  stratum  disagree
+  fin17a           saved     income         +10.24   +0.428     75        88.0    >=5pp        no
+  fin17a           saved     age            +14.16   +0.605     53        83.0    >=5pp        no
+  fin17a           saved     laborforce     +10.86   +0.471     78        96.2    >=5pp        no
+  fin17a           saved     gender          -7.35   -0.303     94        85.1    >=5pp        no
+  fin17a           saved     urbanicity     +11.12   +0.458     83        85.5    >=5pp        no
+  fin17a           saved     education      +19.45   +0.831     45        95.6    >=5pp        no
+  fin17c           saved     income          -3.25   -0.151     75        62.7     <5pp        no
+  fin17c           saved     age             +1.85   +0.088     53        75.5     <5pp        no
+  fin17c           saved     laborforce      +5.80   +0.278     78        82.1    >=5pp        no
+  fin17c           saved     gender          +7.54   +0.355     94        71.3    >=5pp        no
+  fin17c           saved     urbanicity      -4.28   -0.203     83        65.1     <5pp        no
+  fin17c           saved     education      -15.18   -0.697     45        77.8    >=5pp        no
+  fin22b           borrowed  income          +0.41   +0.017     94        60.6     <5pp        no
+  fin22b           borrowed  age            -11.99   -0.500     51        74.5    >=5pp        no
+  fin22b           borrowed  laborforce      -0.79   -0.032     86        47.7     <5pp       YES
+  fin22b           borrowed  gender          -3.25   -0.132     97        70.1     <5pp        no
+  fin22b           borrowed  urbanicity      -0.27   -0.011     87        39.1     <5pp       YES
+  fin22b           borrowed  education       -0.51   -0.021     63        27.0     <5pp       YES
+  fin22d           borrowed  income          -9.15   -0.404     94        91.5    >=5pp        no
+  fin22d           borrowed  age             +3.35   +0.151     51        84.3     <5pp        no
+  fin22d           borrowed  laborforce      -2.67   -0.117     86        72.1     <5pp        no
+  fin22d           borrowed  gender          +5.30   +0.236     97        81.4    >=5pp        no
+  fin22d           borrowed  urbanicity      -7.86   -0.355     87        75.9    >=5pp        no
+  fin22d           borrowed  education      -16.25   -0.723     63        98.4    >=5pp        no
+  fin22e           borrowed  income          +2.38   +0.167     94        71.3     <5pp        no
+  fin22e           borrowed  age             +0.63   +0.044     51        72.5     <5pp        no
+  fin22e           borrowed  laborforce     +11.70   +0.925     86        98.8    >=5pp        no
+  fin22e           borrowed  gender          -0.55   -0.038     97        59.8     <5pp        no
+  fin22e           borrowed  urbanicity      -0.78   -0.054     87        46.0     <5pp       YES
+  fin22e           borrowed  education       -2.82   -0.195     63        28.6     <5pp       YES
+  saved            account   income         +15.50   +0.647     83        95.2    >=5pp        no
+  saved            account   age             -8.03   -0.349     53        58.5    >=5pp        no
+  saved            account   laborforce     +18.20   +0.754     83        97.6    >=5pp        no
+  saved            account   gender          -3.04   -0.128     95        70.5     <5pp        no
+  saved            account   urbanicity      +5.07   +0.215     87        82.8    >=5pp        no
+  saved            account   education      +10.45   +0.437     64        95.3    >=5pp        no
+  borrowed         account   income          +0.58   +0.025     83        47.0     <5pp       YES
+  borrowed         account   age             -2.18   -0.094     53        41.5     <5pp       YES
+  borrowed         account   laborforce     +13.11   +0.553     83        96.4    >=5pp        no
+  borrowed         account   gender          -2.90   -0.124     95        66.3     <5pp        no
+  borrowed         account   urbanicity      -1.94   -0.083     87        62.1     <5pp        no
+  borrowed         account   education       -2.00   -0.086     64        35.9     <5pp       YES
+  anydigpayment    account   income          +6.60   +0.498     83        85.5    >=5pp        no
+  anydigpayment    account   age             -1.88   -0.154     53        69.8     <5pp        no
+  anydigpayment    account   laborforce      +9.64   +0.702     83        89.2    >=5pp        no
+  anydigpayment    account   gender          -3.39   -0.268     95        75.8     <5pp        no
+  anydigpayment    account   urbanicity      +3.74   +0.300     87        72.4     <5pp        no
+  anydigpayment    account   education      +11.94   +0.890     64        98.4    >=5pp        no
+  merchantpay_dig  account   income         +12.35   +0.501     83        95.2    >=5pp        no
+  merchantpay_dig  account   age             -0.02   -0.001     53        77.4     <5pp        no
+  merchantpay_dig  account   laborforce     +13.88   +0.574     83        91.6    >=5pp        no
+  merchantpay_dig  account   gender          -2.78   -0.112     95        77.9     <5pp        no
+  merchantpay_dig  account   urbanicity     +15.09   +0.610     87        89.7    >=5pp        no
+  merchantpay_dig  account   education      +31.24   +1.335     64        98.4    >=5pp        no
+
+  cells ruled: 54 of a possible 54 (9 pairs x 6 demographic axes); drops on M2 or
+  the 10-economy floor are excluded from both strata.
+    |gap| >= 5pp : 0 of 28 disagree = 0.0%
+    |gap| <  5pp : 8 of 26 disagree = 30.8%
+    S1 bar: >=5pp disagreement rate <= 10%      -> 0.0%  PASS
+    S2 bar: (<5pp rate) - (>=5pp rate) >= +15pp -> +30.8pp  PASS
+    registered prediction was BOTH PASS (U34's boundary replicates on a conditional
+    denominator): CONFIRMED
+    sub-5pp disagreeing cells, named:
+        fin22b           | borrowed   laborforce  gap  -0.79pp  same-sign 47.7% of 86 economies
+        fin22b           | borrowed   urbanicity  gap  -0.27pp  same-sign 39.1% of 87 economies
+        fin22b           | borrowed   education   gap  -0.51pp  same-sign 27.0% of 63 economies
+        fin22e           | borrowed   urbanicity  gap  -0.78pp  same-sign 46.0% of 87 economies
+        fin22e           | borrowed   education   gap  -2.82pp  same-sign 28.6% of 63 economies
+        borrowed         | account    income      gap  +0.58pp  same-sign 47.0% of 83 economies
+        borrowed         | account    age         gap  -2.18pp  same-sign 41.5% of 53 economies
+        borrowed         | account    education   gap  -2.00pp  same-sign 35.9% of 64 economies
+
+GATES AND INFERENCE (U37)
+----------------------------------------------------------------------------------------------------------------------
+  M1 weighted throughout. M2 enforced pooled and per economy in both arms.
+  M3 inherited from U36x and binding on membership.
+  B6 economy-cluster bootstrap, 1000 draws, on every pooled gap in both arms.
+  B10/B25 conditional-base neff beside the parent, per audited cell:
+      M1    fin11a          base unbanked       neff 25,040 vs parent 92,581
+      U9    fin11d          base unbanked       neff 25,040 vs parent 92,581
+      U10   anydigpayment   base account        neff 67,720 vs parent 92,581
+      U15   anydigpayment   base account        neff 67,720 vs parent 92,581
+      U17   anydigpayment   base account        neff 67,720 vs parent 92,581
+      U18   anydigpayment   base account        neff 67,720 vs parent 92,581
+      U14   receive_wages   base wagestream     neff 16,011 vs parent 92,581
+      U23   pay_utilities   base utilstream     neff 22,793 vs parent 92,581
+      U23   receive_pensions base penstream      neff 4,770 vs parent 92,581
+      U23   receive_agriculture base agristream     neff 5,582 vs parent 92,581
+  B13 log-odds twin printed beside every pp gap.
+  B23 pass counts in `k of N` form; single testable wave, nothing is replicated.
+  B26 asymmetry declared before running and checked above.

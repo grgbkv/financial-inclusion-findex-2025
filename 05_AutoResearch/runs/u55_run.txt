@@ -1,0 +1,42 @@
+============================================================================================================
+U55 — do young accountholders (15-24) save formally more often than accountholders 25+? (2024, developing)
+============================================================================================================
+B46 worked cell: accountholders 15-24 at 40%, 25+ at 32% -> y +8pp > 0.
+B30 fin17a value set [1.0, 2.0, 3.0, 4.0]
+B30 fin17b value set [1.0, 2.0, 3.0, 4.0]
+B30 account value set [0, 1]
+B30 account_mob value set [0.0, 1.0]
+M3 formal vs fin17a_17a1_d: {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 98}
+module base with age: 102,954 respondents, 98 economies; income groups {'Lower middle income': 40, 'Upper middle income': 36, 'Low income': 16, 'High income': 6}
+developing frame: 96,923 respondents, 92 economies
+
+CLAIM A base account==1: 62,402 respondents, 92 economies; M2 51 economies
+  Kish neff economy-cluster 64.0 of 92; respondent 40,095 of 62,402
+  D_A +4.35pp [+2.18,+6.50]
+  log-odds twin +0.187 [+0.087,+0.282]
+  breadth 33 of 51 = 0.647
+  unweighted twin +4.13pp [+2.03,+6.31]
+  legs {'a D>=5': False, 'b CI>0': True, 'c logit CI>0': True, 'd breadth>=.60': True, 'e unweighted same sign': np.True_}
+  CLAIM A: FAIL
+
+CLAIM B: account_mob fielded in 75 developing economies; D_A' (base A on them) +5.32pp (75 economies)
+  base B account==1 & account_mob==0: 21,731 respondents, 75 economies
+  D_B +3.34pp [+0.93,+5.88]; log-odds +0.127; unweighted +0.82pp
+  ratio D_B / D_A' 0.627; CI excludes 0 on the positive side: True
+  CLAIM B: RETAINS (registered prediction RETAINS -> HIT)
+
+VERDICT: DISCARD
+
+SECONDARIES (no bars)
+  SEC1 PEEKED unconditional (module base) D -0.92pp, log-odds -0.098, unweighted -1.38pp (92 economies)
+  SEC2 FI-only outcome (fin17a==1) on base A: D +0.25pp, log-odds -0.033
+  SEC3 G6-analog without China, India, Indonesia, Brazil, Pakistan: D_A +4.18pp; LOO largest +0.32 (China)
+  SEC5 15-24: account rate 49.5% (pooled raw wgt); mobile-money account among accountholders (MM economies) 66.2%
+  SEC5 25+: account rate 64.8% (pooled raw wgt); mobile-money account among accountholders (MM economies) 50.1%
+  SEC6 East Asia & Pacific (excluding high income) n   9  D_A  +6.23pp  log-odds +0.258
+  SEC6 Europe & Central Asia (excluding high income) n  17  D_A  -0.24pp  log-odds -0.007
+  SEC6 Latin America & Caribbean (excluding high income) n  16  D_A +13.48pp  log-odds +0.564
+  SEC6 Middle East & North Africa (excluding high income) n  10  D_A  +8.75pp  log-odds +0.441
+  SEC6 South Asia                          n   5  D_A  +5.63pp  log-odds +0.257
+  SEC6 Sub-Saharan Africa (excluding high income) n  35  D_A  +0.72pp  log-odds +0.024
+  M2 economies with y < 0 (18): Namibia -15.7, Gambia, The -13.5, Togo -8.8, Kazakhstan -7.9, Lesotho -7.6, Viet Nam -6.7, Burkina Faso -6.0, South Africa -5.4, Zambia -5.1, Ghana -4.8, Mozambique -3.9, Senegal -3.5

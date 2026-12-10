@@ -1,0 +1,69 @@
+============================================================================================================
+U29 — the INCOME axis of the non-formal borrowing gradient (registered sign NEGATIVE)
+============================================================================================================
+module base: 102954 respondents, 98 economies   Kish neff of pooled wgt = 67226
+B10: no significance language attaches to the nominal 102954.
+contrast: richest 40%% (inc_q>=4) minus poorest 40%% (inc_q<=2), U20's precedent.
+pooled weighted rate of fin22d: 19.94%   |   fin22f base: 91901 respondents, 90 economies
+
+============================================================================================================
+PRIMARY — the three registered keep legs
+============================================================================================================
+
+LEG 1 — fin22d income gradient
+  fin22d, all module adults             16.77 vs  22.80 pp   gap  -6.03pp   log-odds -0.382   n  46882/ 35363  M2 ok
+                                       boot pp [ -7.11, -4.97]   boot log-odds [-0.456,-0.313]
+
+LEG 2 — fin22f income gradient
+  fin22f, all module adults             25.13 vs  32.67 pp   gap  -7.54pp   log-odds -0.368   n  42085/ 31370  M2 ok
+                                       boot pp [ -9.15, -5.94]   boot log-odds [-0.449,-0.294]
+
+LEG 3 — within-country sign of the fin22d INCOME gap, M2-qualifying economies only
+  qualifying economies: 97 of 98   negative income gap in 90 (92.8%)   median gap -5.19pp
+  IQR of within-economy gaps: [-9.46, -2.44]   extremes -20.86 / +11.09
+
+------------------------------------------------------------------------------------------------------------
+  LEG 1 fin22d   PASS  (gap -6.03pp vs bar -5.0, log-odds -0.382 vs bar -0.20)
+  LEG 2 fin22f   PASS  (gap -7.54pp vs bar -5.0, log-odds -0.368 vs bar -0.20)
+  LEG 3 within    PASS  (92.8% negative vs bar 66.7%)
+
+  ==> KEEP — all three registered legs fire with the registered NEGATIVE sign
+
+============================================================================================================
+SECONDARY 1 (no bar) — fin22f within-country, and the two access-side falsifiers
+============================================================================================================
+  fin22f: qualifying 89   negative income gap in 75 (84.3%)   median -7.09pp
+
+  fin22b  (asked of 102954 respondents, 98 economies; pooled rate 32.79%)
+  income gap                            32.85 vs  32.14 pp   gap  +0.71pp   log-odds +0.032   n  46882/ 35363  M2 ok
+       within-country: 97 qualifying, 41.2% negative, median +1.18pp
+
+  fin22e  (asked of 102954 respondents, 98 economies; pooled rate 10.15%)
+  income gap                            10.93 vs   9.21 pp   gap  +1.73pp   log-odds +0.191   n  46882/ 35363  M2 ok
+       within-country: 97 qualifying, 26.8% negative, median +1.81pp
+
+============================================================================================================
+SECONDARY 2 (no bar) — fin22d on the access-absorption ruler, INCOME axis
+============================================================================================================
+  unconditional income gap          -6.03pp   (log-odds -0.382)
+  account-conditional income gap    -6.57pp   (log-odds -0.425)  n=67131
+  absorption = 1 - cond/uncond      -8.9%   [AMPLIFICATION — the account-conditional gap is LARGER in magnitude]
+  ruler: U24 usage(educ) 56.9% · U24 welfare(educ) 8.6% · U28 liability(educ) -2.0% · U29 liability(income) -8.9%
+
+============================================================================================================
+SECONDARY 3 (no bar) — the reference usage margin on the SAME sample and contrast
+============================================================================================================
+  anydigpayment income gap              62.38 vs  43.15 pp   gap +19.23pp   log-odds +0.782   n  46882/ 35363  M2 ok
+  anydigpayment income absorption on this sample: 60.0%
+
+============================================================================================================
+SECONDARY 4 (no bar) — fin22f's log-odds twin and interval, never printed by U28
+============================================================================================================
+  fin22f EDUCATION gap (disclosed context)  23.81 vs  35.37 pp   gap -11.56pp   log-odds -0.561   n  58859/ 32670  M2 ok
+                                       boot pp [-14.23, -8.74]   boot log-odds [-0.691,-0.423]
+
+============================================================================================================
+DISCLOSED CONTEXT (peeked in U28, carried, NOT a keep leg)
+============================================================================================================
+  fin22d EDUCATION gap                  15.47 vs  25.73 pp   gap -10.26pp   log-odds -0.638   n  67457/ 35073  M2 ok
+       within-country education: 89 qualifying, 73.0% negative, median -3.95pp

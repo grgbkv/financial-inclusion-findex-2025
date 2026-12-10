@@ -1,0 +1,59 @@
+================================================================================================================
+U48 POST-HOC ADDENDUM.  Earns nothing; no status rests on it.
+================================================================================================================
+
+----------------------------------------------------------------------------------------------------------------
+READING 1 -- AN IDENTICALLY-NAMED MICRO AND COUNTRY COLUMN ARE THE SAME QUANTITY ONLY WHERE THE
+MICRO COLUMN IS ASKED OF EVERYONE.  The split is 14 of 14 with no exception.
+----------------------------------------------------------------------------------------------------------------
+col        ask_med%  max|dev| pp  M3
+fin19         100.0       0.0000  PASS
+fin20         100.0       0.0000  PASS
+fin11_0        37.4      28.1920  FAIL
+fin26b         65.9      33.0751  FAIL
+fin15          35.5      35.3676  FAIL
+fin14c         35.5      39.9498  FAIL
+fin16          35.5      43.6796  FAIL
+fin11_1        37.4      44.1116  FAIL
+fin35          17.6      52.0074  FAIL
+fin8           45.7      60.7974  FAIL
+fin3           45.7      62.4892  FAIL
+fin41           8.4      71.3921  FAIL
+fin7            8.9      83.5394  FAIL
+fin21           6.0      99.8465  FAIL
+
+   asked of ~ALL respondents (ask_med >= 99.99): 2 columns, M3 PASS 2 of 2, max |dev| 0.0000pp
+   asked of a SUBSET (ask_med < 99.99)         : 12 columns, M3 PASS 0 of 12, min |dev| 28.1920pp
+
+   The reading is arithmetic, not a discovery about the file: the micro rate here is computed on
+   the column's OWN non-missing denominator and the country column is published on a base this
+   project cannot see, so the two agree exactly when the two bases coincide and otherwise
+   differ by however far apart the bases are.  What is new is that the DIAGNOSTIC is free --
+   `ask_med` is computable without any country file at all, and it predicted M3 in 14 of 14
+   cases here.  REGISTRABLE FORM for a later cycle: across every identically-named micro/country
+   pair in the file (U38 counted 40 rate-valued ones), does `ask_med == 100` separate M3 passes
+   from M3 failures?  A bar and an interval would turn a free diagnostic into a rule.
+
+----------------------------------------------------------------------------------------------------------------
+READING 2 -- THE B42 LEG'S SHRINK TRACKS |r(anchor, asked-set)|, WHICH IS ITEM 37.2's
+ANCHOR-SPECIFICITY MECHANISM REPRODUCING PROSPECTIVELY ON A DIFFERENT BLOCK.
+----------------------------------------------------------------------------------------------------------------
+anchor          median |r(anchor,ask)|  median |r_w|  median |par_w|  median retention
+g20_any                         0.7183        0.5633          0.4151            0.7801
+account_t_d                     0.6347        0.3662          0.2435            0.7949
+save_any_t_d                    0.4650        0.5033          0.3891            0.8623
+
+   Spearman, across the 21 items within each anchor, between |r(anchor, asked-set)| and the
+   partial's RETENTION |par_w| / |r_w|:
+      account_t_d     -0.4297
+      g20_any         -0.6726
+      save_any_t_d    -0.0239
+
+   On `fin36`, the cycle's only leg-1 survivor, the two anchors read:
+      g20_any         r(anchor,ask) +0.8184   r_w -0.5074 -> par_w -0.1417   retention 0.2794   LEG5 FAIL
+      account_t_d     r(anchor,ask) +0.3303   r_w -0.5237 -> par_w -0.4350   retention 0.8307   LEG5 PASS
+      save_any_t_d    r(anchor,ask) +0.4332   r_w -0.4260 -> par_w -0.2548   retention 0.5981   LEG5 FAIL
+   Item 37.2 said a partial can remove only what the anchor SHARES with the conditioner, and
+   read it off three points post-hoc in E82.  Here it is visible in a leg registered in
+   advance, on a different block, with the same ordering.  It still carries no bar and earns
+   nothing; item 37.2's registered form -- the grid wide enough to carry one -- remains open.

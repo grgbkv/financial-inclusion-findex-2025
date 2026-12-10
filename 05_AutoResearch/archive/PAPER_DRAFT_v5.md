@@ -1,5 +1,19 @@
 # A balance-sheet window: formal saving, digital rails and resource-graded use in developing economies, 2021–2024
 
+> **SUPERSEDED 2026-08-29 by `PAPER_DRAFT_v6.md`.** This file is kept as the historical record and
+> must not be cited. Its CORRECTIONS OWED block below is **closed and frozen at ZERO items**: no
+> statement in this draft was ever shown to be wrong, and it is the first draft in the series to
+> retire with an empty corrections block. Three statements were nevertheless *restricted* rather than
+> corrected in v6, and the distinction matters: (1) §8.1's "it starts orthogonal and turns
+> counter-moving as digital payment spreads" is true of four successive **cross-sections** and not of
+> any within-country trajectory — E59's all-windows Δ→Δ on a sibling margin reverses sign, so v6 §2
+> adopts a wording rule (rule 7) covering the whole of its §8; (2) the base rate "three counter-moving
+> margins from seven module passes" is now four from eight, the fourth with its payment mode named in
+> the pre-registration (v6 §8.2); and (3) this draft and the agenda called the consumer-protection
+> module "blocked", which implies missing data — it is coverage-reachable and semantically
+> uninterpretable, and the blocker is a missing questionnaire (v6 §13 item 10).
+
+
 **Working-paper draft v5 (2026-08-25).** Descriptive evidence from a pre-registered experiment
 ledger over the Global Findex 2025 database (117-economy balanced panel, 2011–2024) and the 2024
 individual-level file (144,090 respondents, 140 economies).

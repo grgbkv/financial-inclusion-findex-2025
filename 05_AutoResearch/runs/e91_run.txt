@@ -1,0 +1,48 @@
+============================================================================================================
+E91 — E89's keep cell on the HIGH-INCOME panel frame
+============================================================================================================
+
+B46 worked cell: d_item (+2,0,-1), d_anchor (+4,+1,-1) -> r = +1.00 >= +0.30, POSITIVE. English and inequality agree.
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'digital_payment', 'role': 'headline'}
+high-income panel economies: 40
+
+B20 balanced set: 40 of 40; dropped 0 (0.000 of pop), largest dropped: -; dropped = []
+B25: Kish neff 9.19 on n 40; parent high-income frame neff 9.19 on n 40
+G4 (2021): {'gate': 'G4_coverage', 'ok': True, 'n_countries': 40, 'pop_share': 1.0}
+
+B16 — wave path (weighted, pp) on the balanced set:
+   fin37_39_acc   2014:  16.60  2017:  16.99  2021:  24.52   monotone
+   g20_any        2014:  86.97  2017:  89.70  2021:  94.06   monotone
+   account_t_d    2014:  92.28  2017:  93.00  2021:  95.85   monotone
+   save_any_t_d   2014:  69.15  2017:  70.80  2021:  75.83   monotone
+
+============================================================================================================
+anchor        window               r_w     r_u  twin_w  twin_u              CI_w              CI_u  droptop   ret                    largest LOO
+g20_any       2014->2017        +0.348  +0.254  +0.335  +0.276   [-0.048,+0.631]   [-0.121,+0.566]   +0.423  1.21                  Poland -0.082
+      B21 lens split: ascent depth 1 ['Greece']; fragility depth 1 ['Poland']
+g20_any       2017->2021        +0.217  +0.324  +0.168  +0.182   [-0.164,+0.613]   [+0.025,+0.637]   +0.216  0.99                   Chile -0.136
+      B21 lens split: ascent depth 1 ['Korea, Rep.']; fragility depth 1 ['Chile']
+account_t_d   2014->2017        +0.359  +0.381  +0.284  +0.242   [+0.124,+0.617]   [+0.106,+0.579]   +0.534  1.49                  Poland -0.081
+account_t_d   2017->2021        +0.141  +0.208  +0.023  +0.119   [-0.320,+0.496]   [-0.090,+0.505]   +0.169  1.20                   Chile -0.141
+save_any_t_d  2014->2017        +0.481  +0.236  +0.592  +0.343   [-0.016,+0.741]   [-0.052,+0.489]   +0.181  0.38             Korea, Rep. +0.129
+      B21 lens split: ascent depth 2 ['Korea, Rep.', 'Panama']; fragility depth 2 ['Japan', 'Germany']
+save_any_t_d  2017->2021        -0.100  +0.100  +0.064  +0.079   [-0.461,+0.254]   [-0.157,+0.411]   -0.203  2.04             Korea, Rep. +0.159  *TWIN SIGN
+g20_any       2014->2021 (LD)   +0.267  +0.289  +0.232  +0.260   [+0.027,+0.602]   [+0.007,+0.564]   +0.248  0.93                   Chile -0.092
+
+   anchor-change scale (weighted mean d, unweighted sd of d), primary anchor:
+     2014->2017       mean d item  +0.39  mean d anchor  +2.73  sd d anchor  5.58
+     2017->2021       mean d item  +7.53  mean d anchor  +4.36  sd d anchor  5.51
+     2014->2021 (LD)  mean d item  +7.91  mean d anchor  +7.08  sd d anchor  9.20
+
+============================================================================================================
+PRIMARY (all-windows): both lenses >= +0.30 in 2014->17 AND 2017->21
+   2014->2017: r_w +0.348 (pass)  r_u +0.254 (FAIL)  G6 ok  E4 retention 1.21
+   2017->2021: r_w +0.217 (FAIL)  r_u +0.324 (pass)  G6 ok  E4 retention 0.99
+   weighted all-windows False · unweighted all-windows False · twin sign disagreement False · G6 True · E4 True
+
+SECONDARY 1 (2014->2021 long difference): r_w +0.267 r_u +0.289 CI_w [+0.027,+0.602] -> fail
+
+VERDICT: discard-weighted
+B22: cross-economy object. B10: no significance on nominal n. fin37_39* semantics (untested).
+written: e91_cells.csv

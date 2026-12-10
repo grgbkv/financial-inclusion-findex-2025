@@ -1,0 +1,36 @@
+========================================================================================================
+U56 — young-accountholder formal-saving lead vs the young's mobile-money-only share (2024, developing)
+========================================================================================================
+B46 worked cell: (M .10, L +.50), (M .35, L +.25), (M .60, L .00) -> r = -1, negative.
+B30 account value set [0, 1]
+B30 account_fin value set [0, 1]
+B30 account_mob value set [0.0, 1.0]
+B30 fin17a value set [1.0, 2.0, 3.0, 4.0]
+B30 fin17b value set [1.0, 2.0, 3.0, 4.0]
+frame: 75 developing account_mob economies; accountholders 48,004
+mobile-only coding check: account_fin NaN among accountholders 0, account_mob NaN 0
+M2 (both cells >= 100): 48 economies kept; 27 dropped (reason computed per economy): Armenia (15-24 n 72, 25+ n 616); Bangladesh (15-24 n 79, 25+ n 297); Belize (15-24 n 50, 25+ n 299); Cambodia (15-24 n 61, 25+ n 262); Chad (15-24 n 91, 25+ n 180); Dominican Republic (15-24 n 90, 25+ n 545); Egypt, Arab Rep. (15-24 n 70, 25+ n 386); El Salvador (15-24 n 63, 25+ n 378); Guatemala (15-24 n 87, 25+ n 319); Honduras (15-24 n 71, 25+ n 358); Iraq (15-24 n 63, 25+ n 320); Jordan (15-24 n 73, 25+ n 413); Kyrgyz Republic (15-24 n 96, 25+ n 638); Lao PDR (15-24 n 58, 25+ n 365); Lebanon (15-24 n 16, 25+ n 233); Madagascar (15-24 n 68, 25+ n 199); Mexico (15-24 n 79, 25+ n 476); Morocco (15-24 n 59, 25+ n 427); Nepal (15-24 n 96, 25+ n 560); Nicaragua (15-24 n 61, 25+ n 245); Niger (15-24 n 60, 25+ n 146); Pakistan (15-24 n 60, 25+ n 258); Paraguay (15-24 n 75, 25+ n 538); Philippines (15-24 n 97, 25+ n 392); Tajikistan (15-24 n 62, 25+ n 570); Tunisia (15-24 n 25, 25+ n 404); West Bank and Gaza (15-24 n 69, 25+ n 364)
+pop missing for: []
+Kish neff 5.00 of n 48; M median 0.377 [0.000, 0.913]; L median +0.121
+
+PRIMARY r_w -0.075 [-0.400, +0.216]  r_u -0.212 [-0.466, +0.050]
+  G6 {'gate': 'G6_jackknife', 'ok': True, 'r_full': -0.075, 'r_droptop': -0.037, 'n': 48}; E4 retention 0.495
+  legs {'a r_w<=-.30': False, 'b r_u<=-.30': False, 'c CI(r_u) upper<0': False, 'd G6+E4': False}
+  VERDICT: DISCARD
+
+PREDICTION r_u(M, L_FI) -0.617 more negative than r_u(M, L_formal) -0.212 -> HIT  (r_w FI -0.599)
+
+SECONDARIES (no bars)
+  SEC1 split-half (M from half 1, L from half 2; >= 50 per half): n 47  r_u -0.140  r_w -0.152
+  SEC2 region-demeaned: r_u +0.184  r_w +0.067  (regions 6)
+       East Asia & Pacific (excluding high income) n   5  mean M 0.064  mean L +0.414
+       Europe & Central Asia (excluding high income) n   2  mean M 0.032  mean L -0.183
+       Latin America & Caribbean (excluding high income) n   7  mean M 0.145  mean L +0.589
+       Middle East & North Africa (excluding high income) n   1  mean M 0.000  mean L +0.622
+       South Asia                          n   2  mean M 0.015  mean L +0.463
+       Sub-Saharan Africa (excluding high income) n  31  mean M 0.547  mean L +0.036
+  SEC3 alternative covariate dM = M(15-24) - M(25+): median +0.074; r_u -0.171  r_w +0.133
+  SEC4 B6: r_w bootstrap [-0.400, +0.216]; Kish neff 5.00 of 48
+  SEC5 B12 LOO largest on r_w -0.087 (India); on r_u -0.051 (Tanzania)
+  SEC6 B50 not applicable: micro file is single-wave 2024, no adjacent-wave micro gap exists.
+  SEC7 pp twin: r_u(M, y) -0.196  r_w -0.044

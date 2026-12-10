@@ -1,0 +1,66 @@
+economy,axis,G,G_country,se2,se2_delta,n_a,n_d
+Albania,education,1.536,1.536,0.0258,0.0248,530,468
+Algeria,education,0.6436,0.6436,0.0313,0.0401,788,216
+Argentina,education,1.4918,1.4918,0.0471,0.047,799,200
+Armenia,education,0.6766,0.6766,0.0861,0.0739,915,84
+Azerbaijan,education,0.7544,0.7544,0.0473,0.0496,888,111
+Bangladesh,education,0.803,0.803,0.0203,0.0219,528,471
+Benin,education,0.7648,0.7648,0.0302,0.0275,433,567
+Bolivia,education,1.2797,1.2797,0.0341,0.0347,788,208
+Bosnia and Herzegovina,education,2.0781,2.0781,0.0411,0.0435,769,226
+Botswana,education,0.5766,0.5766,0.0376,0.0364,805,191
+Brazil,education,1.744,1.744,0.0498,0.0543,585,391
+Bulgaria,education,2.0761,2.0761,0.0474,0.0503,813,185
+Burkina Faso,education,1.2938,1.2938,0.0288,0.0318,328,672
+Cameroon,education,1.4415,1.4415,0.028,0.0265,635,359
+China,education,1.1458,1.1458,0.0174,0.0248,2574,1437
+Colombia,education,1.1633,1.1633,0.0251,0.0282,715,284
+"Congo, Rep.",education,1.0201,1.0201,0.0352,0.0366,728,269
+Costa Rica,education,1.3122,1.3122,0.0298,0.0273,680,318
+Dominican Republic,education,1.0338,1.0338,0.0253,0.0278,642,335
+Ecuador,education,0.9447,0.9447,0.0292,0.0322,789,205
+El Salvador,education,0.8269,0.8269,0.0307,0.0293,403,594
+Gabon,education,0.9504,0.9504,0.0369,0.033,669,326
+Georgia,education,1.4543,1.4543,0.0899,0.0877,935,63
+Ghana,education,1.3798,1.3798,0.0423,0.0402,734,264
+Guatemala,education,0.9272,0.9272,0.0278,0.0286,467,519
+Honduras,education,1.1949,1.1949,0.038,0.0344,409,587
+India,education,0.6999,0.6999,0.0261,0.0234,1320,1680
+Indonesia,education,1.2738,1.2738,0.0235,0.0226,687,380
+"Iran, Islamic Rep.",education,1.1503,1.1503,0.0726,0.0747,805,203
+Iraq,education,1.0823,1.0823,0.0325,0.0305,633,360
+Jordan,education,0.4319,0.4319,0.034,0.0347,780,219
+Kazakhstan,education,2.0165,2.0165,0.0745,0.0734,916,79
+Kenya,education,1.3048,1.3048,0.0691,0.065,733,266
+Kosovo,education,0.4314,0.4314,0.0297,0.0281,616,384
+Lebanon,education,0.6139,0.6139,0.0414,0.0402,750,260
+Malawi,education,1.2189,1.2189,0.0266,0.0242,382,617
+Malaysia,education,1.4367,1.4367,0.0706,0.0699,814,184
+Mauritania,education,1.0794,1.0794,0.0254,0.0249,546,454
+Mauritius,education,0.9919,0.9919,0.0903,0.0772,754,242
+Mexico,education,1.0517,1.0517,0.0272,0.0272,739,306
+Moldova,education,0.753,0.753,0.0952,0.0937,936,59
+Mongolia,education,2.2882,2.2882,0.2249,0.4243,739,260
+Nepal,education,0.5048,0.5048,0.0248,0.0251,366,634
+Nicaragua,education,1.1899,1.1899,0.0583,0.0544,833,288
+Nigeria,education,1.681,1.681,0.0453,0.0411,834,164
+North Macedonia,education,2.0682,2.0682,0.0641,0.0545,756,244
+Pakistan,education,1.3231,1.3231,0.0281,0.0301,446,553
+Peru,education,1.5507,1.5507,0.0395,0.047,829,170
+Philippines,education,0.999,0.999,0.0466,0.0445,620,380
+Russian Federation,education,0.9523,0.9523,0.1245,0.1055,948,49
+Serbia,education,1.8172,1.8172,0.0521,0.0504,848,151
+Sierra Leone,education,1.377,1.377,0.0266,0.0242,516,485
+South Africa,education,1.2241,1.2241,0.064,0.0575,809,152
+Sri Lanka,education,0.5613,0.5613,0.0396,0.0431,666,334
+Tanzania,education,1.1064,1.1064,0.0295,0.0296,359,641
+Thailand,education,0.4259,0.4259,0.1415,0.1201,337,658
+Togo,education,1.042,1.042,0.0288,0.0274,664,334
+Turkiye,education,0.8545,0.8545,0.0403,0.0436,825,175
+Uganda,education,0.7885,0.7885,0.0414,0.0345,643,355
+Ukraine,education,0.3133,0.3133,3.9963,1.1903,991,7
+Uzbekistan,education,1.0056,1.0056,0.0515,0.0533,881,118
+"Venezuela, RB",education,0.9239,0.9239,0.0692,0.0616,811,188
+Viet Nam,education,1.7967,1.7967,0.0362,0.0358,780,218
+West Bank and Gaza,education,0.2599,0.2599,0.0394,0.035,814,185
+Zambia,education,1.1899,1.1899,0.0476,0.0392,735,265

@@ -1,0 +1,107 @@
+============================================================================================================
+E89 ADDENDUM — reporting repairs on a committed grid. The primary is untouched.
+============================================================================================================
+
+============================================================================================================
+1. B39 — THE ORTHOGONAL DECOMPOSITION (the run's non-orthogonal shares summed to 226%)
+============================================================================================================
+
+   weighted r_w:  total SS = 1.0248 over 36 balanced cells
+     window                                  35.82%
+     anchor                                  25.83%
+     anchor x window                         20.01%
+     item x window                            9.68%
+     item x anchor x window (residual)        3.07%
+     item                                     3.04%
+     item x anchor                            2.56%
+     (terms sum to)                         100.00%
+
+   unweighted r_u:  total SS = 0.7395 over 36 balanced cells
+     anchor                                  31.65%
+     anchor x window                         22.97%
+     window                                  20.39%
+     item x window                           11.22%
+     item x anchor x window (residual)        6.45%
+     item                                     5.82%
+     item x anchor                            1.50%
+     (terms sum to)                         100.00%
+
+   READING, and it is the E79 lesson repeating: the PRIMARY tests the ITEM main effect at
+   a fixed anchor, and the item main effect is the SMALLEST term in the design on both
+   lenses. The primary is still the registered test and still passes; what the
+   decomposition says is that the four items differ from each other far less than the same
+   item differs across anchors and windows, so the keep below is a statement about ONE
+   item x anchor pair across windows and may not be generalised to the block.
+
+============================================================================================================
+2. G6 / B12 / E4 AND A BH PASS ON THE TWELVE PRIMARY-ANCHOR CELLS
+============================================================================================================
+item             win             r_w      r_u  droptop  E4 ret          largest LOO (B12)  CI_w excl 0  CI_w excl bar
+fin37_39_acc     2014->17     +0.640   +0.642   +0.685    1.07          Bangladesh +0.065          yes            yes
+fin37_39_acc     2017->21     +0.480   +0.326   +0.467    0.97            Thailand -0.200          yes             NO
+fin37_39_acc     2021->24     +0.603   +0.341   +0.370    0.61               India -0.198          yes             NO
+fin37_39a        2014->17     +0.460   +0.525   +0.512    1.11            Thailand -0.105          yes             NO
+fin37_39a        2017->21     +0.451   +0.288   +0.422    0.93            Thailand -0.170          yes             NO
+fin37_39a        2021->24     +0.568   +0.289   +0.269    0.47               India -0.256          yes             NO
+fin37_39b        2014->17     +0.487   +0.471   +0.454    0.93              Mexico -0.047          yes            yes
+fin37_39b        2017->21     +0.539   +0.283   +0.474    0.88            Thailand -0.080          yes             NO
+fin37_39b        2021->24     +0.406   +0.282   +0.372    0.92            Thailand +0.045          yes             NO
+fin42_acc        2014->17     +0.577   +0.577   +0.511    0.89             Nigeria -0.089          yes            yes
+fin42_acc        2017->21     +0.264   +0.241   +0.162    0.61            Thailand +0.080           no             NO
+fin42_acc        2021->24     +0.598   +0.432   +0.383    0.64             Nigeria -0.063          yes             NO
+
+   BH at q = 0.10 on the twelve primary-anchor cells, p_w: rejects 12 of 12
+     (p from a normal approximation to the stored 2,000-draw bootstrap spread; the
+      draws themselves are not stored, so this is an approximation and is labelled one)
+
+   BH at q = 0.10 on the twelve primary-anchor cells, p_u: rejects 12 of 12
+     (p from a normal approximation to the stored 2,000-draw bootstrap spread; the
+      draws themselves are not stored, so this is an approximation and is labelled one)
+
+   THE THREE CELLS THAT CARRY THE PRIMARY (fin37_39_acc x g20_any):
+     2014->2017  r_w +0.640 CI [+0.442,+0.801]  ·  r_u +0.642 CI [+0.488,+0.751]  ·  droptop +0.685 retention 1.07  ·  largest LOO Bangladesh +0.065
+     2017->2021  r_w +0.480 CI [+0.119,+0.700]  ·  r_u +0.326 CI [+0.132,+0.517]  ·  droptop +0.467 retention 0.97  ·  largest LOO Thailand -0.200
+     2021->2024  r_w +0.603 CI [+0.234,+0.769]  ·  r_u +0.341 CI [+0.196,+0.506]  ·  droptop +0.370 retention 0.61  ·  largest LOO India -0.198
+   G6: sign stable under dropping the five largest economies in 3 of 3 cells.
+   E4 judgment rule (r_droptop < 0.5 x r_full => big-country artifact): retention 0.61-1.07, so it does NOT fire.
+   B12: the largest single leave-one-out effects are named above; the biggest is Thailand at -0.200.
+   HONEST QUALIFICATION, stated because the registration did not require it: the bootstrap
+   intervals exclude ZERO on both lenses in all three windows but do NOT exclude the +0.30
+   BAR in 2017->21 or 2021->24. The registered bar is on the point estimate; the interval
+   is reported under B6, not used as the bar.
+
+============================================================================================================
+3. THE STATUS LABEL, RE-DERIVED FROM THE STATUS TABLE
+============================================================================================================
+   The run's VERDICT line printed `discard-weighted`. That label was derived from a variable
+   listing the items that FAIL on a LENS SPLIT (fin37_39a, fin37_39b) rather than from the
+   item that carries the keep. The KEEP CONDITION line immediately above it reads MET and is
+   correct as registered. Re-derived, per item:
+
+   fin37_39_acc     keep-general  (all three tested transitions, BOTH lenses; 2011->14 UNREACHABLE)
+   fin37_39a        fails the registered both-lenses bar; weighted-only 3/3 vs unweighted 1/3
+   fin37_39b        fails the registered both-lenses bar; weighted-only 3/3 vs unweighted 1/3
+   fin42_acc        fails on both lenses (2/3 weighted, 2/3 unweighted)
+
+   E89's findings.tsv row therefore carries status `keep-general`, scoped in the claim text
+   to `fin37_39_acc` x `g20_any` and naming the three items that do not carry it.
+   B9's requirement is met: the keep holds on BOTH lenses, so it is a bare keep and the
+   `-weighted` suffix does not apply to it.
+
+============================================================================================================
+4. THE LONG DIFFERENCE BESIDE THE ALL-WINDOWS PRIMARY (B14's two branches, both run)
+============================================================================================================
+        item  n      r_w      r_u     tw_w     tw_u  r_droptop  retention  loo_who   loo_max  monotone  pass
+fin37_39_acc 71 0.414318 0.301898 0.455524 0.488128      0.397   0.958202 Thailand -0.099233      True  True
+   fin37_39a 71 0.303952 0.182096 0.169221 0.295200      0.249   0.819209 Thailand -0.112944      True False
+   fin37_39b 71 0.151401 0.258162 0.202211 0.351379      0.256   1.690873   Brazil  0.124388     False False
+   fin42_acc 71 0.489856 0.537921 0.437665 0.604309      0.666   1.359584  Nigeria  0.119157     False  True
+
+   B16: `fin37_39_acc`'s path is 4.57 -> 5.72 -> 9.39 -> 11.76 (monotone). `fin37_39b`
+   (0.24 -> 0.47 -> 2.72 -> 2.41) and `fin42_acc` (2.21 -> 2.75 -> 2.75 -> 3.95) are NOT
+   monotone and their spans erase a reversal, which is why B16 requires the path.
+
+   The two branches DISAGREE on which items pass: the all-windows primary keeps
+   `fin37_39_acc` alone, the long difference keeps `fin37_39_acc` and `fin42_acc` and
+   `fin42_acc` fails the primary on its 2017->21 window (+0.264 / +0.241, the one cell in
+   twelve whose weighted interval includes zero). Only `fin37_39_acc` passes BOTH branches.

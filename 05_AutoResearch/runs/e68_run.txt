@@ -1,0 +1,129 @@
+====================================================================================================
+E68 — agenda item 20.2: is 2014->2017 a weak window on a RULE-CHOSEN family?
+====================================================================================================
+
+FAMILY (rule: share-valued, >= 50 developing-panel economies in 2014/17/21/24): 58 columns
+  account_t_d, borrow_any_t_d, fiaccount_t_d, fin10, fin17a, fin17a_17a1_d, fin17c, fin22a, fin22a_22a1_22g_d, fin22b, fin22d, fin22g, fin24aN, fin24aP, fin2_t_d, fin30, fin31a, fin31a_31b, fin31b, fin31d, fin31d_s, fin32, fin32_33, fin32_33_34a, fin32_33_34b, fin32_33_34c, fin32_33_34d, fin32_33_acc, fin32_acc, fin32_n33, fin32_n33_34a, fin32_n33_34b, fin32_n33_34c, fin32_n33_34d, fin32_n33_acc, fin34a, fin34b, fin34c, fin34d, fin37, fin37_39_acc, fin37_39a, fin37_39b, fin37_39c, fin37_39d, fin42, fin42_acc, fin43a, fin43c, fing2p_card, fing2p_fin, fing2p_mob, g20_any, g20_made, g20_received, inactive_t_d, mobileaccount_t_d, save_any_t_d
+
+====================================================================================================
+PRIMARY — anchor account_t_d, mean |r| across the family by window
+====================================================================================================
+
+family mean |r| (57 columns against account_t_d)
+  window        mean|r_w|  mean|r_u|
+  2014->2017        0.305      0.321
+  2017->2021        0.327      0.303
+  2021->2024        0.366      0.351
+  lowest: weighted 2014->2017 | unweighted 2017->2021
+  signed means for the record: weighted +0.094 / +0.138 / +0.291  |  unweighted +0.281 / +0.208 / +0.291
+  nominal n (family median): 77 / 77 / 71   Kish neff (family median): 7.52 / 7.52 / 7.22
+  B10: no significance language attaches to nominal n, and none attaches to p_perm either —
+  the permutation p is a statement about window labels, not about independent economies.
+
+  permutation test (2000 draws, labels shuffled within column):
+    weighted   T = +0.0421   p_perm = 0.1214   (columns complete in all 3 windows: 57)
+    unweighted T = +0.0065   p_perm = 0.3638   (columns: 57)
+  gap from 2014->17 to the next-lowest window: weighted +0.0226, unweighted -0.0172 (bar +0.05)
+  B23 tested-cell depth: every one of the 57 counted columns is testable in ALL THREE
+  windows by the family rule — no single-window cell contributes to the verdict.
+
+  (i) 2014->17 lowest on both lenses : False
+  (ii) gap >= 0.05 on both lenses  : False
+  (iii) p_perm <= 0.05 on both lenses: False
+
+====================================================================================================
+ANCHOR ROBUSTNESS (registered condition iv) — the whole primary on all three anchors
+====================================================================================================
+
+  anchor account_t_d  (cols 57)
+    mean|r_w| 0.305 / 0.327 / 0.366   lowest 2014->2017   gap +0.023   T +0.0421  p 0.1154
+    mean|r_u| 0.321 / 0.303 / 0.351   lowest 2017->2021   gap -0.017   T +0.0065  p 0.3553
+    all four registered conditions on this anchor: False
+
+  anchor g20_any  (cols 57)
+    mean|r_w| 0.380 / 0.442 / 0.384   lowest 2014->2017   gap +0.004   T +0.0335  p 0.1704
+    mean|r_u| 0.375 / 0.335 / 0.359   lowest 2017->2021   gap -0.041   T -0.0283  p 0.9375
+    all four registered conditions on this anchor: False
+
+  anchor fin17a_17a1_d  (cols 57)
+    mean|r_w| 0.326 / 0.356 / 0.354   lowest 2014->2017   gap +0.028   T +0.0291  p 0.1934
+    mean|r_u| 0.226 / 0.218 / 0.302   lowest 2017->2021   gap -0.008   T +0.0338  p 0.0620
+    all four registered conditions on this anchor: False
+
+  (iv) holds on all three anchors: False
+
+====================================================================================================
+REGISTERED ROBUSTNESS TWINS OF THE PRIMARY (drop-top-5 and the B13 log-odds twin)
+====================================================================================================
+
+drop-top-5 (G6's family-level replacement)
+  window        mean|r_w|  mean|r_u|
+  2014->2017        0.334      0.337
+  2017->2021        0.357      0.308
+  2021->2024        0.400      0.356
+  lowest: weighted 2014->2017 | unweighted 2017->2021
+
+log-odds twin (B13 extension) — if this reverses the ranking the pp version is the artifact
+  window        mean|r_w|  mean|r_u|
+  2014->2017        0.300      0.390
+  2017->2021        0.419      0.309
+  2021->2024        0.435      0.341
+  lowest: weighted 2014->2017 | unweighted 2017->2021
+  log-odds twin preserves the registered ranking: False
+
+----------------------------------------------------------------------------------------------------
+PRIMARY VERDICT: DISCARD  (i False · ii False · iii False · iv False · log-odds twin False)
+----------------------------------------------------------------------------------------------------
+
+====================================================================================================
+SECONDARY 1 (agenda item 20.1) — E28's variance argument on the rule-chosen family
+====================================================================================================
+  window          mean cross-economy SD of delta (pp)
+  2014->2017                                    5.571
+  2017->2021                                    6.319
+  2021->2024                                    5.959
+  lowest: 2014->2017;  2014->17 sits 6.5% below the next lowest (bar 10%)
+  SECONDARY 1 VERDICT: FAILS — the variance argument is NOT established on a family the ledger did not choose
+  columns with 2014->17 as their own lowest-SD window: 28 of 58
+
+====================================================================================================
+SECONDARY 2 — the ledger's own six rails. DECLARED SELECTION-CONTAMINATED.
+====================================================================================================
+  window         mean r_w   mean r_u   (signed — the family is sign-aligned here)
+  2014->2017       -0.033     +0.317
+  2017->2021       +0.635     +0.488
+  2021->2024       +0.553     +0.539
+  THE 2021->24 COLUMN IS UNINTERPRETABLE: the ledger chose these six cells for being strong
+  there. The only comparison this row licenses is 2014->17 against 2017->21, neither of
+  which was a selection window:
+    weighted   -0.033 -> +0.635   (difference +0.668)
+    unweighted +0.317 -> +0.488   (difference +0.171)
+  For comparison, the rule-chosen family's own 2014->17 -> 2017->21 step on mean|r|: weighted +0.023, unweighted -0.017
+
+====================================================================================================
+SECONDARY 3 — THE CYCLE'S B2 BREADTH CELL: 2011->2014, thinnest transition (29 mentions)
+====================================================================================================
+  sub-family reporting >= 50 economies in ALL FIVE waves: 6 columns (5 after the anchor) — fiaccount_t_d, fin10, fin17a, fin17a_17a1_d, fin2_t_d
+  DECLARED UNDERPOWERED IN ADVANCE, no bar, excluded from the primary verdict.
+
+  window        mean|r_w|  mean|r_u|  median n
+  2011->2014        0.529      0.473        77
+  2014->2017        0.555      0.462        77
+  2017->2021        0.706      0.567        77
+  2021->2024        0.351      0.485        77
+  per-column detail (r_w):
+    column                 2011->2014   2014->2017   2017->2021   2021->2024
+    fiaccount_t_d              +0.877       +0.973       +0.937       +0.840
+    fin10                      +0.331       -0.235       +0.428       +0.119
+    fin17a                     +0.431       +0.736       +0.692       +0.037
+    fin17a_17a1_d              +0.431       +0.736       +0.641       +0.198
+    fin2_t_d                   +0.573       +0.094       +0.833       +0.562
+  B23: 5 of 5 cells testable in all FOUR windows; the 2011->14 column
+  rests on five columns and carries no verdict — it is reported so the transition is on record.
+
+====================================================================================================
+Declared throughout: contemporaneous delta-on-delta, descriptive cross-economy co-movement,
+never causal. Family members overlap heavily by construction, so the family mean is not a
+mean over 57 independent facts; the permutation null tests window labels with the family's
+internal dependence held fixed, which is the correct null for this question.
+====================================================================================================

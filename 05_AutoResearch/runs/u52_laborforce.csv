@@ -1,0 +1,62 @@
+economy,axis,G,G_country,se2,se2_delta,n_a,n_d
+Albania,laborforce,2.0633,2.0633,0.0297,0.0282,343,657
+Algeria,laborforce,1.2388,1.2388,0.0228,0.0263,623,384
+Argentina,laborforce,1.0706,1.0706,0.0427,0.0396,624,376
+Armenia,laborforce,0.7602,0.7602,0.03,0.0305,416,584
+Azerbaijan,laborforce,1.2193,1.2193,0.0214,0.0219,564,436
+Bangladesh,laborforce,0.9754,0.9754,0.0249,0.0239,353,647
+Benin,laborforce,0.7508,0.7508,0.0415,0.0406,738,262
+Bolivia,laborforce,0.7024,0.7024,0.031,0.0329,770,230
+Bosnia and Herzegovina,laborforce,2.073,2.073,0.0817,0.054,513,487
+Botswana,laborforce,1.3536,1.3536,0.0382,0.0349,482,518
+Brazil,laborforce,1.1702,1.1702,0.0493,0.0491,554,446
+Bulgaria,laborforce,2.0543,2.0543,0.0655,0.0677,472,528
+Burkina Faso,laborforce,0.5889,0.5889,0.0308,0.0286,708,292
+Cameroon,laborforce,1.104,1.104,0.0305,0.0278,693,307
+Colombia,laborforce,1.0884,1.0884,0.0276,0.0231,618,382
+"Congo, Rep.",laborforce,0.6407,0.6407,0.0307,0.0318,562,438
+Costa Rica,laborforce,1.1467,1.1467,0.0263,0.0258,566,437
+Dominican Republic,laborforce,1.2168,1.2168,0.0262,0.0262,590,410
+El Salvador,laborforce,1.0475,1.0475,0.0314,0.0292,525,475
+Georgia,laborforce,0.5329,0.5329,0.0462,0.0372,448,552
+Ghana,laborforce,1.1834,1.1834,0.035,0.0393,746,254
+Guatemala,laborforce,0.5911,0.5911,0.0267,0.029,588,412
+Honduras,laborforce,0.9129,0.9129,0.0324,0.0332,549,455
+India,laborforce,0.5811,0.5811,0.0207,0.0192,1793,1207
+Indonesia,laborforce,0.6067,0.6067,0.022,0.0207,661,407
+"Iran, Islamic Rep.",laborforce,0.7953,0.7953,0.0997,0.0796,463,545
+Iraq,laborforce,1.2979,1.2979,0.028,0.0302,457,543
+Jordan,laborforce,1.0479,1.0479,0.0312,0.0303,242,764
+Kazakhstan,laborforce,1.5842,1.5842,0.0658,0.0522,654,346
+Kosovo,laborforce,1.5628,1.5628,0.0539,0.0441,402,598
+Lebanon,laborforce,1.5377,1.5377,0.027,0.0317,461,549
+Malawi,laborforce,0.9596,0.9596,0.0227,0.023,574,426
+Malaysia,laborforce,0.8371,0.8371,0.0692,0.0626,576,424
+Mauritania,laborforce,0.7886,0.7886,0.0383,0.036,558,442
+Mauritius,laborforce,0.8955,0.8955,0.105,0.0745,633,367
+Mexico,laborforce,0.656,0.656,0.0239,0.0229,649,401
+Mongolia,laborforce,0.9477,0.9477,0.3376,0.295,639,361
+Nepal,laborforce,0.5142,0.5142,0.0246,0.0232,508,492
+Nicaragua,laborforce,0.5958,0.5958,0.0705,0.0649,869,261
+Nigeria,laborforce,1.1917,1.1917,0.0427,0.0467,795,205
+North Macedonia,laborforce,1.7061,1.7061,0.1266,0.0707,432,568
+Pakistan,laborforce,1.5301,1.5301,0.0356,0.0395,477,523
+Peru,laborforce,1.0627,1.0627,0.0279,0.0276,698,302
+Philippines,laborforce,0.3931,0.3931,0.038,0.0388,569,431
+Russian Federation,laborforce,0.7993,0.7993,0.0411,0.0425,759,241
+Serbia,laborforce,2.8064,2.8064,0.1036,0.0988,524,476
+Sierra Leone,laborforce,0.4705,0.4705,0.022,0.0256,616,385
+South Africa,laborforce,0.8031,0.8031,0.0591,0.0515,408,592
+Sri Lanka,laborforce,0.6467,0.6467,0.0507,0.0455,427,573
+Tanzania,laborforce,0.553,0.553,0.0345,0.0337,781,219
+Thailand,laborforce,0.5913,0.5913,0.1142,0.1079,735,265
+Togo,laborforce,0.3169,0.3169,0.0467,0.0421,736,264
+Turkiye,laborforce,2.1274,2.1274,0.0745,0.0649,506,494
+Uganda,laborforce,1.2108,1.2108,0.046,0.0433,803,197
+Ukraine,laborforce,0.6957,0.6957,0.0798,0.0673,668,332
+Uzbekistan,laborforce,0.4637,0.4637,0.0261,0.0243,442,558
+"Venezuela, RB",laborforce,0.3451,0.3451,0.0713,0.0619,810,190
+Viet Nam,laborforce,1.6103,1.6103,0.0377,0.0358,784,216
+West Bank and Gaza,laborforce,1.1282,1.1282,0.0263,0.0254,296,704
+Zambia,laborforce,0.7697,0.7697,0.0453,0.0397,604,396
+Zimbabwe,laborforce,0.8877,0.8877,0.0236,0.0221,462,539

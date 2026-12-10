@@ -1,0 +1,78 @@
+======================================================================================================================
+U31 — the ACCESS-ABSORPTION RULER printed as INTERVALS (2024, single wave, cross-sectional)
+======================================================================================================================
+Object measured (B22): WITHIN-COUNTRY POSITION. Not a cross-economy association.
+  usage      anydigpayment                    base 102954 respondents,  98 economies, Kish neff    67226
+  saving     saved                            base 102954 respondents,  98 economies, Kish neff    67226
+  welfare-A  fin24a in {2,3} | full fin24 base base 102954 respondents,  98 economies, Kish neff    67226
+  welfare-B  fin24 == 1 (savings source)      base  99641 respondents,  98 economies, Kish neff    65115
+  liability  fin22d                           base 102954 respondents,  98 economies, Kish neff    67226
+B10: no significance language attaches to any nominal n above.
+
+M3 — micro against the country file where an equivalent exists (tol 1.0pp)
+   welfare-A vs fin24aSD_ND : max |dev| 0.0000pp over 98 economies -> PASS
+   saving   vs save_any_t_d  : {'gate': 'M3_country_file', 'ok': True, 'max_dev_pp': np.float64(0.0), 'n_economies': 98}
+
+======================================================================================================================
+THE RULER, TEN ENTRIES, AS INTERVALS (economy-cluster bootstrap, 2000 draws, on the absorption RATIO)
+======================================================================================================================
+margin      axis         absorb %  interval             %draws<30  uncond gap   cond gap  standing
+usage       education       +56.9  [  +37.8,   +72.7]       0.2      +27.71     +11.94     +56.9
+usage       income          +60.0  [  +48.5,   +70.4]       0.0      +19.23      +7.70     +60.0
+saving      education       +29.6  [   +8.2,   +52.7]      50.6      +14.83     +10.45     +29.6
+saving      income           +8.5  [   +0.3,   +16.3]     100.0      +20.00     +18.30      +8.5
+welfare-A   education        +8.6  [   -3.1,   +21.3]     100.0      +22.10     +20.20      +8.6
+welfare-A   income           +3.5  [   -1.8,    +8.3]     100.0      +24.18     +23.34       NEW
+welfare-B   education        +5.1  [  -12.0,   +28.1]      98.2       +8.17      +7.75      +5.1
+welfare-B   income          -11.2  [  -19.7,    -3.5]     100.0      +10.40     +11.57       NEW
+liability   education        -2.0  [  -16.0,   +11.5]     100.0      -10.26     -10.46      -2.0
+liability   income           -8.9  [  -25.0,    +5.1]     100.0       -6.03      -6.57      -8.9
+
+('%draws<30' is the share of bootstrap draws below the 30% bar — the statistic that exposed U30's coin flip.)
+
+======================================================================================================================
+SECONDARY 2 (no bar) — the gaps composing every entry, with B13's log-odds twin and M2
+======================================================================================================================
+margin      axis           hi %     lo %    uncond      cond   log-odds      n_hi     n_lo    n_hiC    n_loC M2
+usage       education     64.99    37.28    +27.71    +11.94     +1.139     67457    35073    49828    17067 ok
+usage       income        62.38    43.15    +19.23     +7.70     +0.782     46882    35363    34224    19676 ok
+saving      education     55.88    41.04    +14.83    +10.45     +0.598     67457    35073    49828    17067 ok
+saving      income        59.20    39.19    +20.00    +18.30     +0.811     46882    35363    34224    19676 ok
+welfare-A   education     64.37    42.27    +22.10    +20.20     +0.903     67457    35073    49828    17067 ok
+welfare-A   income        66.75    42.57    +24.18    +23.34     +0.996     46882    35363    34224    19676 ok
+welfare-B   education     20.48    12.31     +8.17     +7.75     +0.607     65694    33616    48727    16494 ok
+welfare-B   income        22.33    11.92    +10.40    +11.57     +0.753     45754    33867    33558    19000 ok
+liability   education     15.47    25.73    -10.26    -10.46     -0.638     67457    35073    49828    17067 ok
+liability   income        16.77    22.80     -6.03     -6.57     -0.382     46882    35363    34224    19676 ok
+
+======================================================================================================================
+SECONDARY 1 (no bar) — REPRODUCTION of the six standing intervals under a new seed (+-3pp per endpoint)
+======================================================================================================================
+  usage       education  standing [ +37.9, +72.3]  now [ +37.8, +72.7]  delta  -0.1 /  +0.4  reproduces
+  usage       income     standing [ +47.9, +70.4]  now [ +48.5, +70.4]  delta  +0.6 /  -0.0  reproduces
+  saving      education  standing [  +9.8, +53.1]  now [  +8.2, +52.7]  delta  -1.6 /  -0.4  reproduces
+  saving      income     standing [  +0.5, +17.2]  now [  +0.3, +16.3]  delta  -0.2 /  -0.9  reproduces
+  welfare-A   education  standing [  -3.1, +21.1]  now [  -3.1, +21.3]  delta  -0.0 /  +0.2  reproduces
+  welfare-B   education  standing [ -12.3, +29.4]  now [ -12.0, +28.1]  delta  +0.3 /  -1.3  reproduces
+
+======================================================================================================================
+REGISTERED VERDICT
+======================================================================================================================
+  LEG 1  both usage entries with lower bound above 30%   : PASS  (educ lo +37.8, income lo +48.5)
+  LEG 2  >=6 of 8 Block B entries with upper bound <30% : PASS  (7 of 8: saving(inco), welfare-A(educ), welfare-A(inco), welfare-B(educ), welfare-B(inco), liability(educ), liability(inco))
+         failing: saving(educ) hi +52.7
+  LEG 3  both liability entries with upper bound <30%   : PASS  (educ hi +11.5, income hi +5.1)
+
+  ==> KEEP — the ruler's two-block ordering survives interval-ification and the liability rows have their first intervals
+
+  THE RULER AS IT NOW READS (point [interval]):
+    usage       education   +56.9%  [ +37.8,  +72.7]
+    usage       income      +60.0%  [ +48.5,  +70.4]
+    saving      education   +29.6%  [  +8.2,  +52.7]
+    saving      income       +8.5%  [  +0.3,  +16.3]
+    welfare-A   education    +8.6%  [  -3.1,  +21.3]
+    welfare-A   income       +3.5%  [  -1.8,   +8.3]   <- NEW ENTRY
+    welfare-B   education    +5.1%  [ -12.0,  +28.1]
+    welfare-B   income      -11.2%  [ -19.7,   -3.5]   <- NEW ENTRY
+    liability   education    -2.0%  [ -16.0,  +11.5]   <- FIRST INTERVAL
+    liability   income       -8.9%  [ -25.0,   +5.1]   <- FIRST INTERVAL

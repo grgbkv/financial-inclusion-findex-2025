@@ -1,223 +1,292 @@
-"""U28 (registered 2026-08-26, after U28x's structural pass and before any gradient was computed).
-
-Parent E57 (subject: the same item at the individual level); design ancestor U24. Stream micro,
-design micro-cross-section, 2024 SINGLE WAVE -- cross-sectional description, no trend language.
-Frame: the 98-economy `fin22` module set, pooled, weighted (`wgt`), M1 by construction.
-
-HYPOTHESIS. E57 found `fin22d` counter-moving with digital payment ACROSS economies; E59 (this
-cycle) found no within-economy delta counterpart. The remaining reading of E57's composition fact is
-INDIVIDUAL-LEVEL SUBSTITUTION: a non-formal borrowing source is what an adult uses when formal
-access is absent, so within economies the `fin22d` user should have FEWER resources and NO account.
-
-DECLARED CODING: outcome is fin22d == 1; codes 2/3/4 stay in the denominator as "not this source" --
-this is the country file's own construction and is why the item is M3-exact at 0.000pp.
-
-REGISTERED SIGN (B15): NEGATIVE on every leg. A positive gradient is the OPPOSITE pattern.
-
-REGISTERED KEEP -- all three legs:
-  1 education gap (educ in {2,3} minus educ == 1) <= -5pp AND log-odds twin <= -0.20 (B13)
-  2 access gap (account==1 minus account==0)      <= -5pp AND log-odds twin <= -0.20
-  3 within-country: >= 75% of M2-qualifying economies (>=100 unweighted in both education cells)
-    show a NEGATIVE education gap
-Any leg failing is a DISCARD and the failing leg is named.
-
-SECONDARY 1 (signs registered NEGATIVE, no bar): the same two gradients on fin22b, fin22e, fin22f.
-SECONDARY 2 (no bar): absorption = 1 - (account-conditional educ gap / unconditional educ gap),
-  beside U24's 56.9% (usage) and 8.6% (welfare). Negative absorption on a negative gap is
-  AMPLIFICATION and is reported with that word.
-SECONDARY 3 (no bar): anydigpayment on the SAME sample, the ruler's usage anchor (U10).
-
-Inference: 2,000-draw ECONOMY-CLUSTER percentile bootstrap on every gap and on absorption; Kish
-neff of the pooled respondent weights beside the nominal n (B10). M2 >=100 on every reported cell;
-M3 carried from U28x. Pooled-weighting caveat (HARNESS_V2_NOTES item 3) is why leg 3 is a keep leg.
+"""U97 — among RURAL respondents only (urbanicity == 1), how much of the within-economy GENDER gap (men minus women) in
+RECEIVING PAYMENTS FOR AGRICULTURAL PRODUCTS (receive_agriculture in {1,2,3}) lines up with women's pre-determined
+composition (age band, education)? 2024 micro. Registered 2026-12-09 BEFORE running. U95 chain position 3 of 3 (CAPS the
+chain; agenda 114.3). U95 code VERBATIM (seed 97); ONE change: coding / twin / M3 run on all respondents exactly as U95
+(the country file has no gender x urbanicity cell), then the complete-case frame is restricted to urbanicity == 1.
+PRIMARY sign POSITIVE on R_pre (B15). KEEP iff (a) D >= +3pp AND R_pre/D >= 0.60; (b) R_pre CI lower > 0 (2,000
+economy-cluster draws, seed 97); (c) log-odds residual CI lower > 0; (d) breadth >= 0.60 among M2; (e) unweighted R_pre > 0.
+OPPOSITE: R_pre/D <= 0.40 with A_pre CI lower > 0. Abort if < 40 developing economies enter.
+P1 (registered: rural gap LARGER than U95's +5.62pp): D >= +6.12 HIT; D <= +5.12 MISS; else UNINFORMATIVE (B56, 0.5pp).
+P2 (registered: emp_in ahead): emp_in alone absorbs more than inc_q alone by >= 0.5pp -> HIT; inc_q ahead -> MISS; else UNINF.
 """
+import subprocess
+import warnings
+
 import numpy as np
 import pandas as pd
+from sklearn.linear_model import LogisticRegression
 
+from harness import Findex
 from micro import Micro
 
-BASE_ITEM = "fin22d"
-FAMILY = ["fin22b", "fin22e", "fin22f"]
-REFERENCE = "anydigpayment"
-PP_BAR = -5.0
-LO_BAR = -0.20
-WITHIN_BAR = 0.75
-DRAWS = 2000
-RNG = np.random.default_rng(20260826)
+warnings.filterwarnings("ignore")
+N_BOOT = 2000
+CAP = 20.0
+FLOOR = 30
+rng = np.random.default_rng(97)
+PRE = ["ageb", "educ"]
+DOWN = ["inc_q", "emp_in", "internet_use"]
+SPECS = {"PRE": PRE, "FULL": PRE + DOWN, "ageb": ["ageb"], "educ": ["educ"],
+         "inc_q": ["inc_q"], "emp_in": ["emp_in"], "internet_use": ["internet_use"], "PRE_acc": PRE + ["account"]}
+
+print("=" * 108)
+print("U97 — RURAL-only: women's AGRICULTURAL-PAYMENT receipt (receive_agriculture) gap within developing economies, women reweighted to men's age/education (DFL)")
+print("=" * 108)
+print("B46 worked cell (made-up): rural men 28, rural women 20, women at men's age/educ mix 19 -> D +8, A -1, R +9 -> "
+      "'among rural adults, women receive agricultural payments less often; none of it lines up with age/education'.")
+
+mi = Micro()
+fx = Findex()
+df = mi.df
+for c in ["receive_agriculture", "account", "educ", "female", "inc_q", "emp_in", "internet_use"]:
+    print(f"B30 {c} value set {sorted(pd.Series(df[c].dropna().unique()).tolist())}  null {df[c].isna().sum()}")
+C24 = fx.countries[fx.countries["year"] == 2024]
+INC = C24.drop_duplicates("codewb").set_index("codewb")["incomegroupwb24"]
+POPC = C24[C24["group"] == "all"].drop_duplicates("codewb").set_index("codewb")["pop_adult"]
+EDC = C24[C24["group"] == "gender"]
+df = df.copy()
+rt_ = df["receive_agriculture"]
+df["y_c1"] = np.where(rt_.isin([1, 2, 3]), 1.0, np.where(rt_ == 4, 0.0, np.nan))
+df["y_c2"] = np.where(rt_.isin([1, 2, 3]), 1.0, np.where(rt_.isin([4, 5]), 0.0, np.nan))
+age = pd.to_numeric(df["age"], errors="coerce")
+bands = pd.cut(age, [14, 24, 34, 44, 54, 64, 200], labels=[1, 2, 3, 4, 5, 6])
+base = df.assign(ageb=bands)
 
 
-def wrate(sub, col):
-    """weighted share (pp) of col == 1 within sub; denominator = all non-missing rows."""
-    s = sub.dropna(subset=[col, "wgt"])
-    if len(s) == 0 or s["wgt"].sum() == 0:
-        return np.nan
-    return 100 * float(np.average(s[col].eq(1).astype(float), weights=s["wgt"]))
+def m3dev(cn, CHI_, CLO_):
+    dd = base[["economy", "economycode", "wgt", cn, "female"]].dropna(subset=[cn, "female", "wgt"])
+    dv = []
+    for code, gg in dd.groupby("economycode"):
+        for flag, ref in ((2, CHI_), (1, CLO_)):
+            s_ = gg[gg["female"] == flag]
+            if len(s_) >= 30 and pd.notna(ref.get(code, np.nan)):
+                dv.append(abs(np.average(s_[cn], weights=s_["wgt"]) * 100 - ref[code]))
+    return (float(np.median(dv)) if dv else np.inf), len(dv)
 
 
-def logodds(p_pp):
-    p = min(max(p_pp / 100.0, 1e-6), 1 - 1e-6)
-    return float(np.log(p / (1 - p)))
+twin = {}
+for cand in ["fin42", "fin43c", "fin44", "fin45a", "fin45b", "fin45c", "fin45d", "fin45e", "fin40a", "fin40b"]:
+    if cand not in EDC.columns:
+        print(f"twin candidate {cand}: not in country file"); continue
+    ch = EDC[EDC["group2"] == "men"].drop_duplicates("codewb").set_index("codewb")[cand] * 100
+    cl = EDC[EDC["group2"] == "women"].drop_duplicates("codewb").set_index("codewb")[cand] * 100
+    md, nn = m3dev("y_c1", ch, cl)
+    twin[cand] = (md, ch, cl)
+    print(f"twin candidate {cand}: C1 gender cells median |dev| {md:.3f}pp ({nn} cells)")
+TW = min(twin, key=lambda k: twin[k][0])
+twin_ok = twin[TW][0] <= 1.0
+print(f"COUNTRY TWIN chosen: {TW} (median |dev| {twin[TW][0]:.3f}pp) -> {'IDENTIFIED' if twin_ok else 'UNIDENTIFIED'}")
+CHI, CLO = twin[TW][1], twin[TW][2]
+dk = {}
+for cn in ("y_c1", "y_c2"):
+    dk[cn], nn = m3dev(cn, CHI, CLO)
+    print(f"M3 coding {cn}: {nn} cells, median |dev| {dk[cn]:.3f}pp")
+YC = min(dk, key=dk.get)
+print(f"PRIMARY coding chosen on M3 only: {YC}")
+d = base[["economy", "economycode", "wgt", YC, "account", "educ", "ageb", "female", "urbanicity"] + DOWN]
+d = d.rename(columns={YC: "y"})
+d = d.dropna(subset=["y", "female", "wgt"])
+d["inc"] = d["economycode"].map(INC)
+print("income-group map missing for economies:", sorted(d.loc[d["inc"].isna(), "economy"].unique()))
+d["hi"] = (d["female"] == 2).astype(int)
+if rt_.notna().any():
+    c1 = df[df["receive_agriculture"] == 1]
+    print(f"coding re-verification: account rate within code 1 = {c1['account'].mean():.4f} (U14: 1.000)")
+
+# ---- M3 (B62) on the two registered cell rates, all respondents with receive_agriculture/female/wgt (not complete case)
+devs = []
+for code, g in d.groupby("economycode"):
+    for flag, ref in ((1, CHI), (0, CLO)):
+        s = g[g["hi"] == flag]
+        if len(s) >= 30 and pd.notna(ref.get(code, np.nan)):
+            devs.append({"code": code, "cell": "HI" if flag else "LO",
+                         "dev": abs(np.average(s["y"], weights=s["wgt"]) * 100 - ref[code])})
+DV = pd.DataFrame(devs)
+m3_cell_ok = bool(DV["dev"].median() <= 1.0) and twin_ok
+print(f"M3 (B62) gender cells vs country gender-frame {TW} 2024: {len(DV)} cells / "
+      f"{DV['code'].nunique()} economies; median |dev| {DV['dev'].median():.3f}pp, p90 {DV['dev'].quantile(.9):.3f}, "
+      f"max {DV['dev'].max():.3f} -> {'OK' if m3_cell_ok else 'FAIL (primary UNIDENTIFIED)'}")
+for cell in ("HI", "LO"):
+    print(f"   {cell}: median |dev| {DV[DV.cell == cell]['dev'].median():.3f}pp (n {int((DV.cell == cell).sum())})")
+n0 = len(d)
+cc = d.dropna(subset=PRE + DOWN + ["account"]).copy()
+print(f"all with receive_agriculture/female/wgt {n0:,}; complete case on PRE+DOWN {len(cc):,} ({1 - len(cc) / n0:.2%} dropped)")
+n_cc = len(cc)
+cc = cc[cc["urbanicity"] == 1].copy()
+print(f"U97 RESTRICTION urbanicity == 1 (rural): {len(cc):,} of {n_cc:,} complete-case respondents ({len(cc) / n_cc:.1%}); "
+      f"urbanicity missing in complete case {int(d.dropna(subset=PRE + DOWN + ['account'])['urbanicity'].isna().sum())}")
 
 
-def gap(sub, col, hi_mask, lo_mask):
-    """(pp gap, log-odds gap, rate_hi, rate_lo) for hi minus lo."""
-    r_hi = wrate(sub[hi_mask.reindex(sub.index).fillna(False)], col)
-    r_lo = wrate(sub[lo_mask.reindex(sub.index).fillna(False)], col)
-    if pd.isna(r_hi) or pd.isna(r_lo):
-        return np.nan, np.nan, r_hi, r_lo
-    return r_hi - r_lo, logodds(r_hi) - logodds(r_lo), r_hi, r_lo
+def logit(p):
+    p = np.clip(np.asarray(p, float), 0.005, 0.995)
+    return np.log(p / (1 - p))
 
 
-def boot_gap(df, col, hi_mask, lo_mask, draws=DRAWS):
-    """2,000-draw ECONOMY-CLUSTER percentile bootstrap on (pp gap, log-odds gap).
+def design(g, cols):
+    return pd.get_dummies(g[cols].astype(int).astype(str), drop_first=True).astype(float).values
 
-    IMPLEMENTATION PATCH, disclosed: the first version resampled respondent rows and re-ran `gap`
-    on a 102,954-row frame 2,000 times, which did not finish. This version precomputes, per economy,
-    the four sufficient statistics of a weighted rate -- sum(w) and sum(w*y) inside each of the two
-    cells -- and resamples ECONOMIES over those. A weighted mean is sum(w*y)/sum(w), so resampling
-    the per-economy sums is ARITHMETICALLY IDENTICAL to resampling that economy's rows as a block.
-    The registered statistic and the registered cluster unit are unchanged.
-    """
-    d = df.dropna(subset=[col, "wgt"])
-    hi = hi_mask.reindex(d.index).fillna(False).to_numpy()
-    lo = lo_mask.reindex(d.index).fillna(False).to_numpy()
-    y = d[col].eq(1).to_numpy(dtype=float)
-    w = d["wgt"].to_numpy(dtype=float)
-    codes, econs = pd.factorize(d["economy"])
-    k = len(econs)
-    agg = np.zeros((k, 4))
-    np.add.at(agg[:, 0], codes[hi], w[hi])
-    np.add.at(agg[:, 1], codes[hi], (w * y)[hi])
-    np.add.at(agg[:, 2], codes[lo], w[lo])
-    np.add.at(agg[:, 3], codes[lo], (w * y)[lo])
-    pp, lo_out = [], []
-    for _ in range(draws):
-        pick = RNG.integers(0, k, k)
-        s = agg[pick].sum(axis=0)
-        if s[0] <= 0 or s[2] <= 0:
+
+def rew_lo(g, cols, weighted=True, cap=CAP):
+    X = design(g, cols)
+    y = g["hi"].values
+    sw = g["wgt"].values if weighted else np.ones(len(g))
+    lo = y == 0
+    if X.shape[1] == 0:
+        return float(np.average(g["y"].values[lo], weights=sw[lo])), 0.0
+    m = LogisticRegression(C=1.0, max_iter=2000).fit(X, y, sample_weight=sw / sw.mean())
+    p = m.predict_proba(X)[:, 1]
+    odds = p[lo] / (1 - p[lo])
+    capped = float(np.average(odds > cap, weights=sw[lo])) if cap else 0.0
+    if cap:
+        odds = np.minimum(odds, cap)
+    return float(np.average(g["y"].values[lo], weights=sw[lo] * odds)), capped
+
+
+def run(data, specs, extra=True):
+    rows = []
+    for (eco, code), g in data.groupby(["economy", "economycode"]):
+        H, L = g[g["hi"] == 1], g[g["hi"] == 0]
+        if len(H) < FLOOR or len(L) < FLOOR:
             continue
-        r_hi, r_lo = 100 * s[1] / s[0], 100 * s[3] / s[2]
-        pp.append(r_hi - r_lo)
-        lo_out.append(logodds(r_hi) - logodds(r_lo))
-    f = lambda a: (float(np.percentile(a, 2.5)), float(np.percentile(a, 97.5)))
-    return f(pp), f(lo_out)
+        rH, rL = np.average(H["y"], weights=H["wgt"]), np.average(L["y"], weights=L["wgt"])
+        row = {"economy": eco, "code": code, "nH": len(H), "nL": len(L), "w": g["wgt"].sum(),
+               "rH": rH * 100, "rL": rL * 100, "D": (rH - rL) * 100,
+               "uD": (H["y"].mean() - L["y"].mean()) * 100, "inc": g["inc"].iloc[0],
+               "pop": POPC.get(code, np.nan)}
+        for name, cols in specs.items():
+            rt, capd = rew_lo(g, cols)
+            row[f"A_{name}"] = (rt - rL) * 100
+            row[f"LA_{name}"] = float(logit(rt) - logit(rL))
+            if extra and name == "PRE":
+                row["cap_share"] = capd
+                row["A_PRE_uncapped"] = (rew_lo(g, cols, cap=None)[0] - rL) * 100
+                ut, _ = rew_lo(g, cols, weighted=False)
+                row["uA_PRE"] = (ut - L["y"].mean()) * 100
+        rows.append(row)
+    return pd.DataFrame(rows).set_index("economy")
 
 
-def kish(w):
-    w = np.asarray(w, dtype=float)
-    return float(w.sum() ** 2 / (w ** 2).sum())
+ALL = run(cc, SPECS)
+print(f"economies entering (both cells >= {FLOOR}): {len(ALL)} of {cc['economy'].nunique()}")
+mi.df[YC] = df[YC]
+try:
+    print("M3 headline:", mi.gate_country_file(YC, TW, sorted(ALL.index)))
+except Exception as ex:
+    print("M3 headline gate could not run on a derived column:", repr(ex))
+E = ALL[ALL["inc"] != "High income"].copy()
+if len(E) < 40:
+    raise SystemExit(f"ABORT: {len(E)} developing economies enter (< 40)")
+HIc = ALL[ALL["inc"] == "High income"]
+E["R_PRE"] = E["D"] - E["A_PRE"]
+E["share_e"] = E["A_PRE"] / E["D"]
+M2 = E[(E["nH"] >= 100) & (E["nL"] >= 100)]
+print(f"developing economies {len(E)} (high-income {len(HIc)}); M2 {len(M2)} of {len(E)}; "
+      f"below M2: {sorted(set(E.index) - set(M2.index))}")
+dev_cc = cc[cc["economy"].isin(E.index)]
+print(f"Kish neff (B6): economy-cluster {E['w'].sum() ** 2 / (E['w'] ** 2).sum():.1f} of {len(E)}; respondent-level "
+      f"{dev_cc['wgt'].sum() ** 2 / (dev_cc['wgt'] ** 2).sum():,.0f} of {len(dev_cc):,}")
 
 
-def report(df, col, hi, lo, label, boot=True):
-    g, l, r_hi, r_lo = gap(df, col, hi, lo)
-    n_hi = int(hi.reindex(df.index).fillna(False).sum())
-    n_lo = int(lo.reindex(df.index).fillna(False).sum())
-    m2 = "M2 ok" if min(n_hi, n_lo) >= 100 else "M2 FAIL"
-    line = ("  %-34s %6.2f vs %6.2f pp   gap %+6.2fpp   log-odds %+6.3f   n %6d/%6d  %s"
-            % (label, r_hi, r_lo, g, l, n_hi, n_lo, m2))
-    if boot:
-        (plo, phi), (llo, lhi) = boot_gap(df, col, hi, lo)
-        line += "\n  %-34s boot pp [%+6.2f,%+6.2f]   boot log-odds [%+6.3f,%+6.3f]" % ("", plo, phi, llo, lhi)
-    print(line)
-    return g, l
+def wm(T, c):
+    return float(np.average(T[c], weights=T["w"]))
 
 
-def main():
-    mi = Micro()
-    df = mi.df
-    base = df[df[BASE_ITEM].notna()].copy()
-    econs = sorted(base["economy"].unique())
-    print("=" * 104)
-    print("U28 — the SUBSTITUTION prediction on `fin22d` (registered sign NEGATIVE on every leg)")
-    print("=" * 104)
-    print("module base: %d respondents, %d economies   Kish neff of pooled wgt = %.0f"
-          % (len(base), len(econs), kish(base["wgt"])))
-    print("B10: no significance language attaches to the nominal %d — neff is the figure that binds.\n"
-          % len(base))
-    print("pooled weighted rate of %s: %.2f%%   (%s ruler reference computed below)"
-          % (BASE_ITEM, wrate(base, BASE_ITEM), REFERENCE))
-
-    educ_hi = df["educ"].isin([2, 3])
-    educ_lo = df["educ"].eq(1)
-    acct_hi = df["account"].eq(1)
-    acct_lo = df["account"].eq(0)
-
-    print("\n" + "=" * 104)
-    print("PRIMARY — the three registered keep legs")
-    print("=" * 104)
-    print("\nLEG 1 — education gradient (secondary-or-more minus primary-or-less)")
-    g1, l1 = report(base, BASE_ITEM, educ_hi, educ_lo, "%s, all module adults" % BASE_ITEM)
-    print("\nLEG 2 — access gradient (accountholders minus non-accountholders)")
-    g2, l2 = report(base, BASE_ITEM, acct_hi, acct_lo, "%s, all module adults" % BASE_ITEM)
-
-    print("\nLEG 3 — within-country sign of the education gap, M2-qualifying economies only")
-    signs, gaps = [], []
-    for e, grp in base.groupby("economy"):
-        n_hi = int(educ_hi.reindex(grp.index).fillna(False).sum())
-        n_lo = int(educ_lo.reindex(grp.index).fillna(False).sum())
-        if min(n_hi, n_lo) < 100:
-            continue
-        g, _, _, _ = gap(grp, BASE_ITEM, educ_hi, educ_lo)
-        if pd.notna(g):
-            signs.append(g < 0)
-            gaps.append(g)
-    share = float(np.mean(signs)) if signs else np.nan
-    print("  qualifying economies: %d of %d   negative education gap in %d (%.1f%%)   median gap %+.2fpp"
-          % (len(signs), len(econs), int(np.sum(signs)), 100 * share, float(np.median(gaps))))
-
-    ok1 = (g1 <= PP_BAR) and (l1 <= LO_BAR)
-    ok2 = (g2 <= PP_BAR) and (l2 <= LO_BAR)
-    ok3 = share >= WITHIN_BAR
-    print("\n" + "-" * 104)
-    print("  LEG 1 education  %s  (gap %+.2fpp vs bar %.1f, log-odds %+.3f vs bar %.2f)"
-          % ("PASS" if ok1 else "FAIL", g1, PP_BAR, l1, LO_BAR))
-    print("  LEG 2 access     %s  (gap %+.2fpp vs bar %.1f, log-odds %+.3f vs bar %.2f)"
-          % ("PASS" if ok2 else "FAIL", g2, PP_BAR, l2, LO_BAR))
-    print("  LEG 3 within     %s  (%.1f%% negative vs bar %.0f%%)"
-          % ("PASS" if ok3 else "FAIL", 100 * share, 100 * WITHIN_BAR))
-    failed = [n for n, ok in [("1 education", ok1), ("2 access", ok2), ("3 within-country", ok3)] if not ok]
-    print("\n  ==> %s" % ("KEEP — all three registered legs fire with the registered NEGATIVE sign"
-                          if not failed else
-                          "DISCARD — failing leg(s): %s" % ", ".join(failed)))
-
-    print("\n" + "=" * 104)
-    print("SECONDARY 1 (no bar; registered sign NEGATIVE for all three) — the rest of the all-module family")
-    print("=" * 104)
-    fired = 0
-    for c in FAMILY:
-        sub = df[df[c].notna()]
-        print("\n  %s  (asked of %d respondents, %d economies; pooled rate %.2f%%)"
-              % (c, len(sub), sub["economy"].nunique(), wrate(sub, c)))
-        ge, le = report(sub, c, educ_hi, educ_lo, "education gap", boot=False)
-        ga, la = report(sub, c, acct_hi, acct_lo, "access gap", boot=False)
-        hit = (ge <= PP_BAR and le <= LO_BAR and ga <= PP_BAR and la <= LO_BAR)
-        fired += hit
-        print("       both gradients at the primary's bars with the registered sign: %s" % ("YES" if hit else "no"))
-    print("\n  items firing on both gradients: %d of %d (descriptive; cannot rescue a failed primary)"
-          % (fired, len(FAMILY)))
-
-    print("\n" + "=" * 104)
-    print("SECONDARY 2 (no bar) — agenda item 4.7: `fin22d` on the access-absorption ruler")
-    print("=" * 104)
-    cond = base[acct_hi.reindex(base.index).fillna(False)]
-    g_cond, l_cond, _, _ = gap(cond, BASE_ITEM, educ_hi, educ_lo)
-    absorb = 1 - (g_cond / g1) if g1 else np.nan
-    word = ("AMPLIFICATION — the account-conditional gap is LARGER in magnitude"
-            if absorb < 0 else "absorption")
-    print("  unconditional education gap            %+.2fpp   (log-odds %+.3f)" % (g1, l1))
-    print("  account-conditional education gap      %+.2fpp   (log-odds %+.3f)  n=%d" % (g_cond, l_cond, len(cond)))
-    print("  absorption = 1 - cond/uncond           %.1f%%   [%s]" % (100 * absorb, word))
-    print("  ruler so far: U10/U24 usage 56.9%%  ·  U24 welfare 8.6%%  ·  U28 liability %.1f%%" % (100 * absorb))
-
-    print("\n" + "=" * 104)
-    print("SECONDARY 3 (no bar) — the reference usage margin on the SAME 98-economy sample")
-    print("=" * 104)
-    report(base, REFERENCE, educ_hi, educ_lo, "%s education gap" % REFERENCE, boot=False)
-    report(base, REFERENCE, acct_hi, acct_lo, "%s access gap" % REFERENCE, boot=False)
-    ref_cond = gap(cond, REFERENCE, educ_hi, educ_lo)[0]
-    ref_unc = gap(base, REFERENCE, educ_hi, educ_lo)[0]
-    print("  %s absorption on this sample: %.1f%%" % (REFERENCE, 100 * (1 - ref_cond / ref_unc)))
+E["LR_PRE"] = logit(E["rH"] / 100) - logit(E["rL"] / 100) - E["LA_PRE"]
+E["uR_PRE"] = E["uD"] - E["uA_PRE"]
+M2 = E[(E["nH"] >= 100) & (E["nL"] >= 100)]
 
 
-if __name__ == "__main__":
-    main()
+def stat(T):
+    return wm(T, "D"), wm(T, "A_PRE"), wm(T, "LR_PRE"), float(T["uR_PRE"].mean())
+
+
+D, A, LR, UR = stat(E)
+R = D - A
+bR, bA, bL = [], [], []
+arr = E.reset_index()
+for _ in range(N_BOOT):
+    s = stat(arr.iloc[rng.integers(0, len(arr), len(arr))])
+    bR.append(s[0] - s[1]); bA.append(s[1]); bL.append(s[2])
+ci = lambda v: (np.percentile(v, 2.5), np.percentile(v, 97.5))
+rshare = R / D if D != 0 else np.nan
+breadth = float((M2["R_PRE"] > 0).mean())
+LD = float(np.average(logit(E["rH"] / 100) - logit(E["rL"] / 100), weights=E["w"]))
+print(f"\nraw D {D:+.2f}pp (unweighted-econ mean {E['uD'].mean():+.2f}); log-odds D {LD:+.3f}; "
+      f"men's / women's pooled rate {wm(E, 'rH'):.1f} / {wm(E, 'rL'):.1f}%")
+print(f"PRIMARY  R_pre {R:+.2f}pp [{ci(bR)[0]:+.2f},{ci(bR)[1]:+.2f}]   A_pre {A:+.2f}pp [{ci(bA)[0]:+.2f},{ci(bA)[1]:+.2f}]"
+      f"   residual share R/D {rshare:.3f}")
+print(f"  (c) log-odds residual {LR:+.3f} [{ci(bL)[0]:+.3f},{ci(bL)[1]:+.3f}] (of log-odds D {LD:+.3f})")
+print(f"  (d) B28 breadth R_pre,e > 0: {int((M2['R_PRE'] > 0).sum())} of {len(M2)} = {breadth:.3f}")
+print(f"  (e) unweighted R_pre {UR:+.2f}pp")
+print(f"  B61 per-economy medians: D {E['D'].median():+.2f}  A_pre {E['A_PRE'].median():+.2f}  R_pre "
+      f"{E['R_PRE'].median():+.2f} (economies with D >= 3pp: {int((E['D'] >= 3).sum())} of {len(E)})")
+legs = {"a D>=3 & R/D>=.60": D >= 3 and rshare >= 0.60, "b R CI lower>0": ci(bR)[0] > 0,
+        "c logit residual CI lower>0": LR > 0 and ci(bL)[0] > 0, "d breadth>=.60": breadth >= 0.60,
+        "e unweighted R>0": UR > 0}
+print("  legs", legs)
+opp = rshare <= 0.40 and ci(bA)[0] > 0
+verdict = "KEEP" if all(legs.values()) else ("DISCARD (OPPOSITE)" if opp else "DISCARD")
+if not m3_cell_ok:
+    verdict += " [M3 cell check FAILED: primary unidentified]"
+print(f"VERDICT (primary): {verdict}")
+p1 = "HIT" if D >= 6.12 else ("MISS" if D <= 5.12 else "UNINFORMATIVE")
+print(f"P1 rural D {D:+.2f}pp vs U95 all-respondent +5.62pp (registered: rural LARGER; HIT >= +6.12, MISS <= +5.12) -> {p1}")
+ae, ad = wm(E, "A_inc_q"), wm(E, "A_emp_in")
+p2 = "HIT" if ad - ae >= 0.5 else ("MISS" if ae - ad >= 0.5 else "UNINFORMATIVE")
+print(f"P2 (registered: emp_in ahead) inc_q alone {ae:+.2f}pp vs emp_in alone {ad:+.2f}pp (min separation 0.5pp) -> {p2}")
+print("\nSECONDARIES (no bars)")
+print(f"  SEC1 FULL A {wm(E, 'A_FULL'):+.2f}pp -> residual {D - wm(E, 'A_FULL'):+.2f}pp (share absorbed "
+      f"{wm(E, 'A_FULL') / D:.3f})")
+print("  SEC2 alone: " + "  ".join(f"{k} {wm(E, 'A_' + k):+.2f}" for k in ["ageb", "educ", "inc_q", "emp_in",
+                                                                            "internet_use"]))
+neg = M2[M2["D"] < 0].sort_values("D")
+print(f"  SEC3 M2 economies with D < 0 (women ahead): {len(neg)} of {len(M2)}"
+      + (": " + ", ".join(f"{e} {r.D:+.1f}" for e, r in neg.iterrows()) if len(neg) <= 10 else ""))
+print(f"  SEC4 high-income n {len(HIc)}: D {wm(HIc, 'D'):+.2f}  A_pre {wm(HIc, 'A_PRE'):+.2f}  A_full "
+      f"{wm(HIc, 'A_FULL'):+.2f}" if len(HIc) else "  SEC4 no high-income economies enter")
+print(f"  SEC8 access-absorption (not pre-determined): PRE + account A {wm(E, 'A_PRE_acc'):+.2f}pp -> residual "
+      f"{D - wm(E, 'A_PRE_acc'):+.2f}pp (share absorbed {wm(E, 'A_PRE_acc') / D:.3f})")
+print(f"  SEC5 share of LO weight at cap {wm(E, 'cap_share'):.4f}; uncapped A_pre {wm(E, 'A_PRE_uncapped'):+.2f}")
+loo = {e: stat(E.drop(e))[1] - A for e in E.index}
+big = max(loo, key=lambda k: abs(loo[k]))
+top5 = E["pop"].sort_values(ascending=False).index[:5]
+s5 = stat(E.drop(top5))
+print(f"  SEC6 LOO largest move of A_pre {loo[big]:+.2f}pp ({big}); without top-5 ({', '.join(top5)}): "
+      f"D {s5[0]:+.2f} A_pre {s5[1]:+.2f} share {s5[1] / s5[0]:.3f}")
+pw = E.dropna(subset=["pop"])
+print(f"       pop_adult-weighted: D {np.average(pw['D'], weights=pw['pop']):+.2f}  A_pre "
+      f"{np.average(pw['A_PRE'], weights=pw['pop']):+.2f}  R_pre {np.average(pw['R_PRE'], weights=pw['pop']):+.2f}")
+halves = {0: [], 1: []}
+for eco in M2.index:
+    g = cc[cc["economy"] == eco]
+    h = rng.integers(0, 2, len(g))
+    for k in (0, 1):
+        gk = g[h == k]
+        H, L = gk[gk["hi"] == 1], gk[gk["hi"] == 0]
+        rH, rL = np.average(H["y"], weights=H["wgt"]), np.average(L["y"], weights=L["wgt"])
+        rt, _ = rew_lo(gk, PRE)
+        halves[k].append(((rH - rL) * 100, (rt - rL) * 100))
+H0, H1 = np.array(halves[0]), np.array(halves[1])
+sb = lambda r: 2 * r / (1 + r)
+for j, nm in ((0, "D"), (1, "A_pre")):
+    r_ = float(np.corrcoef(H0[:, j], H1[:, j])[0, 1])
+    print(f"  SEC7 B53 split-half {nm}: r {r_:+.3f}, Spearman-Brown {sb(r_):+.3f} (n {len(M2)})")
+rr = float(np.corrcoef(H0[:, 0] - H0[:, 1], H1[:, 0] - H1[:, 1])[0, 1])
+print(f"  SEC7 B53 split-half R_pre: r {rr:+.3f}, Spearman-Brown {sb(rr):+.3f}")
+if D <= -3:
+    print(f"  SEC9 mirror (women ahead): women - men {-D:+.2f}pp; A_pre {A:+.2f}; women's lead left after matching {-R:+.2f}pp")
+else:
+    print(f"  SEC9 mirror not engaged (D {D:+.2f} > -3pp)")
+o25 = cc[(pd.to_numeric(cc["ageb"]) >= 2) & cc["economy"].isin(E.index)]
+r25 = []
+for eco, g in o25.groupby("economy"):
+    H, L = g[g["hi"] == 1], g[g["hi"] == 0]
+    if len(H) >= FLOOR and len(L) >= FLOOR:
+        r25.append((g["wgt"].sum(), (np.average(H["y"], weights=H["wgt"]) - np.average(L["y"], weights=L["wgt"])) * 100,
+                    np.average(H["y"], weights=H["wgt"]) * 100, np.average(L["y"], weights=L["wgt"]) * 100))
+if r25:
+    R5 = np.array(r25)
+    print(f"  SEC10 age 25+ only ({len(R5)} economies with both cells >= {FLOOR}): D {np.average(R5[:, 1], weights=R5[:, 0]):+.2f}pp "
+          f"(men {np.average(R5[:, 2], weights=R5[:, 0]):.1f} / women {np.average(R5[:, 3], weights=R5[:, 0]):.1f}%); median D {np.median(R5[:, 1]):+.2f}")
+E.round(4).to_csv("u97_economies.csv")
+print("\nwrote u97_economies.csv")

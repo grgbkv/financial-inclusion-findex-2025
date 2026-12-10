@@ -1,0 +1,189 @@
+========================================================================================================
+U44 -- does the `con` block have a ROUTING TREE, and how DEEP is it?  (item 34.3; pays B17)
+micro 2024: 144,090 respondents, 140 economies, single wave.
+TARGETS: all 52 `con` columns in the micro file.
+REGISTERED IN ADVANCE: matched >= 0.80, n_routers <= 5, depth <= 3 levels, modal router {con1 == 1}.
+========================================================================================================
+
+economies with >= 100 respondents (M2 floor): 140 of 140
+
+--------------------------------------------------------------------------------------------------------
+CANDIDATE POOL -- U43's instrument, unchanged: every value mask {col == v} and {col != v} over
+   every observed core value of every micro column, plus `ALL respondents`.  DECLARED cap:
+   columns with > 12 distinct core values are skipped (a router is a categorical filter).
+   A column is NEVER a candidate for its own asked set.
+--------------------------------------------------------------------------------------------------------
+   columns skipped by the cap: 2 -> pop_adult(140), age(83)
+   1367 candidate masks from 191 columns.
+
+--------------------------------------------------------------------------------------------------------
+SCORING -- median per-economy Jaccard of every candidate against every target's valid-response
+   mask.  leak_out = |A \ B| / |A| (asked, not in the candidate); leak_in = |B \ A| / |B|.
+--------------------------------------------------------------------------------------------------------
+   qualifying economies per target (>= 30 valid responses, on the 140 economies past the 100-respondent floor):
+      median 75  min 5  max 140
+
+   targets: 52   scored on >= 30 qualifying economies: 50   unscored: 2
+   of the scored, 33 are FRESH and 17 are the DECLARED PEEKED calibration
+   rows (B26: U43 ruled on these; NO status is written on them and they are excluded from
+   both primary bars).
+   unscored targets and their qualifying-economy counts: con13(13), con15(5)
+
+--------------------------------------------------------------------------------------------------------
+PRIMARY BAR 1 -- MATCH.  matched = share of FRESH scored `con` columns whose top candidate
+   clears median J >= 0.95 AND leak_out <= 0.05 AND leak_in <= 0.05.  BAR >= 0.80.
+--------------------------------------------------------------------------------------------------------
+   top-candidate median J                     median   0.9924  mean   0.9687  min   0.7898  max   1.0000  pass  0.697 (23/33)
+   top-candidate leak_out                     median   0.0000  mean   0.0156  min   0.0000  max   0.0635  pass  0.758 (25/33)
+   top-candidate leak_in                      median   0.0000  mean   0.0150  min   0.0000  max   0.2013  pass  0.939 (31/33)
+
+   matched = 0.6970  (23 of 33)   BAR >= 0.80
+   -> MATCH BAR FAIL  [registered prediction PASS -> MISSED]
+
+--------------------------------------------------------------------------------------------------------
+PRIMARY BAR 2 -- DEPTH.  n_routers = DISTINCT top-candidate predicates among the matched
+   columns.  BAR <= 5.  Registered in advance, as item 34.3 requires.
+--------------------------------------------------------------------------------------------------------
+   router predicate              columns routed   the columns
+   con1 != 1                                  7   con2a, con2b, con2c, con2d, con2e, con2f, con2g
+   con4 != 2                                  3   con5, con6, con7
+   ALL respondents                            2   con1, con24
+   internet_use != 0                          2   con26, con27
+   con1 == 2                                  1   con4
+   con4 != 1                                  1   con8
+   con1 == 1                                  1   con9
+   con9 == 2                                  1   con10
+   con18 == 1                                 1   con19
+   con21 != 2                                 1   con22
+   con24 != 1                                 1   con25
+   con27 != 2                                 1   con28
+   con27 == 2                                 1   con29
+
+   n_routers = 13   BAR <= 5
+   -> DEPTH BAR FAIL  [registered prediction PASS -> MISSED]
+   -> registered MODAL-ROUTER side-prediction `{con1 == 1}`: observed modal router `con1 != 1` -> MISSED
+
+--------------------------------------------------------------------------------------------------------
+THE TREE AS THE RANKING DRAWS IT (descriptive; the depth BAR above is what earns anything)
+--------------------------------------------------------------------------------------------------------
+   target      econ top candidate                    J   l_out    l_in runner-up                    J    
+   con1         140 ALL respondents             1.0000  0.0000  0.0000 fin24c != 4             1.0000   ok
+   con2a         72 con1 != 1                   1.0000  0.0000  0.0000 con1 == 2               0.9942   ok
+   con2g         72 con1 != 1                   1.0000  0.0000  0.0000 con1 == 2               0.9990   ok
+   con4          72 con1 == 2                   1.0000  0.0000  0.0000 con1 != 1               1.0000   ok
+   con6          62 con4 != 2                   1.0000  0.0000  0.0000 con4 == 1               1.0000   ok
+   con7          62 con4 != 2                   1.0000  0.0000  0.0000 con4 == 1               1.0000   ok
+   con8          65 con4 != 1                   1.0000  0.0000  0.0000 con4 == 2               1.0000   ok
+   con16         75 con14 != 2                  1.0000  0.0000  0.0000 con14 == 1              1.0000 PEEK
+   con19         75 con18 == 1                  1.0000  0.0000  0.0000 con18 != 2              1.0000   ok
+   con22         72 con21 != 2                  1.0000  0.0000  0.0000 con21 == 1              1.0000   ok
+   con24        140 ALL respondents             1.0000  0.0000  0.0000 con1 != 3               1.0000   ok
+   con9          95 con1 == 1                   0.9988  0.0000  0.0012 con1 != 2               0.9978   ok
+   con21         75 con1 == 1                   0.9987  0.0000  0.0013 con1 != 2               0.9983 PEEK
+   con23         75 con1 == 1                   0.9987  0.0000  0.0013 con1 != 2               0.9978 PEEK
+   con28         75 con27 != 2                  0.9980  0.0000  0.0020 con27 == 1              0.9980   ok
+   con20         75 con1 == 1                   0.9978  0.0000  0.0022 con1 != 2               0.9976 PEEK
+   con27         75 internet_use != 0           0.9976  0.0000  0.0024 internet_use == 1       0.9976   ok
+   con14         75 con1 == 1                   0.9976  0.0000  0.0024 con1 != 2               0.9973 PEEK
+   con12         75 con1 == 1                   0.9976  0.0000  0.0024 con1 != 2               0.9973 PEEK
+   con25        134 con24 != 1                  0.9968  0.0000  0.0032 con24 == 2              0.9959   ok
+   con18         75 con1 == 1                   0.9964  0.0000  0.0036 con1 != 2               0.9956 PEEK
+   con26         75 internet_use != 0           0.9952  0.0000  0.0048 internet_use == 1       0.9952   ok
+   con10         75 con9 == 2                   0.9943  0.0000  0.0057 con9 != 1               0.9943   ok
+   con2d         72 con1 != 1                   0.9924  0.0000  0.0076 con1 == 2               0.9911   ok
+   con11         75 con1 == 1                   0.9923  0.0000  0.0077 con1 != 2               0.9907 PEEK
+   con29         70 con27 == 2                  0.9907  0.0058  0.0000 con27 != 1              0.9907   ok
+   con2e         72 con1 != 1                   0.9901  0.0000  0.0099 con1 == 2               0.9881   ok
+   con31a        75 con9 != 1                   0.9886  0.0052  0.0034 con9 == 2               0.9886 PEEK
+   con31h        75 con9 == 2                   0.9885  0.0045  0.0068 con9 != 1               0.9885 PEEK
+   con5          61 con4 != 2                   0.9867  0.0000  0.0133 con4 == 1               0.9867   ok
+   con31d        75 con9 != 1                   0.9863  0.0049  0.0047 con9 == 2               0.9863 PEEK
+   con2c         72 con1 != 1                   0.9857  0.0000  0.0143 con1 == 2               0.9798   ok
+   con31g        75 con9 != 1                   0.9854  0.0050  0.0062 con9 == 2               0.9854 PEEK
+   con17         75 con1 == 1                   0.9853  0.0000  0.0147 con1 != 2               0.9853 PEEK
+   con31e        75 con9 == 2                   0.9847  0.0049  0.0110 con9 != 1               0.9847 PEEK
+   con2f         72 con1 != 1                   0.9845  0.0000  0.0155 con1 == 2               0.9841   ok
+   con2b         71 con1 != 1                   0.9816  0.0000  0.0184 con1 == 2               0.9789   ok
+   con31c        75 con9 == 2                   0.9737  0.0052  0.0146 con9 != 1               0.9737 PEEK
+   con31f        75 con9 == 2                   0.9724  0.0052  0.0142 con9 != 1               0.9724 PEEK
+   con31b        75 con9 == 2                   0.9609  0.0047  0.0237 con9 != 1               0.9609 PEEK
+   con30h        75 internet_use == 1           0.9370  0.0630  0.0000 internet_use != 0       0.9370   --
+   con30b        75 internet_use == 1           0.9363  0.0630  0.0000 internet_use != 0       0.9363   --
+   con30a        75 internet_use == 1           0.9363  0.0635  0.0000 internet_use != 0       0.9363   --
+   con30c        75 internet_use == 1           0.9360  0.0630  0.0000 internet_use != 0       0.9360   --
+   con30g        75 internet_use == 1           0.9360  0.0630  0.0018 internet_use != 0       0.9360   --
+   con30e        75 internet_use == 1           0.9347  0.0630  0.0014 internet_use != 0       0.9347   --
+   con30f        75 internet_use != 0           0.9347  0.0630  0.0000 internet_use == 1       0.9347   --
+   con30d        75 internet_use == 1           0.9342  0.0630  0.0000 internet_use != 0       0.9342   --
+   con3          69 con1 == 2                   0.7987  0.0000  0.2013 con1 != 1               0.7969   --
+   con32         73 con9 == 2                   0.7898  0.0036  0.1935 con9 != 1               0.7898   --
+
+   DISTINCT router COLUMNS among the matched set: 8 -> ['con1', 'con18', 'con21', 'con24', 'con27', 'con4', 'con9', 'internet_use']
+   A router that is itself routed by another router is one level deeper; the level structure is
+   read off the router columns' own rows above.
+
+--------------------------------------------------------------------------------------------------------
+B33 COMPANION -- the FRESH columns that did NOT match, with what stopped them
+--------------------------------------------------------------------------------------------------------
+   target     top candidate                    J   l_out    l_in   failed bar(s)
+   con30h     internet_use == 1           0.9370  0.0630  0.0000   J+leak_out
+   con30b     internet_use == 1           0.9363  0.0630  0.0000   J+leak_out
+   con30a     internet_use == 1           0.9363  0.0635  0.0000   J+leak_out
+   con30c     internet_use == 1           0.9360  0.0630  0.0000   J+leak_out
+   con30g     internet_use == 1           0.9360  0.0630  0.0018   J+leak_out
+   con30e     internet_use == 1           0.9347  0.0630  0.0014   J+leak_out
+   con30f     internet_use != 0           0.9347  0.0630  0.0000   J+leak_out
+   con30d     internet_use == 1           0.9342  0.0630  0.0000   J+leak_out
+   con3       con1 == 2                   0.7987  0.0000  0.2013   J+leak_in
+   con32      con9 == 2                   0.7898  0.0036  0.1935   J+leak_in
+
+--------------------------------------------------------------------------------------------------------
+DECLARED PEEKED CALIBRATION ROW (B26) -- columns U43 already ruled on.  NO STATUS is written
+on them and neither primary bar counts them.  Carried because a known answer is the only way
+to tell a working instrument from a flattering one.
+--------------------------------------------------------------------------------------------------------
+   target     top candidate                    J   l_out    l_in  U43's answer
+   con16      con14 != 2                  1.0000  0.0000  0.0000  {con14 == 1}
+   con21      con1 == 1                   0.9987  0.0000  0.0013  (co-routed sibling / con31 arm)
+   con23      con1 == 1                   0.9987  0.0000  0.0013  (co-routed sibling / con31 arm)
+   con20      con1 == 1                   0.9978  0.0000  0.0022  (co-routed sibling / con31 arm)
+   con14      con1 == 1                   0.9976  0.0000  0.0024  {con1 == 1}
+   con12      con1 == 1                   0.9976  0.0000  0.0024  {con1 == 1}
+   con18      con1 == 1                   0.9964  0.0000  0.0036  {con1 == 1}
+   con11      con1 == 1                   0.9923  0.0000  0.0077  {con1 == 1}
+   con31a     con9 != 1                   0.9886  0.0052  0.0034  (co-routed sibling / con31 arm)
+   con31h     con9 == 2                   0.9885  0.0045  0.0068  (co-routed sibling / con31 arm)
+   con31d     con9 != 1                   0.9863  0.0049  0.0047  (co-routed sibling / con31 arm)
+   con31g     con9 != 1                   0.9854  0.0050  0.0062  (co-routed sibling / con31 arm)
+   con17      con1 == 1                   0.9853  0.0000  0.0147  {con1 == 1}
+   con31e     con9 == 2                   0.9847  0.0049  0.0110  (co-routed sibling / con31 arm)
+   con31c     con9 == 2                   0.9737  0.0052  0.0146  (co-routed sibling / con31 arm)
+   con31f     con9 == 2                   0.9724  0.0052  0.0142  (co-routed sibling / con31 arm)
+   con31b     con9 == 2                   0.9609  0.0047  0.0237  (co-routed sibling / con31 arm)
+   reproduction: 17 of 17 peeked columns match.
+
+========================================================================================================
+VERDICT (registered rule: keep iff BOTH primary bars clear)
+========================================================================================================
+   MATCH  matched   0.6970 vs >= 0.80   FAIL
+   DEPTH  n_routers     13 vs <= 5      FAIL
+   => DISCARD
+
+   REGISTERED FAILURE BRANCH FIRES (item 34.3's own wording): a ranking that returns a
+   different router for nearly every column is evidence of NO TREE.
+   B22: every statistic above is a WITHIN-COUNTRY routing statement -- a property of the
+        questionnaire inside each economy.  This maps SKIP LOGIC, never content.
+   B35: this is the respondent-level SET test; no denominator is recovered by arithmetic.
+   M1: set statistics are unweighted counts by construction; the weighted twin of the
+        headline identification is reported for the modal router below.
+
+--------------------------------------------------------------------------------------------------------
+M1 -- weighted twin of the MODAL router's identification
+--------------------------------------------------------------------------------------------------------
+   con2a      weighted median per-economy J 1.0000
+   con2b      weighted median per-economy J 0.9805
+   con2c      weighted median per-economy J 0.9868
+   con2d      weighted median per-economy J 0.9932
+   con2e      weighted median per-economy J 0.9919
+   con2f      weighted median per-economy J 0.9842
+   con2g      weighted median per-economy J 1.0000

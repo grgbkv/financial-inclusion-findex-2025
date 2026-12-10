@@ -1,0 +1,110 @@
+======================================================================================================================
+E62x — EXPLORATORY mapping pass: the thin `fing2p` government-to-person module (developing panel)
+======================================================================================================================
+column                           2011          2014          2017          2021          2024
+fing2p                         --/  0        --/  0      19.3/ 77      22.3/ 77      23.3/ 71
+fing2p_acc                     --/  0        --/  0      12.8/ 77      14.9/ 77      17.0/ 71
+fing2p_acc_s                   --/  0        --/  0      73.2/ 40      67.5/ 43      76.5/ 38
+fing2p_card                    --/  0       5.0/ 77       1.5/ 77       1.0/ 77       0.6/ 71
+fing2p_card_s                  --/  0        --/  0        --/  0        --/  0        --/  0
+fing2p_cash                    --/  0        --/  0       3.7/ 77       3.4/ 77       3.2/ 71
+fing2p_cash_s                  --/  0        --/  0      34.3/  9      48.0/  8      44.3/  6
+fing2p_fin                     --/  0       6.8/ 77      11.1/ 77      13.1/ 77      15.5/ 71
+fing2p_fin_s                   --/  0        --/  0      65.0/ 35      61.8/ 39      73.5/ 32
+fing2p_mob                     --/  0       0.3/ 77       1.3/ 77       2.8/ 77       3.8/ 71
+fing2p_mob_s                   --/  0        --/  0        --/  0      37.3/  4      36.3/  7
+
+(cell = weighted developing-panel level pp / number of economies reporting)
+
+ELIGIBLE (>=3 waves at >=70 economies): 6 columns
+   fing2p, fing2p_acc, fing2p_card, fing2p_cash, fing2p_fin, fing2p_mob
+
+SCREEN FAMILY (base `fing2p` excluded, carried as the BASE FACTOR): 5 items
+   fing2p_acc, fing2p_card, fing2p_cash, fing2p_fin, fing2p_mob
+   prior-mention positive control in the family: fing2p_acc (E9's G2P variable)
+   REGISTERED SIGN: negative on fing2p_cash; positive on fing2p_acc, fing2p_fin, fing2p_mob; none on the rest.
+
+======================================================================================================================
+SECONDARY 3 (no bar, B16) — weighted developing-panel path of every screened column
+======================================================================================================================
+  fing2p                 2017: 19.30  2021: 22.28  2024: 23.27
+  fing2p_acc             2017: 12.76  2021: 14.93  2024: 17.02
+  fing2p_card            2014:  4.96  2017:  1.51  2021:  1.01  2024:  0.57
+  fing2p_cash            2017:  3.73  2021:  3.38  2024:  3.21
+  fing2p_fin             2014:  6.78  2017: 11.11  2021: 13.06  2024: 15.50
+  fing2p_mob             2014:  0.29  2017:  1.26  2021:  2.81  2024:  3.78
+
+======================================================================================================================
+B20 DENOMINATOR — fixed common set
+======================================================================================================================
+  fixed common set: 71 economies (all 5 screened items + both anchors + the base)
+  anchor-only set : 76 economies; 5 drop
+  dropped economies (28.8% of 2024 developing-panel adult population): China (25.9%), Iran, Islamic Rep. (1.5%), Ukraine (0.7%), Algeria (0.7%), Mauritius (0.0%)
+  Kish neff of the fixed set = 7.2 against nominal n = 71 (B10: no significance language attaches to the nominal n)
+
+======================================================================================================================
+E62 — four-way orientation screen, 2024 developing-panel cross-section (PRIMARY vs g20_any)
+======================================================================================================================
+item                    r_w      r_u  class (all-adult denom)        G6 droptop  boot [2.5,97.5]      p_boot
+fing2p_acc           +0.584   +0.636  aligned                          +0.592  [+0.326,+0.777]   0.0010
+                       largest LOO (B12): India +0.068                        nested denom /fing2p: +0.557/+0.607 -> aligned
+fing2p_card          +0.090   +0.180  independent                      +0.085  [-0.179,+0.398]   0.5330
+                       largest LOO (B12): Mexico +0.072                       nested denom /fing2p: -0.046/+0.062 -> independent
+fing2p_cash          -0.200   -0.154  independent                      -0.265  [-0.416,-0.012]   0.0410
+                       largest LOO (B12): Pakistan -0.057                     nested denom /fing2p: -0.408/-0.481 -> counter-moving
+fing2p_fin           +0.553   +0.607  aligned                          +0.579  [+0.267,+0.770]   0.0010
+                       largest LOO (B12): India +0.093                        nested denom /fing2p: +0.470/+0.498 -> aligned
+fing2p_mob           +0.743   +0.618  aligned                          +0.673  [+0.573,+0.848]   0.0000
+                       largest LOO (B12): Brazil -0.070                       nested denom /fing2p: +0.471/+0.365 -> aligned
+
+BH at q=0.10 over this module's own 5-test family: rejects 4 of 5 -> fing2p_acc, fing2p_cash, fing2p_fin, fing2p_mob
+   fing2p_mob         p_boot 0.0000  vs critical 0.0200  REJECT
+   fing2p_acc         p_boot 0.0010  vs critical 0.0400  REJECT
+   fing2p_fin         p_boot 0.0010  vs critical 0.0600  REJECT
+   fing2p_cash        p_boot 0.0410  vs critical 0.0800  REJECT
+   fing2p_card        p_boot 0.5330  vs critical 0.1000  -
+
+BASE FACTOR r(fing2p, g20_any): weighted +0.429 / unweighted +0.510
+
+======================================================================================================================
+E62 — four-way orientation screen, 2024 developing-panel cross-section (SECONDARY 1 vs account_t_d)
+======================================================================================================================
+item                    r_w      r_u  class (all-adult denom)        G6 droptop  boot [2.5,97.5]      p_boot
+fing2p_acc           +0.725   +0.695  aligned                          +0.658  [+0.545,+0.829]   0.0000
+                       largest LOO (B12): Pakistan -0.041                     nested denom /fing2p: +0.727/+0.667 -> aligned
+fing2p_card          -0.141   +0.234  independent                      +0.151  [-0.436,+0.382]   0.7430
+                       largest LOO (B12): India +0.297                        nested denom /fing2p: -0.264/+0.110 -> independent
+fing2p_cash          -0.321   -0.164  mixed-lens(counter-moving/independent)   -0.244  [-0.567,-0.007]   0.0420
+                       largest LOO (B12): India +0.146                        nested denom /fing2p: -0.665/-0.554 -> counter-moving
+fing2p_fin           +0.756   +0.681  aligned                          +0.654  [+0.541,+0.852]   0.0000
+                       largest LOO (B12): India -0.051                        nested denom /fing2p: +0.773/+0.615 -> aligned
+fing2p_mob           +0.314   +0.529  aligned                          +0.639  [+0.040,+0.811]   0.0210
+                       largest LOO (B12): India +0.408                        nested denom /fing2p: -0.093/+0.188 -> independent
+
+BH at q=0.10 over this module's own 5-test family: rejects 4 of 5 -> fing2p_acc, fing2p_cash, fing2p_fin, fing2p_mob
+   fing2p_acc         p_boot 0.0000  vs critical 0.0200  REJECT
+   fing2p_fin         p_boot 0.0000  vs critical 0.0400  REJECT
+   fing2p_mob         p_boot 0.0210  vs critical 0.0600  REJECT
+   fing2p_cash        p_boot 0.0420  vs critical 0.0800  REJECT
+   fing2p_card        p_boot 0.7430  vs critical 0.1000  -
+
+BASE FACTOR r(fing2p, account_t_d): weighted +0.555 / unweighted +0.569
+
+B21 — ascent depth (fewest greedy removals lifting |r_u| over 0.30), lens-split items:
+   fing2p_cash        ascent depth >6  - | G6 fragility view: droptop5 -0.244 (India, Indonesia, ...)
+
+======================================================================================================================
+REGISTERED PRIMARY VERDICT (B15: only the item named in advance can produce the keep)
+======================================================================================================================
+  counter-moving on BOTH lenses            : NONE
+  ... with G6 sign + E4 retention + interval excluding zero + BH: NONE
+
+  REGISTERED PREDICTIONS, item by item:
+     fing2p_acc         predicted POSITIVE  r_w +0.584  r_u +0.636  -> aligned                        HIT
+     fing2p_card        predicted none      r_w +0.090  r_u +0.180  -> independent                    --
+     fing2p_cash        predicted NEGATIVE  r_w -0.200  r_u -0.154  -> independent                    MISS
+     fing2p_fin         predicted POSITIVE  r_w +0.553  r_u +0.607  -> aligned                        HIT
+     fing2p_mob         predicted POSITIVE  r_w +0.743  r_u +0.618  -> aligned                        HIT
+
+  ==> DISCARD as registered — `fing2p_cash` does not clear every gate as a counter-moving margin; under the registered alternative the counter-moving cash pattern is a property of PRIVATE payers and does not extend to government transfers
+     (`fing2p_cash` class = independent, r_w -0.200, r_u -0.154, G6 -0.265, boot [-0.416,-0.012], p_boot 0.0410, BH REJECT)

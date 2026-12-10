@@ -1,0 +1,52 @@
+============================================================================================================
+U72 — composition-matched age gap on mobile-money vs any account, per economy, developing 2024 micro
+============================================================================================================
+B30 age value set [15, 16, 17, 18, 19, 20, 21, 22]  null 0
+B30 educ value set [1.0, 2.0, 3.0]  null 588
+B30 female value set [1, 2]  null 0
+B30 inc_q value set [1.0, 2.0, 3.0, 4.0, 5.0]  null 1020
+B30 account_mob value set [0.0, 1.0]  null 62166
+B30 account value set [0, 1]  null 0
+B30 account_fin value set [0, 1]  null 0
+developing with a 2024 mobile cell, in micro: 76; complete case 76,547 of 77,893 (1.73% dropped)
+M2 set (mobile >= 10%, both age cells >= 100): 63 (structural registered: 63); sub-floor 5-10%: 7
+
+M3 (B62) — micro vs country file, 2024, on the M2 set:
+   headline account_mob  vs mobileaccount_t_d : n 63, median |dev| 0.000, max 0.000
+   ages 15-24 account_mob  vs age_cat mobileaccount_t_d : n 63, median |dev| 0.000, max 0.000
+   age 25+    account_mob  vs age_cat mobileaccount_t_d : n 63, median |dev| 0.000, max 0.000
+   headline account      vs account_t_d       : n 63, median |dev| 0.000, max 0.000
+   ages 15-24 account      vs age_cat account_t_d       : n 63, median |dev| 0.000, max 0.000
+   age 25+    account      vs age_cat account_t_d       : n 63, median |dev| 0.000, max 0.000
+   M3 ok True
+
+common support: median adult weight dropped 0.53%, max 39.30%
+
+------------------------------------------------------------------------------------------------------------
+B61 — pooled, raw per-economy median, matched per-economy median (PRIMARY = matched median)
+------------------------------------------------------------------------------------------------------------
+  account_mob  pooled raw  -1.67 | pooled matched  +0.70 | per-economy median raw  +1.01 | matched  +2.41
+  account      pooled raw +12.34 | pooled matched +11.08 | per-economy median raw  +7.99 | matched +10.81
+  account_fin  pooled raw +18.83 | pooled matched +13.23 | per-economy median raw +11.13 | matched +12.28
+
+PRIMARY
+  (a) median G*_mob +2.41 [-1.16, +4.81]   inside (-5,+5): True
+  (b) median G*_any - G*_mob +8.50 [+5.45, +12.00]   >= +5 & CI>0: True
+  (c) breadth G*_any > G*_mob 59 of 63 (94%)   >= 60%: True
+  (d) M3 True
+VERDICT (primary): KEEP
+PREDICTION: median G*_mob +2.41 - median G_mob +1.01 = +1.40 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 pooled matched G*_mob +0.70, economy-cluster CI [-1.61, +3.12]
+SEC2 pop-weighted mean G*_mob -3.10; G*_any +9.84; Kish neff 7.21 (n 63)
+SEC3 account_fin: median G +11.13, matched +12.28
+SEC4 |G*_mob| < 5 in 41%; G*_mob > 0 in 56%; IQR -4.31 to +7.06
+SEC5 largest |G*_mob|: SWZ +29.9 (mobile 50%), SEN +22.2 (mobile 67%), PHL -21.0 (mobile 29%), THA -20.6 (mobile 42%), IDN -19.4 (mobile 22%)
+SEC6 split-half reliability of G*_mob across economies r +0.673, Spearman-Brown +0.804
+SEC7 sub-floor (mobile 5-10%, n 7): median G*_mob +0.36 (labelled; not a claim)
+SEC8 correlation of G*_mob with headline mobile level across M2: r_u +0.310
+
+wrote u72_economies.csv

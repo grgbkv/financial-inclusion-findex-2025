@@ -1,0 +1,60 @@
+============================================================================================================
+E119 — is the 2017->2021 age-gap step on fin24aP item-specific or shared with same-respondent items?
+============================================================================================================
+G4 fin24aP 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 fin24aP 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 account_t_d 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 account_t_d 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 account_t_d 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 account_t_d 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 save_any_t_d 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 save_any_t_d 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 save_any_t_d 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 save_any_t_d 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 76, 'pop_share': 0.974}
+G4 borrow_any_t_d 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 borrow_any_t_d 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 borrow_any_t_d 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 borrow_any_t_d 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 76, 'pop_share': 0.974}
+
+COMPANION IDENTITY: fin24aP + fin24aN, group all, developing
+      count  min  max
+year                 
+2014     77  1.0  1.0
+2017     77  1.0  1.0
+2021     77  1.0  1.0
+2024     77  0.0  1.0
+
+balanced set (both age cells, all four items, 2014/2017/2021/2024): n 73
+
+------------------------------------------------------------------------------------------------------------
+PATH (B16) and STEP — age gap 25+ minus 15-24, pp; share of economies with 25+ ahead
+------------------------------------------------------------------------------------------------------------
+fin24aP         median gap  +1.02  +0.70  -2.97  -1.85 | 25+ ahead   58%   55%   26%   34% | windows -0.41 / -4.19 / +2.08 | STEP pp -5.02  logit -0.422
+account_t_d     median gap +12.04 +10.76  +7.56  +8.44 | 25+ ahead   92%   95%   86%   85% | windows -1.49 / -2.57 / +0.93 | STEP pp -2.29  logit -0.072
+save_any_t_d    median gap  +6.20  -0.32  -4.20  -1.61 | 25+ ahead   68%   49%   38%   41% | windows -5.78 / -5.57 / +2.40 | STEP pp -3.88  logit -0.202
+borrow_any_t_d  median gap +11.74  +5.86  +6.41  +7.01 | 25+ ahead   89%   88%   78%   77% | windows -2.71 / +0.05 / +0.19 | STEP pp +1.31  logit +0.036
+
+S_P -5.02; placebo |S_k| / |S_P|: account_t_d 0.46, save_any_t_d 0.77, borrow_any_t_d 0.26
+REGISTERED READING: MIXED
+WINDOW-SPECIFIC (fin24aP): True  (|-0.41|, |+2.08| vs 0.5 x |-4.19|)
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+headline fin24aP (group all) median by wave: 2014 52.4 2017 46.3 2021 87.4 2024 92.2
+  share of economies whose level fell 2017->2021: 0%; median change +37.1pp
+same-respondent placebo levels (group all) median by wave:
+  account_t_d     2014 39.0 2017 45.9 2021 54.0 2024 60.0
+  save_any_t_d    2014 47.2 2017 42.9 2021 42.3 2024 48.3
+  borrow_any_t_d  2014 45.7 2017 43.5 2021 47.8 2024 59.2
+fin24aP step on other axes (own balanced sets):
+  education  n 76  median gap +18.96 +19.37 +11.00  +7.95 | secondary edu or more ahead 100%  99% 100%  97% | STEP -6.65
+     placebo account_t_d     n 73 STEP +0.36
+     placebo save_any_t_d    n 76 STEP -4.06
+     placebo borrow_any_t_d  n 76 STEP -1.24
+  gender     n 76  median gap  +7.78 +11.43  +4.91  +2.28 | men ahead  91%  95%  93%  84% | STEP -6.47
+
+economy-by-economy fin24aP age gap 2017->2021: + to - 33%, - to + 4%
+wrote e119_cells.csv

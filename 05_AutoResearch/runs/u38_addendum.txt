@@ -1,0 +1,31 @@
+============================================================================================
+U38 ADDENDUM — the M3 audit Arm B MEANT to run (unregistered diagnostic)
+============================================================================================
+micro                country             n_ec  med|dev|  max|dev|   >1pp    ask
+fin22a               fin22a                98     2.885    30.139   0.71   1.00
+fin17a               fin17a                98     0.039     2.236   0.04   1.00
+fin22b               fin22b                98     0.035     2.129   0.01   1.00
+fin17c               fin17c                98     0.025     1.051   0.01   1.00
+fin22d               fin22d                98     0.016     0.358   0.00   1.00
+fin22e               fin22e                98     0.004     0.415   0.00   1.00
+anydigpayment        g20_any               98     0.000     0.000   0.00   1.00
+account_mob          mobileaccount_t_d     80     0.000     0.000   0.00   1.00
+saved                save_any_t_d          98     0.000     0.000   0.00   1.00
+internet_use         internet             139     0.000     0.000   0.00   1.00
+dig_account          dig_acc               98     0.000     0.000   0.00   1.00
+fh1                  fh1                   90     0.000     0.000   0.00   1.00
+fh2                  fh2                   90     0.000     0.000   0.00   1.00
+account_fin          fiaccount_t_d        139     0.000     0.000   0.00   1.00
+borrowed             borrow_any_t_d        98     0.000     0.000   0.00   1.00
+account              account_t_d          139     0.000     0.000   0.00   1.00
+merchantpay_dig      merchant_pay          98     0.000     0.000   0.00   1.00
+
+columns with median |dev| > 1.0pp : 1 of 17 (5.9%)
+REGISTERED BAR WAS < 20% — but this is NOT the registered family, so this number carries
+no verdict. It is the statistic to register next cycle.
+
+--- `fin22a`, the column U32 left UNEXPLAINED, on its own twin ---
+  fin22a  median |dev| 2.885pp  max 30.139pp  rank 1 of 17  (98 economies)
+  IT IS THE OUTLIER of this family.
+
+written to u38_addendum.csv

@@ -1,0 +1,221 @@
+================================================================================================================
+U34 REPAIR — U34's registered design re-run with `emp_in == 2` for 'out of the labour
+             force'. Everything else, including the seed and the bars, is untouched.
+================================================================================================================
+ORIGINAL RUN (u34_run.txt): 60 of a possible 72 cells tested; 12 dropped, attributed to
+             'M2 or the 10-economy floor'. TRUE CAUSE: a mask selecting zero respondents.
+             Original verdict: KEEP  (H1 0 of 36 = 0.0% · H2 +29.2pp)
+
+================================================================================================================
+U34x — EXPLORATORY structural mapping pass (peek rule). No subgroup gap is computed here.
+================================================================================================================
+
+FULL MODULE BASE: 102,954 respondents, 98 economies (the U24/U28/U29/U30/U33 base). Kish neff on its weights: 67,226
+
+1) MEMBERSHIP RULE for U34: non-null count on the base == base size
+col                     nonnull_on_base  econ  full base?  codes
+account                         102,954    98         YES  [0, 1]
+account_fin                     102,954    98         YES  [0, 1]
+account_mob                      78,921    77          no  [0, 1]
+dig_account                     102,954    98         YES  [0, 1]
+saved                           102,954    98         YES  [0, 1]
+borrowed                        102,954    98         YES  [0, 1]
+anydigpayment                   102,954    98         YES  [0, 1]
+merchantpay_dig                 102,954    98         YES  [0, 1]
+pay_utilities                    91,901    90          no  [1, 2, 3, 4, 5]
+domestic_remittances             91,639    90          no  [1, 2, 3, 4]
+fin17a                          102,954    98         YES  [1, 2, 3, 4]
+fin17c                          102,954    98         YES  [1, 2, 3, 4]
+fin22a                          102,954    98         YES  [1, 2, 3, 4]
+fin22b                          102,954    98         YES  [1, 2, 3, 4]
+fin22d                          102,954    98         YES  [1, 2, 3, 4]
+fin22e                          102,954    98         YES  [1, 2, 3, 4]
+
+   pool 16; on the full base: 13 -> ['account', 'account_fin', 'dig_account', 'saved', 'borrowed', 'anydigpayment', 'merchantpay_dig', 'fin17a', 'fin17c', 'fin22a', 'fin22b', 'fin22d', 'fin22e']
+   EXCLUDED under agenda item 19.4 (unexplained micro/country defect): fin22a
+
+2) M3 IDENTIFICATION against the country file (2024, group=='all'); binarisation chosen per column by the smaller median |dev|
+col                                  twin          treatment  econ  median|dev|   max|dev|  admissible(<=1.00pp)
+account                       account_t_d        residual->0    98        0.000      0.000  YES
+account_fin                 fiaccount_t_d        residual->0    98        0.000      0.000  YES
+dig_account                       dig_acc        residual->0    98        0.000      0.000  YES
+saved                        save_any_t_d        residual->0    98        0.000      0.000  YES
+borrowed                   borrow_any_t_d        residual->0    98        0.000      0.000  YES
+anydigpayment                     g20_any        residual->0    98        0.000      0.000  YES
+merchantpay_dig              merchant_pay        residual->0    98        0.000      0.000  YES
+fin17a                             fin17a        residual->0    98        0.000      0.000  YES
+fin17a                             fin17a  residual->missing    98        0.039      2.236  YES
+fin17c                             fin17c        residual->0    98        0.000      0.000  YES
+fin17c                             fin17c  residual->missing    98        0.025      1.051  YES
+fin22b                             fin22b        residual->0    98        0.000      0.000  YES
+fin22b                             fin22b  residual->missing    98        0.035      2.129  YES
+fin22d                             fin22d        residual->0    98        0.000      0.000  YES
+fin22d                             fin22d  residual->missing    98        0.016      0.358  YES
+fin22e                             fin22e        residual->0    98        0.000      0.000  YES
+fin22e                             fin22e  residual->missing    98        0.004      0.415  YES
+
+3) U35 ARM MEMBERSHIP (registered arms; drops printed and EXECUTED)
+   BEHAVIOUR fin17a                 base=saved          conditional n= 52,680  KEPT (full base, binary)
+   BEHAVIOUR fin17c                 base=saved          conditional n= 52,680  KEPT (full base, binary)
+   BEHAVIOUR fin22b                 base=borrowed       conditional n= 60,402  KEPT (full base, binary)
+   BEHAVIOUR fin22d                 base=borrowed       conditional n= 60,402  KEPT (full base, binary)
+   BEHAVIOUR fin22e                 base=borrowed       conditional n= 60,402  KEPT (full base, binary)
+   STATUS    saved                  base=account        conditional n= 67,131  KEPT (full base, binary)
+   STATUS    borrowed               base=account        conditional n= 67,131  KEPT (full base, binary)
+   STATUS    anydigpayment          base=account        conditional n= 67,131  KEPT (full base, binary)
+   STATUS    merchantpay_dig        base=account        conditional n= 67,131  KEPT (full base, binary)
+   STATUS    pay_utilities          base=account        conditional n= 67,131  DROPPED — not on full base (91,901 of 102,954)
+   STATUS    domestic_remittances   base=account        conditional n= 67,131  DROPPED — not on full base (91,639 of 102,954)
+   surviving arms: BEHAVIOUR 5 of 5 · STATUS 4 of 6 (B23 form)
+
+4) DENOMINATOR ARITHMETIC on the full base (weighted %, population denominator)
+   account                 61.87%   Kish neff of the conditional base weights:    43,670
+   saved                   49.37%   Kish neff of the conditional base weights:    33,689
+   borrowed                58.25%   Kish neff of the conditional base weights:    39,174
+   anydigpayment           52.84%   Kish neff of the conditional base weights:    37,437
+
+================================================================================================================
+U34 — REGISTERED. Is pooled/within sign DISAGREEMENT confined to SMALL pooled gaps?
+================================================================================================================
+
+item             axis         pooled gap  log-odds              boot CI  econ same-sign %  median w/in  stratum  DISAGREE  keep
+----------------------------------------------------------------------------------------------------------------
+account          education        +24.75    +1.062 [  +20.24,  +29.34]    89       100.0       +22.95    >=5pp        no    U7
+account          income           +14.39    +0.607 [  +12.80,  +16.05]    97        95.9       +13.79    >=5pp        no      
+account          age              +15.61    +0.647 [  +12.97,  +18.17]    88        85.2        +9.09    >=5pp        no      
+account          laborforce       +18.16    +0.762 [  +15.18,  +20.95]    96       100.0       +18.77    >=5pp        no   U13
+account          gender            -7.79    -0.331 [   -9.69,   -6.19]    98        85.7        -6.55    >=5pp        no      
+account          urbanicity       +10.07    +0.433 [   +6.61,  +14.11]    95        83.2        +8.17    >=5pp        no      
+account_fin      education        +26.43    +1.083 [  +21.19,  +31.82]    89       100.0       +17.12    >=5pp        no      
+account_fin      income           +12.33    +0.496 [  +10.80,  +14.04]    97        93.8       +11.76    >=5pp        no      
+account_fin      age              +21.67    +0.885 [  +18.89,  +24.59]    88        90.9       +11.61    >=5pp        no      
+account_fin      laborforce       +14.73    +0.594 [  +11.49,  +18.37]    96        99.0       +15.89    >=5pp        no      
+account_fin      gender            -7.22    -0.290 [   -8.77,   -5.73]    98        82.7        -6.44    >=5pp        no      
+account_fin      urbanicity       +11.07    +0.446 [   +6.59,  +15.20]    95        83.2        +6.30    >=5pp        no      
+dig_account      education        +29.82    +1.244 [  +25.22,  +34.11]    89       100.0       +27.34    >=5pp        no      
+dig_account      income           +16.87    +0.688 [  +15.23,  +18.70]    97        99.0       +16.82    >=5pp        no      
+dig_account      age               +7.42    +0.300 [   +4.64,  +10.59]    88        65.9        +3.99    >=5pp        no      
+dig_account      laborforce       +22.13    +0.916 [  +19.41,  +25.07]    96       100.0       +19.05    >=5pp        no      
+dig_account      gender            -8.00    -0.322 [   -9.62,   -6.57]    98        90.8        -7.96    >=5pp        no      
+dig_account      urbanicity       +12.56    +0.506 [   +8.89,  +16.70]    95        88.4       +10.37    >=5pp        no      
+saved            education        +14.83    +0.598 [  +11.93,  +18.17]    89        98.9       +21.00    >=5pp        no   U30
+saved            income           +16.85    +0.682 [  +15.30,  +18.37]    97        97.9       +17.15    >=5pp        no      
+saved            age               -0.70    -0.028 [   -3.42,   +2.46]    88        53.4        -0.75     <5pp        no      
+saved            laborforce       +21.42    +0.875 [  +19.35,  +23.36]    96       100.0       +19.99    >=5pp        no      
+saved            gender            -4.48    -0.179 [   -5.80,   -3.24]    98        72.4        -4.78     <5pp        no      
+saved            urbanicity        +6.75    +0.270 [   +3.87,  +10.03]    95        86.3        +8.18    >=5pp        no      
+borrowed         education         -2.19    -0.090 [   -4.80,   +0.61]    89        28.1        +5.17     <5pp       YES      
+borrowed         income            +1.11    +0.046 [   -0.29,   +2.62]    97        60.8        +1.47     <5pp        no      
+borrowed         age               +2.04    +0.084 [   -0.20,   +4.27]    88        79.5        +6.43     <5pp        no      
+borrowed         laborforce       +15.30    +0.630 [  +13.26,  +17.05]    96        96.9       +14.24    >=5pp        no      
+borrowed         gender            -3.61    -0.149 [   -4.77,   -2.50]    98        75.5        -3.05     <5pp        no      
+borrowed         urbanicity        -3.20    -0.131 [   -5.43,   -1.21]    95        63.2        -1.97     <5pp        no      
+anydigpayment    education        +27.71    +1.139 [  +23.92,  +31.38]    89       100.0       +26.28    >=5pp        no      
+anydigpayment    income           +16.04    +0.648 [  +14.49,  +17.68]    97        97.9       +15.81    >=5pp        no      
+anydigpayment    age              +12.31    +0.495 [   +9.27,  +15.29]    88        76.1        +5.98    >=5pp        no    U2
+anydigpayment    laborforce       +20.80    +0.844 [  +18.28,  +23.75]    96       100.0       +21.97    >=5pp        no      
+anydigpayment    gender            -8.73    -0.351 [  -10.22,   -7.25]    98        88.8        -8.27    >=5pp        no      
+anydigpayment    urbanicity       +11.05    +0.446 [   +6.87,  +14.84]    95        89.5        +8.63    >=5pp        no      
+merchantpay_dig  education        +29.19    +1.608 [  +25.26,  +33.00]    89       100.0       +20.09    >=5pp        no      
+merchantpay_dig  income           +13.95    +0.708 [  +12.01,  +15.68]    97        97.9       +12.07    >=5pp        no      
+merchantpay_dig  age               +7.30    +0.371 [   +4.20,  +10.70]    88        52.3        +0.38    >=5pp        no      
+merchantpay_dig  laborforce       +15.87    +0.856 [  +13.04,  +18.99]    96       100.0       +14.57    >=5pp        no      
+merchantpay_dig  gender            -5.36    -0.261 [   -6.41,   -4.24]    98        85.7        -5.52    >=5pp        no      
+merchantpay_dig  urbanicity       +14.25    +0.686 [   +9.60,  +18.71]    95        91.6        +9.15    >=5pp        no      
+fin17a           education        +15.21    +1.008 [  +12.47,  +17.96]    89        98.9       +13.35    >=5pp        no    U4
+fin17a           income           +11.61    +0.759 [   +9.99,  +13.32]    97        96.9        +9.28    >=5pp        no      
+fin17a           age               +6.75    +0.444 [   +4.19,   +9.58]    88        70.5        +2.05    >=5pp        no      
+fin17a           laborforce       +12.91    +0.925 [  +11.02,  +14.86]    96       100.0       +11.63    >=5pp        no      
+fin17a           gender            -5.49    -0.337 [   -6.39,   -4.63]    98        89.8        -4.79    >=5pp        no      
+fin17a           urbanicity        +8.42    +0.507 [   +4.95,  +13.01]    95        89.5        +5.07    >=5pp        no      
+fin17c           education         -2.48    -0.191 [   -4.92,   -0.20]    89        22.5        +3.45     <5pp       YES      
+fin17c           income            +3.76    +0.298 [   +2.77,   +4.69]    97        79.4        +2.99     <5pp        no      
+fin17c           age               +0.71    +0.055 [   -0.47,   +1.99]    88        72.7        +2.83     <5pp        no      
+fin17c           laborforce        +9.06    +0.770 [   +7.47,  +10.71]    96        94.8        +5.55    >=5pp        no      
+fin17c           gender            +2.34    +0.182 [   +1.08,   +3.72]    98        62.2        +1.22     <5pp        no      
+fin17c           urbanicity        -0.09    -0.007 [   -2.18,   +1.73]    95        41.1        +0.49     <5pp       YES      
+fin22b           education         -1.53    -0.069 [   -3.79,   +0.65]    89        23.6        +4.57     <5pp       YES      
+fin22b           income            +0.87    +0.039 [   -0.45,   +2.25]    97        60.8        +1.24     <5pp        no      
+fin22b           age               -5.71    -0.254 [   -7.76,   -3.85]    88        61.4        -1.64    >=5pp        no      
+fin22b           laborforce        +8.25    +0.378 [   +6.42,   +9.86]    96        91.7        +8.22    >=5pp        no      
+fin22b           gender            -3.93    -0.178 [   -4.75,   -2.84]    98        81.6        -4.20     <5pp        no      
+fin22b           urbanicity        -1.96    -0.089 [   -3.80,   +0.05]    95        47.4        +0.52     <5pp       YES      
+fin22d           education        -10.26    -0.638 [  -12.43,   -8.02]    89        73.0        -3.95    >=5pp        no   U29
+fin22d           income            -4.92    -0.305 [   -5.91,   -3.87]    97        86.6        -4.39     <5pp        no   U29
+fin22d           age               +2.61    +0.168 [   +1.17,   +4.19]    88        81.8        +6.02     <5pp        no      
+fin22d           laborforce        +3.84    +0.241 [   +2.19,   +5.38]    96        68.8        +2.37     <5pp        no      
+fin22d           gender            +1.85    +0.116 [   +1.01,   +2.69]    98        73.5        +1.55     <5pp        no      
+fin22d           urbanicity        -5.62    -0.362 [   -7.42,   -3.74]    95        75.8        -3.53    >=5pp        no      
+fin22e           education         -2.03    -0.221 [   -3.32,   -0.60]    89        21.3        +2.18     <5pp       YES      
+fin22e           income            +1.57    +0.175 [   +0.97,   +2.17]    97        73.2        +1.50     <5pp        no      
+fin22e           age               +0.71    +0.080 [   -0.14,   +1.57]    88        76.1        +2.47     <5pp        no      
+fin22e           laborforce        +9.08    +1.156 [   +8.02,  +10.05]    96       100.0        +7.83    >=5pp        no      
+fin22e           gender            -0.95    -0.104 [   -1.90,   +0.07]    98        66.3        -0.96     <5pp        no      
+fin22e           urbanicity        -1.00    -0.111 [   -2.00,   -0.11]    95        45.3        +0.55     <5pp       YES      
+
+----------------------------------------------------------------------------------------------------------------
+CELLS TESTED: 72 of a possible 72 (12 items x 6 axes); 0 dropped on M2 or the 10-economy floor.
+  stratum |gap| >= 5pp : 0 of 47 disagree = 0.0%
+  stratum |gap| <  5pp : 7 of 25 disagree = 28.0%
+  exact-zero cells excluded from both strata: 0
+
+  H1 bar: >=5pp disagreement rate <= 10%          -> 0.0%  PASS
+  H2 bar: (<5pp rate) - (>=5pp rate) >= +15pp     -> +28.0pp  PASS
+
+  >>> REGISTERED VERDICT: KEEP  (H1 1 / H2 1)
+      CELL-LEVEL bootstrap on the rate difference (resamples CELLS, not economies): +12.0 to +44.0pp
+
+SECONDARY 1 (registered, no bar) — cells corresponding to STANDING MICRO KEEPS
+----------------------------------------------------------------------------------------------------------------
+    U7  account          education   gap  +24.75pp  same-sign 100.0% of 89 economies  median within +22.95pp  -> agrees
+   U13  account          laborforce  gap  +18.16pp  same-sign 100.0% of 96 economies  median within +18.77pp  -> agrees
+   U30  saved            education   gap  +14.83pp  same-sign  98.9% of 89 economies  median within +21.00pp  -> agrees
+    U2  anydigpayment    age         gap  +12.31pp  same-sign  76.1% of 88 economies  median within  +5.98pp  -> agrees
+    U4  fin17a           education   gap  +15.21pp  same-sign  98.9% of 89 economies  median within +13.35pp  -> agrees
+   U29  fin22d           education   gap  -10.26pp  same-sign  73.0% of 89 economies  median within  -3.95pp  -> agrees
+   U29  fin22d           income      gap   -4.92pp  same-sign  86.6% of 97 economies  median within  -4.39pp  -> agrees
+  0 of 7 standing-keep cells disagree — no correction owed.
+
+SECONDARY 2 (registered, no bar) — CROSS-ECONOMY composition term on every disagreeing cell (B22: a cross-economy statement only)
+----------------------------------------------------------------------------------------------------------------
+  borrowed         education   r(item rate, share secondary+) over 98 economies = -0.451 weighted / -0.455 unweighted
+  fin17c           education   r(item rate, share secondary+) over 98 economies = -0.473 weighted / -0.480 unweighted
+  fin17c           urbanicity  r(item rate, share urban) over 98 economies = -0.127 weighted / -0.172 unweighted
+  fin22b           education   r(item rate, share secondary+) over 98 economies = -0.410 weighted / -0.427 unweighted
+  fin22b           urbanicity  r(item rate, share urban) over 98 economies = -0.243 weighted / -0.210 unweighted
+  fin22e           education   r(item rate, share secondary+) over 98 economies = -0.596 weighted / -0.599 unweighted
+  fin22e           urbanicity  r(item rate, share urban) over 98 economies = -0.251 weighted / -0.255 unweighted
+
+GATES AND INFERENCE (U34)
+----------------------------------------------------------------------------------------------------------------
+  M1 weighted throughout (micro.py). M2 enforced pooled AND per economy in both arms.
+  M3 run in U34x and binding on family membership.
+  B6 economy-cluster bootstrap, 500 draws, on every pooled gap above.
+  B10 Kish neff of the base 67,226 against a nominal 102,954 — no significance language attaches to either.
+  B13 log-odds twin printed beside every pp gap.
+  B23 pass counts written `k of N`; every cell here has exactly ONE testable wave (2024), so nothing in U34 may be called replicated.
+
+================================================================================================================
+REPAIR SUMMARY — what the recovered LABORFORCE axis contributes
+================================================================================================================
+  laborforce cells recovered: 12
+  of which |gap| >= 5pp: 11, disagreeing with their within-country majority: 0
+  of which |gap| <  5pp: 1, disagreeing: 0
+
+  every recovered laborforce cell:
+    account          gap  +18.16pp  same-sign 100.0% of  96 economies  >=5pp   agrees
+    account_fin      gap  +14.73pp  same-sign  99.0% of  96 economies  >=5pp   agrees
+    dig_account      gap  +22.13pp  same-sign 100.0% of  96 economies  >=5pp   agrees
+    saved            gap  +21.42pp  same-sign 100.0% of  96 economies  >=5pp   agrees
+    borrowed         gap  +15.30pp  same-sign  96.9% of  96 economies  >=5pp   agrees
+    anydigpayment    gap  +20.80pp  same-sign 100.0% of  96 economies  >=5pp   agrees
+    merchantpay_dig  gap  +15.87pp  same-sign 100.0% of  96 economies  >=5pp   agrees
+    fin17a           gap  +12.91pp  same-sign 100.0% of  96 economies  >=5pp   agrees
+    fin17c           gap   +9.06pp  same-sign  94.8% of  96 economies  >=5pp   agrees
+    fin22b           gap   +8.25pp  same-sign  91.7% of  96 economies  >=5pp   agrees
+    fin22d           gap   +3.84pp  same-sign  68.8% of  96 economies  <5pp    agrees
+    fin22e           gap   +9.08pp  same-sign 100.0% of  96 economies  >=5pp   agrees
+
+  U34's registered verdict is decided by the two bars printed above by u34() itself.
+  This script changes no status (B26): it corrects a CELL COUNT and the stated CAUSE of
+  twelve drops. The direction of any change to the bars is printed above, not asserted.

@@ -1,0 +1,35 @@
+============================================================================================================
+U53 — does the young's education advantage go with narrower age and education gaps? (micro 2024)
+============================================================================================================
+B46 worked cell: A C +1.5 G_age 0.3; B C +0.2 G_age 1.1; C C +0.8 G_age 0.7 -> r NEGATIVE -> 'where the young are better educated than their elders, the age gap in account ownership tends to be narrower'.
+E98 education x age_cat set: 65 (registered 65)
+B30 coding: educ [1.0, 2.0, 3.0] | age min/max 15 100 | account [0, 1]
+M3 subgroup rates vs country file 2024 (4 cells x 65): max |dev| 0.00pp -> ok
+M2 (all five cells >= 100): 55 enter; excluded 10: Albania (min cell 98), Armenia (min cell 84), Bulgaria (min cell 50), Georgia (min cell 63), Kazakhstan (min cell 79), Moldova (min cell 59), North Macedonia (min cell 68), Russian Federation (min cell 49), Serbia (min cell 95), Ukraine (min cell 7)
+Kish neff 6.22 (65-set 6.77; parent pan_dev 2024 7.52, B25)
+C (cohort education advantage, log-odds): median +1.134 IQR [+0.717,+1.605]; C_pp median +22.5pp; C > 0 in 51 of 55
+G_edu median +1.079; G_age median +0.350
+
+------------------------------------------------------------------------------------------------------------
+LEG r(C, G_age): PRIMARY r_u -0.334 [-0.610,-0.013]  | G6 drop top-5 (China, India, Indonesia, Brazil, Pakistan) r_u -0.331 stable True  -> passes True
+  SEC1 weighted r_w -0.277 [-0.665,+0.177]  drop-top5 r_w -0.251  E4 retention 0.90
+  SEC4 pp twin r_u(C_pp, G_age) -0.483 sign agree True
+  SEC5 B12 LOO u -0.131 (Turkiye)  w -0.205 (Turkiye)
+
+------------------------------------------------------------------------------------------------------------
+LEG r(C, G_edu): PRIMARY r_u -0.233 [-0.491,+0.029]  | G6 drop top-5 (China, India, Indonesia, Brazil, Pakistan) r_u -0.238 stable True  -> passes False
+  SEC1 weighted r_w -0.144 [-0.518,+0.140]  drop-top5 r_w -0.276  E4 retention 1.92
+  SEC4 pp twin r_u(C_pp, G_edu) -0.341 sign agree True
+  SEC5 B12 LOO u +0.077 (Mongolia)  w -0.172 (India)
+
+------------------------------------------------------------------------------------------------------------
+SEC2 (u) same-wave 2024 r(G_edu, G_age) -0.272; partial | C -0.381; move -0.109 (registered expectation if both legs negative: move NEGATIVE)
+SEC3 (u) r(G_edu, G_age_std) -0.277 vs r(G_edu, G_age) -0.272 (n 49)
+SEC2 (w) same-wave 2024 r(G_edu, G_age) -0.421; partial | C -0.485; move -0.064 (registered expectation if both legs negative: move NEGATIVE)
+SEC3 (w) r(G_edu, G_age_std) -0.438 vs r(G_edu, G_age) -0.421 (n 49)
+SEC3 composition share of the age gap: (G_age - G_age_std) median -0.132 IQR [-0.296,-0.019]; median G_age +0.350, G_age_std +0.564
+
+SEC6 all micro economies with M2 (n 82): r_u(C, G_age) -0.257  r_u(C, G_edu) -0.227  r_u(G_edu, G_age) -0.363
+
+============================================================================================================
+VERDICT: 1 of 2 legs pass -> DISCARD

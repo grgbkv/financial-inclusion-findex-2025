@@ -1,0 +1,141 @@
+economy,N_e,n_any,n_all,rate_any,n_con11,n_con12,n_con14,n_con16,n_con17,n_con18,qualifies,drop_reason
+Albania,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Algeria,1007,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Argentina,1000,918,848,0.918,908,917,917,881,894,910,True,-
+Armenia,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Australia,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Austria,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Azerbaijan,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Bahrain,1015,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Bangladesh,1000,792,319,0.792,782,792,787,322,775,786,True,-
+Belgium,1002,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Belize,509,439,399,0.862475442043222,436,439,438,405,434,438,True,-
+Benin,1000,823,525,0.823,822,821,823,526,821,822,True,-
+Bolivia,1000,903,762,0.903,899,901,896,781,878,896,True,-
+Bosnia and Herzegovina,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Botswana,1000,924,795,0.924,923,919,923,798,922,923,True,-
+Brazil,1000,891,755,0.891,876,887,889,776,867,876,True,-
+Bulgaria,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Burkina Faso,1000,891,480,0.891,891,889,891,485,887,890,True,-
+Cambodia,1000,761,412,0.761,735,761,760,432,749,760,True,-
+Cameroon,1000,815,695,0.815,811,813,813,699,814,810,True,-
+Canada,1024,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Chad,1000,649,302,0.649,644,643,647,308,635,647,True,-
+Chile,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+China,4020,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Colombia,1000,884,752,0.884,864,879,879,789,860,873,True,-
+Comoros,1000,767,492,0.767,756,746,761,510,739,759,True,-
+"Congo, Dem. Rep.",1000,675,547,0.675,668,675,675,559,662,675,True,-
+"Congo, Rep.",1000,791,524,0.791,788,788,788,529,785,789,True,-
+Costa Rica,1003,920,819,0.9172482552342971,908,918,917,849,905,907,True,-
+Cote d'Ivoire,1000,915,665,0.915,913,911,915,671,909,913,True,-
+Croatia,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Cyprus,1010,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Czechia,1003,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Denmark,1005,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Dominican Republic,1000,882,736,0.882,870,875,878,766,853,870,True,-
+Ecuador,1000,906,814,0.906,897,903,903,833,895,898,True,-
+"Egypt, Arab Rep.",1001,862,633,0.8611388611388612,861,862,861,634,861,862,True,-
+El Salvador,1000,864,642,0.864,854,856,857,663,832,853,True,-
+Estonia,1006,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Eswatini,1051,933,795,0.8877259752616555,929,924,929,815,904,927,True,-
+Ethiopia,1001,703,519,0.7022977022977023,703,692,695,525,690,695,True,-
+Finland,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+France,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Gabon,1000,907,823,0.907,903,907,907,827,903,907,True,-
+"Gambia, The",1008,845,633,0.8382936507936508,833,844,837,648,808,842,True,-
+Georgia,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Germany,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Ghana,1000,902,742,0.902,900,901,901,754,888,899,True,-
+Greece,1004,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Guatemala,1000,818,604,0.818,806,807,814,625,793,814,True,-
+Guinea,1000,858,443,0.858,854,858,857,445,857,858,True,-
+Honduras,1004,825,665,0.8217131474103586,813,821,823,688,806,819,True,-
+"Hong Kong SAR, China",1006,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Hungary,1006,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Iceland,500,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+India,3000,2145,1311,0.715,2139,2138,2137,1318,2128,2141,True,-
+Indonesia,1068,851,747,0.7968164794007491,838,850,851,767,839,848,True,-
+"Iran, Islamic Rep.",1008,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Iraq,1000,945,755,0.945,926,943,941,816,875,938,True,-
+Ireland,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Israel,1001,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Italy,1001,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Japan,1008,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Jordan,1006,908,765,0.9025844930417495,889,905,899,788,882,904,True,-
+Kazakhstan,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Kenya,1000,934,792,0.934,933,933,934,796,932,932,True,-
+"Korea, Rep.",1003,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Kosovo,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Kuwait,1003,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Kyrgyz Republic,1000,952,801,0.952,910,950,949,884,907,929,True,-
+Lao PDR,1000,851,550,0.851,838,851,847,574,766,843,True,-
+Latvia,1001,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Lebanon,1010,956,900,0.9465346534653465,925,956,955,934,951,955,True,-
+Lesotho,1020,867,536,0.85,865,590,864,732,857,862,True,-
+Liberia,1001,741,511,0.7402597402597403,740,739,739,512,736,740,True,-
+Libya,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Lithuania,1012,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Madagascar,1000,503,419,0.503,502,503,503,420,502,503,True,-
+Malawi,1000,641,511,0.641,639,641,639,511,641,641,True,-
+Malaysia,1000,934,837,0.934,923,928,931,864,907,925,True,-
+Mali,1002,893,475,0.8912175648702595,891,893,892,476,891,893,True,-
+Malta,1006,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Mauritania,1000,881,681,0.881,878,877,881,688,874,881,True,-
+Mauritius,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Mexico,1050,858,736,0.8171428571428572,844,851,857,762,845,846,True,-
+Moldova,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Mongolia,1000,983,882,0.983,981,983,983,888,977,980,True,-
+Montenegro,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Morocco,1014,925,576,0.9122287968441815,885,900,923,614,883,907,True,-
+Mozambique,1008,770,615,0.7638888888888888,768,770,768,617,767,766,True,-
+Namibia,1000,859,656,0.859,859,856,857,657,859,858,True,-
+Nepal,1000,823,482,0.823,795,823,818,492,814,818,True,-
+Netherlands,1004,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+New Zealand,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Nicaragua,1130,1013,858,0.8964601769911504,997,1008,1012,885,999,1008,True,-
+Niger,1000,603,273,0.603,589,600,603,284,594,601,True,-
+Nigeria,1000,920,735,0.92,899,915,919,798,860,918,True,-
+North Macedonia,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Norway,1007,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Oman,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Pakistan,1000,680,449,0.68,676,669,679,455,670,679,True,-
+Panama,1010,846,732,0.8376237623762376,839,840,845,750,829,842,True,-
+Paraguay,1000,929,821,0.929,926,927,929,831,918,925,True,-
+Peru,1000,871,725,0.871,861,868,866,740,854,865,True,-
+Philippines,1000,798,554,0.798,793,794,795,558,796,795,True,-
+Poland,1003,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Portugal,1001,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Romania,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Russian Federation,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Saudi Arabia,1018,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Senegal,1000,905,783,0.905,902,904,905,784,903,905,True,-
+Serbia,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Sierra Leone,1001,640,462,0.6393606393606394,632,637,637,474,629,639,True,-
+Singapore,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Slovak Republic,1001,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Slovenia,1001,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+South Africa,1000,830,713,0.83,823,827,829,731,816,828,True,-
+Spain,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Sri Lanka,1000,763,471,0.763,753,760,758,480,744,748,True,-
+Sweden,1004,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Switzerland,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+"Taiwan, China",1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Tajikistan,1000,828,598,0.828,814,827,825,619,761,811,True,-
+Tanzania,1000,813,680,0.813,812,813,811,680,812,809,True,-
+Thailand,1000,831,565,0.831,807,829,825,585,787,818,True,-
+Togo,1000,876,685,0.876,872,876,876,697,866,870,True,-
+Trinidad and Tobago,502,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Tunisia,1000,965,774,0.965,964,962,964,776,953,962,True,-
+Turkiye,1000,977,912,0.977,976,976,977,918,969,976,True,-
+Uganda,1000,850,683,0.85,850,849,850,689,847,847,True,-
+Ukraine,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+United Kingdom,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+United States,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Uruguay,1000,0,0,0.0,0,0,0,0,0,0,False,|A_F|<100;arm<30:con11+con12+con14+con16+con17+con18
+Uzbekistan,1000,834,647,0.834,822,833,831,662,810,828,True,-
+"Venezuela, RB",1000,960,887,0.96,954,960,959,903,955,955,True,-
+Viet Nam,1000,971,772,0.971,962,970,967,785,946,969,True,-
+West Bank and Gaza,1000,958,835,0.958,942,958,955,858,945,958,True,-
+Zambia,1000,868,725,0.868,868,867,868,727,868,867,True,-
+Zimbabwe,1001,847,769,0.8461538461538461,846,847,844,770,846,846,True,-

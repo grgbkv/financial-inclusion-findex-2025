@@ -1,0 +1,58 @@
+============================================================================================================
+E101 — split-baseline audit of the earlier level-to-change rows (B49). B26: no status moves.
+============================================================================================================
+B46 worked cell: E17 naive +0.48 -> split +0.60 => D +0.12 in the predicted + direction.
+E8: UNREACHABLE (fin11a reports in 2024 only; 0 economies in 2011-2021).
+
+E4      logged +0.825 | naive own-set pop2024 +0.825(n77) pop2021 +0.827(n77) pop2017 +0.828(n77) -> REPRODUCED at pop2024
+        common set n 77 econ (77 rows, 1 window(s)); Kish neff 7.52
+        naive  w +0.825 u +0.018 | split w +0.338 u -0.010
+        D_w -0.487 [-0.789,+0.112]  D_u -0.028 [-0.364,+0.334]  predicted + -> moves as predicted False
+        G6 split r_w drop top-5 -0.359 (full +0.338); split |r_w| >= 0.30: True (descriptive only, B26)
+
+E5      logged -0.590 | naive own-set pop2024 -0.590(n77) pop2021 -0.597(n77) pop2017 -0.603(n77) -> REPRODUCED at pop2024
+        common set n 77 econ (77 rows, 1 window(s)); Kish neff 7.52
+        naive  w -0.590 u -0.003 | split w -0.496 u +0.068
+        D_w +0.094 [+0.019,+0.484]  D_u +0.070 [-0.062,+0.228]  predicted - -> moves as predicted False
+        G6 split r_w drop top-5 +0.021 (full -0.496); split |r_w| >= 0.30: True (descriptive only, B26)
+
+E6      logged +0.032 | naive own-set pop2024 +0.032(n76) pop2021 +0.032(n76) pop2017 +0.032(n76) -> REPRODUCED at pop2024
+        common set n 72 econ (72 rows, 1 window(s)); Kish neff 7.36
+        naive  w +0.024 u +0.228 | split w +0.226 u +0.064
+        D_w +0.201 [-0.583,+0.688]  D_u -0.165 [-0.456,+0.127]  predicted - -> moves as predicted False
+        G6 split r_w drop top-5 +0.037 (full +0.226); split |r_w| >= 0.30: False (descriptive only, B26)
+
+E9      logged -0.410 | naive own-set pop2024 -0.410(n77) pop2021 -0.412(n77) pop2017 -0.413(n77) -> REPRODUCED at pop2024
+        common set n 77 econ (77 rows, 1 window(s)); Kish neff 7.52
+        naive  w -0.410 u -0.339 | split w -0.356 u -0.189
+        D_w +0.054 [-0.142,+0.229]  D_u +0.150 [+0.066,+0.232]  predicted + -> moves as predicted False
+        G6 split r_w drop top-5 -0.282 (full -0.356); split |r_w| >= 0.30: True (descriptive only, B26)
+
+E17     logged +0.480 | naive own-set pop2024 +0.480(n76) pop2021 +0.485(n76) pop2017 +0.493(n76) -> REPRODUCED at pop2024
+        common set n 76 econ (76 rows, 1 window(s)); Kish neff 7.17
+        naive  w +0.480 u +0.126 | split w +0.528 u +0.038
+        D_w +0.047 [-0.096,+0.315]  D_u -0.088 [-0.298,+0.120]  predicted + -> moves as predicted False
+        G6 split r_w drop top-5 -0.037 (full +0.528); split |r_w| >= 0.30: True (descriptive only, B26)
+
+E37-R1  logged +0.066 | naive own-set pop2024 +0.066(n230) pop2021 +0.066(n230) pop2017 +0.067(n230) -> REPRODUCED at pop2024
+        common set n 77 econ (230 rows, 3 window(s)); Kish neff 7.52
+        naive  w +0.066 u -0.205 | split w +0.180 u -0.141
+        D_w +0.114 [+0.048,+0.213]  D_u +0.064 [+0.015,+0.122]  predicted + -> moves as predicted False
+        G6 split r_w drop top-5 -0.087 (full +0.180); split |r_w| >= 0.30: False (descriptive only, B26)
+
+E37-R2  logged +0.447 | naive own-set pop2024 +0.447(n230) pop2021 +0.451(n230) pop2017 +0.457(n230) -> REPRODUCED at pop2024
+        common set n 77 econ (153 rows, 2 window(s)); Kish neff 7.52
+        naive  w +0.534 u +0.206 | split w +0.502 u +0.170
+        D_w -0.032 [-0.103,+0.065]  D_u -0.036 [-0.116,+0.061]  predicted + -> moves as predicted False
+        G6 split r_w drop top-5 +0.018 (full +0.502); split |r_w| >= 0.30: True (descriptive only, B26)
+
+E37-R3  logged -0.126 | naive own-set pop2024 -0.126(n230) pop2021 -0.127(n230) pop2017 -0.130(n230) -> REPRODUCED at pop2024
+        common set n 77 econ (230 rows, 3 window(s)); Kish neff 7.52
+        naive  w -0.126 u -0.056 | split w +0.038 u -0.106
+        D_w +0.164 [-0.049,+0.357]  D_u -0.050 [-0.159,+0.045]  predicted + -> moves as predicted False
+        G6 split r_w drop top-5 -0.101 (full +0.038); split |r_w| >= 0.30: False (descriptive only, B26)
+
+============================================================================================================
+reproduced 8 of 8; need 5; moved as predicted 0; moved against 0
+median |D_w| 0.104  median |D_u| 0.067  (E95: 0.11-0.69)
+VERDICT: DISCARD

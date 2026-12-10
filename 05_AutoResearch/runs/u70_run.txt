@@ -1,0 +1,40 @@
+============================================================================================================
+U70 — labour-force gap in borrowing, offline vs online adults, developing economies, 2024 micro
+============================================================================================================
+B46 worked cell: offline in-LF 55% / out 40% (gap 15); online 62% / 56% (gap 6) -> D +9 -> 'among offline adults, those in the labour force out-borrow those outside it by more than among online adults'.
+B30 borrowed value set [0.0, 1.0]  null 41136
+B30 emp_in value set [1.0, 2.0]  null 4020
+B30 internet_use value set [0, 1]  null 0
+B30 fin22a value set [1.0, 2.0, 3.0, 4.0]  null 41136
+respondents 92,903; economies 91
+economies with all four cells >= 100 (M2): 36; >= 30: 76
+
+M3 — micro `borrowed` vs country borrow_any_t_d (group all, 2024):
+   {'gate': 'M3_country_file', 'ok': False, 'note': 'no comparable economies'}
+   own check: n 91, median |dev| 0.000pp, max 0.000pp
+   M3 (median <= 1pp) ok True
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — pooled D = Gap_offline - Gap_online, pp
+------------------------------------------------------------------------------------------------------------
+  in-LF 0 internet 0:  51.10%  (n 15,039)
+  in-LF 0 internet 1:  49.91%  (n 22,999)
+  in-LF 1 internet 0:  68.00%  (n 16,404)
+  in-LF 1 internet 1:  64.50%  (n 38,461)
+  Gap_offline +16.89  Gap_online +14.59  D +2.31
+  economy-cluster bootstrap 95% CI [-0.31, +4.69]
+  breadth: per-economy D > 0 in 13 of 36 M2 economies (36%); median -1.08
+  conditions: D>=5 False; CI lower>0 False; breadth>=60% False; M3 True
+VERDICT (primary): DISCARD
+PREDICTION: D_formal -5.56 (Gap_off +2.95, Gap_on +8.51; n 92,697); D_any - D_formal +7.86 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 sub-M2 (all cells >= 30, n 76): D > 0 in 43%; median -1.08
+SEC2 D within poorest 40%: +2.80
+SEC2 D within richest 60%: +2.55
+SEC3 D after re-weighting online cells to the offline economy x LF x age band x education mix (n 82,680): -1.23   (unadjusted on the same complete case +2.34)
+SEC4 pop-weighted mean per-economy D on M2 (n 36): -3.39; Kish neff 3.80
+
+wrote u70_economies.csv

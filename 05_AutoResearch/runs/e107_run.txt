@@ -1,0 +1,58 @@
+============================================================================================================
+E107 — per-wave same-wave r(gender gap, education gap) in account ownership, developing panel
+============================================================================================================
+B46 worked cell: A 0.6/1.5, B 0.1/0.5, C 0.3/1.0 -> r POSITIVE -> 'wider gender gap, wider education gap'.
+
+G3: {'gate': 'G3_variant', 'ok': True, 'concept': 'account', 'role': 'headline'}
+G4 2011: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2014: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2017: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2021: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+G4 2024: {'gate': 'G4_coverage', 'ok': True, 'n_countries': 77, 'pop_share': 1.0}
+
+balanced pair set n 65 (gender 66, education 65)
+B51: economies in the pair set with a 2024 gender or education cell < 100: 6 (Armenia, Georgia, Kazakhstan, Moldova, Russian Federation, Ukraine)
+     sub-100 by axis: gender []; education n 6
+PRIMARY clean set n 59; dropped 6 = 4.0% of the pair set's 2024 population, largest Russian Federation
+B25: Kish neff clean set 6.27 of 59; parent pan_dev 2024 7.52 of 77
+G6 top-5 by population: China, India, Indonesia, Brazil, Pakistan
+
+------------------------------------------------------------------------------------------------------------
+PRIMARY — per wave, clean set
+------------------------------------------------------------------------------------------------------------
+2011: r_w +0.021  r_u -0.245  | both>=+0.30 False  | G6 r_drop -0.409 retention 19.36 ok False
+      B12 LOO largest w -0.370 (Pakistan)  u -0.136 (Pakistan)  | B13 pp twin w +0.015 u -0.189  | partial r_u | headline -0.259
+2014: r_w -0.379  r_u -0.238  | both>=+0.30 False  | G6 r_drop -0.256 retention 0.67 ok True
+      B12 LOO largest w +0.128 (Indonesia)  u -0.067 (Argentina)  | B13 pp twin w -0.045 u +0.005  | partial r_u | headline -0.230
+2017: r_w +0.030  r_u -0.208  | both>=+0.30 False  | G6 r_drop +0.035 retention 1.15 ok True
+      B12 LOO largest w -0.070 (Nigeria)  u -0.079 (Nigeria)  | B13 pp twin w +0.104 u -0.067  | partial r_u | headline -0.198
+2021: r_w +0.131  r_u -0.134  | both>=+0.30 False  | G6 r_drop -0.179 retention 1.36 ok False
+      B12 LOO largest w -0.462 (India)  u -0.079 (Bosnia and Herzegovina)  | B13 pp twin w +0.466 u +0.140  | partial r_u | headline -0.091
+2024: r_w +0.305  r_u -0.185  | both>=+0.30 False  | G6 r_drop -0.029 retention 0.09 ok False
+      B12 LOO largest w -0.194 (India)  u +0.114 (Mongolia)  | B13 pp twin w +0.433 u +0.033  | partial r_u | headline -0.055
+
+five-wave mean r_w +0.022 [-0.327,+0.278]   mean r_u -0.202 [-0.392,-0.001]
+waves passing 0 of 5; opposite waves 0
+legs {'a >=4 of 5 waves both>=+0.30': False, 'b mean CIs lower>0 both': np.False_, 'c G6/E4 on counted waves': False}
+VERDICT (primary): DISCARD
+PREDICTION (not a level story): mean partial r_u -0.166 vs raw mean r_u -0.202 -> retention +0.82 -> HIT
+
+------------------------------------------------------------------------------------------------------------
+SECONDARIES (no bars)
+------------------------------------------------------------------------------------------------------------
+SEC1 B16 path, clean set (unweighted mean / median, log-odds):
+   gender     2011 +0.465/+0.405  2014 +0.406/+0.377  2017 +0.462/+0.409  2021 +0.478/+0.464  2024 +0.438/+0.392
+   education  2011 +1.219/+1.251  2014 +1.034/+1.085  2017 +0.970/+0.943  2021 +1.004/+1.001  2024 +1.138/+1.106
+SEC2 B50 adjacent-wave cross-economy r_u, clean set:
+   gender     2011->2014 +0.752  2014->2017 +0.796  2017->2021 +0.632  2021->2024 +0.514  mean +0.673
+   education  2011->2014 +0.337  2014->2017 +0.500  2017->2021 +0.671  2021->2024 +0.529  mean +0.509
+   attenuation ceiling sqrt(rel_gen*rel_edu) = 0.586 (classical-error assumption named, B47)
+SEC3 B51 full pair set n 65 (with the 6 sub-100 economies), per wave:
+   2011: r_w +0.006 r_u -0.236
+   2014: r_w -0.435 r_u -0.284
+   2017: r_w +0.024 r_u -0.261
+   2021: r_w +0.146 r_u -0.127
+   2024: r_w +0.276 r_u -0.199
+SEC4 region-demeaned r_u, clean set:
+   2011: -0.004   2014: +0.066   2017: +0.011   2021: +0.015   2024: +0.040
+   regions in clean set: {'Sub-Saharan Africa (excluding high income)': 18, 'Latin America & Caribbean (excluding high income)': 14, 'Europe & Central Asia (excluding high income)': 9, 'East Asia & Pacific (excluding high income)': 7, 'Middle East & North Africa (excluding high income)': 6, 'South Asia (excluding high income)': 5}

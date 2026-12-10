@@ -1,0 +1,42 @@
+======================================================================================================================
+E143 — B51-sensitivity tally across the 18-row 2014 -> 2024 level-persistence family (AUDIT, exploratory)
+======================================================================================================================
+E110 laborforce fin24aP         n  74 +0   r_u(S) +0.156 (ok)  B51 not engaged
+E111 education  fin24aP         n  69 +7  r_u(S) +0.386 (ok)  r_u(S0) +0.349 [+0.142,+0.533]  diff -0.037  top Moldova (+0.022)  sd-ratio 0.86  -> ROBUST
+E112 age_cat    fin24aP         n  70 +6  r_u(S) +0.317 (ok)  r_u(S0) +0.299 [+0.083,+0.499]  diff -0.018  top North Macedonia (+0.009)  sd-ratio 1.29  -> ATTENUATED
+E120 laborforce borrow_any_t_d  n  74 +0   r_u(S) +0.298 (ok)  B51 not engaged
+E123 education  g20_any         n  55 +7  r_u(S) +0.159 (ok)  r_u(S0) -0.002 [-0.239,+0.271]  diff -0.161  top Moldova (+0.076)  sd-ratio 2.13  -> not persistent
+E124 laborforce g20_any         n  60 +0   r_u(S) +0.223 (ok)  B51 not engaged
+E125 age_cat    g20_any         n  56 +6  r_u(S) +0.340 (ok)  r_u(S0) +0.349 [+0.097,+0.590]  diff +0.009  top Serbia (+0.043)  sd-ratio 1.61  -> ROBUST
+E127 education  borrow_any_t_d  n  69 +7  r_u(S) +0.446 (ok)  r_u(S0) +0.415 [+0.256,+0.558]  diff -0.030  top Congo, Dem. Rep. (+0.021)  sd-ratio 2.08  -> ROBUST
+E128 age_cat    borrow_any_t_d  n  70 +6  r_u(S) +0.272 (ok)  r_u(S0) +0.307 [+0.076,+0.526]  diff +0.035  top Georgia (-0.027)  sd-ratio 1.11  -> not persistent
+E129 education  fin22b          n  62 +7  r_u(S) +0.291 (ok)  r_u(S0) +0.127 [-0.005,+0.384]  diff -0.164  top Ukraine (+0.085)  sd-ratio 3.94  -> not persistent
+E132 gender     borrow_any_t_d  n  76 +0   r_u(S) +0.567 (ok)  B51 not engaged
+E133 gender     fin24aP         n  76 +0   r_u(S) +0.109 (ok)  B51 not engaged
+E134 gender     g20_any         n  62 +0   r_u(S) +0.565 (ok)  B51 not engaged
+E135 gender     fin22b          n  69 +0   r_u(S) +0.358 (ok)  B51 not engaged
+E137 gender     fin32           n  67 +0   r_u(S) +0.703 (ok)  B51 not engaged
+E138 laborforce fin32           n  66 +0   r_u(S) +0.428 (ok)  B51 not engaged
+E139 age_cat    fin32           n  62 +5  r_u(S) +0.378 (ok)  r_u(S0) +0.341 [+0.162,+0.514]  diff -0.037  top Bulgaria (+0.024)  sd-ratio 2.23  -> ROBUST
+E141 education  fin32           n  61 +6  r_u(S) +0.517 (ok)  r_u(S0) +0.208 [-0.040,+0.592]  diff -0.308  top Moldova (+0.176)  sd-ratio 4.01  -> ATTENUATED
+
+TALLY:
+cls
+not persistent     7
+B51 not engaged    5
+ROBUST             4
+ATTENUATED         2
+
+by axis:
+cls         ATTENUATED  B51 not engaged  ROBUST  not persistent
+axis                                                           
+age_cat              1                0       2               1
+education            1                0       2               2
+gender               0                4       0               1
+laborforce           0                1       0               3
+
+rows with B51 engaged 9: median diff -0.037; diff < 0 in 7 of 9; median sd-ratio (sub-100 change spread / kept-set change spread) 2.08
+by axis median diff: {'age_cat': -0.004, 'education': -0.161}
+reproduction: 18 of 18; mismatches []
+
+wrote e143_cells.csv

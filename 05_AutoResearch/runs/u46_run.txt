@@ -1,0 +1,125 @@
+============================================================================================================
+U46 -- WHAT ROUTES THE `fin48`/`fin49` DIGITAL-RISK BATTERY, AND IS IT ONE INSTRUMENT?
+micro 2024: 144,090 respondents, 140 economies, single wave.
+TARGETS: the 12 battery columns -> fin48a, fin48b, fin48c, fin48d, fin48e, fin48f, fin49a, fin49b, fin49c, fin49d, fin49e, fin49f
+REGISTERED IN ADVANCE: CLAIM A matched >= 0.80 (PREDICTED PASS); CLAIM B pair median J >= 0.95
+   (PREDICTED PASS).  U43's bars, unchanged: J >= 0.95, leak_out <= 0.05, leak_in <= 0.05.
+============================================================================================================
+
+------------------------------------------------------------------------------------------------------------
+B30 clause 1 -- the OBSERVED value set of every target, COMPUTED not assumed, before any mask
+------------------------------------------------------------------------------------------------------------
+   target     observed values                      non-null      valid  economies w/ any
+   fin48a     [1, 2, 3, 4]                            8,037      8,037                82
+   fin48b     [1, 2, 3, 4]                            8,037      8,037                82
+   fin48c     [1, 2, 3, 4]                            8,037      8,037                82
+   fin48d     [1, 2, 3, 4]                            8,037      8,037                82
+   fin48e     [1, 2, 3, 4]                            8,037      8,037                82
+   fin48f     [1, 2, 3, 4]                            8,037      8,037                82
+   fin49a     [1, 2, 3, 4]                            8,037      8,037                82
+   fin49b     [1, 2, 3, 4]                            8,037      8,037                82
+   fin49c     [1, 2, 3, 4]                            8,037      8,037                82
+   fin49d     [1, 2, 3, 4]                            8,036      8,036                81
+   fin49e     [1, 2, 3, 4]                            8,037      8,037                82
+   fin49f     [1, 2, 3, 4]                            8,037      8,037                82
+
+   B30 addendum (DIRECTION): the residual/non-response codes removed are [7, 8, 9, 97, 98, 99],
+   the standing file-wide set.  A 'valid response' is any observed value outside it.  The
+   ASKED SET of a target is its valid-response mask; that is the object identified below.
+
+economies with >= 100 respondents (M2 floor): 140 of 140
+
+------------------------------------------------------------------------------------------------------------
+CANDIDATE POOL -- U43/U44's instrument, unchanged, with ONE registered addition
+------------------------------------------------------------------------------------------------------------
+   columns skipped by the declared 12-value cap: 2 -> pop_adult(140), age(83)
+   1367 candidate masks from 191 columns, plus `ALL respondents`.
+   REGISTERED EXCLUSIONS: a column is never a candidate for its own asked set, AND no
+   `fin48`/`fin49` column may be a candidate for another battery column's asked set -- they
+   are co-routed siblings and would identify each other trivially without naming a router.
+   battery columns present in the pool as candidate SOURCES: 12 (excluded per target below, not from the pool)
+
+------------------------------------------------------------------------------------------------------------
+SCORING -- median per-economy Jaccard of every candidate against every target's asked set.
+   Economy enters if >= 100 respondents AND >= 30 valid responses on the target;
+   a target is scored on >= 30 qualifying economies.
+------------------------------------------------------------------------------------------------------------
+   qualifying economies per target: median 53  min 53  max 53
+
+============================================================================================================
+CLAIM A (PRIMARY) -- matched = share of scored targets whose TOP candidate clears
+   median J >= 0.95 AND leak_out <= 0.05 AND leak_in <= 0.05.  BAR >= 0.80.
+============================================================================================================
+
+   target      econ top candidate                  J    minJ   l_out    l_in runner-up                   rJ   ok
+   fin48a        53 fin46 == 2                1.0000  0.7059  0.0000  0.0000 fin46 != 1              1.0000  YES
+   fin48b        53 fin46 == 2                1.0000  0.7059  0.0000  0.0000 fin46 != 1              1.0000  YES
+   fin48c        53 fin46 == 2                1.0000  0.7059  0.0000  0.0000 fin46 != 1              1.0000  YES
+   fin48d        53 fin46 == 2                1.0000  0.7059  0.0000  0.0000 fin46 != 1              1.0000  YES
+   fin48e        53 fin46 == 2                1.0000  0.7059  0.0000  0.0000 fin46 != 1              1.0000  YES
+   fin48f        53 fin46 == 2                1.0000  0.7059  0.0000  0.0000 fin46 != 1              1.0000  YES
+   fin49a        53 fin46 == 2                1.0000  0.7059  0.0000  0.0000 fin46 != 1              1.0000  YES
+   fin49b        53 fin46 == 2                1.0000  0.7059  0.0000  0.0000 fin46 != 1              1.0000  YES
+   fin49c        53 fin46 == 2                1.0000  0.7059  0.0000  0.0000 fin46 != 1              1.0000  YES
+   fin49d        53 fin46 == 2                1.0000  0.7059  0.0000  0.0000 fin46 != 1              1.0000  YES
+   fin49e        53 fin46 == 2                1.0000  0.7059  0.0000  0.0000 fin46 != 1              1.0000  YES
+   fin49f        53 fin46 == 2                1.0000  0.7059  0.0000  0.0000 fin46 != 1              1.0000  YES
+
+   matched = 1.0000  (12 of 12 scored targets)   BAR >= 0.80  -> PASS
+   B23 depth: 12 of 12 targets scored (of which 0 multi-window -- single wave)
+
+   B33 -- the aggregator is a SHARE over targets; magnitude companions beside it:
+      top-candidate median J   : median 1.0000  mean 1.0000  min 1.0000  max 1.0000
+      top-candidate leak_out   : median 0.0000  max 0.0000
+      top-candidate leak_in    : median 0.0000  max 0.0000
+      margin over the runner-up: median 0.0000  min 0.0000
+
+   distinct top candidates across the scored targets:
+      fin46 == 2                     12 target(s)
+
+============================================================================================================
+CLAIM B (SECONDARY) -- do the 12 columns share ONE asked set?  Median over all
+   66 pairs of the pair's median per-economy Jaccard.  BAR >= 0.95.
+   The U42 precedent: identical POOLED counts do not establish identical respondent sets.
+============================================================================================================
+
+   pairs scored 66 of 66
+   MEDIAN pair J = 1.0000   BAR >= 0.95  -> PASS
+   B33 companions: mean 1.0000   MIN 1.0000   max 1.0000   pairs below 0.95: 0 of 66
+
+   the five lowest pairs:
+      fin48a     x fin48b     J 1.0000  on 53 economies
+      fin48a     x fin48c     J 1.0000  on 53 economies
+      fin48a     x fin48d     J 1.0000  on 53 economies
+      fin48a     x fin48e     J 1.0000  on 53 economies
+      fin48a     x fin48f     J 1.0000  on 53 economies
+   pooled unweighted valid counts, for the contrast with the set result:
+      fin48a 8,037  fin48b 8,037  fin48c 8,037  fin48d 8,037  fin48e 8,037  fin48f 8,037  fin49a 8,037  fin49b 8,037  fin49c 8,037  fin49d 8,036  fin49e 8,037  fin49f 8,037
+
+============================================================================================================
+COMPANION (registered, carries NO bar) -- the battery's relation to the `con1` FORK, and the
+   composition of the top candidate's mask against its complement WITHIN economy
+============================================================================================================
+   union of the 12 asked sets: 8,037 respondents in 82 economies
+   J(battery asked set, arm A {con1 == 1}   ) = 0.0410   leak_out 0.3281   leak_in 0.9582
+   J(battery asked set, arm B {con1 != 1}   ) = 0.1295   leak_out 0.6719   leak_in 0.8238
+   (a pooled reading; the per-economy medians are what the bars use and the battery is
+   fielded in far fewer economies than `con1`, so a low J here is expected and is NOT a
+   finding -- it is printed to show the battery is not contained in either arm.)
+
+   composition INSIDE the modal top candidate `fin46 == 2` against its complement,
+   within economy, weighted (M1), on economies clearing M2 = 100 in BOTH arms:
+   characteristic      mean d_e (pp)    median  economies  same-sign share
+   account                    -19.24    -20.26         27           0.8889
+   anydigpayment              -19.99    -19.37         23           0.9565
+   internet_use                -7.15     -5.71         27           0.6296
+   saved                      -10.17     -9.12         23           0.9130
+   female                      -2.83     -3.07         27           0.6667
+
+============================================================================================================
+VERDICT against the registered rule
+============================================================================================================
+   CLAIM A  matched 1.0000  bar >= 0.80  -> PASS   (registered PREDICTION: PASS -> HIT)
+   CLAIM B  pair median J 1.0000  bar >= 0.95  -> PASS   (registered PREDICTION: PASS -> HIT)
+
+   BOTH CLAIMS KEEP: the battery is one instrument with an exactly identified router.
