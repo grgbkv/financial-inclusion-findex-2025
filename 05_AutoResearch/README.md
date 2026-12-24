@@ -1,92 +1,64 @@
-# 05_AutoResearch — the pre-registered research loop (paper two of two)
+# The AI agent's experiments
 
-An autonomous empirical-research loop over the same Findex data. It runs pre-registered
-experiments and logs **every one of them — kept and discarded** — to an append-only ledger.
+From July to December 2026, an AI agent (Claude) ran experiments on the Findex data on a daily schedule. I chose the topic and the data, set the rules, changed them along the way and reviewed the results. The agent proposed the experiments, wrote and ran the code, kept the log and drafted the paper.
 
-**Closed 2026-12-10. 282 experiments · 108 keeps · 132 discards.** More than half of the
-pre-registered tests failed their own threshold, which is the number that makes the rest worth
-reading. Its successor, a causal loop, is in progress (see the top-level README).
+It's finished. The final count is 282 experiments: 108 passed, 132 failed, 6 were inconclusive and 36 were exploratory, meaning they could not count as findings.
 
-## What's where
+## Where to start
 
-| looking for | file |
+| If you want | Open |
 |---|---|
-| the final write-up | **[`PAPER_DRAFT_v27.md`](PAPER_DRAFT_v27.md)** — *A balance-sheet window* · [PDF](PAPER_DRAFT_v27.pdf), 173 pages |
-| one line per experiment | **[`LEDGER_INDEX.md`](LEDGER_INDEX.md)** — generated, never hand-edited |
-| the rules and why each exists | **[`program_findex.md`](program_findex.md)** |
-| what runs next | [`RESEARCH_AGENDA.md`](RESEARCH_AGENDA.md) |
-| the machine-readable ledger | [`findings.tsv`](findings.tsv) |
+| one line per experiment | [`LEDGER_INDEX.md`](LEDGER_INDEX.md), or [`findings.tsv`](findings.tsv) as data |
+| the paper | [`PAPER_DRAFT_v27.pdf`](PAPER_DRAFT_v27.pdf) or [Markdown](PAPER_DRAFT_v27.md) |
+| the rules | [`program_findex.md`](program_findex.md) |
+| the full story of one experiment | search its ID, for example `E27`, in [`RESEARCH_LOG.md`](RESEARCH_LOG.md) |
 
-`RESEARCH_LOG.md` is the unabridged record: every pre-registration and every verdict, in full,
-appended and never rewritten. At 550 KB it is built to be searched one experiment at a time rather
-than read straight through — which is exactly why `LEDGER_INDEX.md` exists alongside it, and why
-that index is what each cycle opens with.
+A warning about the paper: it runs to 173 pages and reads more like a lab notebook than an article. The abstract is the useful part.
 
-## How the discipline works
+## The rules
 
-1. **Pre-register before looking.** Hypothesis, exact test and keep threshold go into
-   `RESEARCH_LOG.md` *before* the answer is computed, and the experiment is committed before it is
-   run. An answer peeked at first can never be logged as a keep.
-2. **The harness is fixed.** All data access goes through `harness.py` (country level) and
-   `micro.py` (individual level). Neither may be edited during a run, so the rigor gates — coverage,
-   official-aggregate cross-check, jackknife sign-stability — cannot be skipped by construction.
-3. **Keep only if the pre-registered bar and every gate pass.** Otherwise it is a discard, and the
-   discard is logged with the same care as a keep.
-4. **Nothing is causal.** Every claim is worded as a descriptive association.
+1. Write down the question, the test and the pass mark before looking at the answer, and commit them to git before running anything.
+2. All data goes through two files, `harness.py` for countries and `micro.py` for individual answers. The agent couldn't edit them during a run, so it couldn't skip the checks built into them.
+3. A result is kept only if it passes its own mark and those checks. One of them removes the largest countries to see whether the result survives.
+4. Failures are logged as carefully as successes.
+5. Nothing here is a claim about cause and effect.
 
-Rules accumulate as amendments in `program_findex.md`, each recording the experiment that forced
-it — because a rule whose reason is not written down gets dropped by the next cycle that finds it
-inconvenient.
+New rules were added whenever something went wrong, each with a note on what had happened. By the end there were 68, which was too many. The next version has 16.
 
-## Three things it found that the notebook could not
+## What it found
 
-**Replication is where claims go to die.** *Level-to-change* designs returned **one keep in
-fourteen attempts**, on one lens and at the bar. Every *partial* asked to travel beyond the window
-or module it was kept in failed — the family's four keeps are all local — and so did all four
-promotion attempts run after the promotion rule was tightened. Of the six associations promoted to
-general claims in August, re-ruling them at the stricter bar left **one** unqualified, three
-clearing two of three windows, and two carried by a single window.
+**Most of the jump in saving was new saving.** Formal saving in developing economies rose 13.7 points between 2021 and 2024, and total saving rose 10.6. If people had only moved money from informal savings into accounts, total saving would have stayed flat.
 
-**Population weighting is doing more work than it looks.** A population-weighted correlation over
-~70 economies has a Kish effective sample size near **7**; Benjamini–Hochberg at q = 0.10 rejects
-26 of 33 association tests on the nominal n and **1 of 33** on the effective n. The ledger now reports the unweighted
-twin beside every weighted statistic and names the single economy whose removal moves the result
-most — on one cell, dropping China alone moves *r* from +0.198 to +0.726.
+**Accounts go with using the system more than with coping with a shock.** Better-educated and richer adults make more digital payments. Taking account ownership into consideration explains more than half of those gaps (57% and 60%). For the same gaps in being able to raise emergency money, it explains 9% and 4%.
 
-**Denominators drift.** A ledger-wide audit found six economies that stop reporting individual
-survey items between 2021 and 2024 while remaining in the wave: **29.1%** of the 2021→24 column ×
-transition cells move by 2pp or more because of that one release block, enough to flip the sign of
-the last-window movement in two standing results. The three earlier transitions are clean.
+## What I learned from it
 
-## Layout
+**Test everything twice.** In August the agent had six patterns it treated as general. Under a stricter standard, one held up in full, three held up partly and two depended on a single period. In another group of experiments, which tried to predict change from starting levels, only 1 of 14 passed.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="../03_Outputs/figures/dark/ledger_designs.png"><img alt="Experiments kept, by type of design" src="../03_Outputs/figures/ledger_designs.png"></picture>
+
+**Big countries can drown out everyone else.** When a comparison across about 70 economies is weighted by population, India and China count for so much that it carries roughly as much information as seven equal countries would. In one check of 33 results, 26 looked solid if you counted every country and 1 did if you used that more honest number. So each result is reported both ways, weighted and unweighted.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="../03_Outputs/figures/dark/ledger_neff.png"><img alt="Number of economies compared with the effective number after weighting" src="../03_Outputs/figures/ledger_neff.png"></picture>
+
+**Check who stopped answering.** Six economies took part in 2024 but have no data for some questions they had answered in 2021. That alone moves 29% of the 2021–2024 changes the agent checked by two points or more, and it reversed the latest trend in two results that had already passed.
+
+## Why I stopped it
+
+It could show that two things move together, never that one causes the other. A second version has been running since December. It works with dated events, such as changes in credit laws or the age at which pensions start, and it has to say what each causal claim depends on. I'll add it here when the results have held up.
+
+## Files
 
 ```
-PAPER_DRAFT_v27.md    the final draft (+ PAPER_DRAFT_v27.pdf) — the loop closed at this version
-archive/              superseded drafts (v2 … v26)
-program_findex.md     protocol + every amendment
-RESEARCH_AGENDA.md    the seven programs and the running addenda
-RESEARCH_LOG.md       the unabridged append-only record; searched, not read straight through
-LEDGER_INDEX.md       generated by make_index.py from findings.tsv
-findings.tsv          the ledger; results_prediction.tsv is the prediction stream's
-harness.py micro.py coverage.py    frozen by the protocol; untouched while experiments run
-experiment.py micro_experiment.py predictor.py    the last cycle's code (E157 / U97)
-experiments/          every earlier experiment script, one file per experiment, moved here at close-out
-make_index.py         loop-owned tooling; `--check` validates the ledger's structural rules
-runs/                 raw stdout of past experiment runs, kept as evidence
+experiments/        one script per experiment
+runs/               the output of each run
+archive/            earlier drafts of the paper
+harness.py          country data and checks (fixed)
+micro.py            individual answers and checks (fixed)
+make_index.py       builds LEDGER_INDEX.md from findings.tsv
+RESEARCH_AGENDA.md  what the agent planned to do next, and why
 ```
 
-`archive/` and `runs/` were introduced when the repository was reorganised. Nothing reads either
-one programmatically, and the live draft stays at this level so the distillation trigger — which
-reads *the highest-numbered `PAPER_DRAFT_v*.md` in this folder* — resolves exactly as before.
+The scripts were written for a flatter folder layout, before I sorted them into `experiments/` and `runs/`, so their paths need adjusting to run again.
 
-Two conventions keep it that way. A cycle's captured run output belongs in `runs/` rather than at
-this level, and a distillation moves the draft it supersedes into `archive/` in the same cycle.
-Neither is enforced by `make_index.py --check` — each is a single `git mv` — and between them they
-are the difference between a folder that stays readable and one that silts up again.
-
-## Licensed data
-
-The micro stream uses the Findex 2025 **individual-level microdata** (144,090 respondents, 140
-economies), licensed for research use with **no redistribution**. `microdata/` is gitignored and
-has never been committed. Published outputs contain aggregates and findings only, never raw rows.
-To re-run the `U`-series experiments you need your own copy from the World Bank Microdata Library.
+The individual survey answers aren't included, because their licence doesn't allow it. You can get them from the [World Bank Microdata Library](https://microdata.worldbank.org/catalog/7860). Everything here is totals and averages.

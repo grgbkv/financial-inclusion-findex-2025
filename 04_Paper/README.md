@@ -1,55 +1,30 @@
-# 04_Paper — *Access Without Depth* (paper one of two)
+# Access Without Depth
 
-> **Access Without Depth: Financial Inclusion 2011–2024 and Aggregation Pitfalls in the Global
-> Findex Database 2025**
+*Financial Inclusion 2011–2024 and Aggregation Pitfalls in the Global Findex Database 2025*
 
-**[Read the PDF](findex_2025_working_paper.pdf)** · [.docx](findex_2025_working_paper.docx)
+[Read the PDF](findex_2025_working_paper.pdf) or the [Word version](findex_2025_working_paper.docx).
 
-This is the **finished** paper, written from the notebook analysis. It is not the same work as
-the draft in `05_AutoResearch/` — see [*Two papers, and they are different*](#two-papers-and-they-are-different).
+The paper covers ten years of trends, then shows four ways to get those trends wrong with this dataset. I know them well because my thesis fell into all four.
 
-## The argument
-
-Beyond the decade of trends, the paper formalises **four aggregation pitfalls** in the Findex
-country file:
-
-| | pitfall | what it does |
+| The mistake | Example | Size on its own |
 |---|---|---|
-| **P1** | disaggregation-row leakage | published group rows averaged in with country rows |
-| **P2** | unbalanced composition | a changing country set read as a behavioural trend |
-| **P3** | indicator-variant substitution | a narrow variant standing in for a headline definition |
-| **P4** | coverage-driven missingness | averaging only surveyed economies where an item is conditional |
+| Averaging rows for men, women and other groups together with the country rows | emergency money | about 1.5 points |
+| Letting the list of countries change between surveys | borrowing | about 1 point |
+| Using a narrow version of an indicator in place of the main one | saving, 2024 | 4.3 points too low |
+| Averaging only the countries where a question was asked | mobile money, 2024 | 28.5% where the official figure is 16.0% |
 
-Each biases a level by only **1–2 percentage points in isolation**. The paper's point is what
-happens in combination: plausible combinations of them **reverse the sign of headline trends**.
-That is demonstrated on the original thesis analysis, whose recipes are reproduced exactly.
+Some of these are small enough to pass for noise. Combined, they can reverse a trend. The paper rebuilds two of my thesis results step by step to show it: flat resilience turns into a decline, and rising borrowing turns into a fall.
 
-## Everything in it regenerates
+## Rebuilding it
 
 ```bash
 cd 04_Paper
-python3 make_paper_assets.py   # -> paper_stats.json + figures_print/*.png
-python3 build_paper.py         # -> findex_2025_working_paper.docx
+python3 make_paper_assets.py   # numbers and charts
+python3 build_paper.py         # the Word file
 ```
 
-`paper_stats.json` is the single source of truth: every statistic quoted in the text is read from
-it rather than typed, so the prose cannot drift from the data. `build_paper.py` emits the `.docx`;
-the **PDF was exported from Word** and is the version of record.
+Most numbers in the text are read from `paper_stats.json`, so they update when the analysis does. The PDF is exported from Word by hand.
 
-`figures_print/` is deliberately **not** on the repo's shared visual system — restyling a
-published paper's figures without being able to rebuild its PDF would make the two disagree. See
-[`03_Outputs/README.md`](../03_Outputs/README.md).
+## The other paper
 
-## Two papers, and they are different
-
-| | this folder | `05_AutoResearch/` |
-|---|---|---|
-| **Title** | *Access Without Depth* | *A balance-sheet window* |
-| **Question** | what happened 2011–2024, and how aggregation choices distort the answer | what the 2021–24 saving surge was made of, and what co-moves with it |
-| **Method** | one analysis, validated series by series | 98 pre-registered experiments, kept and discarded |
-| **Status** | finished; PDF of record | live draft, v5, rewritten whenever the ledger outgrows it |
-| **Reproduces from** | `paper_stats.json` | `findings.tsv` + the fixed harness |
-
-They share a dataset and a methodology, and nothing else. The second grew out of the first — the
-pitfall taxonomy above became the rigor gates the research loop cannot skip — but it asks a
-different question and reaches its own conclusions. Neither supersedes the other.
+There is a second paper in [`05_AutoResearch`](../05_AutoResearch/), drafted by an AI agent from its own experiments. It uses the same data to ask a different question: what the jump in saving between 2021 and 2024 was made of.
