@@ -4,6 +4,8 @@
 
 [Read the PDF](findex_2025_working_paper.pdf) or the [Word version](findex_2025_working_paper.docx).
 
+I corrected two claims in December 2026, and the Word version has them. The PDF is still the July version. It says the jump in saving came mostly through mobile money, when most of it was at banks, and it says each mistake below shifts a number by only one or two points, when two of them do more than that.
+
 The paper covers ten years of trends, then shows four ways to get those trends wrong with this dataset. I know them well because my thesis fell into all four.
 
 | The mistake | Example | Size on its own |

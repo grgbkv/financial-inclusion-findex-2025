@@ -141,7 +141,7 @@ para('Access Without Depth: Financial Inclusion 2011–2024 and Aggregation '
      'Pitfalls in the Global Findex Database 2025',
      size=17, bold=True, align='center', space_after=18)
 para('Georgy Bykov', size=13, align='center', space_after=24)
-para('Working Paper — July 2026', size=11, italic=True, align='center', space_after=28)
+para('Working Paper — July 2026, revised December 2026', size=11, italic=True, align='center', space_after=28)
 
 para('Abstract', size=12, bold=True, align='center', space_after=8)
 para('The Global Findex Database 2025 extends the World Bank’s survey of how adults access and '
@@ -149,15 +149,17 @@ para('The Global Findex Database 2025 extends the World Bank’s survey of how a
      '96.5 percent of the surveyed adult population, this paper documents the corrected long-run '
      'picture: account ownership rose from 51 to 79 percent of adults between 2011 and 2024 — '
      'nearly two billion adults gained access — while formal saving in developing economies, flat '
-     'for a decade, surged by 14 percentage points between 2021 and 2024, largely over mobile-money '
-     'rails. Financial resilience, by contrast, stagnated near 55 percent, and the income gap in '
+     'for a decade, surged by 14 percentage points between 2021 and 2024, mostly at banks and '
+     'similar institutions, although in Sub-Saharan Africa mobile money carried more than half of '
+     'the rise. Financial resilience, by contrast, stagnated near 55 percent, and the income gap in '
      'account ownership (10.5 points) remains wider than the gender gap, which halved to 4 points. '
      'The paper’s second contribution is methodological. The Findex 2025 country file stacks '
      'demographic disaggregations, embeds the World Bank’s own aggregate rows, and varies '
      'indicator coverage across waves. Four resulting aggregation pitfalls are quantified. '
-     'Individually each biases levels by only one to two percentage points; compounded, they '
-     'reverse trend signs — turning stable resilience into an apparent decline, rising borrowing '
-     'into an apparent fall, and almost doubling the global mobile-money figure. A validation-first '
+     'In isolation, two of them shift levels by only one to two percentage points, a third hides '
+     'about four points of saving and the fourth nearly doubles the global mobile-money figure. '
+     'Combined, they reverse trend signs, turning stable resilience into an apparent decline and '
+     'rising borrowing into an apparent fall. A validation-first '
      'workflow that benchmarks every computed series against the embedded official aggregates '
      'catches all four. Code and data are openly available.',
      size=11, align='justify', space_after=12)
@@ -199,10 +201,11 @@ para('Second, the paper treats the dataset itself as an object of study. The Fin
      'only surveyed where such services operate, and the digital-payment composite was collected '
      'for just five of forty high-income panel economies in 2024. Section 5 formalises four '
      'resulting pitfalls and quantifies each. The striking result is not that mistakes are '
-     'possible — it is their arithmetic: each pitfall alone shifts levels by only one to two '
-     'percentage points, easily dismissed as noise, but plausible combinations reverse the sign '
-     'of headline trends. A stable resilience series becomes a four-point decline; rising formal '
-     'borrowing becomes a fall; the global mobile-money share nearly doubles.')
+     'possible — it is their arithmetic. Two of the four shift levels by only one to two '
+     'percentage points on their own, easily dismissed as noise; the other two are larger, hiding '
+     'about four points of 2024 saving and nearly doubling the global mobile-money share. '
+     'Plausible combinations then reverse the sign of headline trends: a stable resilience series '
+     'becomes a four-point decline, and rising formal borrowing becomes a fall.')
 para('The economics literature has a well-known precedent for consequential aggregation error: '
      'the spreadsheet and weighting problems that overturned a widely cited result on public debt '
      'and growth (Herndon, Ash and Pollin, 2014). The pitfalls documented here are smaller in '
@@ -365,9 +368,19 @@ para('The flagship change of the 2025 wave is in saving (Figure 5). Formal savin
      f'and then jumped to {g(S["sav_dev"],2024):.1f} percent in 2024, a rise of '
      f'{g(S["sav_dev"],2024)-g(S["sav_dev"],2021):.1f} points on the panel (the official '
      f'aggregate puts it at +16.0 points, to {g(S["sav_dev_official"],2024):.1f} percent).')
-para('Decomposing the headline definition shows mobile-money accounts contribute '
-     f'{g(S["sav_dev"],2024)-g(S["sav_narrow_dev"],2024):.1f} points of the 2024 level — the '
-     'saving surge largely travelled on the rails built by the payments expansion. Formal '
+para('Decomposing the headline definition shows that most of the rise was at banks and similar '
+     'institutions. The share of adults saving there grew from '
+     f'{g(S["sav_narrow_dev"],2021):.1f} to {g(S["sav_narrow_dev"],2024):.1f} percent, which is '
+     f'{g(S["sav_narrow_dev"],2024)-g(S["sav_narrow_dev"],2021):.1f} of the '
+     f'{g(S["sav_dev"],2024)-g(S["sav_dev"],2021):.1f} points. Adults who saved formally only '
+     'through mobile money account for the rest, rising from '
+     f'{g(S["sav_dev"],2021)-g(S["sav_narrow_dev"],2021):.1f} to '
+     f'{g(S["sav_dev"],2024)-g(S["sav_narrow_dev"],2024):.1f} percent. Sub-Saharan Africa is the '
+     'exception: there, saving only through mobile money contributed '
+     f'{(g(S["sav_ssa"],2024)-g(S["sav_narrow_ssa"],2024))-(g(S["sav_ssa"],2021)-g(S["sav_narrow_ssa"],2021)):.1f} '
+     f'of a {g(S["sav_ssa"],2024)-g(S["sav_ssa"],2021):.1f}-point rise. Adults who save both ways '
+     'are counted with the institutions, so this split understates how widely mobile money is '
+     'used for saving. Formal '
      f'borrowing, by contrast, moved gradually throughout: {g(S["bor_dev"],2014):.1f} percent in '
      f'2014 to {g(S["bor_dev"],2024):.1f} percent in 2024, rising, not falling (a point that '
      'matters in Section 5).', keep_next=True)
@@ -506,7 +519,8 @@ heading(7, 'Conclusion')
 para('Between 2011 and 2024 the world put an account in the hands of nearly two billion adults — '
      'the fastest documented expansion of access to a formal financial service. The 2024 wave '
      'adds the first genuine usage breakthrough beyond payments: a fourteen-to-sixteen point '
-     'surge in formal saving in developing economies, carried largely by mobile money. But the '
+     'surge in formal saving in developing economies, led by banks and similar institutions, '
+     'and in Sub-Saharan Africa by mobile money. But the '
      'dimension that access was meant to secure — the ability to absorb a financial shock — '
      'stayed near 55 percent, and the income gap in ownership remains wider than the gender gap. '
      'The agenda implied by the data has shifted from opening accounts to deepening their use.')

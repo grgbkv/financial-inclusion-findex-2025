@@ -140,6 +140,10 @@ S['bor_dev'] = bor.round(1).to_dict()
 S['sav_dev_official'] = off_series('Developing economies', 'fin17a_17a1_d').round(1).to_dict()
 S['bor_dev_official'] = off_series('Developing economies', 'fin22a_22a1_22g_d', [2014, 2017, 2021, 2024]).round(1).to_dict()
 S['sav_narrow_dev'] = series(pan_dev, 'fin17a', [2021, 2024]).round(1).to_dict()
+# the same split for Sub-Saharan Africa, where mobile money carries more of the rise
+_ssa = pan_all[pan_all['regionwb24_hi'].map(SHORT) == 'Sub-Saharan Africa']
+S['sav_ssa'] = series(_ssa, 'fin17a_17a1_d', [2021, 2024]).round(1).to_dict()
+S['sav_narrow_ssa'] = series(_ssa, 'fin17a', [2021, 2024]).round(1).to_dict()
 
 inact = series(pan_dev, 'inactive_t_d', [2014, 2017, 2021, 2024])
 accd = series(pan_dev, 'account_t_d', [2014, 2017, 2021, 2024])
